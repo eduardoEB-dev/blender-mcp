@@ -1,0 +1,67 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\scratch\\YOSHI_OEUF_A1Mini_profile.3mf",
+  "printer": "Bambu Lab A1 mini",
+  "use": "decorative",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "global": {
+    "precise_z_height": "1",
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "28": {
+      "name": "Joue.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      }
+    },
+    "36": {
+      "name": "Carapace tour.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      }
+    },
+    "38": {
+      "name": "Pupille.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      }
+    },
+    "40": {
+      "name": "Pupille.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      }
+    },
+    "4": {
+      "name": "Tete.stl",
+      "plate": 2,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      }
+    },
+    "2": {
+      "name": "Oeuf.stl",
+      "plate": 5,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      }
+    }
+  }
+}

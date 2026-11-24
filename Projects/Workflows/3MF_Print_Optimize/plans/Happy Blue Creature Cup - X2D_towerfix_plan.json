@@ -1,0 +1,13 @@
+{
+  "source": "d:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Happy Blue Creature\\Final 3MF\\Happy Blue Creature Cup - X2D.3mf",
+  "plates": [],
+  "use": "functional",
+  "printer": null,
+  "global": {
+    "precise_z_height": "0"
+  },
+  "objects": {},
+  "notes": [
+    "precise Z off: multi-color plates, tower size"
+  ]
+}

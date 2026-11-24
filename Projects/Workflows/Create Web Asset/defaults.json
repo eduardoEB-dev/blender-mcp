@@ -1,0 +1,41 @@
+{
+  "total_tris": 100000,
+  "small_tris": 1500,
+  "smooth_angle_deg": 30,
+  "rod_sides": 8,
+  "budgets": {"model_kb": 2048, "head_tris": 5000, "head_kb": 200, "bed_tris": 2000, "bed_kb": 100},
+  "palette": {
+    "White":  {"hex": "F2F2F2", "rough": 0.55, "metal": 0.0},
+    "Red":    {"hex": "D91414", "rough": 0.5,  "metal": 0.0},
+    "Brass":  {"hex": "C79A40", "rough": 0.35, "metal": 0.8},
+    "Gold":   {"hex": "C79A40", "rough": 0.35, "metal": 0.8},
+    "Silver": {"hex": "D1D3DB", "rough": 0.3,  "metal": 0.9},
+    "Dark":   {"hex": "2E1F1A", "rough": 0.6,  "metal": 0.0},
+    "Black":  {"hex": "1A1A1E", "rough": 0.6,  "metal": 0.0},
+    "Grey":   {"hex": "8A8D94", "rough": 0.5,  "metal": 0.0},
+    "Blue":   {"hex": "1D5FE0", "rough": 0.45, "metal": 0.0},
+    "Green":  {"hex": "2E9E4A", "rough": 0.5,  "metal": 0.0},
+    "Yellow": {"hex": "F2C417", "rough": 0.5,  "metal": 0.0},
+    "Orange": {"hex": "EE7A1A", "rough": 0.5,  "metal": 0.0},
+    "Pink":   {"hex": "F08AB4", "rough": 0.5,  "metal": 0.0},
+    "Purple": {"hex": "7A3FC4", "rough": 0.5,  "metal": 0.0},
+    "Brown":  {"hex": "6B4226", "rough": 0.6,  "metal": 0.0}
+  },
+  "camera": {"az_deg": -35, "el_deg": 15, "lens": 35, "fill": 0.8},
+  "poster": {"size": 1600, "webp_quality": 85, "exposure": -0.4, "view_transform": "Khronos PBR Neutral",
+             "key": 22, "fill": 6, "rim": 28, "world": 0.12},
+  "head": {
+    "width_factor": 0.15,
+    "housing": {"hex": "1D5FE0", "rough": 0.4, "metal": 0.0},
+    "nozzle":  {"hex": "C79A40", "rough": 0.35, "metal": 0.8},
+    "rail":    {"hex": "2A2F45", "rough": 0.5, "metal": 0.3},
+    "variants": [
+      {"file": "hero_printhead.glb", "nozzles": 2, "scale": 1.0}
+    ]
+  },
+  "bed": {
+    "diameter_factor": 1.4, "thick_mm": 4, "ring_h_mm": 1, "ring_w_mm": 4, "segments": 96,
+    "plate": {"hex": "0A1240", "rough": 0.6, "metal": 0.0},
+    "ring":  {"hex": "0BBCF0", "rough": 0.4, "metal": 0.0}
+  }
+}

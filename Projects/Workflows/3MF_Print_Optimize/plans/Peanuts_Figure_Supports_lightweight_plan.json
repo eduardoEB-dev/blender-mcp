@@ -1,0 +1,215 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\FigureSupport\\STL\\Peanuts_Figure_Supports_optimized.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "2": {
+      "name": "Peanuts_Base_8_3-8in_Lightweight.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "User requested retaining four-wall strength",
+        "sparse_infill_density": "User requested retaining 15% functional infill",
+        "sparse_infill_pattern": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_type": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_speed": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_flow": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_spacing": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_inset": "Reviewed: lighter static display stand, restore requested top-surface ironing"
+      },
+      "flags": []
+    },
+    "6": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "User requested retaining four-wall strength",
+        "sparse_infill_density": "User requested retaining 15% functional infill",
+        "sparse_infill_pattern": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_type": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_speed": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_flow": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_spacing": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_inset": "Reviewed: lighter static display stand, restore requested top-surface ironing"
+      },
+      "flags": []
+    },
+    "10": {
+      "name": "Peanuts_Base_3_15-16in_Lightweight.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "User requested retaining four-wall strength",
+        "sparse_infill_density": "User requested retaining 15% functional infill",
+        "sparse_infill_pattern": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_type": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_speed": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_flow": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_spacing": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_inset": "Reviewed: lighter static display stand, restore requested top-surface ironing"
+      },
+      "flags": []
+    },
+    "4": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "User requested retaining four-wall strength",
+        "sparse_infill_density": "User requested retaining 15% functional infill",
+        "sparse_infill_pattern": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_type": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_speed": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_flow": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_spacing": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_inset": "Reviewed: lighter static display stand, restore requested top-surface ironing"
+      },
+      "flags": []
+    },
+    "8": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "User requested retaining four-wall strength",
+        "sparse_infill_density": "User requested retaining 15% functional infill",
+        "sparse_infill_pattern": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_type": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_speed": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_flow": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_spacing": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_inset": "Reviewed: lighter static display stand, restore requested top-surface ironing"
+      },
+      "flags": []
+    },
+    "12": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "User requested retaining four-wall strength",
+        "sparse_infill_density": "User requested retaining 15% functional infill",
+        "sparse_infill_pattern": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_type": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_speed": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_flow": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_spacing": "Reviewed: lighter static display stand, restore requested top-surface ironing",
+        "ironing_inset": "Reviewed: lighter static display stand, restore requested top-surface ironing"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "User confirmed retain strength settings: 4 walls and 15% gyroid; lighter replacement meshes provide material savings. Restore requested ironing."
+  ]
+}

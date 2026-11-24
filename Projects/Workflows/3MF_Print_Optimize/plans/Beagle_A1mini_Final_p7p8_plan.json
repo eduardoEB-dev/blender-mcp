@@ -1,0 +1,135 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Final\\Beagle Dog Bowl Candle Holder A1 mini - Final.3mf",
+  "plates": [
+    7,
+    8
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {},
+  "objects": {
+    "41": {
+      "name": "Head.stl",
+      "plate": 7,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8",
+        "support_top_z_distance": "0.275"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "enable_support": "4600 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part",
+        "brim_type": "top-heavy: 104 wide on a 36 foot",
+        "brim_width": "bed slinger shakes it loose",
+        "support_top_z_distance": "user pref: easier removal, same as plate 5 Head"
+      },
+      "flags": [
+        "top flat face 6521 mm2 > bed contact 1086 mm2: consider flipping"
+      ]
+    },
+    "43": {
+      "name": "EyeL.stl",
+      "plate": 8,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "brim_type": "no_brim"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "34% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "brim_type": "fits pocket/groove: brim fringe hurts fit (auto_brim off)"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "45": {
+      "name": "EyeR.stl",
+      "plate": 8,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "brim_type": "no_brim"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "34% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "brim_type": "fits pocket/groove: brim fringe hurts fit (auto_brim off)"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "47": {
+      "name": "Mouth.stl",
+      "plate": 8,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "brim_type": "no_brim",
+        "top_surface_pattern": "concentric",
+        "bottom_surface_pattern": "concentric"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "brim_type": "fits pocket/groove: brim fringe hurts fit (auto_brim off)",
+        "top_surface_pattern": "lines run along strip: bends into groove without cracking",
+        "bottom_surface_pattern": "lines run along strip: bends into groove without cracking"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "single-plate scope: global settings untouched"
+  ]
+}

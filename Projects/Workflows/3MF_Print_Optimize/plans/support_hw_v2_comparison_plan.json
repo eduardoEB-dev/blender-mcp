@@ -1,0 +1,37 @@
+{
+  "source": "C:\\Users\\eduar\\Downloads\\support_hw_v2.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "2": {
+      "name": "NEW Soporte HW.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ]
+}

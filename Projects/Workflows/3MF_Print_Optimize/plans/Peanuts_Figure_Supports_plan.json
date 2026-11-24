@@ -1,0 +1,83 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\FigureSupport\\STL\\Peanuts_Figure_Supports.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "2": {
+      "name": "Peanuts_Base_8_3-8in_ThroughCut.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "4": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "6": {
+      "name": "Peanuts_Base_3_15-16in_ThroughCut.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "7": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "8": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "9": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ]
+}

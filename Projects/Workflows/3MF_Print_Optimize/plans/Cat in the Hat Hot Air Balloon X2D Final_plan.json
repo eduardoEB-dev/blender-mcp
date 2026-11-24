@@ -1,0 +1,205 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\Cat In Hat\\STL\\FinalSTL\\Cat in the Hat Hot Air Balloon X2D Final.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "06_Ring5_Red_bottom.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "10": {
+      "name": "07_Ring4_White.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "14": {
+      "name": "08_Ring3_Red.stl",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "18": {
+      "name": "09_Ring2_White.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "22": {
+      "name": "10_TopCap_Red_upsidedown.stl",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "30": {
+      "name": "05_Brim_White_upsidedown.stl",
+      "plate": 6,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "26": {
+      "name": "02_Couch_Red.stl",
+      "plate": 7,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "34": {
+      "name": "11_Bracket_Brass.stl",
+      "plate": 8,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "42": {
+      "name": "01_BaseCloud_White.stl",
+      "plate": 9,
+      "set": {},
+      "why": {},
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "38": {
+      "name": "03_MidCloud_White.stl",
+      "plate": 10,
+      "set": {},
+      "why": {},
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "40": {
+      "name": "04_TopCloud_White.stl",
+      "plate": 10,
+      "set": {},
+      "why": {},
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "6": {
+      "name": "15_Wheel_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "12": {
+      "name": "16_LeverR_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "16": {
+      "name": "17_LeverL_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "20": {
+      "name": "23_PedalSquare_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "24": {
+      "name": "24_PedalRound_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "28": {
+      "name": "18_KnobShifter_Silver.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "32": {
+      "name": "19_KnobR1_Silver.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "36": {
+      "name": "20_KnobR3Cap_Silver.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "4": {
+      "name": "21_KnobR2_Dark.stl",
+      "plate": 12,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "22_KnobL_Dark.stl",
+      "plate": 12,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "brim 30: support=1.2 groove bridge (ignored), 0.16 kept (flat brim v2)",
+    "base cloud 42: 0.12 skipped, fuzzy hides steps",
+    "all other overrides carried over from A1 mini run; no changes -> no output copy",
+    "plates 11/12 named 'Print with .2 Nozzle' but nozzle_diameter=0.4: user switch nozzle in Bambu"
+  ]
+}

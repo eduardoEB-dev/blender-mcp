@@ -1,0 +1,101 @@
+{
+ "params": {
+  "R": 41.0,
+  "z_bot": 20.0,
+  "z_top": 99.5,
+  "depth": 1.0,
+  "ew_front": 2.6,
+  "ew_back": 1.5,
+  "ew_tb": 2.0,
+  "r_bot": 15.0,
+  "r_top": 2.0,
+  "wall_blend": 1.0,
+  "cross_deg": 10.0,
+  "n_ribs": 5,
+  "rib_depth": 0.1,
+  "rib_flat": 0.9,
+  "rib_low": 1.0,
+  "rib_up": 0.5,
+  "rib_sigma": 0.2,
+  "blend_sigma": 0.2,
+  "hex_w": 2.63,
+  "rows": 4,
+  "groove_w": 0.7,
+  "groove_d": 0.2,
+  "hex_margin": 0.6,
+  "fade": 0.5,
+  "floor_tol": 0.02,
+  "ew_sigma": 1.0,
+  "final_sigma": 0.06,
+  "res": 0.1,
+  "margin": 2.0
+ },
+ "layout": {
+  "ribs": [
+   33.797,
+   46.878,
+   59.96,
+   73.042,
+   86.123
+  ],
+  "rib_pitch": 13.082,
+  "rib_reach": [
+   2.06,
+   1.64
+  ],
+  "bands": [
+   {
+    "band": [
+     22.355,
+     31.737
+    ],
+    "floor_h": 9.382,
+    "rows": 5.12
+   },
+   {
+    "band": [
+     35.437,
+     44.818
+    ],
+    "floor_h": 9.382,
+    "rows": 5.12
+   },
+   {
+    "band": [
+     48.518,
+     57.9
+    ],
+    "floor_h": 9.382,
+    "rows": 5.12
+   },
+   {
+    "band": [
+     61.6,
+     70.982
+    ],
+    "floor_h": 9.382,
+    "rows": 5.12
+   },
+   {
+    "band": [
+     74.682,
+     84.063
+    ],
+    "floor_h": 9.382,
+    "rows": 5.12
+   },
+   {
+    "band": [
+     87.763,
+     97.145
+    ],
+    "floor_h": 9.382,
+    "rows": 5.12
+   }
+  ],
+  "hex_w": 2.63,
+  "row_pitch": 2.278,
+  "edge_reach_tb": 2.355,
+  "max_down_slope_deg": 39.47
+ }
+}

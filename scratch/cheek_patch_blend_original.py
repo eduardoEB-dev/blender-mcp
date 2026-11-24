@@ -1,0 +1,6 @@
+import numpy as np,shapely
+from shapely.geometry import Polygon,MultiPoint
+s=np.load('scratch/cheek_triangle_source.npz');a=np.load('scratch/cheek_triangle_adjustment.npz');old=np.load('scratch/cheek_original_samples.npz');p=np.load('scratch/cheek_local_patch.npz');pts=p['uv'];nb=int(p['nb']);loop=p['loop'];poly=Polygon(pts[:nb]);w=s['w'];q=w-a['origin'];uv=np.c_[q@a['e1'],q@a['e2']];core=MultiPoint(uv[s['ids']]).convex_hull.buffer(.3);d=shapely.distance(shapely.points(pts),core);r=np.clip(1-d/2.8,0,1);r=r**3*(r*(r*6-15)+10);db=shapely.distance(shapely.points(pts),poly.boundary);t=np.clip((db-.3)/1.2,0,1);t=t**3*(t*(t*6-15)+10);weight=r*t;u,v=pts.T;c=a['coef'];height=np.c_[np.ones(len(pts)),u,v,u*u,u*v,v*v]@c;oldheight=(old['world']-a['origin'])@a['n'];final=oldheight+(height-oldheight)*weight;world=a['origin']+u[:,None]*a['e1']+v[:,None]*a['e2']+final[:,None]*a['n'];world[:nb]=w[loop]
+du=c[1]+2*c[3]*u+c[4]*v;dv=c[2]+c[4]*u+2*c[5]*v;nn=a['n']-du[:,None]*a['e1']-dv[:,None]*a['e2'];nn/=np.linalg.norm(nn,axis=1)[:,None];nn=old['normals']*(1-weight[:,None])+nn*weight[:,None];nn/=np.linalg.norm(nn,axis=1)[:,None]
+np.savez('scratch/cheek_local_patch.npz',uv=pts,world=world,loop=loop,faces=p['faces'],nb=nb,normals=nn)
+print('maximum displacement from original surface mm',np.linalg.norm(world-old['world'],axis=1).max())

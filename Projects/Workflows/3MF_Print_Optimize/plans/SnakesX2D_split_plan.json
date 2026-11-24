@@ -1,0 +1,78 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\claude\\d--Blender-blender-mcp\\70c0609f-a9bc-4815-9151-269bae940aab\\scratchpad\\SnakesX2D_split.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "9": {
+      "name": "Snake_Left_Head.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "brim_type": "small contact (108 mm2) / tall ratio 2.7",
+        "brim_width": "leaning half on 108 mm2 cut face: wide brim vs tipping/peeling"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "11": {
+      "name": "Snake_Left_Tail.stl",
+      "plate": 1,
+      "set": {
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (108 mm2) / tall ratio 3.6",
+        "brim_width": "leaning half on 108 mm2 cut face: wide brim vs tipping/peeling"
+      },
+      "flags": []
+    },
+    "5": {
+      "name": "Snake_Right_Head.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "brim_type": "small contact (106 mm2) / tall ratio 3.3",
+        "brim_width": "leaning half on 108 mm2 cut face: wide brim vs tipping/peeling"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "7": {
+      "name": "Snake_Right_Tail.stl",
+      "plate": 1,
+      "set": {
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (106 mm2) / tall ratio 2.7",
+        "brim_width": "leaning half on 108 mm2 cut face: wide brim vs tipping/peeling"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing",
+    "layer_height 0.12 skipped: deadline 2026-10-31, slopes 0-5%; keep 0.16",
+    "snakes split (2 mm tail tip -> spaghetti): level cut at crossings, halves on cut face, 2 filament pins"
+  ]
+}

@@ -1,0 +1,3 @@
+import bpy,bmesh,json
+x=bpy.data.objects['PlushDog'];b=bpy.data.objects['head_BACKUP'];bm=bmesh.new();bm.from_mesh(x.data)
+print(json.dumps({'active':bpy.context.active_object.name,'mode':x.mode,'backup_hidden':b.hide_get(),'backup_independent_mesh':b.data!=x.data,'vertex_counts':[len(x.data.vertices),len(b.data.vertices)],'changed':sum(v.co!=w.co for v,w in zip(x.data.vertices,b.data.vertices)),'nonmanifold':sum(not e.is_manifold for e in bm.edges),'modifiers':[(m.name,m.type) for m in x.modifiers],'backup_modifiers':[(m.name,m.type) for m in b.modifiers],'smooth_shading':all(f.use_smooth for f in x.data.polygons),'mask_removed':'.sculpt_mask' not in x.data.attributes}));bm.free()

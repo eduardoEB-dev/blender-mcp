@@ -1,0 +1,8 @@
+import numpy as np,json
+from pathlib import Path
+root=Path('Projects/SnoopyCandle/STL/Olaf/Current_Parts');results=[]
+for p in sorted(root.rglob('*.stl')):
+ dt=np.dtype([('n','<f4',(3,)),('v','<f4',(3,3)),('a','<u2')]);raw=np.fromfile(p,dtype=dt,offset=84);verts=raw['v'].reshape(-1,3);_,idx=np.unique(verts,axis=0,return_inverse=True);tri=idx.reshape(-1,3);edges=np.concatenate([tri[:,[0,1]],tri[:,[1,2]],tri[:,[2,0]]]);edges.sort(axis=1);_,counts=np.unique(edges,axis=0,return_counts=True);bad=int((counts!=2).sum());deg=int(((tri[:,0]==tri[:,1])|(tri[:,1]==tri[:,2])|(tri[:,2]==tri[:,0])).sum());results.append({'file':str(p.relative_to(root)),'bad_edges_after_exact_weld':bad,'degenerate_triangles':deg})
+ print(p.name,'bad edges',bad,'degenerate',deg)
+(root/'stl_validation.json').write_text(json.dumps(results,indent=2));assert all(r['bad_edges_after_exact_weld']==0 and r['degenerate_triangles']==0 for r in results)
+p=Path('Projects/SnoopyCandle/Project.md');s=p.read_text(encoding='utf-8');s=s.replace('## Context\n','## Context\n- 2026-11-15 CURRENT STLs EXPORTED: 24 parts in `STL/Olaf/Current_Parts/{Body,Face,Hat,Connectors}` via `Scripts/export_olaf_current.py`; current live V4 geometry including tongue fit, body/arms/feet/tail, ears/nose/eyes, hat/brim/cuff, biscuits and glue keys 12-15. Millimeters, scene transforms retained. All triangulated meshes and binary STL exact-coordinate weld checks: 0 bad edges / 0 degenerate triangles. Manifest + README + validation JSON included. Parent Olaf reference files unchanged. Next: slicer orientation/supports and fuzzy-skin exclusion at joints.\n',1);p.write_text(s,encoding='utf-8')

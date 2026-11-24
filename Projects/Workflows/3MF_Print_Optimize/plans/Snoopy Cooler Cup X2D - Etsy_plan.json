@@ -1,0 +1,236 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\claude\\7403c20d23d06083\\c2d39f6f-f708-45f3-a907-bb5607744f6f\\scratchpad\\base_x2d.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "10": {
+      "name": "Snoopy Cup.stl",
+      "plate": 1,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": []
+    },
+    "2": {
+      "name": "handlePin.stl",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "4": {
+      "name": "handlePin.stl",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "spigot.stl",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%",
+        "enable_support": "53 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "14": {
+      "name": "cap.stl",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": []
+    },
+    "6": {
+      "name": "handle.stl",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%",
+        "enable_support": "102 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "12": {
+      "name": "Snoopy Cup.stl",
+      "plate": 4,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": []
+    },
+    "16": {
+      "name": "Snoopy Cup X-Mas.stl",
+      "plate": 5,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": []
+    },
+    "18": {
+      "name": "Snoopy Cup X-Mas.stl",
+      "plate": 6,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "functional: keep >=15%"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ]
+}

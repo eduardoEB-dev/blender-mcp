@@ -1,0 +1,48 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\SnoopyCandleHolderSnowBase.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "precise_z_height": "1",
+    "fuzzy_skin": "none"
+  },
+  "objects": {
+    "2": {
+      "name": "SnowBase.stl",
+      "plate": 1,
+      "set": {
+        "fuzzy_skin": "external",
+        "fuzzy_skin_thickness": "0.3",
+        "fuzzy_skin_point_distance": "0.8",
+        "seam_position": "back",
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "brim_type": "no_brim",
+        "layer_height": "0.16"
+      },
+      "why": {
+        "fuzzy_skin": "snow texture (user adds fuzzy); per object so it survives saves, global off",
+        "fuzzy_skin_thickness": "user's 0.3 kept",
+        "fuzzy_skin_point_distance": "user's 0.8 kept",
+        "seam_position": "back: fuzzy hides it; scarf/wall order skipped",
+        "wall_loops": "functional (candle holder base)",
+        "sparse_infill_pattern": "functional",
+        "brim_type": "176 on 180 bed, 24000 mm2 contact: brim not needed, auto brim could exceed bed",
+        "layer_height": "per object so X2D (0.20 global) matches; 0.12 skipped, fuzzy hides steps"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "skipped": {
+        "top_surface_pattern concentric": "no flat top (2 mm2)"
+      }
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ]
+}

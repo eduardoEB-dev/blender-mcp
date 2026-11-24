@@ -1,0 +1,180 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\SnoopyCandleHolder_A1Mini_optimized.3mf",
+  "plates": [
+    5
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "precise_z_height": "1",
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "4": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "5": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "10": {
+      "name": "GlueKey_collar_x4.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "12": {
+      "name": "Dowel.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": []
+    },
+    "17": {
+      "name": "Head.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "top flat face 7267 mm2 > bed contact 1086 mm2: consider flipping",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "22": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "23": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "24": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "25": {
+      "name": "GlueKey_collar_x4.stl",
+      "plate": 5,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "35": {
+      "name": "GlueKey_collar_x4.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "37": {
+      "name": "GlueKey_collar_x4.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_pattern": "gyroid",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "2026-11-02: user added GlueKey_collar 35/37 w/o overrides -> prime tower layer-height error. Dowel finish skipped (glued). Globals re-set (lost on save)."
+  ]
+}

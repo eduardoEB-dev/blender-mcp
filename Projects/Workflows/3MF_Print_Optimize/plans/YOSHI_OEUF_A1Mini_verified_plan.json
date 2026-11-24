@@ -1,0 +1,201 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\scratch\\YOSHI_OEUF_multipart_a1mini_optimized.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {},
+  "objects": {
+    "28": {
+      "name": "Joue.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "34": {
+      "name": "Yeux.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "36": {
+      "name": "Carapace tour.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "38": {
+      "name": "Pupille.stl",
+      "plate": 1,
+      "set": {
+        "brim_width": "3"
+      },
+      "why": {
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "166 non-manifold edges: re-export clean STL from Blender",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "40": {
+      "name": "Pupille.stl",
+      "plate": 1,
+      "set": {
+        "brim_width": "3"
+      },
+      "why": {
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "64 non-manifold edges: re-export clean STL from Blender",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "4": {
+      "name": "Tete.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "8": {
+      "name": "Nez.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "10": {
+      "name": "Tache oeuf.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "16": {
+      "name": "Tache oeuf.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "20": {
+      "name": "Tache oeuf.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "14": {
+      "name": "Connecteur oeuf.stl",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "22": {
+      "name": "Iris.stl",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "80 non-manifold edges: re-export clean STL from Blender",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "24": {
+      "name": "Iris.stl",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "68 non-manifold edges: re-export clean STL from Blender",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "18": {
+      "name": "Carapace.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "26": {
+      "name": "Pique.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "30": {
+      "name": "Pique.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "32": {
+      "name": "Pique.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "2": {
+      "name": "Oeuf.stl",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "6": {
+      "name": "Oeil bleu droit.stl",
+      "plate": 6,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "12": {
+      "name": "Oeil bleu gauche.stl",
+      "plate": 6,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": []
+}

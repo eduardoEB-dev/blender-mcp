@@ -1,0 +1,93 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\OlafCandleHolder_X2D_optimized.3mf",
+  "plates": [
+    2,
+    4
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "Feet",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "23": {
+      "name": "Eye_Left_Dome_White",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "24": {
+      "name": "Eye_Right_Dome_White",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "6": {
+      "name": "Ear_Left",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "7": {
+      "name": "Ear_Right",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "8": {
+      "name": "Nose",
+      "plate": 4,
+      "set": {
+        "enable_support": "1"
+      },
+      "why": {
+        "enable_support": "75 mm2 overhang under 30deg"
+      },
+      "flags": []
+    },
+    "9": {
+      "name": "Eye_Left",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "10": {
+      "name": "Eye_Right",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    }
+  },
+  "notes": [
+    "single-plate scope: global settings untouched"
+  ]
+}

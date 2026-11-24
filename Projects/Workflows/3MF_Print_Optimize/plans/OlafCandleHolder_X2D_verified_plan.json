@@ -1,0 +1,276 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\OlafCandleHolder_X2D_optimized.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "1": {
+      "name": "Body",
+      "plate": 1,
+      "set": {
+        "seam_slope_type": "external",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "2": {
+      "name": "Feet",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "3": {
+      "name": "Arm_Left",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": []
+    },
+    "4": {
+      "name": "Arm_Right",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": []
+    },
+    "5": {
+      "name": "Tail",
+      "plate": 3,
+      "set": {
+        "layer_height": "0.12"
+      },
+      "why": {
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "15": {
+      "name": "PlushBiscuit1",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "16": {
+      "name": "PlushBiscuit2",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "17": {
+      "name": "PlushBiscuit3",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "18": {
+      "name": "PlushBiscuit4",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "layer_height": "0.12"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "19": {
+      "name": "GlueKey12",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "20": {
+      "name": "GlueKey13",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "21": {
+      "name": "GlueKey14",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "22": {
+      "name": "GlueKey15",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "6": {
+      "name": "Ear_Left",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "7": {
+      "name": "Ear_Right",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "8": {
+      "name": "Nose",
+      "plate": 4,
+      "set": {
+        "enable_support": "1"
+      },
+      "why": {
+        "enable_support": "75 mm2 overhang under 30deg"
+      },
+      "flags": []
+    },
+    "9": {
+      "name": "Eye_Left",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "10": {
+      "name": "Eye_Right",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "11": {
+      "name": "Hat_Brown",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "12": {
+      "name": "Hat_Brim_Brown",
+      "plate": 6,
+      "set": {
+        "layer_height": "0.08"
+      },
+      "why": {
+        "layer_height": "71% shallow slopes, short part: fine layers cheap"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "13": {
+      "name": "Hat_Band_Beige",
+      "plate": 7,
+      "set": {},
+      "why": {},
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "14": {
+      "name": "Tongue_Red",
+      "plate": 8,
+      "set": {},
+      "why": {},
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    }
+  },
+  "notes": []
+}

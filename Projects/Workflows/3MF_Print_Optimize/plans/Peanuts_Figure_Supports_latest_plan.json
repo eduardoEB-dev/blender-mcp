@@ -1,0 +1,193 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\FigureSupport\\STL\\Peanuts_Figure_Supports_optimized.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "4": {
+      "name": "Peanuts_Base_8_3-8in_Lightweight.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    },
+    "8": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    },
+    "12": {
+      "name": "Peanuts_Base_3_15-16in_Lightweight.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    },
+    "2": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    },
+    "6": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    },
+    "10": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    },
+    "14": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4",
+        "sparse_infill_density": "15%",
+        "sparse_infill_pattern": "gyroid",
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls",
+        "sparse_infill_density": "Restore agreed strength and ironing after mesh replacement",
+        "sparse_infill_pattern": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_type": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_speed": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_flow": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_spacing": "Restore agreed strength and ironing after mesh replacement",
+        "ironing_inset": "Restore agreed strength and ironing after mesh replacement"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing",
+    "Seven objects now; narrower faceted geometry: retain aligned seam without scarf per workflow. Keep 0.16 mm and supports off."
+  ]
+}

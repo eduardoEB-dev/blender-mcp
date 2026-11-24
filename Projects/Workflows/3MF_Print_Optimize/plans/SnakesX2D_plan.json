@@ -1,0 +1,73 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\Staff\\STL\\SnakesX2D.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "2": {
+      "name": "Snake_Left.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_threshold_angle": "30"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "87 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "4": {
+      "name": "Snake_Right.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_threshold_angle": "30"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "87 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing",
+    "layer_height 0.12 skipped: 202mm tall x2, deadline 2026-10-31; slopes 2%, keep user's 0.16 HQ"
+  ]
+}

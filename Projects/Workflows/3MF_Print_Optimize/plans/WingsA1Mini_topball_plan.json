@@ -1,0 +1,27 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\Staff\\STL\\WingsA1Mini_optimized.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {},
+  "objects": {
+    "6": {
+      "name": "TopBall.stl",
+      "plate": 1,
+      "set": {
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "brim_type": "popped off A1 mini bed: ball mass above 191 mm2 ring foot",
+        "brim_width": "wide brim vs bed-slinger shake"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "2026-10-30 fix: TopBall detached on A1 mini -> brim outer 8"
+  ]
+}

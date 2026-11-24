@@ -1,0 +1,221 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\claude\\d--Blender-blender-mcp\\f94afadc-47f3-4a07-8e92-04b518341c5f\\scratchpad\\fb0.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "06_Ring5_Red_bottom.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "10": {
+      "name": "07_Ring4_White.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "14": {
+      "name": "08_Ring3_Red.stl",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "18": {
+      "name": "09_Ring2_White.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "22": {
+      "name": "10_TopCap_Red_upsidedown.stl",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "30": {
+      "name": "05_Brim_White_upsidedown.stl",
+      "plate": 6,
+      "set": {
+        "enable_support": "0",
+        "layer_height": "0.16",
+        "brim_type": "no_brim",
+        "bottom_surface_pattern": "concentric"
+      },
+      "why": {
+        "enable_support": "flat brim upside down: only overhang = 1.2 mm groove ceiling (bridge)",
+        "layer_height": "flat both sides: fine layers add time only",
+        "brim_type": "print brim would mark the visible top edge (bed side); 7400 mm2 contact",
+        "bottom_surface_pattern": "bed side = visible brim top: concentric follows the round outline"
+      },
+      "flags": []
+    },
+    "26": {
+      "name": "02_Couch_Red.stl",
+      "plate": 7,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "34": {
+      "name": "11_Bracket_Brass.stl",
+      "plate": 8,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "42": {
+      "name": "01_BaseCloud_White.stl",
+      "plate": 9,
+      "set": {},
+      "why": {
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "layer_height_skipped": "fuzzy skin hides layer steps"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "38": {
+      "name": "03_MidCloud_White.stl",
+      "plate": 10,
+      "set": {
+        "support_critical_regions_only": "0"
+      },
+      "why": {
+        "support_critical_regions_only": "critical-only leaves big overhangs unsupported (sag)"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "40": {
+      "name": "04_TopCloud_White.stl",
+      "plate": 10,
+      "set": {
+        "support_critical_regions_only": "0"
+      },
+      "why": {
+        "support_critical_regions_only": "critical-only leaves big overhangs unsupported (sag)"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "6": {
+      "name": "15_Wheel_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "12": {
+      "name": "16_LeverR_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "16": {
+      "name": "17_LeverL_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "20": {
+      "name": "23_PedalSquare_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "24": {
+      "name": "24_PedalRound_Brass.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "28": {
+      "name": "18_KnobShifter_Silver.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "32": {
+      "name": "19_KnobR1_Silver.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "36": {
+      "name": "20_KnobR3Cap_Silver.stl",
+      "plate": 11,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "4": {
+      "name": "21_KnobR2_Dark.stl",
+      "plate": 12,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "22_KnobL_Dark.stl",
+      "plate": 12,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": []
+}

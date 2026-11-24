@@ -1,0 +1,129 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\FigureSupport\\STL\\Peanuts_Figure_Supports_optimized.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "Peanuts_Base_8_3-8in_ThroughCut.stl",
+      "plate": 1,
+      "set": {
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "ironing_type": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_speed": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_flow": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_spacing": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_inset": "User requested flat top ironing for X2D 0.4 mm nozzle"
+      },
+      "flags": []
+    },
+    "4": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 1,
+      "set": {
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "ironing_type": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_speed": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_flow": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_spacing": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_inset": "User requested flat top ironing for X2D 0.4 mm nozzle"
+      },
+      "flags": []
+    },
+    "6": {
+      "name": "Peanuts_Base_3_15-16in_ThroughCut.stl",
+      "plate": 1,
+      "set": {
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "ironing_type": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_speed": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_flow": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_spacing": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_inset": "User requested flat top ironing for X2D 0.4 mm nozzle"
+      },
+      "flags": []
+    },
+    "7": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 2,
+      "set": {
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "ironing_type": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_speed": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_flow": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_spacing": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_inset": "User requested flat top ironing for X2D 0.4 mm nozzle"
+      },
+      "flags": []
+    },
+    "8": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 2,
+      "set": {
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "ironing_type": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_speed": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_flow": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_spacing": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_inset": "User requested flat top ironing for X2D 0.4 mm nozzle"
+      },
+      "flags": []
+    },
+    "9": {
+      "name": "Peanuts_Base_6in_ThroughCut.stl",
+      "plate": 2,
+      "set": {
+        "ironing_type": "top",
+        "ironing_speed": "30",
+        "ironing_flow": "10%",
+        "ironing_spacing": "0.15",
+        "ironing_inset": "0.21"
+      },
+      "why": {
+        "ironing_type": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_speed": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_flow": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_spacing": "User requested flat top ironing for X2D 0.4 mm nozzle",
+        "ironing_inset": "User requested flat top ironing for X2D 0.4 mm nozzle"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "Iron exposed flat tops at every height, including apron below rails; preserve existing optimized settings."
+  ]
+}

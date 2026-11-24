@@ -1,0 +1,21 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\SnoopyCandleHolder_A1Mini_optimized.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "use": "functional",
+  "printer": "",
+  "global": {
+    "support_filament": "1",
+    "support_interface_filament": "1",
+    "flush_into_support": "0"
+  },
+  "objects": {},
+  "notes": [
+    "2026-11-03: black supports on head (flush into support + default support filament) -> supports white, flush into support off. User switches filament 1 to PLA Matte white in Bambu."
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Scripts\\olaf_print_work\\OlafCandleHolder_X2D_prepared.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "1": {
+      "name": "Body",
+      "plate": 1,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "2": {
+      "name": "Feet",
+      "plate": 2,
+      "set": {},
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "3": {
+      "name": "Arm_Left",
+      "plate": 3,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "4": {
+      "name": "Arm_Right",
+      "plate": 3,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "5": {
+      "name": "Tail",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "15": {
+      "name": "PlushBiscuit1",
+      "plate": 3,
+      "set": {},
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "16": {
+      "name": "PlushBiscuit2",
+      "plate": 3,
+      "set": {},
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "17": {
+      "name": "PlushBiscuit3",
+      "plate": 3,
+      "set": {},
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "18": {
+      "name": "PlushBiscuit4",
+      "plate": 3,
+      "set": {},
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "layer_height": "curved/shallow surfaces: smaller steps"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "19": {
+      "name": "GlueKey12",
+      "plate": 3,
+      "set": {
+        "seam_position": "aligned"
+      },
+      "why": {
+        "seam_position": "corners hide an aligned seam"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "20": {
+      "name": "GlueKey13",
+      "plate": 3,
+      "set": {
+        "seam_position": "aligned"
+      },
+      "why": {
+        "seam_position": "corners hide an aligned seam"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "21": {
+      "name": "GlueKey14",
+      "plate": 3,
+      "set": {
+        "seam_position": "aligned"
+      },
+      "why": {
+        "seam_position": "corners hide an aligned seam"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "22": {
+      "name": "GlueKey15",
+      "plate": 3,
+      "set": {
+        "seam_position": "aligned"
+      },
+      "why": {
+        "seam_position": "corners hide an aligned seam"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "6": {
+      "name": "Ear_Left",
+      "plate": 4,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "7": {
+      "name": "Ear_Right",
+      "plate": 4,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "8": {
+      "name": "Nose",
+      "plate": 4,
+      "set": {},
+      "why": {
+        "enable_support": "75 mm2 overhang under 30deg"
+      },
+      "flags": [],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "9": {
+      "name": "Eye_Left",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "10": {
+      "name": "Eye_Right",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": [],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "11": {
+      "name": "Hat_Brown",
+      "plate": 5,
+      "set": {
+        "top_surface_pattern": "concentric",
+        "brim_width": "8"
+      },
+      "why": {
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "12": {
+      "name": "Hat_Brim_Brown",
+      "plate": 6,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "layer_height": "71% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "13": {
+      "name": "Hat_Band_Beige",
+      "plate": 7,
+      "set": {
+        "top_surface_pattern": "concentric",
+        "brim_width": "8"
+      },
+      "why": {
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "14": {
+      "name": "Tongue_Red",
+      "plate": 8,
+      "set": {
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ],
+      "review": "Fuzzy surfaces remain 0.16 with no scarf; smooth curved parts 0.12. Preserve tiny bridge ceilings and support clearances."
+    },
+    "23": {
+      "name": "Eye_Left_Dome_White",
+      "set": {},
+      "review": "WHITE filament 2; smooth; .12 mm; separate on white plate 2."
+    },
+    "24": {
+      "name": "Eye_Right_Dome_White",
+      "set": {},
+      "review": "WHITE filament 2; smooth; .12 mm; separate on white plate 2."
+    }
+  },
+  "notes": [
+    "Full-size X2D only; A1 mini omitted by user request.",
+    "24 original parts, 24 objects, 8 single-color plates. White domes on plate 2; black eye/eyelid/outline parts on plate 4.",
+    "Fuzzy enforcement only on exposed body/arms/feet; protected joint faces explicitly blocked, 1.2 mm border.",
+    "Use original 0.1 mm joint clearances; no global scaling.",
+    "All 8 plates sliced successfully. Final settings retain the successfully tested plate-only supports on ears, hat and cuff. Remaining advisories: right-ear thin ledges / first-layer glue-face step, hat and cuff small key-slot ceilings (~3 mm bridge footprints). Model-started trees did not remove the ear advisory; changing these unsupported narrow slots is unnecessary. Body permits model-started supports and slices without warning. Inspect these small joint regions in preview.",
+    "Eye-color correction: geometry and fuzzy masks unchanged; explicit color/bounds/contact checks passed. Bambu CLI crashes even on unchanged baseline control; re-slice corrected file in GUI."
+  ]
+}

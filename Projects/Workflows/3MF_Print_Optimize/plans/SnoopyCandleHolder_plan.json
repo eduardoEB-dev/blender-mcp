@@ -1,0 +1,429 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\SnoopyCandleHolder.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "6": {
+      "name": "Paw.stl",
+      "plate": 1,
+      "set": {
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "45 mm2 overhang under 30deg",
+        "brim_type": "small contact (4 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "14": {
+      "name": "Body.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "4778 mm2 overhang under 30deg",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "top flat face 956 mm2 > bed contact 25 mm2: consider flipping",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "16": {
+      "name": "Bowl.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "675 mm2 overhang under 30deg"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "2": {
+      "name": "Collar.stl",
+      "plate": 3,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "72 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": []
+    },
+    "9": {
+      "name": "Spot.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "22": {
+      "name": "EarL.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "138 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part",
+        "brim_type": "small contact (3 mm2) / tall ratio 3.2",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "top flat face 105 mm2 > bed contact 3 mm2: consider flipping"
+      ]
+    },
+    "24": {
+      "name": "EarR.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "134 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part",
+        "brim_type": "small contact (3 mm2) / tall ratio 3.2",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "top flat face 105 mm2 > bed contact 3 mm2: consider flipping"
+      ]
+    },
+    "26": {
+      "name": "Head_EyeL.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "28": {
+      "name": "Head_EyeR.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "30": {
+      "name": "Head_Smile.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "75 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "4": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "7": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "10": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "12": {
+      "name": "GlueKey_collar_x4.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "18": {
+      "name": "Dowel.stl",
+      "plate": 5,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "20": {
+      "name": "Head.stl",
+      "plate": 5,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "4599 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part",
+        "brim_type": "top-heavy: 104 wide on a 36 foot",
+        "brim_width": "bed slinger shakes it loose"
+      },
+      "flags": [
+        "top flat face 7267 mm2 > bed contact 1086 mm2: consider flipping"
+      ]
+    },
+    "31": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "32": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "33": {
+      "name": "GlueKey_earnose_x6.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "34": {
+      "name": "GlueKey_collar_x4.stl",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ]
+}

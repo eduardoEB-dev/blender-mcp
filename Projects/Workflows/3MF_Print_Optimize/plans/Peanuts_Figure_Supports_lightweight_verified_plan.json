@@ -1,0 +1,55 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\FigureSupport\\STL\\Peanuts_Figure_Supports_optimized.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "Peanuts_Base_8_3-8in_Lightweight.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "6": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "10": {
+      "name": "Peanuts_Base_3_15-16in_Lightweight.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "4": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "8": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "12": {
+      "name": "Peanuts_Base_6in_Lightweight.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    }
+  },
+  "notes": []
+}

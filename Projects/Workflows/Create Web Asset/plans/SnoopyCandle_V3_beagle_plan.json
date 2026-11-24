@@ -1,0 +1,224 @@
+{
+ "source": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Blender\\SnoopyCandle_V3.blend",
+ "out": "D:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\GLB\\Hero\\beagle",
+ "model_name": "beagle",
+ "unit_scale": 0.001,
+ "rotate_z_deg": 0,
+ "anchor": "Remix",
+ "total_tris": 100000,
+ "smooth_angle_deg": 30,
+ "rod_sides": 8,
+ "budgets": {
+  "model_kb": 2048,
+  "head_tris": 5000,
+  "head_kb": 200,
+  "bed_tris": 2000,
+  "bed_kb": 100
+ },
+ "materials": {
+  "White": {
+   "hex": "F2F2F2",
+   "rough": 0.55,
+   "metal": 0.0
+  },
+  "Red": {
+   "hex": "D91414",
+   "rough": 0.65,
+   "metal": 0.0
+  },
+  "Black": {
+   "hex": "1A1A1E",
+   "rough": 0.8,
+   "metal": 0.0
+  }
+ },
+ "objects": {
+  "ArmL": {
+   "group": "White",
+   "rod": false,
+   "target": 4000
+  },
+  "ArmR": {
+   "group": "White",
+   "rod": false,
+   "target": 4000
+  },
+  "Remix": {
+   "group": "White",
+   "rod": false,
+   "target": 25000
+  },
+  "RemixHead": {
+   "group": "White",
+   "rod": false,
+   "target": 30000
+  },
+  "Collar": {
+   "group": "Red",
+   "rod": false,
+   "target": 1500
+  },
+  "Spot": {
+   "group": "Black",
+   "rod": false,
+   "target": 1500
+  },
+  "EarR_s": {
+   "group": "Black",
+   "rod": false,
+   "target": 7500
+  },
+  "EarL_s": {
+   "group": "Black",
+   "rod": false,
+   "target": 7500
+  },
+  "Nose": {
+   "group": "Black",
+   "rod": false,
+   "target": 1500
+  },
+  "EyeL_c": {
+   "group": "Black",
+   "rod": false,
+   "target": 1500
+  },
+  "EyeR_c": {
+   "group": "Black",
+   "rod": false,
+   "target": 1500
+  },
+  "Smile_c": {
+   "group": "Black",
+   "rod": false,
+   "target": 3000
+  },
+  "Bowl": {
+   "group": "Red",
+   "rod": false,
+   "target": 6000
+  },
+  "Paw": {
+   "group": "White",
+   "rod": false,
+   "target": 2500
+  }
+ },
+ "excluded": {
+  "ArmL_presmooth": "hidden in viewport / excluded collection",
+  "ArmR_presmooth": "hidden in viewport / excluded collection",
+  "RemixHead_precheek": "hidden in viewport / excluded collection",
+  "Remix_prebutt": "hidden in viewport / excluded collection",
+  "RemixHead_precrease": "hidden in viewport / excluded collection",
+  "EarR_s_precrease": "hidden in viewport / excluded collection",
+  "EarL_s_precrease": "hidden in viewport / excluded collection",
+  "RemixHead_precolor": "hidden in viewport / excluded collection",
+  "Remix_presquash": "hidden in viewport / excluded collection",
+  "Remix_pretailflat": "hidden in viewport / excluded collection",
+  "Remix_preseam": "hidden in viewport / excluded collection",
+  "L_Bowl": "hidden in viewport / excluded collection",
+  "L_Skull": "hidden in viewport / excluded collection",
+  "L_Muzzle": "hidden in viewport / excluded collection",
+  "L_HeadCut": "hidden in viewport / excluded collection",
+  "L_Nose": "hidden in viewport / excluded collection",
+  "L_EarL": "hidden in viewport / excluded collection",
+  "L_EarR": "hidden in viewport / excluded collection",
+  "L_Collar": "hidden in viewport / excluded collection",
+  "L_Neck": "hidden in viewport / excluded collection",
+  "L_Body": "hidden in viewport / excluded collection",
+  "L_FootL": "hidden in viewport / excluded collection",
+  "L_ArmL": "hidden in viewport / excluded collection",
+  "L_FootR": "hidden in viewport / excluded collection",
+  "L_ArmR": "hidden in viewport / excluded collection",
+  "L_Tail": "hidden in viewport / excluded collection",
+  "L_Spot": "hidden in viewport / excluded collection",
+  "L_Footprint": "hidden in viewport / excluded collection",
+  "EarR": "hidden in viewport / excluded collection",
+  "EarL": "hidden in viewport / excluded collection",
+  "Dowel": "hidden in viewport / excluded collection",
+  "Head": "hidden in viewport / excluded collection",
+  "GlueKey1": "hidden in viewport / excluded collection",
+  "GlueKey2": "hidden in viewport / excluded collection",
+  "GlueKey3": "hidden in viewport / excluded collection",
+  "GlueKey4": "hidden in viewport / excluded collection",
+  "Remix_V1": "hidden in viewport / excluded collection",
+  "Remix_V2": "hidden in viewport / excluded collection",
+  "RemixHead_presplit": "hidden in viewport / excluded collection",
+  "Remix_prespot": "hidden in viewport / excluded collection",
+  "GlueKey5": "hidden in viewport / excluded collection",
+  "GlueKey6": "hidden in viewport / excluded collection",
+  "GlueKey7": "hidden in viewport / excluded collection",
+  "GlueKey8": "hidden in viewport / excluded collection",
+  "GlueKey9": "hidden in viewport / excluded collection",
+  "GlueKey10": "hidden in viewport / excluded collection",
+  "Remix_pretail": "hidden in viewport / excluded collection",
+  "Tail": "hidden in viewport / excluded collection",
+  "GlueKey11": "hidden in viewport / excluded collection",
+  "Remix_split": "hidden in viewport / excluded collection",
+  "Ref_Body": "hidden in viewport / excluded collection",
+  "L_Jar": "candle guide, not printed",
+  "GrassBase": "grass version only"
+ },
+ "camera": {
+  "az_deg": -35,
+  "el_deg": 15,
+  "lens": 35,
+  "fill": 0.8
+ },
+ "poster": {
+  "size": 1600,
+  "webp_quality": 85,
+  "exposure": -0.6,
+  "view_transform": "Khronos PBR Neutral",
+  "key": 11,
+  "fill": 4,
+  "rim": 12,
+  "world": 0.12
+ },
+ "head": {
+  "width_factor": 0.15,
+  "housing": {
+   "hex": "1D5FE0",
+   "rough": 0.4,
+   "metal": 0.0
+  },
+  "nozzle": {
+   "hex": "C79A40",
+   "rough": 0.35,
+   "metal": 0.8
+  },
+  "rail": {
+   "hex": "2A2F45",
+   "rough": 0.5,
+   "metal": 0.3
+  },
+  "variants": [
+   {
+    "file": "hero_printhead.glb",
+    "nozzles": 2,
+    "scale": 1.0
+   }
+  ]
+ },
+ "bed": {
+  "diameter_factor": 1.91,
+  "thick_mm": 4,
+  "ring_h_mm": 1,
+  "ring_w_mm": 4,
+  "segments": 96,
+  "plate": {
+   "hex": "0A1240",
+   "rough": 0.6,
+   "metal": 0.0
+  },
+  "ring": {
+   "hex": "0BBCF0",
+   "rough": 0.4,
+   "metal": 0.0
+  }
+ },
+ "flags": [
+  "no material or color word, guessed White: ['ArmL', 'ArmR', 'L_Jar', 'Remix', 'RemixHead', 'Collar', 'Spot', 'EarR_s', 'EarL_s', 'Nose', 'EyeL_c', 'EyeR_c', 'Smile_c', 'Bowl', 'Paw', 'GrassBase']"
+ ],
+ "notes": []
+}

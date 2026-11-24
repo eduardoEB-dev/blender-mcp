@@ -1,0 +1,4 @@
+{"dia": 1.9, "seg": 32, "body_depth": 3.0,
+ "medal": {"R": {"obj": "Clean_Medal_R", "spots": [[6, 90], [6, 180]], "back_t": -7.0, "depth": 3.0},
+           "L": {"obj": "Clean_Medal_L", "spots": [[2, 30], [6, 345]], "back_t": -7.0, "depth": 3.0}},
+ "chain": {"obj": "Clean_Chain", "spots": [[10.0, 1.5], [5.2, 0.0]], "depth": 1.7}}

@@ -1,0 +1,326 @@
+{
+ "source": "D:\\Blender\\blender-mcp\\Projects\\Cat In Hat\\Blender Files\\CanInHatCouch.blend",
+ "out": "D:\\Blender\\blender-mcp\\Projects\\Cat In Hat\\GLB\\Hero",
+ "model_name": "balloon",
+ "unit_scale": 0.001,
+ "rotate_z_deg": 0,
+ "anchor": "BaseCloud",
+ "total_tris": 100000,
+ "smooth_angle_deg": 30,
+ "rod_sides": 8,
+ "budgets": {
+  "model_kb": 2048,
+  "head_tris": 5000,
+  "head_kb": 200,
+  "bed_tris": 2000,
+  "bed_kb": 100
+ },
+ "materials": {
+  "White": {
+   "hex": "F2F2F2",
+   "rough": 0.55,
+   "metal": 0.0
+  },
+  "Red": {
+   "hex": "D91414",
+   "rough": 0.5,
+   "metal": 0.0
+  },
+  "Brass": {
+   "hex": "C79A40",
+   "rough": 0.35,
+   "metal": 0.8
+  },
+  "Silver": {
+   "hex": "D1D3DB",
+   "rough": 0.3,
+   "metal": 0.9
+  },
+  "Dark": {
+   "hex": "2E1F1A",
+   "rough": 0.6,
+   "metal": 0.0
+  }
+ },
+ "objects": {
+  "BaseCloud": {
+   "group": "White",
+   "rod": false,
+   "target": 21859
+  },
+  "MidCloud": {
+   "group": "White",
+   "rod": false,
+   "target": 10515
+  },
+  "TopCloud": {
+   "group": "White",
+   "rod": false,
+   "target": 9524
+  },
+  "Couch_Red": {
+   "group": "Red",
+   "rod": false,
+   "target": 14600
+  },
+  "Brim_White": {
+   "group": "White",
+   "rod": false,
+   "target": 4534
+  },
+  "Ring5_Red": {
+   "group": "Red",
+   "rod": false,
+   "target": 5007
+  },
+  "Ring4_White": {
+   "group": "White",
+   "rod": false,
+   "target": 4894
+  },
+  "Ring3_Red": {
+   "group": "Red",
+   "rod": false,
+   "target": 5269
+  },
+  "Ring2_White": {
+   "group": "White",
+   "rod": false,
+   "target": 5482
+  },
+  "Ring1_TopCap_Red": {
+   "group": "Red",
+   "rod": false,
+   "target": 9835
+  },
+  "Bracket_Brass": {
+   "group": "Brass",
+   "rod": false,
+   "target": 1018
+  },
+  "Wheel_Brass": {
+   "group": "Brass",
+   "rod": false,
+   "target": 1500
+  },
+  "Knob_Shifter_Silver": {
+   "group": "Silver",
+   "rod": false,
+   "target": 538
+  },
+  "Pedal_Square_Brass": {
+   "group": "Brass",
+   "rod": false,
+   "target": 268
+  },
+  "Pedal_Round_Brass": {
+   "group": "Brass",
+   "rod": false,
+   "target": 450
+  },
+  "Knob_R1_Silver": {
+   "group": "Silver",
+   "rod": false,
+   "target": 538
+  },
+  "Knob_R2_Dark": {
+   "group": "Dark",
+   "rod": false,
+   "target": 538
+  },
+  "Knob_R3_Silver": {
+   "group": "Silver",
+   "rod": false,
+   "target": 364
+  },
+  "Knob_L_Dark": {
+   "group": "Dark",
+   "rod": false,
+   "target": 538
+  },
+  "Lever_R_Brass": {
+   "group": "Brass",
+   "rod": false,
+   "target": 1382
+  },
+  "Lever_L_Brass": {
+   "group": "Brass",
+   "rod": false,
+   "target": 236
+  },
+  "String_Lower1": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Lower2": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Lower3": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Lower4": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Upper1": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Upper2": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Upper3": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Upper4": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Upper5": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "String_Upper6": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_Column": {
+   "group": "Brass",
+   "rod": false,
+   "target": 417
+  },
+  "Rod_Shifter": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_PedalS": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_PedalR": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_R1": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_R2": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_R3": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  },
+  "Rod_L": {
+   "group": "Brass",
+   "rod": true,
+   "target": 28
+  }
+ },
+ "excluded": {
+  "CouchProxy": "hidden in viewport / excluded collection",
+  "RingNubProxy": "wire/bounds display",
+  "PopcornBucket": "hidden in viewport / excluded collection",
+  "PopcornBucket_X2D": "hidden in viewport / excluded collection",
+  "PB_X2D_Brim_White": "separate cluster (PopcornBucket_X2D)",
+  "PB_X2D_Ring5_Red": "separate cluster (PopcornBucket_X2D)",
+  "PB_X2D_Ring4_White": "separate cluster (PopcornBucket_X2D)",
+  "PB_X2D_Ring3_Red": "separate cluster (PopcornBucket_X2D)",
+  "PB_X2D_Ring2_White": "separate cluster (PopcornBucket_X2D)",
+  "PB_X2D_Ring1_Red": "separate cluster (PopcornBucket_X2D)",
+  "PB_Brim_White": "separate cluster (PopcornBucket)",
+  "PB_Ring5_Red": "separate cluster (PopcornBucket)",
+  "PB_Ring4_White": "separate cluster (PopcornBucket)",
+  "PB_Ring3_Red": "separate cluster (PopcornBucket)",
+  "PB_Ring2_White": "separate cluster (PopcornBucket)",
+  "PB_Ring1_Red": "separate cluster (PopcornBucket)"
+ },
+ "camera": {
+  "az_deg": -35,
+  "el_deg": 15,
+  "lens": 35,
+  "fill": 0.8
+ },
+ "poster": {
+  "size": 1600,
+  "webp_quality": 85,
+  "exposure": -0.4,
+  "view_transform": "Khronos PBR Neutral",
+  "key": 22,
+  "fill": 6,
+  "rim": 28,
+  "world": 0.12
+ },
+ "head": {
+  "width_factor": 0.15,
+  "housing": {
+   "hex": "1D5FE0",
+   "rough": 0.4,
+   "metal": 0.0
+  },
+  "nozzle": {
+   "hex": "C79A40",
+   "rough": 0.35,
+   "metal": 0.8
+  },
+  "rail": {
+   "hex": "2A2F45",
+   "rough": 0.5,
+   "metal": 0.3
+  },
+  "variants": [
+   {
+    "file": "hero_printhead.glb",
+    "nozzles": 2,
+    "scale": 1.0
+   }
+  ]
+ },
+ "bed": {
+  "diameter_factor": 1.4,
+  "thick_mm": 4,
+  "ring_h_mm": 1,
+  "ring_w_mm": 4,
+  "segments": 96,
+  "plate": {
+   "hex": "0A1240",
+   "rough": 0.6,
+   "metal": 0.0
+  },
+  "ring": {
+   "hex": "0BBCF0",
+   "rough": 0.4,
+   "metal": 0.0
+  }
+ },
+ "flags": [
+  "separate cluster not included: 6 objects, collections ['PopcornBucket_X2D'], e.g. ['PB_X2D_Brim_White', 'PB_X2D_Ring5_Red', 'PB_X2D_Ring4_White']",
+  "separate cluster not included: 6 objects, collections ['PopcornBucket'], e.g. ['PB_Brim_White', 'PB_Ring5_Red', 'PB_Ring4_White']",
+  "no material or color word, guessed White: ['BaseCloud', 'MidCloud', 'TopCloud', 'String_Lower1', 'String_Lower2', 'String_Lower3', 'String_Lower4', 'String_Upper1', 'String_Upper2', 'String_Upper3', 'String_Upper4', 'String_Upper5', 'String_Upper6', 'Rod_Column', 'Rod_Shifter', 'Rod_PedalS', 'Rod_PedalR', 'Rod_R1', 'Rod_R2', 'Rod_R3', 'Rod_L']"
+ ],
+ "notes": [
+  "review: strings/rods = Brass (silk gold filament); brim kept full for round silhouette"
+ ]
+}

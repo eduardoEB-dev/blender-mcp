@@ -1,0 +1,313 @@
+{
+ "source": "D:\\Blender\\blender-mcp\\Projects\\Staff\\STL\\WingsA1Mini.3mf",
+ "plates": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "use": "functional",
+ "printer": "Bambu Lab A1 mini",
+ "global": {
+  "precise_z_height": "1"
+ },
+ "objects": {
+  "2": {
+   "name": "Connector.stl",
+   "plate": 1,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "top_surface_pattern": "concentric",
+    "wall_loops": "4",
+    "brim_type": "outer_only",
+    "brim_width": "5"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "top_surface_pattern": "round tops: concentric follows the outline",
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "81 tall on A1 mini bed slinger, 2.9 wide ring contact",
+    "brim_width": "81 tall on A1 mini bed slinger, 2.9 wide ring contact"
+   },
+   "flags": []
+  },
+  "4": {
+   "name": "BottomCap.stl",
+   "plate": 1,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "wall_loops": "4",
+    "brim_type": "outer_only",
+    "brim_width": "5"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "63.5 tall on 64 mm2 tip, A1 mini bed slinger",
+    "brim_width": "63.5 tall on 64 mm2 tip, A1 mini bed slinger"
+   },
+   "flags": [
+    "top flat face 345 mm2 > bed contact 64 mm2: consider flipping"
+   ]
+  },
+  "6": {
+   "name": "TopBall.stl",
+   "plate": 1,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "top_surface_pattern": "concentric",
+    "wall_loops": "4"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "top_surface_pattern": "round tops: concentric follows the outline",
+    "wall_loops": "functional part: stronger/more even walls"
+   },
+   "flags": []
+  },
+  "8": {
+   "name": "Wing_L_Back.stl",
+   "plate": 2,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "wall_loops": "4"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "wall_loops": "functional part: stronger/more even walls"
+   },
+   "flags": [
+    "44 non-manifold edges: re-export clean STL from Blender",
+    "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+   ]
+  },
+  "10": {
+   "name": "Wing_L_Front.stl",
+   "plate": 2,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "wall_loops": "4"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "wall_loops": "functional part: stronger/more even walls"
+   },
+   "flags": [
+    "61 non-manifold edges: re-export clean STL from Blender",
+    "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+   ]
+  },
+  "12": {
+   "name": "Wing_R_Back.stl",
+   "plate": 3,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "wall_loops": "4"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "wall_loops": "functional part: stronger/more even walls"
+   },
+   "flags": [
+    "46 non-manifold edges: re-export clean STL from Blender",
+    "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+   ]
+  },
+  "14": {
+   "name": "Wing_R_Front.stl",
+   "plate": 3,
+   "set": {
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "seam_slope_conditional": "0",
+    "wall_sequence": "inner-outer-inner wall",
+    "layer_height": "0.12",
+    "wall_loops": "4"
+   },
+   "why": {
+    "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+    "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+    "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+    "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+    "layer_height": "curved/shallow surfaces: smaller steps",
+    "wall_loops": "functional part: stronger/more even walls"
+   },
+   "flags": [
+    "61 non-manifold edges: re-export clean STL from Blender",
+    "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+   ]
+  },
+  "16": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "18": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "20": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "22": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "24": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "26": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "28": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  },
+  "30": {
+   "name": "WingPeg_x8.stl",
+   "plate": 4,
+   "set": {
+    "wall_loops": "4",
+    "brim_type": "no_brim"
+   },
+   "why": {
+    "wall_loops": "functional part: stronger/more even walls",
+    "brim_type": "glued peg: brim fringe hurts fit; ratio 1.1 won't tip"
+   },
+   "flags": [
+    "small part: enable 'slow down for better cooling' / keep on plate with others"
+   ]
+  }
+ },
+ "notes": [
+  "precise_z_height=1: even layer spacing",
+  "reviewed: wings no concentric (irregular outline), brim 5 on Connector/BottomCap, pegs no_brim"
+ ]
+}

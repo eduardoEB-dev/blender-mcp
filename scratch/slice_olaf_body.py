@@ -1,0 +1,8 @@
+import subprocess,time
+from pathlib import Path
+root=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');out=root/'slice_body';out.mkdir(exist_ok=True)
+cmd=[r'C:\Program Files\Bambu Studio\bambu-studio.exe','--slice','1','--debug','4','--outputdir',str(out),'--export-3mf',str(out/'verified.3mf'),str(root/'test_body_only.3mf')]
+print('slicing',cmd[-1],flush=True)
+with (root/'slice_body_python.log').open('w') as log:
+ r=subprocess.run(cmd,stdout=log,stderr=subprocess.STDOUT,cwd=r'C:\Program Files\Bambu Studio',creationflags=subprocess.CREATE_NO_WINDOW)
+print('returncode',r.returncode,flush=True)

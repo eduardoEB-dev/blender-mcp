@@ -1,0 +1,19 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\claude\\7403c20d23d06083\\49fbd6ad-b3cf-486d-b14d-b4745f1822fa\\scratchpad\\PopcornBucket_A1mini.3mf",
+  "plates": [
+    1
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "PopcornBucket_OnePiece.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    }
+  },
+  "notes": []
+}

@@ -1,0 +1,425 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\claude\\d--Blender-blender-mcp\\f94afadc-47f3-4a07-8e92-04b518341c5f\\scratchpad\\step1.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {},
+  "objects": {
+    "2": {
+      "name": "06_Ring5_Red_bottom.stl",
+      "plate": 1,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": []
+    },
+    "10": {
+      "name": "07_Ring4_White.stl",
+      "plate": 2,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": []
+    },
+    "14": {
+      "name": "08_Ring3_Red.stl",
+      "plate": 3,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": []
+    },
+    "18": {
+      "name": "09_Ring2_White.stl",
+      "plate": 4,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": []
+    },
+    "22": {
+      "name": "10_TopCap_Red_upsidedown.stl",
+      "plate": 5,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": []
+    },
+    "30": {
+      "name": "05_Brim_White.stl",
+      "plate": 6,
+      "set": {
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "top flat face 323 mm2 > bed contact 0 mm2: consider flipping",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "26": {
+      "name": "02_Couch_Red.stl",
+      "plate": 7,
+      "set": {
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall"
+      },
+      "why": {
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface"
+      },
+      "flags": []
+    },
+    "34": {
+      "name": "11_Bracket_Brass.stl",
+      "plate": 8,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "42": {
+      "name": "01_BaseCloud_White.stl",
+      "plate": 9,
+      "set": {
+        "seam_position": "back",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height_skipped": "fuzzy skin hides layer steps; 0.12 adds ~1 h"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "38": {
+      "name": "03_MidCloud_White.stl",
+      "plate": 10,
+      "set": {},
+      "why": {},
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "40": {
+      "name": "04_TopCloud_White.stl",
+      "plate": 10,
+      "set": {},
+      "why": {},
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "6": {
+      "name": "15_Wheel_Brass.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "12": {
+      "name": "16_LeverR_Brass.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "16": {
+      "name": "17_LeverL_Brass.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (28 mm2) / tall ratio 1.0",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "20": {
+      "name": "23_PedalSquare_Brass.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.9",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "24": {
+      "name": "24_PedalRound_Brass.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (28 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "28": {
+      "name": "18_KnobShifter_Silver.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (8 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "32": {
+      "name": "19_KnobR1_Silver.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (8 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "36": {
+      "name": "20_KnobR3Cap_Silver.stl",
+      "plate": 11,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (8 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "4": {
+      "name": "21_KnobR2_Dark.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (8 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "22_KnobL_Dark.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "tiny parts (<5 mm tall): fine layers cost little time",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (8 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": []
+}

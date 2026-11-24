@@ -1,0 +1,33 @@
+{
+  "source": "C:/Users/eduar/AppData/Local/Temp/claude/7403c20d23d06083/4fb53925-d707-4100-be69-e1dd772ca090/scratchpad/GloveV2_P1S_base.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab P1S",
+  "global": {
+    "precise_z_height": "1",
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "2": {
+      "name": "GloveV2.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "5": {
+      "name": "Emblem",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    }
+  },
+  "notes": [
+    "P2S Final -> P1S: project_settings from GloveOrnament_EmblemMerged.3mf (P1S), object overrides kept",
+    "precise Z + support top Z lost on user save, re-set"
+  ]
+}

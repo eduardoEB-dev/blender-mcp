@@ -1,0 +1,57 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments / installed dependencies
+.venv
+venv/
+node_modules/
+site-packages/
+
+# macOS
+.DS_Store
+
+# Local config secrets
+src/blender_mcp/config.py
+.env
+.env.*
+
+# Logs
+*.log
+*.err
+
+# Images stay local by default...
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# ...except images that belong to authored workflows and README assets
+!Projects/Workflows/**/*.png
+!Projects/Workflows/**/*.jpg
+!Projects/Workflows/**/*.jpeg
+!Projects/Workflows/**/*.webp
+!Projects/Workflows/**/*.gif
+!assets/*.png
+
+# Generated workflow check renders (plans/<name>_views.png, _check_*.png)
+Projects/Workflows/**/plans/*.png
+
+# Local Blender models, print files, archives, and generated arrays (everywhere, incl. workflows)
+*.blend
+*.blend[0-9]*
+*.stl
+*.3mf
+*.obj
+*.fbx
+*.glb
+*.gltf
+*.gcode
+*.zip
+*.npy
+*.npz

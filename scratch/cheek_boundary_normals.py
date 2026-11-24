@@ -1,0 +1,2 @@
+import bpy,bmesh,numpy as np
+h=bpy.data.objects['head_CHEEK_BACKUP'];p=np.load(r'D:\Blender\blender-mcp\scratch\cheek_local_patch_source.npz');bm=bmesh.new();bm.from_mesh(h.data);bm.verts.ensure_lookup_table();bm.normal_update();N=h.matrix_world.to_3x3().inverted().transposed();nn=np.array([(N@bm.verts[int(i)].normal).normalized()[:] for i in p['loop']]);np.save(r'D:\Blender\blender-mcp\scratch\cheek_boundary_normals.npy',nn);bm.free()

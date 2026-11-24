@@ -1,0 +1,562 @@
+{
+  "source": "D:\\Blender\\blender-mcp\\Projects\\Cat In Hat\\STL\\Cat In Hat HAB_brimfix.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "2": {
+      "name": "06_Ring5_Red_bottom.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "10": {
+      "name": "07_Ring4_White.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "18": {
+      "name": "08_Ring3_Red.stl",
+      "plate": 3,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "22": {
+      "name": "09_Ring2_White.stl",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "26": {
+      "name": "10_TopCap_Red_upsidedown.stl",
+      "plate": 5,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "42": {
+      "name": "05_Brim_White.stl",
+      "plate": 6,
+      "set": {},
+      "why": {},
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "top flat face 323 mm2 > bed contact 0 mm2: consider flipping",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "30": {
+      "name": "02_Couch_Red.stl",
+      "plate": 7,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "46": {
+      "name": "11_Bracket_Brass.stl",
+      "plate": 8,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "34": {
+      "name": "01_BaseCloud_White.stl",
+      "plate": 9,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "48": {
+      "name": "03_MidCloud_White.stl",
+      "plate": 10,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "support_threshold_angle": "30",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "support_threshold_angle": "support only real overhangs",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "50": {
+      "name": "04_TopCloud_White.stl",
+      "plate": 10,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "support_threshold_angle": "30",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "support_threshold_angle": "support only real overhangs",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "no flat face on the bed: part starts on supports/an edge; check orientation"
+      ]
+    },
+    "4": {
+      "name": "14b_Shifter_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (3 mm2) / tall ratio 15.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "8": {
+      "name": "16_LeverR_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped"
+      ]
+    },
+    "12": {
+      "name": "14_Column_Brass.stl",
+      "plate": 12,
+      "set": {
+        "layer_height": "0.08",
+        "wall_loops": "3",
+        "support_threshold_angle": "30",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "support_threshold_angle": "support only real overhangs",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "16": {
+      "name": "17_LeverL_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (22 mm2) / tall ratio 3.9",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "20": {
+      "name": "14c_PedalRodSquare_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (3 mm2) / tall ratio 6.3",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "24": {
+      "name": "14d_PedalRodRound_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (3 mm2) / tall ratio 6.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "28": {
+      "name": "15_Wheel_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "32": {
+      "name": "24_PedalRound_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (28 mm2) / tall ratio 0.3",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "36": {
+      "name": "23_PedalSquare_Brass.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "enable_support": "0",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "no real overhangs",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.3",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "38": {
+      "name": "18_KnobShifter_Silver.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (4 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "bed footprint only 0.47 mm wide: first layer vanishes after elephant-foot compensation; supports kept on (or thicken the model)",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "40": {
+      "name": "19_KnobR1_Silver.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (4 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "bed footprint only 0.47 mm wide: first layer vanishes after elephant-foot compensation; supports kept on (or thicken the model)",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "44": {
+      "name": "20_KnobR3Cap_Silver.stl",
+      "plate": 12,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (4 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "bed footprint only 0.40 mm wide: first layer vanishes after elephant-foot compensation; supports kept on (or thicken the model)",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "6": {
+      "name": "21_KnobR2_Dark.stl",
+      "plate": 13,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (4 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "bed footprint only 0.47 mm wide: first layer vanishes after elephant-foot compensation; supports kept on (or thicken the model)",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "14": {
+      "name": "22_KnobL_Dark.stl",
+      "plate": 13,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (4 mm2) / tall ratio 0.8",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "fuzzy skin on: hides the seam, scarf/wall order skipped",
+        "bed footprint only 0.47 mm wide: first layer vanishes after elephant-foot compensation; supports kept on (or thicken the model)",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ]
+}

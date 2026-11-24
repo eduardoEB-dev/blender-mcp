@@ -1,0 +1,19 @@
+{
+ "source": "D:/Blender/blender-mcp/Projects/SnoopyCandle/STL/SnoopyCandleHolder_X2D_optimized.3mf",
+ "plates": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "use": "functional",
+ "printer": "Bambu Lab X2D",
+ "global": {
+  "support_top_z_distance": "0.275"
+ },
+ "objects": {},
+ "notes": [
+  "user: top z 0.275 = easier support removal"
+ ]
+}

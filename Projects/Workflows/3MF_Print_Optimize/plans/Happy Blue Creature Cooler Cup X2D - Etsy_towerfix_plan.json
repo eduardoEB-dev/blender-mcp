@@ -1,0 +1,13 @@
+{
+  "source": "d:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\EtsyStitch\\Happy Blue Creature Cooler Cup X2D - Etsy.3mf",
+  "plates": [],
+  "use": "functional",
+  "printer": null,
+  "global": {
+    "precise_z_height": "0"
+  },
+  "objects": {},
+  "notes": [
+    "precise Z off: multi-color plates, tower size"
+  ]
+}

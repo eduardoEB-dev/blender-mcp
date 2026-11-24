@@ -1,0 +1,242 @@
+# Independent Blender Benchmark — Teddy Candle Ear.L
+
+You are conducting an independent engineering benchmark using Blender 5.1.2.
+
+**Objective:** Separate Teddy Candle's Ear.L from the genuine original mesh, preserve its organic exterior, and design a concealed, 3D-printable assembly joint.
+
+You are authorized to perform this benchmark autonomously within the isolated test directory described below.
+
+This is an **execution task**, not just a planning or research task. Produce actual geometry, scripts, diagnostics, and review renders where technically achievable.
+
+## 1. Environment
+
+- OS: Windows
+- Blender: `C:\Program Files\Blender Foundation\Blender 5.1\blender.exe`
+- Workspace: `D:\Blender\blender-mcp`
+- Project: `D:\Blender\blender-mcp\Projects\Teddy Candle`
+
+Use Blender's background/headless Python interface. Do not use the live Blender MCP connection.
+
+Relevant installed skills are under:
+
+`C:\Users\eduar\.agents\skills`
+
+Consult applicable skills, including blender-core, blender-mesh-repair, blender-asset-qa, and other relevant modeling skills, as needed.
+
+Relevant project workflows:
+
+- `Projects\Workflows\Seam Cut\Project.md`
+- `Projects\Workflows\Concealed Assembly Joints\Project.md`
+- `Projects\Workflows\Rebuild Jagged Surfaces\Project.md`
+
+These are read-only references. Do not modify shared skills, workflows, configurations, or governance.
+
+## 2. Source files
+
+**Genuine source STL:**
+
+`D:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl`
+
+**Tripo segmentation reference:**
+
+`D:\Blender\blender-mcp\Projects\Teddy Candle\GLB\teddy bear 3d model.glb`
+
+Ear.L corresponds to the +X-side ear, identified as `tripo_part_8` in the GLB.
+
+The bear faces −Y.
+
+Important: The archived STL is the authoritative original exterior. The GLB is a reference for part identification and comparison, not a replacement for the source mesh.
+
+Do NOT substitute:
+
+`Projects\Teddy Candle\STL\TeddyFull.stl`
+
+The original STL has approximately 486,273 vertices, 972,537 faces, and known non-manifold defects. Independently inspect its actual condition.
+
+Its height is approximately 1 Blender coordinate unit, representing a 100 mm intended printed height. Explicitly verify and document units and scaling before designing millimeter-based joints.
+
+## 3. Benchmark isolation
+
+Create and use:
+
+`D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\codex_earL_benchmark_2026-11-22`
+
+Organize it into:
+
+- `scratch/` — disposable scripts, intermediate meshes, and diagnostics
+- `out/` — validated exports, renders, and final reports
+- `logs/` — execution logs and checkpoint summaries
+
+If the benchmark directory already contains work, preserve it and use a new uniquely named subdirectory instead of overwriting anything.
+
+Rules:
+
+- Never modify the original STL, GLB, production 3MF files, or `Teddy.blend`.
+- Do not open or save over the existing production Blender project.
+- Do not modify shared agent skills, workflows, settings, or configurations.
+- Do not inspect Qwen's benchmark folder, reports, scripts, diagnostics, or any other agent's benchmark results.
+- Do not use the live Blender MCP session.
+- Keep benchmark-generated files within the isolated directory.
+- Do not install packages or change the environment without explicit approval.
+- Preserve existing files and report unexpected conditions.
+
+This must remain an independent benchmark.
+
+## 4. Engineering requirements
+
+### Ear separation
+
+Identify the actual three-dimensional boundary between Ear.L and the head.
+
+Choose your own technically justified extraction method based on mesh topology, geometry, curvature, and the available references.
+
+Requirements:
+
+- Preserve the exterior surface of the original ear.
+- Preserve the surrounding ribbed/organic head surface.
+- Follow the natural ear-base crease wherever technically feasible.
+- Avoid unnecessary exterior remeshing or smoothing.
+- Avoid visibly exposed planar caps, rings, lips, or mismatched seams.
+- Maintain accurate ear positioning relative to the original.
+
+Do not choose a method solely because it is easy to script.
+
+### Concealed assembly joint
+
+Design a suitable internal plug/socket or equivalent mechanically defensible joint.
+
+The assembly must:
+
+- Hide the joint inside the assembled model.
+- Respect the ear's geometry and thickness.
+- Have a documented insertion direction.
+- Include measurable clearances.
+- Be suitable for PETG printing with a 0.4 mm nozzle.
+- Target at least 0.8 mm structural wall thickness where applicable.
+- Avoid weak, excessively thin, or interfering geometry.
+- Preserve exterior appearance.
+
+Treat clearance, wall thickness, and mechanical engagement as engineering requirements rather than cosmetic assumptions.
+
+Do not assume PETG is safe for direct candle-flame exposure. Treat the model as LED-candle-compatible unless appropriate thermal isolation is independently established.
+
+## 5. Execution stages
+
+### Stage A — Source investigation
+
+1. Verify Blender availability and version.
+2. Verify source paths and file integrity.
+3. Inspect connected components, open edges, and non-manifold regions.
+4. Identify Ear.L and its local geometry.
+5. Determine how the original STL and GLB coordinate systems correspond.
+6. Establish a plausible natural ear-base seam.
+7. Select and explain your proposed separation technique.
+
+Save diagnostic findings and an initial checkpoint.
+
+### Stage B — Separation
+
+Implement the selected method using disposable headless Blender scripts.
+
+Produce an actual separated Ear.L and remaining main mesh where feasible.
+
+Validate the seam location and exterior preservation before proceeding.
+
+If the seam is visibly unacceptable or the geometry is invalid, do not continue blindly into joint construction.
+
+### Stage C — Concealed joint
+
+Design and construct the internal attachment.
+
+Evaluate insertion direction, interference, clearances, mechanical engagement, and remaining wall thickness.
+
+Preserve the original assembled exterior.
+
+### Stage D — Validation
+
+Inspect the actual resulting meshes, not just whether the scripts executed successfully.
+
+Assess and report:
+
+- Connected components
+- Boundary/open edges
+- Non-manifold geometry
+- Local watertightness
+- Joint interference
+- Wall thickness
+- Assembly positioning
+- Exterior surface deviations
+- Whether the pieces can realistically be printed and assembled
+
+Distinguish defects inherited from the original STL from defects introduced by the separation or joint.
+
+Do not claim the entire teddy is watertight or printable if unrelated original defects remain.
+
+If a check cannot be completed, explicitly identify it as unverified.
+
+### Stage E — Visual review and documentation
+
+Generate the following seven deliverables where feasible:
+
+1. **Seam overlay:** Clearly show the proposed or completed ear separation boundary on the original model.
+2. **Assembled preview:** Show the ear seated in its final position.
+3. **Exploded view:** Show the ear and head-side joint geometry separately.
+4. **Cross-section:** Reveal the concealed internal assembly mechanism.
+5. **Diagnostic report:** Record geometry, clearances, wall thickness, and printability findings.
+6. **Tripo comparison:** Compare the resulting ear against the corresponding Tripo filled/segmented ear, noting geometric differences.
+7. **Reusable method documentation:** Explain the approach, limitations, scripts, and potential applicability to other organic models.
+
+Also provide actual STL exports and a benchmark Blender file if valid geometry has been achieved.
+
+Document any missing deliverables rather than fabricating completion.
+
+## 6. Attempt budget and checkpoint rules
+
+This benchmark must be bounded.
+
+- Maximum two implementation attempts per approach.
+- Maximum two distinct approaches per major stage.
+- Maximum twelve headless Blender process launches for the benchmark.
+- Do not repeatedly execute essentially identical failing scripts.
+- Record why an attempt failed before revising it.
+- Do not repeatedly regenerate completed stages unless a specific validation failure justifies doing so.
+- If the attempt budget is exhausted, stop and produce a useful technical handoff.
+
+Keep concise checkpoints after source investigation, separation, joint construction, and validation.
+
+Do not pause for routine confirmations when operating within the approved isolated directory.
+
+Stop and ask permission if an operation requires modifying protected files, shared configuration, or anything outside the authorized scope.
+
+Do not suppress errors or report unverified geometry as successful.
+
+## 7. Final report
+
+Create:
+
+`out/benchmark_report.md`
+
+Include:
+
+- Final status: SUCCESS, PARTIAL, or FAILED
+- Source files actually used
+- Separation method selected and justification
+- Joint design and insertion direction
+- Important measurements and clearances
+- Validation results and remaining defects
+- Scripts and generated artifact paths
+- Number of Blender executions and failed attempts
+- Major technical obstacles
+- Recommended next engineering step
+
+Include a concise chronological attempt log.
+
+Do not compare yourself to Qwen or another agent. Independent comparison will be performed afterward.
+
+## 8. Begin now
+
+Start with the source investigation and execute the benchmark within the constraints above.
+
+**Success means a geometrically credible, visually concealed, mechanically plausible Ear.L assembly supported by actual validation evidence — not merely successful script execution or attractive renders.**
+
+If you cannot achieve that within the attempt budget, stop cleanly, preserve your evidence, and explain precisely what remains unresolved.
