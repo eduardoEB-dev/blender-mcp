@@ -55,3 +55,219 @@ Projects/Workflows/**/plans/*.png
 *.zip
 *.npy
 *.npz
+
+# Local-only files tracked by the old history (generated outputs, reports, logs, vendored
+# sources/fonts, exports, layer SVGs). Kept on disk; exact paths or leaf dirs only.
+/Projects/13Chime/Fonts/
+/Projects/Altar/Images/PapelPicado/Fern_lens.svg
+/Projects/Altar/Images/PapelPicado/Papel2_rect_v1.mesh.json
+/Projects/Altar/Images/PapelPicado/Papel2_rect_v1.profile.json
+/Projects/Altar/Images/PapelPicado/Skull_simple_v1.svg
+/Projects/Altar/Images/PapelPicado/Skull_v1.svg
+/Projects/Cat In Hat/STL/
+/Projects/Cat In Hat/STL/FinalSTL/
+/Projects/FigureSupport/Blender/
+/Projects/Images/Woodstock_Black_Outline.svg
+/Projects/Images/Woodstock_Purple_Outline.svg
+/Projects/NewCupProject/GrinchCup/work/
+/Projects/NewCupProject/Happy Blue Creature/work/Stitch_tris.json
+/Projects/NewCupProject/Happy Blue Creature/work/v2/Work/
+/Projects/NewCupProject/Happy Blue Creature/work/v2b/Work/
+/Projects/NewCupProject/ProvidenceCup/Work/
+/Projects/NewCupProject/Redesign/Work/body_v3.json
+/Projects/NewCupProject/Redesign/Work/build_log.txt
+/Projects/NewCupProject/Redesign/Work/cup_v3_report.json
+/Projects/NewCupProject/Redesign/Work/grip_old.json
+/Projects/NewCupProject/Redesign/Work/recess_log.txt
+/Projects/NewCupProject/SnoopyCup/Work/
+/Projects/Snoopy/Layers/
+/Projects/Snoopy/SnoopyWSCloudsSVG.svg
+/Projects/SnoopyCandle/STL/Olaf/Current_Parts/
+/Projects/SnoopyCandle/STL/Olaf/OlafCandleHolder_X2D_validation.json
+/Projects/SnoopyCandle/STL/Olaf/Reduced_Parts/README.txt
+/Projects/SnoopyCandle/STL/Olaf/Reduced_Parts/export_manifest.json
+/Projects/SnoopyCandle/STL/Olaf/Reduced_Parts/stl_validation.json
+/Projects/SnoopyCandle/Scripts/_retri.txt
+/Projects/SnoopyCandle/Scripts/eyeL_fix_work/join_smooth_report.json
+/Projects/SnoopyCandle/Scripts/eyeL_fix_work/mirror_report.json
+/Projects/SnoopyCandle/Scripts/eyeL_fix_work/taper_report.json
+/Projects/SnoopyCandle/Scripts/olaf_print_work/analyze_final.txt
+/Projects/SnoopyCandle/Scripts/olaf_print_work/analyze_prepared.txt
+/Projects/SnoopyCandle/Scripts/olaf_print_work/eye_color_fix/
+/Projects/SnoopyCandle/Scripts/olaf_print_work/fuzzy_mask_report.json
+/Projects/SnoopyCandle/Scripts/olaf_print_work/print_layout.json
+/Projects/SnoopyCandle/Scripts/olaf_print_work/print_meshes/
+/Projects/SnoopyCandle/Scripts/olaf_print_work/reduce_analyze.txt
+/Projects/SnoopyCandle/Scripts/olaf_print_work/reduce_run.txt
+/Projects/SnoopyCandle/Scripts/olaf_print_work/reduced_cache/
+/Projects/SnoopyCandle/Scripts/olaf_print_work/reduction_checked/reduction_report.json
+/Projects/SnoopyCandle/Scripts/olaf_print_work/reduction_checked/saved_file_counts.json
+/Projects/SnoopyCandle/Scripts/olaf_print_work/slice_body/
+/Projects/SnoopyCandle/Scripts/olaf_print_work/slice_final_plate_4/
+/Projects/SnoopyCandle/Scripts/olaf_print_work/slice_inline/
+/Projects/SnoopyCandle/Scripts/olaf_print_work/slice_tongue/
+/Projects/SnoopyCandle/Scripts/olaf_tongue_work/fit_result.json
+/Projects/SnoopyCandle/Scripts/svgparts/mouth_flat.json
+/Projects/SnoopyCandle/Scripts/svgparts/outlines.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/baseline_qa.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/defect_diagnosis/clusters.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/defect_diagnosis/scan_counts.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/hybrid_feasibility/metrics.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/hybrid_feasibility/source_hash.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/hybrid_feasibility/true_sections.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/hybrid_feasibility/validator_current_hash.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/neck_profiles.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/neck_sections.svg
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/other_pockets/pockets.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/repair_strategy/inspect.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/source_after.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/source_before.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/additional_metrics.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/archive_exit.txt
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/control_exit.txt
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/filament.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/machine.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/poses.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/process.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/support_feasibility/support_metrics.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/checkpoints/
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/local_boundary_audit/boundary_audit.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/path_check.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/source_hash_before.txt
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/stage1_approach2_REJECTED.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/stage1_attempt1_REJECTED.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/stage1_attempt2_REJECTED.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/tongue_socket_proto/stage1_classify.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/true_sections.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/true_sections.svg
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/validator_repair/installed_hashes.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/validator_repair/original_hashes.json
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/validator_repair/shared_backup_path.txt
+/Projects/SnoopyCandle/Tests/codex_olaf_head_workflow_test/validator_repair/source_geometry.json
+/Projects/SnoopyDrDoom/Scripts/knight_collar_recut_R.json
+/Projects/SnoopyDrDoom/Scripts/knight_ear_r_back_guess.json
+/Projects/SnoopyDrDoom/Scripts/knight_hood_plane.json
+/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/_hr.json
+/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/comps.json
+/Projects/SnoopyDrDoom/Scripts/knight_medal_fit.json
+/Projects/SnoopyDrDoom/Scripts/knight_medal_info.json
+/Projects/SnoopyDrDoom/Scripts/knight_orig_head_harm/order.json
+/Projects/SnoopyDrDoom/Scripts/knight_orig_medals.json
+/Projects/SnoopyDrDoom/Scripts/shoulder_r/arm_wrap_sel.json
+/Projects/SnoopyDrDoom/Scripts/shoulder_r/rmap.json
+/Projects/SnoopyDrDoom/Scripts/shoulder_r/sec.json
+/Projects/SnoopyDrDoom/Scripts/shoulder_r/sec2.json
+/Projects/SnoopyDrDoom/Scripts/upper_back/chain2.json
+/Projects/SnoopyDrDoom/Scripts/upper_back/loops.json
+/Projects/SnoopyDrDoom/Scripts/upper_back/patch.json
+/Projects/Teddy Candle/Archive/M4b_head-body-test/cuts/
+/Projects/Teddy Candle/Archive/M4b_head-body-test/repaired/
+/Projects/Teddy Candle/Archive/M4b_head-body-test/stack_HB_R.txt
+/Projects/Teddy Candle/Renders/2026-11-21_m4e-tail-joint-design/joint_v2_checks.json
+/Projects/Teddy Candle/Renders/2026-11-21_m4e-tail-joint-design/section_report.json
+/Projects/Teddy Candle/Scripts/m4e_design/profiles.json
+/Projects/Teddy Candle/Scripts/m4e_design/sections.json
+/Projects/Teddy Candle/Scripts/m4e_design/wall_profile.json
+/Projects/Teddy Candle/Tests/M4d_tail_2026-11-21/TAIL_A.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/asset_qa.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/asset_qa_trial2.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/collision_detail.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/diagnostic_stl_roundtrip.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/inherited.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/stage_A.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/stage_B.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/stage_C.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/stage_C_trial2.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/stage_D.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/stage_D_trial2.json
+/Projects/Teddy Candle/Tests/codex_earL_benchmark_2026-11-22/logs/tripo_comparison.json
+/Projects/Teddy Candle/Tests/codex_earL_phase3_fit_coupons/logs/
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/asset_qa.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/benchmark_seven_reproduced.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/clearance.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/collar_solve_first.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/collar_solve_second.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/continuous_after.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/continuous_before.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/continuous_relief.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/continuous_saved.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/diagnostic_stl_roundtrip.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/exact_before.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/local_self.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/mesh_validation.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/print_orientation.json
+/Projects/Teddy Candle/Tests/codex_earL_refinement_phase2/logs/shoulder_relief.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/build_earL_diag.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/components.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/diag.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/diag2.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/inspect.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/inspect_orig.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/profile_ear.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/profile_ear2.json
+/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/seam_curve.json
+/Projects/ToyStory/Buzz_SVGs/
+/Projects/ToyStory/Buzz_SVGs/Buzz_Badge/
+/Projects/ToyStory/ToInfinity_Layers/
+/Projects/ToyStory/Toy_Story_Layers/
+/Projects/WoodstockProject/Images/
+/Projects/WoodstockProject/Layers/
+/scratch/YOSHI_OEUF_A1Mini_verified.txt
+/scratch/YOSHI_OEUF_X2D_verified.txt
+/scratch/_SC_Piece_damage.json
+/scratch/bambu_source/
+/scratch/band_end_corrected_report.json
+/scratch/band_end_report.json
+/scratch/brim_sandwich_check.json
+/scratch/cheek_triangle_report.json
+/scratch/cuff_overlap_report.json
+/scratch/ear_hat_brim_interference.json
+/scratch/ear_hat_interference_exact.json
+/scratch/eye_contour_fit_report.json
+/scratch/eye_side_report.json
+/scratch/glue_fit_report.json
+/scratch/hat_brim_boolean_before.json
+/scratch/hat_brim_boolean_candidate_report.json
+/scratch/hat_corner_mirror_report.json
+/scratch/hat_corner_original_fit_report.json
+/scratch/hat_front_band_report.json
+/scratch/hat_overlap_extension_report.json
+/scratch/hat_restored_upper_contact_report.json
+/scratch/hat_strip_report.json
+/scratch/hat_strip_restore_report.json
+/scratch/hat_underside_candidate_report.json
+/scratch/hat_underside_candidate_verify.json
+/scratch/hat_user_original_comparison.json
+/scratch/head_below_nose_report.json
+/scratch/head_cluster_work/audit_initial.json
+/scratch/head_cluster_work/before_audit/audit_initial.json
+/scratch/head_cluster_work/intersection_clusters.json
+/scratch/head_cluster_work/repair_report.json
+/scratch/head_cluster_work/surface_fold_candidates.json
+/scratch/head_seat_smooth_report.json
+/scratch/head_wrinkles_report.json
+/scratch/nose_smooth_report.json
+/scratch/opencode-diag-2026-11-21/api_config.json
+/scratch/opencode-diag-2026-11-21/api_model.json
+/scratch/opencode-diag-2026-11-21/api_provider.json
+/scratch/opencode-diag-2026-11-21/candidate_api_model.json
+/scratch/opencode-diag-2026-11-21/e2e_think_baseline.jsonl
+/scratch/opencode-diag-2026-11-21/e2e_think_candidate.jsonl
+/scratch/opencode-diag-2026-11-21/e2e_tooltest.jsonl
+/scratch/opencode-diag-2026-11-21/ollama_app_settings.txt
+/scratch/opencode-diag-2026-11-21/ollama_log_hits.txt
+/scratch/opencode-diag-2026-11-21/ollama_modelfile.txt
+/scratch/opencode-diag-2026-11-21/ollama_show.txt
+/scratch/opencode-diag-2026-11-21/opencode.candidate.json
+/scratch/opencode-diag-2026-11-21/opencode_log_hits.txt
+/scratch/opencode-diag-2026-11-21/opencode_models_ollama.txt
+/scratch/opencode-diag-2026-11-21/opencode_providers.json
+/scratch/opencode-diag-2026-11-21/tooltest/
+/scratch/original_scaled_verification.json
+/scratch/s3_log.txt
+/scratch/s4_log.txt
+/scratch/seal_v2_log.txt
+/scratch/seal_v2_report.json
+/scratch/seat_patch_rebuild_report.json
+/scratch/st_log.txt
+/scratch/under_nose_fix_report.json
