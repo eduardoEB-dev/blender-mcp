@@ -6,8 +6,8 @@ from mathutils import Vector
 P=Path(bpy.data.filepath);assert P.name=='SnoopyCandle_V4.blend'
 OUT=Path(globals().get('EXPORT_OUT',r'G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts'))
 groups={
-'Body':{n:n for n in ['PlushDog','PlushArmL','PlushArmR','PlushFeet','PlushTail']},
-'Face':{n:n for n in ['PlushNose','PlushTongue','PlushEarL','PlushEarR','EyeL_dome','EyeL_black','EyeR_dome','EyeR_black']},
+'Body':{**{n:n for n in ['PlushDog','PlushArmL','PlushArmR','PlushFeet','PlushTail']},'PlushDog':'_TMP_Head_V5SmoothEyes_NoseRelief'},  # 2026-11-24 approved nose-socket relief head
+'Face':{**{n:n for n in ['PlushNose','PlushTongue','PlushEarL','PlushEarR','EyeL_dome','EyeL_black','EyeR_dome','EyeR_black']},'PlushNose':'_TMP_V5_PlushNose_BackSmooth'},  # 2026-11-24 approved smoothed nose
 'Hat':{'Hat':'_SC_Rest','HatBrim':'_SC_Piece','HatCuff':'HatCuff'},
 'Connectors':{n:n for n in ['PlushBiscuit1','PlushBiscuit2','PlushBiscuit3','PlushBiscuit4','GlueKey12','GlueKey13','GlueKey14','GlueKey15']}}
 exec((P.parent.parent/'Scripts'/'safe_tri.py').read_text())

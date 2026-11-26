@@ -1,0 +1,12 @@
+yaw 0 median dist 1.246 p90 10.487 scale 349.26
+yaw 90 median dist 5.861 p90 18.326 scale 347.18
+yaw 180 median dist 4.824 p90 15.693 scale 347.78
+yaw 270 median dist 5.526 p90 17.214 scale 346.43
+aligned bbox (V5 frame) [354.1 -95.6  -1.9] [567.4  95.4 341. ]
+EyeR skin ring 13-25 mm from eye centre n 5538 | head->s20k p50 0.71 p90 5.74 | head->original p50 0.62 p90 5.24
+EyeL skin ring 13-25 mm from eye centre n 5664 | head->s20k p50 0.58 p90 5.13 | head->original p50 0.60 p90 4.90
+s20k->original face area p50 0.71 p90 5.92
+EyeR lower rim band rho 0.0-3.5 n 555 | head->s20k p50 0.63 p90 1.06 | head->orig p50 0.35 p90 0.99
+EyeR lower rim band rho 3.5-7.5 n 160 | head->s20k p50 0.48 p90 0.83 | head->orig p50 0.59 p90 0.96
+EyeL lower rim band rho 0.0-3.5 n 634 | head->s20k p50 0.36 p90 1.17 | head->orig p50 0.55 p90 1.58
+EyeL lower rim band rho 3.5-7.5 n 163 | head->s20k p50 0.55 p90 0.93 | head->orig p50 0.58 p90 0.87

@@ -1,0 +1,48 @@
+[
+  {
+    "before": 79754,
+    "after": 79762,
+    "gained": 51,
+    "lost": 43,
+    "bbox_yx": [
+      [
+        118,
+        657
+      ],
+      [
+        447,
+        715
+      ]
+    ]
+  },
+  {
+    "before": 177183,
+    "after": 177183,
+    "gained": 0,
+    "lost": 0,
+    "bbox_yx": null
+  },
+  {
+    "before": 79455,
+    "after": 79441,
+    "gained": 121,
+    "lost": 135,
+    "bbox_yx": [
+      [
+        106,
+        799
+      ],
+      [
+        603,
+        1242
+      ]
+    ]
+  },
+  {
+    "before": 177473,
+    "after": 177473,
+    "gained": 0,
+    "lost": 0,
+    "bbox_yx": null
+  }
+]

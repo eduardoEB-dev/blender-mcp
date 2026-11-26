@@ -1,0 +1,11 @@
+TOPO nonmanifold 0 open 0 winding 0 | slivers local (area<1e-7 or quality<0.02) 647
+CROSSINGS <28mm 161 (inside 24mm: 0) at: []
+POCKET faces on grown cutter 95040, facing out of pocket 6 at [(-145, -4.0), (-44, -2.8), (-43, -2.7), (-42, -2.6), (-21, -1.2)] | head signed volume 3406577 (positive=outward normals)
+EYE inside head (parity, depth>0.002) FIT: {'lower': [7, 0.014]}  approved RC: {'bridge': [123, 0.0297], 'lower': [196, 0.0318], 'upper': [85, 0.0319]}
+eye->head signed dist: <0.01 921, 0.01-0.06 10142, 0.06-0.15 260, >0.15 3832
+EXPOSURE (0, 0.913, -0.407): approved 31782 fit 31803 (gained 21 lost 0)
+EXPOSURE (-0.37, 0.86, -0.34): approved 32645 fit 32675 (gained 30 lost 0)
+EXPOSURE (0.35, 0.9, -0.2): approved 27367 fit 27371 (gained 4 lost 0)
+EXPOSURE (-0.35, 0.9, -0.2): approved 32509 fit 32548 (gained 39 lost 0)
+vert count differs vs approved: 154884 vs 155973
+EYE poses: {"_TMP_V5_EyeR_SmoothJoin": [347.499176, -2.2e-05, 0.0, 460.714111, 2.2e-05, 347.499176, 0.0, -3.1e-05, 0.0, 0.0, 347.499176, -0.019906, 0.0, 0.0, 0.0, 1.0], "V5_EyeR_dome": [1.0, 0.0, 0.0, 220.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0], "_TMP_V5_EyeL_SmoothJoin": [347.499176, -2.2e-05, 0.0, 460.714111, 2.2e-05, 347.499176, 0.0, -3.1e-05, 0.0, 0.0, 347.499176, -0.019906, 0.0, 0.0, 0.0, 1.0], "V5_EyeL_dome": [1.0, 0.0, 0.0, 220.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]}

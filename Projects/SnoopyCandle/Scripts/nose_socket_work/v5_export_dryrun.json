@@ -1,0 +1,882 @@
+[
+ {
+  "group": "Body",
+  "label": "PlushDog",
+  "source": "_TMP_Head_V5SmoothEyes_NoseRelief",
+  "status": "approved 2026-11-24 (nose relief, saved)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Body\\PlushDog.stl",
+  "dest_exists": false,
+  "verts": 210710,
+  "hidden": false,
+  "loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   369.7900085449219,
+   -93.3499984741211,
+   45.0
+  ],
+  "bb_max": [
+   555.77001953125,
+   71.51000213623047,
+   264.9800109863281
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 10.542,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "PlushNose",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Body",
+  "label": "PlushArmL",
+  "source": "V5_PlushArmL",
+  "status": "V5 reduced import (no later edits logged)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Body\\PlushArmL.stl",
+  "dest_exists": false,
+  "verts": 13531,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   354.4700012207031,
+   -67.76000213623047,
+   82.94999694824219
+  ],
+  "bb_max": [
+   418.2099914550781,
+   12.920000076293945,
+   171.99000549316406
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.003,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Body",
+  "label": "PlushArmR",
+  "source": "V5_PlushArmR",
+  "status": "V5 reduced import (no later edits logged)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Body\\PlushArmR.stl",
+  "dest_exists": false,
+  "verts": 12413,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   505.79998779296875,
+   -62.939998626708984,
+   84.19999694824219
+  ],
+  "bb_max": [
+   566.97998046875,
+   14.319999694824219,
+   171.08999633789062
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.005,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Body",
+  "label": "PlushFeet",
+  "source": "V5_PlushFeet",
+  "status": "V5 reduced import (no later edits logged)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Body\\PlushFeet.stl",
+  "dest_exists": false,
+  "verts": 36873,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   381.739990234375,
+   -79.77999877929688,
+   -0.019999999552965164
+  ],
+  "bb_max": [
+   544.3099975585938,
+   60.470001220703125,
+   45.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.006,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Body",
+  "label": "PlushTail",
+  "source": "V5_PlushTail",
+  "status": "V5 reduced import (no later edits logged)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Body\\PlushTail.stl",
+  "dest_exists": false,
+  "verts": 3204,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   448.69000244140625,
+   59.869998931884766,
+   37.290000915527344
+  ],
+  "bb_max": [
+   473.25,
+   89.4000015258789,
+   76.41999816894531
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.028
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.028
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Face",
+  "label": "PlushNose",
+  "source": "_TMP_V5_PlushNose_BackSmooth",
+  "status": "approved 2026-11-24 (smoothed back, saved)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\PlushNose.stl",
+  "dest_exists": false,
+  "verts": 3925,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   448.42999267578125,
+   -94.4800033569336,
+   213.5
+  ],
+  "bb_max": [
+   477.2699890136719,
+   -69.91000366210938,
+   233.1199951171875
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.14,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Face",
+  "label": "PlushTongue",
+  "source": "V5_PlushTongue",
+  "status": "V5 reduced import (no later edits logged)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\PlushTongue.stl",
+  "dest_exists": false,
+  "verts": 2419,
+  "hidden": false,
+  "loc": [
+   0.0,
+   309.349,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   228.58999633789062,
+   241.75999450683594,
+   163.5
+  ],
+  "bb_max": [
+   257.010009765625,
+   262.8399963378906,
+   187.30999755859375
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 309.349,
+  "mate_min_gap_mm": {
+   "PlushDog": 256.602
+  },
+  "nearest_part": [
+   null,
+   null
+  ],
+  "flag": "PARKED? mate gap >0.5, PARKED? no part within 0.5"
+ },
+ {
+  "group": "Face",
+  "label": "PlushEarL",
+  "source": "V5_PlushEarL",
+  "status": "V5 reduced import (no later edits logged)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\PlushEarL.stl",
+  "dest_exists": false,
+  "verts": 8407,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   366.7799987792969,
+   -55.56999969482422,
+   183.89999389648438
+  ],
+  "bb_max": [
+   420.3999938964844,
+   3.2699999809265137,
+   265.95001220703125
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.006,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0,
+   "Hat": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Face",
+  "label": "PlushEarR",
+  "source": "V5_PlushEarR",
+  "status": "IN PROGRESS - right ear being worked on (user 2026-11-24)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\PlushEarR.stl",
+  "dest_exists": false,
+  "verts": 8630,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   506.1099853515625,
+   -31.84000015258789,
+   183.89999389648438
+  ],
+  "bb_max": [
+   557.2100219726562,
+   26.770000457763672,
+   271.5
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.005,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0,
+   "Hat": 1.716
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "UNAPPROVED/PENDING, PARKED? mate gap >0.5"
+ },
+ {
+  "group": "Face",
+  "label": "EyeL_dome",
+  "source": "V5_EyeL_dome",
+  "status": "approved w/ eyes mirror 2026-11-24",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\EyeL_dome.stl",
+  "dest_exists": false,
+  "verts": 5423,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   430.3699951171875,
+   -59.33000183105469,
+   231.42999267578125
+  ],
+  "bb_max": [
+   460.19000244140625,
+   -42.06999969482422,
+   260.44000244140625
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {
+   "EyeL_black": 0.0
+  },
+  "nearest_part": [
+   "EyeL_black",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Face",
+  "label": "EyeL_black",
+  "source": "_TMP_V5_EyeL_SmoothJoin",
+  "status": "approved eyes mirror 2026-11-24 (replaces V5_EyeL_black)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\EyeL_black.stl",
+  "dest_exists": false,
+  "verts": 10108,
+  "hidden": false,
+  "loc": [
+   460.714,
+   -0.0,
+   -0.02
+  ],
+  "scale": 347.4992,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   429.6400146484375,
+   -61.29999923706055,
+   230.4199981689453
+  ],
+  "bb_max": [
+   461.1300048828125,
+   -41.689998626708984,
+   261.29998779296875
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.087,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0
+  },
+  "nearest_part": [
+   "EyeL_dome",
+   0.0
+  ],
+  "flag": "transform/modifier check"
+ },
+ {
+  "group": "Face",
+  "label": "EyeR_dome",
+  "source": "V5_EyeR_dome",
+  "status": "approved EyeR fit 2026-11-24",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\EyeR_dome.stl",
+  "dest_exists": false,
+  "verts": 5423,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   465.54998779296875,
+   -59.33000183105469,
+   231.42999267578125
+  ],
+  "bb_max": [
+   495.3599853515625,
+   -42.06999969482422,
+   260.44000244140625
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {
+   "EyeR_black": 0.0
+  },
+  "nearest_part": [
+   "EyeR_black",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Face",
+  "label": "EyeR_black",
+  "source": "_TMP_V5_EyeR_SmoothJoin",
+  "status": "approved EyeR fit 2026-11-24 (replaces V5_EyeR_black)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Face\\EyeR_black.stl",
+  "dest_exists": false,
+  "verts": 10110,
+  "hidden": false,
+  "loc": [
+   460.714,
+   -0.0,
+   -0.02
+  ],
+  "scale": 347.4992,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   464.6099853515625,
+   -61.29999923706055,
+   230.4199981689453
+  ],
+  "bb_max": [
+   496.1000061035156,
+   -41.689998626708984,
+   261.29998779296875
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.087,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0
+  },
+  "nearest_part": [
+   "EyeR_dome",
+   0.0
+  ],
+  "flag": "transform/modifier check"
+ },
+ {
+  "group": "Hat",
+  "label": "Hat",
+  "source": "V5_HatRest",
+  "status": "last SAVED hat (back slope 11-20); front-slope work _TMP_HatFS3_fix/_TMP_Hat_GreenCurve NOT approved in notes",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Hat\\Hat.stl",
+  "dest_exists": false,
+  "verts": 864190,
+  "hidden": true,
+  "loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   388.8699951171875,
+   -60.66999816894531,
+   259.6199951171875
+  ],
+  "bb_max": [
+   519.7999877929688,
+   68.45999908447266,
+   318.5799865722656
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 1.212,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0,
+   "HatBrim": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "UNAPPROVED/PENDING"
+ },
+ {
+  "group": "Hat",
+  "label": "HatBrim",
+  "source": "V5_Brim",
+  "status": "V5 brim ramp v2 (saved 11-20)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Hat\\HatBrim.stl",
+  "dest_exists": false,
+  "verts": 451570,
+  "hidden": false,
+  "loc": [
+   0.0,
+   0.431,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   420.6499938964844,
+   -93.18000030517578,
+   263.44000244140625
+  ],
+  "bb_max": [
+   555.6400146484375,
+   25.959999084472656,
+   277.94000244140625
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.943,
+  "mate_min_gap_mm": {
+   "PlushDog": 0.0,
+   "Hat": 0.0
+  },
+  "nearest_part": [
+   "PlushDog",
+   0.0
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Hat",
+  "label": "HatCuff",
+  "source": "V5_HatCuff",
+  "status": "cuff seated 11-19 (saved)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Hat\\HatCuff.stl",
+  "dest_exists": false,
+  "verts": 34882,
+  "hidden": false,
+  "loc": [
+   220.0,
+   666.58,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   378.260009765625,
+   608.9400024414062,
+   260.989990234375
+  ],
+  "bb_max": [
+   525.4400024414062,
+   745.72998046875,
+   302.17999267578125
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 666.582,
+  "mate_min_gap_mm": {
+   "Hat": 543.031
+  },
+  "nearest_part": [
+   null,
+   null
+  ],
+  "flag": "PARKED? mate gap >0.5, PARKED? no part within 0.5"
+ },
+ {
+  "group": "Connectors",
+  "label": "PlushBiscuit1",
+  "source": "V5_PlushBiscuit1",
+  "status": "V5 reduced import",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\PlushBiscuit1.stl",
+  "dest_exists": false,
+  "verts": 200,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   454.8999938964844,
+   33.599998474121094,
+   41.0
+  ],
+  "bb_max": [
+   470.8999938964844,
+   39.599998474121094,
+   49.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "PlushFeet",
+   0.185
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "PlushBiscuit2",
+  "source": "V5_PlushBiscuit2",
+  "status": "V5 reduced import",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\PlushBiscuit2.stl",
+  "dest_exists": false,
+  "verts": 200,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   454.8999938964844,
+   -56.400001525878906,
+   41.0
+  ],
+  "bb_max": [
+   470.8999938964844,
+   -50.400001525878906,
+   49.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "PlushFeet",
+   0.185
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "PlushBiscuit3",
+  "source": "V5_PlushBiscuit3",
+  "status": "V5 reduced import",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\PlushBiscuit3.stl",
+  "dest_exists": false,
+  "verts": 200,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   504.8999938964844,
+   -16.399999618530273,
+   41.0
+  ],
+  "bb_max": [
+   510.8999938964844,
+   -0.4000000059604645,
+   49.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "PlushFeet",
+   0.185
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "PlushBiscuit4",
+  "source": "V5_PlushBiscuit4",
+  "status": "V5 reduced import",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\PlushBiscuit4.stl",
+  "dest_exists": false,
+  "verts": 200,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   414.8999938964844,
+   -16.399999618530273,
+   41.0
+  ],
+  "bb_max": [
+   420.8999938964844,
+   -0.4000000059604645,
+   49.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "PlushFeet",
+   0.185
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "GlueKey12",
+  "source": "V5_GlueKey12",
+  "status": "V5 import; nose key (fit verified 11-24)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\GlueKey12.stl",
+  "dest_exists": false,
+  "verts": 8,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   454.55999755859375,
+   -78.73999786376953,
+   216.8800048828125
+  ],
+  "bb_max": [
+   460.32000732421875,
+   -67.97000122070312,
+   225.85000610351562
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {
+   "PlushNose": 0.15,
+   "PlushDog": 0.15
+  },
+  "nearest_part": [
+   "PlushNose",
+   0.15
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "GlueKey13",
+  "source": "V5_GlueKey13",
+  "status": "V5 import; nose key (fit verified 11-24)",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\GlueKey13.stl",
+  "dest_exists": false,
+  "verts": 8,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   465.05999755859375,
+   -78.77999877929688,
+   217.10000610351562
+  ],
+  "bb_max": [
+   470.80999755859375,
+   -68.01000213623047,
+   226.05999755859375
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {
+   "PlushNose": 0.15,
+   "PlushDog": 0.15
+  },
+  "nearest_part": [
+   "PlushNose",
+   0.15
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "GlueKey14",
+  "source": "V5_GlueKey14",
+  "status": "V5 import",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\GlueKey14.stl",
+  "dest_exists": false,
+  "verts": 8,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   474.3299865722656,
+   60.38999938964844,
+   275.0
+  ],
+  "bb_max": [
+   477.95001220703125,
+   64.97000122070312,
+   287.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "Hat",
+   0.061
+  ],
+  "flag": "ok"
+ },
+ {
+  "group": "Connectors",
+  "label": "GlueKey15",
+  "source": "V5_GlueKey15",
+  "status": "V5 import",
+  "dest": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\Olaf\\V5_Review\\Connectors\\GlueKey15.stl",
+  "dest_exists": false,
+  "verts": 8,
+  "hidden": false,
+  "loc": [
+   220.0,
+   0.0,
+   0.0
+  ],
+  "scale": 1.0,
+  "parent": null,
+  "mods": [],
+  "bb_min": [
+   389.7200012207031,
+   -9.84000015258789,
+   275.0
+  ],
+  "bb_max": [
+   394.0799865722656,
+   -6.78000020980835,
+   287.0
+  ],
+  "bbox_vs_old_stl+220X_max_mm": 0.0,
+  "mate_min_gap_mm": {},
+  "nearest_part": [
+   "Hat",
+   0.048
+  ],
+  "flag": "ok"
+ }
+]

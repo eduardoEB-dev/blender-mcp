@@ -1,0 +1,7 @@
+pf = (523.16, -24.51, 234.84); pt = (517.05, -18.47, 255.69); pb = (521.42, 21.08, 243.60)
+plot('front_z.png', 'FRONT peak dk 0.488 - horizontal section z=234.84 (world), 2 mm window', pf, (0, 0, 1), (1, 0, 0), 1.2, pf, keys=['ear','cutter','orig','sealed','R1G'])
+plot('front_z_wide.png', 'FRONT strip - horizontal section z=234.84, 8 mm window', pf, (0, 0, 1), (1, 0, 0), 5, pf, keys=['ear','cutter','orig','sealed','R1G'])
+plot('back_z.png', 'BACK peak dk 0.217 - horizontal section z=243.60, 2 mm window', pb, (0, 0, 1), (1, 0, 0), 1.2, pb, keys=['ear','cutter','orig','sealed','R1G'])
+plot('top_z.png', 'TOP peak dk 0.326 - horizontal section z=255.69, 3 mm window', pt, (0, 0, 1), (1, 0, 0), 2.0, pt, keys=['ear','cutter','orig','sealed','R1G'])
+plot('top_x.png', 'TOP peak - vertical section x=517.05 (y-z), 3 mm window', pt, (1, 0, 0), (0, 1, 0), 2.0, pt, keys=['ear','cutter','orig','sealed','R1G'])
+plot('top_x_wide.png', 'TOP peak - vertical section x=517.05 (y-z), 12 mm window', pt, (1, 0, 0), (0, 1, 0), 7.0, pt, keys=['ear','cutter','orig','sealed','R1G','brim'])

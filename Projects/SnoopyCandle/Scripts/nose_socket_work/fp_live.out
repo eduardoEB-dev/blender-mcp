@@ -1,0 +1,10 @@
+FP _TMP_Head_V5SmoothEyes_NoseRelief    v 210710 f 391018 4130a1695fefcece lib=None
+FP _TMP_V5_PlushNose_BackSmooth         v   3925 f   7777 5999b94610024f51 lib=None
+FP V5_GlueKey12                         v      8 f     12 6aa2dc6424d18106 lib=None
+FP V5_GlueKey13                         v      8 f     12 7a42919338dbb9f9 lib=None
+FP _TMP_V5_EyeR_SmoothJoin              v  10110 f  19425 edd3cf87f41e4d14 lib=None
+FP V5_EyeR_dome                         v   5423 f  10838 af116c8d91348910 lib=None
+FP _TMP_V5_EyeL_SmoothJoin              v  10108 f  19424 1036ce9ffea50724 lib=None
+FP V5_EyeL_dome                         v   5423 f  10838 0f9d95522fd7c256 lib=None
+FILE G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle.blend
+

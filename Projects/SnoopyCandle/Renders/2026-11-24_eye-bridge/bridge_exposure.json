@@ -1,0 +1,80 @@
+{
+  "fitted": [
+    {
+      "before": 58450,
+      "after": 58450,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 130132,
+      "after": 130132,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 58158,
+      "after": 58158,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 130356,
+      "after": 130356,
+      "gained": 0,
+      "lost": 0
+    }
+  ],
+  "grazing_left": [
+    {
+      "before": 106789,
+      "after": 106789,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 85953,
+      "after": 85953,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 233215,
+      "after": 233216,
+      "gained": 1,
+      "lost": 0
+    },
+    {
+      "before": 140987,
+      "after": 140987,
+      "gained": 0,
+      "lost": 0
+    }
+  ],
+  "grazing_right": [
+    {
+      "before": 232123,
+      "after": 232123,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 136037,
+      "after": 136037,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 108379,
+      "after": 108379,
+      "gained": 0,
+      "lost": 0
+    },
+    {
+      "before": 91081,
+      "after": 91081,
+      "gained": 0,
+      "lost": 0
+    }
+  ]
+}

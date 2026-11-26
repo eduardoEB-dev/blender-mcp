@@ -1,0 +1,15 @@
+EyeL <24mm: faces 119454 slivers(q<0.02) 634 degenerate 2
+EyeR <24mm: faces 119409 slivers(q<0.02) 552 degenerate 2
+zip band faces 955, min quality 0.000, p05 0.066
+plane seam edges 92: dihedral turn p50 0.7 p95 10.7 max 14.5 deg
+TOPO nonmanifold 0 open 0 winding 0
+EyeL crossings <28mm: 187, inside 24mm: 68
+EyeR crossings <28mm: 253, inside 24mm: 0
+ORIGINAL head EyeL crossings <28mm: 190
+EyeL inside head (parity) NEW: {'lower': [14, 0.0077], 'upper': [19, 0.0078], 'bridge': [11, 0.0065]}  ORIGINAL: {'bridge': [1, 0.0056]}
+EyeL->head signed dist bins [<0.01, .01-.06, .06-.15, >.15]: NEW (np.int64(845), np.int64(10266), np.int64(267), np.int64(3733)) ORIGINAL (np.int64(6314), np.int64(67), np.int64(156), np.int64(6771))
+EyeL EXPOSURE (0, 0.91, -0.41): original 32258 new 31811 (gained 0 lost 447)
+EyeL EXPOSURE (0.37, 0.86, -0.34): original 33053 new 32652 (gained 0 lost 401)
+EyeL EXPOSURE (-0.35, 0.9, -0.2): original 27694 new 27377 (gained 1 lost 318)
+EyeL EXPOSURE (0.35, 0.9, -0.2): original 32900 new 32538 (gained 0 lost 362)
+EyeR side (x>P) verts 102006 max dist to Fit 3.16e-03

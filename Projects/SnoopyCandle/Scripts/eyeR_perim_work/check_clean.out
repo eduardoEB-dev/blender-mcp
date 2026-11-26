@@ -1,0 +1,18 @@
+EyeL <24mm: faces 119453 slivers(q<0.02) 635 degenerate 0
+EyeR <24mm: faces 119406 slivers(q<0.02) 551 degenerate 0
+zip band faces 954, min quality 0.000, p05 0.067
+plane seam edges 92: dihedral turn p50 0.7 p95 10.7 max 14.5 deg
+TOPO nonmanifold 0 open 0 winding 0
+EyeL crossings <28mm: 187, inside 24mm: 68
+EyeR crossings <28mm: 247, inside 24mm: 0
+ORIGINAL head EyeL crossings <28mm: 190
+EyeL inside head (parity) NEW: {'lower': [14, 0.0077], 'upper': [19, 0.0078], 'bridge': [11, 0.0065]}  ORIGINAL: {'bridge': [1, 0.0056]}
+EyeL->head signed dist bins [<0.01, .01-.06, .06-.15, >.15]: NEW (np.int64(856), np.int64(10282), np.int64(260), np.int64(3713)) ORIGINAL (np.int64(6314), np.int64(67), np.int64(156), np.int64(6771))
+EyeL EXPOSURE (0, 0.91, -0.41): original 32258 new 31811 (gained 0 lost 447)
+EyeL EXPOSURE (0.37, 0.86, -0.34): original 33053 new 32652 (gained 0 lost 401)
+EyeL EXPOSURE (-0.35, 0.9, -0.2): original 27694 new 27377 (gained 1 lost 318)
+EyeL EXPOSURE (0.35, 0.9, -0.2): original 32900 new 32538 (gained 0 lost 362)
+EyeR side (x>P) verts 102001 max dist to Fit 3.16e-03
+EyeR inside head CLEAN: (6, 0.0099, (np.int64(981), np.int64(10119), np.int64(266), np.int64(3789)))  approved Fit: (6, 0.0099, (np.int64(921), np.int64(10142), np.int64(260), np.int64(3832)))
+CLEAN vs approved EyesMirror: verts 210865, max surface deviation 3.81e-06 mm
+EYE poses (4 objects) translation/scale: [('_TMP_V5_EyeR_SmoothJoin', (460.714111, -3.1e-05, -0.019906), 347.499176), ('V5_EyeR_dome', (220.0, 0.0, 0.0), 1.0), ('_TMP_V5_EyeL_SmoothJoin', (460.714111, -3.1e-05, -0.019906), 347.499176), ('V5_EyeL_dome', (220.0, 0.0, 0.0), 1.0)]

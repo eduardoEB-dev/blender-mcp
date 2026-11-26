@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "pass": false,
+  "errors": [
+    "_TMP_Head_V5SmoothEyes_UpperFace: degenerate faces=423 zero-len edges=48",
+    "_TMP_Head_V5SmoothEyes_UpperFace: duplicate verts=794 loose verts=0",
+    "_TMP_Olaf_ScreenLeft_Notch_Preview: degenerate faces=423 zero-len edges=48",
+    "_TMP_Olaf_ScreenLeft_Notch_Preview: duplicate verts=794 loose verts=0"
+  ],
+  "warnings": [
+    "428236 tris > max_tris 0: z-fighting/floating checks skipped",
+    "asset lowest point z=45.0 (not resting on ground plane z=0)"
+  ],
+  "ground_z": 45.0,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [],
+  "enclosed": [],
+  "objects": {
+    "_TMP_Head_V5SmoothEyes_UpperFace": {
+      "verts": 106811,
+      "faces": 199284,
+      "tris": 214118,
+      "ngons": 2646,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 423,
+      "zero_length_edges": 48,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 794,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "_TMP_Olaf_ScreenLeft_Notch_Preview": {
+      "verts": 106811,
+      "faces": 199284,
+      "tris": 214118,
+      "ngons": 2646,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 423,
+      "zero_length_edges": 48,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 794,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    }
+  }
+}
