@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" xmlns:BambuStudio="http://schemas.bambulab.com/package/2021" xmlns:p="http://schemas.microsoft.com/3dmanufacturing/production/2015/06" requiredextensions="p">
+ <metadata name="Application">BambuStudio-02.08.04.57</metadata>
+ <metadata name="BambuStudio:3mfVersion">1</metadata>
+ <metadata name="Copyright"></metadata>
+ <metadata name="CreationDate">2026-11-16</metadata>
+ <metadata name="Description"></metadata>
+ <metadata name="Designer"></metadata>
+ <metadata name="DesignerCover"></metadata>
+ <metadata name="DesignerUserId">2244649134</metadata>
+ <metadata name="License"></metadata>
+ <metadata name="ModificationDate">2026-11-16</metadata>
+ <metadata name="Origin"></metadata>
+ <metadata name="ProfileCover"></metadata>
+ <metadata name="ProfileDescription"></metadata>
+ <metadata name="ProfileTitle"></metadata>
+ <metadata name="Thumbnail_Middle">/Metadata/plate_1.png</metadata>
+ <metadata name="Thumbnail_Small">/Metadata/plate_1_small.png</metadata>
+ <metadata name="Title">Olaf Candle Holder - full-size X2D</metadata>
+ <resources>
+  <object id="2" p:UUID="00000001-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_1.model" objectid="1" p:UUID="00010000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="4" p:UUID="00000002-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_2.model" objectid="3" p:UUID="00020000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="6" p:UUID="00000003-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_3.model" objectid="5" p:UUID="00030000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="8" p:UUID="00000004-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_4.model" objectid="7" p:UUID="00040000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="10" p:UUID="00000005-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_5.model" objectid="9" p:UUID="00050000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="12" p:UUID="00000006-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_6.model" objectid="11" p:UUID="00060000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="14" p:UUID="00000007-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_7.model" objectid="13" p:UUID="00070000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="16" p:UUID="00000008-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_8.model" objectid="15" p:UUID="00080000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="18" p:UUID="00000009-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_9.model" objectid="17" p:UUID="00090000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="20" p:UUID="0000000a-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_10.model" objectid="19" p:UUID="000a0000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="22" p:UUID="0000000b-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_11.model" objectid="21" p:UUID="000b0000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="24" p:UUID="0000000c-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_12.model" objectid="23" p:UUID="000c0000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="26" p:UUID="0000000d-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_13.model" objectid="25" p:UUID="000d0000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="28" p:UUID="0000000e-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_14.model" objectid="27" p:UUID="000e0000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="30" p:UUID="0000000f-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_15.model" objectid="29" p:UUID="000f0000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="32" p:UUID="00000010-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_16.model" objectid="31" p:UUID="00100000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="34" p:UUID="00000011-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_17.model" objectid="33" p:UUID="00110000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="36" p:UUID="00000012-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_18.model" objectid="35" p:UUID="00120000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="38" p:UUID="00000013-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_19.model" objectid="37" p:UUID="00130000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="40" p:UUID="00000014-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_20.model" objectid="39" p:UUID="00140000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="42" p:UUID="00000015-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_21.model" objectid="41" p:UUID="00150000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="44" p:UUID="00000016-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_22.model" objectid="43" p:UUID="00160000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="46" p:UUID="00000017-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_23.model" objectid="45" p:UUID="00170000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+  <object id="48" p:UUID="00000018-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_24.model" objectid="47" p:UUID="00180000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0"/>
+   </components>
+  </object>
+ </resources>
+ <build p:UUID="2c7c17d8-22b5-4d84-8835-1976022ea369">
+  <item objectid="2" p:UUID="00000002-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 1 0 0 0 1 128 128 109.990395" printable="1"/>
+  <item objectid="4" p:UUID="00000004-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 -1 0 0 0 -1 435.2 128 22.5106468" printable="1"/>
+  <item objectid="6" p:UUID="00000006-b1ec-4553-aec9-835e5b724bb4" transform="6.123234e-17 1 0 1 -6.123234e-17 0 0 0 -1 670.298601 116.568484 44.5243073" printable="1"/>
+  <item objectid="8" p:UUID="00000008-b1ec-4553-aec9-835e5b724bb4" transform="6.123234e-17 1 0 1 -6.123234e-17 0 0 0 -1 764.270359 115.286662 43.4446907" printable="1"/>
+  <item objectid="10" p:UUID="0000000a-b1ec-4553-aec9-835e5b724bb4" transform="6.123234e-17 1 0 0.196116097 -1.20086475e-17 0.980580683 0.980580683 -6.00432498e-17 -0.196116097 837.419269 96.9746809 12.6330097" printable="1"/>
+  <item objectid="12" p:UUID="0000000c-b1ec-4553-aec9-835e5b724bb4" transform="0.30444638 -0.276047009 -0.911652593 -0.276047009 0.890444175 -0.361811029 0.911652593 0.361811029 0.194890554 70.9647728 -202.168893 16.847875" printable="1"/>
+  <item objectid="14" p:UUID="0000000e-b1ec-4553-aec9-835e5b724bb4" transform="0.222623754 -0.00153099025 0.974903236 -0.00153099025 0.999996985 0.00192000637 -0.974903236 -0.00192000637 0.222620739 180.628407 -204.987685 16.6062536" printable="1"/>
+  <item objectid="16" p:UUID="00000010-b1ec-4553-aec9-835e5b724bb4" transform="0.999899147 -0.0077362456 -0.0119099619 -0.0077362456 0.406569553 -0.913587078 0.0119099619 0.913587078 0.4064687 139.920849 -143.018691 8.74078803" printable="1"/>
+  <item objectid="18" p:UUID="00000012-b1ec-4553-aec9-835e5b724bb4" transform="0.951270074 -0.176916104 -0.252558783 -0.176916104 0.357698437 -0.916925581 0.252558783 0.916925581 0.308968511 47.0041528 -139.102997 4.35244491" printable="1"/>
+  <item objectid="20" p:UUID="00000014-b1ec-4553-aec9-835e5b724bb4" transform="0.951270074 0.176916104 0.252558783 0.176916104 0.357698437 -0.916925581 -0.252558783 0.916925581 0.308968511 93.4453668 -139.100689 4.35297192" printable="1"/>
+  <item objectid="22" p:UUID="00000016-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 1 0 0 0 1 435.2 -179.2 29.4755096" printable="1"/>
+  <item objectid="24" p:UUID="00000018-b1ec-4553-aec9-835e5b724bb4" transform="-0.617237881 0.777339031 -0.121496621 0.777339031 0.626365437 0.058398376 0.121496621 -0.058398376 -0.990872444 753.058486 -181.214425 9.70423792" printable="1"/>
+  <item objectid="26" p:UUID="0000001a-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 1 0 0 0 1 128 -486.4 20.5937958" printable="1"/>
+  <item objectid="28" p:UUID="0000001c-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 -0.447213596 -0.894427191 0 0.894427191 -0.447213596 435.2 -485.179749 14.7500339" printable="1"/>
+  <item objectid="30" p:UUID="0000001e-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 1 0 0 0 1 779.886029 166.442637 4" printable="1"/>
+  <item objectid="32" p:UUID="00000020-b1ec-4553-aec9-835e5b724bb4" transform="1 0 0 0 1 0 0 0 1 810.886029 166.442637 4" printable="1"/>
+  <item objectid="34" p:UUID="00000022-b1ec-4553-aec9-835e5b724bb4" transform="6.123234e-17 1 0 -1 6.123234e-17 0 0 0 1 717.886029 166.442637 4" printable="1"/>
+  <item objectid="36" p:UUID="00000024-b1ec-4553-aec9-835e5b724bb4" transform="6.123234e-17 1 0 -1 6.123234e-17 0 0 0 1 748.886029 166.442637 4" printable="1"/>
+  <item objectid="38" p:UUID="00000026-b1ec-4553-aec9-835e5b724bb4" transform="-0.0808629251 0.996576556 0.0172149761 0.910010104 0.0808629251 -0.406623657 -0.406623657 -0.0172149761 -0.913433548 662.486421 166.636946 2.77500767" printable="1"/>
+  <item objectid="40" p:UUID="00000028-b1ec-4553-aec9-835e5b724bb4" transform="-0.00365835362 0.999845119 -0.0172149761 -0.913588429 0.00365835362 0.406623657 0.406623657 0.0172149761 0.913433548 838.558777 166.255938 2.77500767" printable="1"/>
+  <item objectid="42" p:UUID="0000002a-b1ec-4553-aec9-835e5b724bb4" transform="0.116978683 0.321394882 0.93969214 0.321394882 0.883021318 -0.342021465 -0.93969214 0.342021465 -2.22044605e-16 636.276903 167.374154 1.20000128" printable="1"/>
+  <item objectid="44" p:UUID="0000002c-b1ec-4553-aec9-835e5b724bb4" transform="-0.171009671 0.969846456 -0.173647758 -0.0301535438 0.171009671 0.984807827 0.984807827 0.173647758 -2.22044605e-16 688.629885 166.454147 1.19999917" printable="1"/>
+  <item objectid="46" p:UUID="0000002e-b1ec-4553-aec9-835e5b724bb4" transform="0.951270074 -0.176916104 -0.252558783 -0.176916104 0.357698437 -0.916925581 0.252558783 0.916925581 0.308968511 407.628156 225.673066 3.66908383" printable="1"/>
+  <item objectid="48" p:UUID="00000030-b1ec-4553-aec9-835e5b724bb4" transform="0.951270074 0.176916104 0.252558783 0.176916104 0.357698437 -0.916925581 -0.252558783 0.916925581 0.308968511 462.771867 225.673036 3.66905816" printable="1"/>
+ </build>
+</model>

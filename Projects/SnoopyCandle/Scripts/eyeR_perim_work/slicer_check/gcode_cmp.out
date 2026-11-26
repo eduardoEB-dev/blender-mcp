@@ -1,0 +1,47 @@
+EyeL_socket: tiny wall islands (<3 mm loop) orig 1002 new 1139
+   Bridge                   orig    334.0 mm  new    456.8 mm
+   Floating vertical shell  orig  17009.0 mm  new  16910.5 mm
+   Gap infill               orig     35.3 mm  new     27.6 mm
+   Inner wall               orig  35305.8 mm  new  34917.5 mm
+   Internal solid infill    orig   4058.0 mm  new   3978.7 mm
+   Outer wall               orig  11439.1 mm  new  11421.3 mm
+   Overhang wall            orig     66.7 mm  new     66.8 mm
+   Sparse infill            orig  56561.8 mm  new  56624.3 mm
+   Support                  orig   5157.9 mm  new   2483.1 mm
+   Support interface        orig    200.6 mm  new    158.5 mm
+   Support transition       orig    189.7 mm  new     28.4 mm
+   Top surface              orig    986.5 mm  new   1065.8 mm
+EyeR_socket: tiny wall islands (<3 mm loop) orig 979 new 1108
+   Bridge                   orig    318.4 mm  new    321.4 mm
+   Floating vertical shell  orig  16817.8 mm  new  16339.3 mm
+   Gap infill               orig     15.3 mm  new     59.8 mm
+   Inner wall               orig  35096.9 mm  new  34475.3 mm
+   Internal solid infill    orig    507.8 mm  new    525.5 mm
+   Outer wall               orig  11337.0 mm  new  11264.0 mm
+   Overhang wall            orig     66.0 mm  new     66.7 mm
+   Sparse infill            orig  56474.2 mm  new  56467.6 mm
+   Support                  orig   4692.6 mm  new   2502.8 mm
+   Support interface        orig    202.5 mm  new    158.6 mm
+   Support transition       orig    188.8 mm  new     20.8 mm
+   Top surface              orig   1095.9 mm  new   1033.7 mm
+EyeL_band: tiny wall islands (<3 mm loop) orig 127 new 127
+   Bridge                   orig    913.5 mm  new    764.6 mm
+   Floating vertical shell  orig   3278.2 mm  new   3256.3 mm
+   Gap infill               orig    104.6 mm  new    104.6 mm
+   Inner wall               orig  12772.8 mm  new  12643.9 mm
+   Internal solid infill    orig   2895.4 mm  new   2895.4 mm
+   Outer wall               orig   4729.4 mm  new   4694.8 mm
+   Sparse infill            orig  38760.5 mm  new  38730.5 mm
+   Support                  orig   1207.4 mm  new    283.2 mm
+   Top surface              orig    232.7 mm  new    256.8 mm
+EyeR_band: tiny wall islands (<3 mm loop) orig 146 new 146
+   Bridge                   orig    646.5 mm  new   1308.9 mm
+   Floating vertical shell  orig   3180.7 mm  new   3199.8 mm
+   Gap infill               orig     43.1 mm  new     43.1 mm
+   Inner wall               orig   9478.6 mm  new   9531.9 mm
+   Internal solid infill    orig   9144.2 mm  new   8949.2 mm
+   Outer wall               orig   3607.0 mm  new   3578.8 mm
+   Overhang wall            orig      0.6 mm  new      0.6 mm
+   Sparse infill            orig  38100.8 mm  new  38081.6 mm
+   Support                  orig    948.1 mm  new    259.8 mm
+   Top surface              orig    708.5 mm  new    718.4 mm
