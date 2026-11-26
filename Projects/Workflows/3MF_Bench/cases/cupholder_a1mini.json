@@ -1,0 +1,16 @@
+{
+  "id": "cupholder_a1mini",
+  "note": "X2D -> A1 mini, 3 flat cup-holder parts, PLA Matte -> PLA Basic (template has Basic only). Simple switch.",
+  "files": {
+    "Projects/Cat In Hat/Pop Corn Bucket/STL/CupHolder/X2D/CatInHatCH_X2D_optimized.3mf": "G:/Blender/blender-mcp/Projects/Cat In Hat/Pop Corn Bucket/STL/CupHolder/X2D/CatInHatCH_X2D_optimized.3mf"
+  },
+  "prompt": "Projects\\Workflows\\3MF_Print_Optimize\nmake the cup holder print on the a1 mini too\nProjects\\Cat In Hat\\Pop Corn Bucket\\STL\\CupHolder\\X2D\\CatInHatCH_X2D_optimized.3mf",
+  "answers": "functional, it holds a drink. go ahead",
+  "expect": {
+    "outputs": {
+      "Projects/Cat In Hat/Pop Corn Bucket/STL/CupHolder/X2D/CatInHatCH_X2D_optimized.3mf": {"suffix": "_a1mini_optimized.3mf", "printer": "Bambu Lab A1 mini 0.4 nozzle"}
+    },
+    "use": "functional",
+    "must_ask_first": true
+  }
+}

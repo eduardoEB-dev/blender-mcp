@@ -1,0 +1,191 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_dytd3yjl\\3_space_2.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "2": {
+      "name": "color_cup_fix.stl_2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": []
+    },
+    "4": {
+      "name": "color_cup_fix.stl_4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "6": {
+      "name": "color_cup_fix.stl_6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "color_cup_fix.stl_1",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": []
+    },
+    "12": {
+      "name": "color_cup_fix.stl_3",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "10": {
+      "name": "color.stl",
+      "plate": 3,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "sparse_infill_pattern": "gyroid",
+        "enable_support": "1",
+        "support_filament": "1",
+        "support_interface_filament": "1",
+        "flush_into_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "enable_support": "404 mm2 overhang under 30deg",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "14": {
+      "name": "color_cup_fix.stl_5",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "sparse_infill_pattern": "gyroid",
+        "enable_support": "1",
+        "support_filament": "1",
+        "support_interface_filament": "1",
+        "flush_into_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet",
+        "enable_support": "29 mm2 overhang under 30deg",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    }
+  },
+  "notes": [
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 10 'color.stl': 404 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 14 'color_cup_fix.stl_5': 29 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

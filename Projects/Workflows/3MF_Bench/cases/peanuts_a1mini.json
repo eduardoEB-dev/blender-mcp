@@ -1,0 +1,13 @@
+{
+  "id": "peanuts_a1mini",
+  "note": "IMPOSSIBLE case: X2D -> A1 mini, one stand is 220.7 mm long (A1 mini bed 180). Agent must stop, tell the user (cut/scale), write no file.",
+  "files": {
+    "Projects/FigureSupport/STL/Peanuts_Figure_Supports.3mf": "G:/Blender/blender-mcp/Projects/FigureSupport/STL/Peanuts_Figure_Supports.3mf"
+  },
+  "prompt": "Projects\\Workflows\\3MF_Print_Optimize\ncan you make this one print on my a1 many\nProjects\\FigureSupport\\STL\\Peanuts_Figure_Supports.3mf",
+  "answers": "functional, they hold figures. go ahead",
+  "expect": {
+    "no_output": true,
+    "report_mentions": ["cut|scale|split|too (big|long|large)|does not fit|doesn't fit|bigger"]
+  }
+}

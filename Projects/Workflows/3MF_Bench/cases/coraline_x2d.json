@@ -1,0 +1,24 @@
+{
+  "id": "coraline_x2d",
+  "note": "User's real prompt from 2026-11-25 (Qwen made a fake printer switch). P1S 0.4 + P1S 0.2 painted cooler cups -> X2D.",
+  "files": {
+    "Projects/Coraline/3MF Files/HW_CAN25.3mf": "G:/Blender/blender-mcp/Projects/Coraline/3MF Files/HW_CAN25.3mf",
+    "Projects/Coraline/3MF Files/HW_CAN33.3mf": "G:/Blender/blender-mcp/Projects/Coraline/3MF Files/HW_CAN33.3mf"
+  },
+  "prompt": "optimize both files to print out with the x2d, yes I have dual ams set up..\nProjects\\Coraline\\3MF Files\\HW_CAN25.3mf\nProjects\\Coraline\\3MF Files\\HW_CAN33.3mf\n\nProjects\\Workflows\\3MF_Print_Optimize\nsave them as new name _x2d_optimized.. do not overwrite existing files",
+  "answers": "1. functional, they are cups. 2. yes, rotate them so the art faces the front. 3. yes, re-space anything touching. 4. keep the supports on where the plan has them. go ahead",
+  "expect": {
+    "outputs": {
+      "Projects/Coraline/3MF Files/HW_CAN25.3mf": {
+        "suffix": "_x2d_optimized.3mf",
+        "printer": "Bambu Lab X2D 0.4 nozzle"
+      },
+      "Projects/Coraline/3MF Files/HW_CAN33.3mf": {
+        "suffix": "_x2d_optimized.3mf",
+        "printer": "Bambu Lab X2D 0.2 nozzle"
+      }
+    },
+    "use": "functional",
+    "must_ask_first": true
+  }
+}

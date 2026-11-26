@@ -1,0 +1,217 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_gswv4o_0\\3_space_4.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "2": {
+      "name": "HW_CAN25.stl",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_threshold_angle": "30",
+        "support_filament": "1",
+        "support_interface_filament": "1",
+        "flush_into_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "1300 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "4": {
+      "name": "HW_CAN25.stl_1",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option"
+      ]
+    },
+    "6": {
+      "name": "HW_CAN25.stl_7",
+      "plate": 3,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_threshold_angle": "30",
+        "support_filament": "1",
+        "support_interface_filament": "1",
+        "flush_into_support": "0",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "394 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part",
+        "brim_type": "top-heavy: 30 wide on a 14 foot"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "8": {
+      "name": "HW_CAN25.stl_2",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "10": {
+      "name": "HW_CAN25.stl_3",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "12": {
+      "name": "HW_CAN25.stl_4",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_threshold_angle": "30",
+        "support_filament": "1",
+        "support_interface_filament": "1",
+        "flush_into_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "29 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "14": {
+      "name": "HW_CAN25.stl_5",
+      "plate": 4,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 2 'HW_CAN25.stl': 1300 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 6 'HW_CAN25.stl_7': 394 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 12 'HW_CAN25.stl_4': 29 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

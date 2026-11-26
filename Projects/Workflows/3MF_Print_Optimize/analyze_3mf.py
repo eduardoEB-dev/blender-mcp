@@ -103,6 +103,8 @@ def analyze(oid):
 
 plan = {"source": os.path.abspath(a.src), "plates": [p[0] for p in pls_sel], "use": a.use,
         "printer": cfg.get("printer_model"), "global": {}, "objects": {}, "notes": []}
+lh_max = float((cfg.get("max_layer_height") or ["0.28"])[0]) if isinstance(cfg.get("max_layer_height"), list) else float(cfg.get("max_layer_height") or 0.28)
+ask = []; any_support = False
 multi_any = False
 for pn, pname, ids in pls_sel:
     print("-" * 78)
@@ -110,11 +112,13 @@ for pn, pname, ids in pls_sel:
     exts = set()
     for oid in ids:
         if oid not in objs or oid not in geo: continue
+        exts.add(objs[oid]["meta"].get("extruder", "1"))
+        exts |= {pp["meta"]["extruder"] for pp in objs[oid]["parts"] if "extruder" in pp["meta"]}
+        if any(p[3]["paint_color"] for p in geo[oid]): exts.add("painted")
+    for oid in ids:
+        if oid not in objs or oid not in geo: continue
         o = objs[oid]; om = o["meta"]; name = om.get("name", oid)
         r = analyze(oid)
-        exts.add(om.get("extruder", "1"))
-        exts |= {pp["meta"]["extruder"] for pp in o["parts"] if "extruder" in pp["meta"]}
-        if r["paint"]["paint_color"]: exts.add("painted")
         ovr = {k: v for k, v in om.items() if k not in ("name", "extruder")}
         E = lambda k: eff(k, om, cfg)
         sx, sy, sz = r["size"]
@@ -142,11 +146,19 @@ for pn, pname, ids in pls_sel:
                 want("seam_slope_type", "external", "scarf seam on outer walls hides start/stop on curves")
                 want("seam_slope_conditional", "0", "scarf on every outer loop, not only smooth ones")
                 want("wall_sequence", "inner-outer-inner wall", "outer wall printed against inner wall: cleaner curved surface")
-        # layer height / stair-stepping
-        if r["shallow"] > 0.30 and r["h"] < 40:
+        # layer height / stair-stepping (limited by nozzle; painted parts keep >= 0.16 on 0.4+ nozzles)
+        painted = r["paint"]["paint_color"] > 0
+        cur = float(E("layer_height") or 0.2)
+        if cur > lh_max:
+            want("layer_height", "%g" % min(0.12, lh_max), "%g is above the %s nozzle max %g" % (cur, nozzle, lh_max))
+        elif painted and float(nozzle) >= 0.4:
+            if cur < 0.16: want("layer_height", "0.16", "painted: thinner layers multiply colour swaps (purge, time)")
+            elif r["shape"] == "round" or r["shallow"] > 0.15:
+                flag.append("painted: 0.12 skipped (more colour swaps); offer it to the user as an option")
+        elif r["shallow"] > 0.30 and r["h"] < 40:
             want("layer_height", "0.08", "%.0f%% shallow slopes, short part: fine layers cheap" % (100 * r["shallow"]))
         elif r["shallow"] > 0.15 or r["shape"] == "round":
-            if float(E("layer_height") or 0.2) > 0.12:
+            if cur > 0.12:
                 want("layer_height", "0.12", "curved/shallow surfaces: smaller steps")
         if r["shape"] == "round" and r["top_flat"] < 0.02 * r["total"]:
             want("top_surface_pattern", "concentric", "round tops: concentric follows the outline")
@@ -169,6 +181,13 @@ for pn, pname, ids in pls_sel:
                 want("support_on_build_plate_only", "1", "overhangs are over the bed: keep supports off the part")
             else:
                 flag.append("overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers")
+                ask.append("obj %s '%s': %.0f mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? "
+                           "Plan has ON." % (oid, name, r["ov"]))
+            if painted or len(exts) > 1:
+                body = om.get("extruder", "1")
+                want("support_filament", body, "multi-colour plate: supports in the body colour, not the purge colour")
+                want("support_interface_filament", body, "same")
+                want("flush_into_support", "0", "purge colour in supports smudges the part")
         elif str(E("enable_support")) == "1" and r["ov45"] < 10:
             if 0 < r["foot_w"] < 0.5:
                 flag.append("bed footprint only %.2f mm wide: first layer vanishes after elephant-foot "
@@ -196,6 +215,7 @@ for pn, pname, ids in pls_sel:
         if bed[0] and (sx > bed[0] or sy > bed[1] or sz > bed_h): flag.append("larger than printer volume")
         if max(sx, sy, sz) < 20: flag.append("small part: enable 'slow down for better cooling' / keep on plate with others")
         if r["shallow"] > 0.15: flag.append("optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)")
+        if str(s.get("enable_support", E("enable_support"))) == "1": any_support = True
         for k, v in s.items(): print("     -> %-26s %-24s %s" % (k, v, why[k]))
         for f in flag: print("     !  " + f)
         plan["objects"][oid] = {"name": name, "plate": pn, "set": s, "why": why, "flags": flag}
@@ -222,9 +242,16 @@ elif len(pls_sel) == len(pls):
         if str(eff(k, {}, cfg)) != v: plan["global"][k] = v; plan["notes"].append("%s=%s: %s" % (k, v, why))
 else:
     plan["notes"].append("single-plate scope: global settings untouched")
+if any_support and str(eff("support_top_z_distance", {}, cfg)) != "0.275":
+    plan["global"]["support_top_z_distance"] = "0.275"
+    plan["notes"].append("support_top_z_distance=0.275: user preference, easier support removal")
+plan["ask"] = ask
 out = a.plan or os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans",
                              os.path.splitext(os.path.basename(a.src))[0] + "_plan.json")
 os.makedirs(os.path.dirname(out), exist_ok=True)
 json.dump(plan, open(out, "w", encoding="utf-8"), indent=2)
 print("=" * 78)
+if ask:
+    print("ASK THE USER (then edit the plan if the answer differs):")
+    for q in ask: print("  ? " + q)
 print("plan ->", out)
