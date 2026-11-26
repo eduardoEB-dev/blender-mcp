@@ -3,7 +3,7 @@ import bpy,numpy as np,json,gc
 from pathlib import Path
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
-W=Path(globals().get('CACHE_PATH',r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work'))
+W=Path(globals().get('CACHE_PATH',r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work'))
 NAMES=[p.stem for p in W.glob('*.npz') if not p.stem.endswith('_mask')]
 FUZ=['PlushDog','PlushArmL','PlushArmR','PlushFeet']
 meshes={n:np.load(W/(n+'.npz')) for n in NAMES}

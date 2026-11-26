@@ -1,7 +1,7 @@
 import bpy, numpy as np
 from collections import deque
 
-PNG_SRC = r"d:\Blender\blender-mcp\Projects\Snoopy\SnoopyWSCloudsPNG.png"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\Snoopy\SnoopyWSCloudsPNG.png"
 
 orig = bpy.data.images.load(PNG_SRC)
 W, H = orig.size

@@ -24,6 +24,6 @@ scene.camera = camera
 scene.render.resolution_x = 1000
 scene.render.resolution_y = 800
 scene.render.resolution_percentage = 100
-scene.render.filepath = 'D:/Blender/blender-mcp/Projects/FigureSupport/Blender/Lightweight_Preview.png'
+scene.render.filepath = 'G:/Blender/blender-mcp/Projects/FigureSupport/Blender/Lightweight_Preview.png'
 bpy.ops.render.render(write_still=True)
 bpy.ops.wm.save_as_mainfile(filepath=bpy.data.filepath)

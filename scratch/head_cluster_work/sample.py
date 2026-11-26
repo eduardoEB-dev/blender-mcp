@@ -3,7 +3,7 @@ from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 from mathutils.geometry import barycentric_transform
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work');o=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];s=np.load(W/'source.npz');w=s['w'];bm=bmesh.new();bm.from_mesh(o.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();o.data.calc_loop_triangles()
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work');o=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];s=np.load(W/'source.npz');w=s['w'];bm=bmesh.new();bm.from_mesh(o.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();o.data.calc_loop_triangles()
 for label in json.load(open(W/'config.json')):
  a=np.load(W/(label+'_fit.npz'));p=np.load(W/(label+'_grid.npz'));nb=int(p['nb']);faceids=set(map(int,p['faces']));tri=[t.vertices[:] for t in o.data.loop_triangles if t.polygon_index in faceids];tree=BVHTree.FromPolygons([Vector(v) for v in w],tri,all_triangles=True);result=[];normals=[]
  for k,(u,v) in enumerate(p['uv']):

@@ -12,4 +12,4 @@ for lo,hi in [(0,15),(15,30),(30,50),(50,80),(80,120),(120,400)]:
     if m.any(): print(f'z {lo}-{hi}: {ar[m].sum():.0f} mm2, x {a[m][:,0].min():.0f}..{a[m][:,0].max():.0f} y {a[m][:,1].min():.0f}..{a[m][:,1].max():.0f}')
 # where are feet: verts below z0+15
 f=v[v[:,2]<z0+5]; print('feet footprint x',f[:,0].min().round(0),f[:,0].max().round(0),'y',f[:,1].min().round(0),f[:,1].max().round(0))
-np.save(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work\ov_faces.npy",np.where(ov)[0])
+np.save(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work\ov_faces.npy",np.where(ov)[0])

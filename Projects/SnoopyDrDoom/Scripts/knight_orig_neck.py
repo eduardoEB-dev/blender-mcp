@@ -8,7 +8,7 @@ assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 O = bpy.data.objects['Original_DogKnight']
 assert O.mode == 'OBJECT', O.mode
 assert len(O.data.vertices) == NV0, len(O.data.vertices)
-J = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_neck_seam.json"))
+J = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_neck_seam.json"))
 BULGE, K = 0.03, 4
 Mi = O.matrix_world.inverted()
 L = np.array([tuple(Mi @ Vector(p)) for p in J['loop']])

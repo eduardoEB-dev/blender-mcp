@@ -7,5 +7,5 @@ print('NOSE',len(w),'normal depth range',v.min(),v.max(),'percentiles',np.percen
 print('sharp',len(sharp),'bounds',w.min(0),w.max(0))
 areas=sorted(bm.faces,key=lambda f:f.calc_area(),reverse=True)
 for f in areas[:8]:print('face',len(f.verts),'normal',list(o.matrix_world.to_3x3().inverted().transposed()@f.normal),'area',f.calc_area()*347.499176**2)
-np.savez(r'D:\Blender\blender-mcp\scratch\nose_outline_source.npz',w=w,edges=np.array([[v.index for v in e.verts] for e in bm.edges]),sharp=np.array([[v.index for v in e.verts] for e in sharp]),n=n,M=np.array(o.matrix_world))
+np.savez(r'G:\Blender\blender-mcp\scratch\nose_outline_source.npz',w=w,edges=np.array([[v.index for v in e.verts] for e in bm.edges]),sharp=np.array([[v.index for v in e.verts] for e in sharp]),n=n,M=np.array(o.matrix_world))
 bm.free()

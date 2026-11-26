@@ -1,6 +1,6 @@
 # Remix step 10b: leftover lump where old mitten bottom was (outside noarms footprint), both sides -> biharmonic fair of box.
 import bmesh
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair()
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair()
 _cg0 = _cg
 def _cg(H, b, x0): return _cg0(H, b, x0, iters=80000, tol=1e-6)
 BOX_X, BOX_Y, BOX_Z = (22.0, 45.0), (-18.0, 10.0), (35.0, 58.0)

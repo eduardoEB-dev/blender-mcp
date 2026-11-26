@@ -1,5 +1,5 @@
 # back slope: hat bottom z = ZL until x=XA (just past EarL), smoothstep up to PL at corner x=XB. Result -> _TMP_HatSlope (live hat untouched)
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
 ZL=259.62; PL=264.98076; XA=392.0; XB=514.25
 def zc(x):
     s=np.clip((x-XA)/(XB-XA),0,1); return ZL+(PL-ZL)*s*s*(3-2*s)

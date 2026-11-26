@@ -7,7 +7,7 @@ import bpy, bmesh, json, numpy as np
 from mathutils import Vector
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 assert bpy.context.mode == 'OBJECT', bpy.context.mode
-J = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_orig_chain.json"))
+J = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_orig_chain.json"))
 O = bpy.data.objects['Original_DogKnight']; assert len(O.data.vertices) == NV0, len(O.data.vertices)
 c, n, e1, e2 = (Vector(J[k]) for k in ('c', 'n', 'e1', 'e2')); co = J['co']
 def W(u, w, h): return c + e1 * u + e2 * w + n * h

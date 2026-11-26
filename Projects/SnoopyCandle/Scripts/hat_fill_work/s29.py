@@ -1,6 +1,6 @@
 # widened fill: box (cuff footprint) z ZB..PL+0.3 ∩ orig − head − ears − brim − cuff − hat ; clip ear box; union into _TMP_HatNew
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils import Vector
 PL=264.98076; ZB=globals().get('ZB',255.0); out=[]
 def clean(o,minv=1.0):

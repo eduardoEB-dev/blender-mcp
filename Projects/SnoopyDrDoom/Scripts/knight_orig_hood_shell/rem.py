@@ -3,7 +3,7 @@ from scipy import ndimage
 z=np.load('vox.npz'); inside,D,lo,h=z['inside'],z['D'],z['lo'],float(z['h'])
 inside=ndimage.binary_closing(inside,iterations=1)|inside
 n=np.array(inside.shape)
-P=np.array(json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Parts/hoodieHorizontal.md')))
+P=np.array(json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Parts/hoodieHorizontal.md')))
 xs=lo[0]+(np.arange(n[0])+.5)*h; ys=lo[1]+(np.arange(n[1])+.5)*h; zs=lo[2]+(np.arange(n[2])+.5)*h
 X,Y=np.meshgrid(xs,ys,indexing='ij')
 d2=(X[...,None]-P[:,0])**2+(Y[...,None]-P[:,1])**2; w=1/(d2+1)**2

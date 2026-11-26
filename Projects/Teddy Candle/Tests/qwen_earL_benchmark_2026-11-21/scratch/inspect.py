@@ -1,6 +1,6 @@
 import bpy, json, math, time
 
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\inspect.json"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\inspect.json"
 t0 = time.time()
 res = {}
 
@@ -28,7 +28,7 @@ def stats(obj):
 
 # --- STL ---
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.wm.stl_import(filepath=r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\inputs\TeddyFull.stl")
+bpy.ops.wm.stl_import(filepath=r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\inputs\TeddyFull.stl")
 stl_objs = [o for o in bpy.data.objects if o.type == 'MESH']
 res["stl"] = [stats(o) for o in stl_objs]
 res["stl_elapsed"] = round(time.time()-t0, 1)
@@ -36,7 +36,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 
 # --- GLB ---
 t1 = time.time()
-bpy.ops.import_scene.gltf(filepath=r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\inputs\teddy.glb")
+bpy.ops.import_scene.gltf(filepath=r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\inputs\teddy.glb")
 glb_objs = [o for o in bpy.data.objects if o.type == 'MESH']
 res["glb"] = [stats(o) for o in sorted(glb_objs, key=lambda o: o.name)]
 res["glb_elapsed"] = round(time.time()-t1, 1)

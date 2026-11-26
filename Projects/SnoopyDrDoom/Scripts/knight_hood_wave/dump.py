@@ -7,5 +7,5 @@ bm.verts.index_update()
 F=[[v.index for v in f.verts] for f in bm.faces]
 lens=np.array([len(f) for f in F]);flat=np.array([i for f in F for i in f])
 sel=np.array([v.select for v in bm.verts])
-np.savez(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/shell.npz',W=W,lens=lens,flat=flat,sel=sel,M=M)
+np.savez(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/shell.npz',W=W,lens=lens,flat=flat,sel=sel,M=M)
 print(len(V),len(F),sel.sum(),np.bincount(lens))

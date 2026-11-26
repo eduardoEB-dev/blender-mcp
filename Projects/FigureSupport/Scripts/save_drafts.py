@@ -3,7 +3,7 @@ import bmesh
 import json
 from pathlib import Path
 
-root = Path('D:/Blender/blender-mcp/Projects/FigureSupport/Blender')
+root = Path('G:/Blender/blender-mcp/Projects/FigureSupport/Blender')
 collection = bpy.data.collections['Peanuts Bases - Draft']
 results = []
 for obj in collection.objects:

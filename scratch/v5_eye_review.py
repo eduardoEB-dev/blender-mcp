@@ -27,7 +27,7 @@ def render(name, eyes, head="_TMP_Head_BackSeat_Curved"):
             camera.location=focus+offset
             camera.rotation_euler=(focus-camera.location).to_track_quat('-Z','Y').to_euler()
             camdata.ortho_scale=scale
-            scene.render.filepath=f'D:/Blender/blender-mcp/scratch/v5_eye_{name}_{case}.png'
+            scene.render.filepath=f'G:/Blender/blender-mcp/scratch/v5_eye_{name}_{case}.png'
             bpy.ops.render.render(scene=scene.name,write_still=True)
     finally:
         for ob in keep+[camera]:

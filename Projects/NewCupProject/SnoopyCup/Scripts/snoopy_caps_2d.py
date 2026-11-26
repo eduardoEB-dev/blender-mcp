@@ -10,10 +10,10 @@ from shapely.affinity import affine_transform, scale
 from scipy.optimize import minimize
 sys.path.insert(0, sys.argv[1]); from grinch_svg2d import load_file
 
-ROOT = r"d:/Blender/blender-mcp/Projects/NewCupProject"
+ROOT = r"G:/Blender/blender-mcp/Projects/NewCupProject"
 SRC = f"{ROOT}/GrinchCup/Grinch Cup_Cooler.3mf"
 CAP = f"{ROOT}/NewSTL/cap.stl"
-SVG = r"D:/gimp-mcp/Projects/SVG/SVGs Drafts"
+SVG = r"G:/gimp-mcp/Projects/SVG/SVGs Drafts"
 LIDS = {  # lid -> {color: (svg, bambu paint code)}
     "Merry Grinchmas": {"Red": (f"{SVG}/MerryGrinchmas_v1/MerryGrinchmas_Red.svg", "8"),
                         "Green": (f"{SVG}/Grinchmas_v3/Grinchmas_Green.svg", "0C")},

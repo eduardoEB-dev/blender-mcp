@@ -1,7 +1,7 @@
 import bpy, math, mathutils, json
 from mathutils import Matrix
 assert bpy.data.filepath.endswith('Glove.blend')
-R='D:/Blender/blender-mcp/Projects/Glove/'; FL=json.load(open(R+'Scripts/emblem.json'))['floor']
+R='G:/Blender/blender-mcp/Projects/Glove/'; FL=json.load(open(R+'Scripts/emblem.json'))['floor']
 EM=Matrix.Translation((-2.2,-36.2,-FL))@Matrix.Rotation(math.radians(-90),4,'X')
 RF,RB=Matrix.Rotation(math.radians(-90),4,'X'),Matrix.Rotation(math.radians(90),4,'X')
 J=[('GloveFront_Tan',RF),('GloveFront_Black',RF),('GloveBack_Tan',RB),('GloveBack_Black',RB),('EmblemBlack',EM),('EmblemGold',EM)]

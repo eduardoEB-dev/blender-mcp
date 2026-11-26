@@ -17,8 +17,8 @@ into the head.
 import bmesh, bpy, json, math
 from mathutils import Vector
 
-STL = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\inputs\TeddyFull_orig.stl"
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\seam_curve.json"
+STL = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\inputs\TeddyFull_orig.stl"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\seam_curve.json"
 
 for o in list(bpy.data.objects):
     if o.type == "MESH":

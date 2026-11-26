@@ -19,7 +19,7 @@ for name in ['V5_PlushDog_Rebuild','_TMP_Hat_GreenCurve']:
             a.append(hit.z if hit else np.nan)
         xyz.append(a)
     data['head' if from_head else 'hat']=np.array(xyz)
-np.savez('D:/Blender/blender-mcp/scratch/head_gap_grid.npz',x=gridx,y=gridy,selected=np.array([list(v.co) for v in sel]),**data)
+np.savez('G:/Blender/blender-mcp/scratch/head_gap_grid.npz',x=gridx,y=gridy,selected=np.array([list(v.co) for v in sel]),**data)
 for f in {f for v in sel for f in v.link_faces}:
     if abs(f.normal.z)<.01:
         print('step wall',f.index,tuple(f.normal),[tuple(round(c,3) for c in v.co) for v in f.verts])

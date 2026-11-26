@@ -17,5 +17,5 @@ for i,x in enumerate(xs):
             hits.append((i,j,(M@h[0]).y)); k+=1; o=h[0]+dl*eps
             if k>40: break
         cnt[i,j]=k
-np.savez(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work\rays.npz',hits=np.array(hits),xs=xs,zs=zs,cnt=cnt)
+np.savez(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work\rays.npz',hits=np.array(hits),xs=xs,zs=zs,cnt=cnt)
 print('rays',cnt.size,'hits',len(hits),'odd columns',int((cnt%2==1).sum()),'sec',round(time.time()-t0,1))

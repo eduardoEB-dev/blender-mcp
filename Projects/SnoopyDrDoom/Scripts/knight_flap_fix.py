@@ -4,7 +4,7 @@
 import bpy, bmesh, sys, numpy as np
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
-sys.path.insert(0, r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts")
+sys.path.insert(0, r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts")
 import importlib, knight_patch; importlib.reload(knight_patch)
 from knight_patch import boundary_loops
 

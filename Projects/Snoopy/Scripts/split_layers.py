@@ -1,8 +1,8 @@
 import bpy, numpy as np, os
 from collections import deque
 
-PNG_SRC = r"d:\Blender\Images\SnoopyWSCloudsPNG.png"
-OUT_DIR  = r"d:\Blender\Images\Layers"
+PNG_SRC = r"G:\Blender\Images\SnoopyWSCloudsPNG.png"
+OUT_DIR  = r"G:\Blender\Images\Layers"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # ---------- load full-res image ----------

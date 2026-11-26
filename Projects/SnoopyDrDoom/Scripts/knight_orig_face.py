@@ -3,7 +3,7 @@
 import bpy, bmesh, json, math, sys, numpy as np
 from mathutils import Vector, Matrix
 ARGS = sys.argv[sys.argv.index('--') + 1:]; SP = ARGS[0] + '/'
-A = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"; sc = bpy.context.scene
+A = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"; sc = bpy.context.scene
 for o in list(bpy.data.objects):
     bpy.data.objects.remove(o)
 

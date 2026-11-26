@@ -12,7 +12,7 @@ for _ in range(8):
  bmesh.ops.dissolve_edges(bm,edges=list(es),use_verts=False,use_face_split=False)
 bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));report={'vertices':len(bm.verts),'faces':len(bm.faces),'open_edges':sum(e.is_boundary for e in bm.edges),'nonmanifold_edges':sum(not e.is_manifold for e in bm.edges),'zero_area_faces':sum(f.calc_area()<1e-18 for f in bm.faces),'bottom_z':min((o.matrix_world@v.co).z for v in bm.verts)}
 assert report['nonmanifold_edges']==0 and report['zero_area_faces']==0
-bm.to_mesh(o.data);bm.free();o.data.update();Path('D:/Blender/blender-mcp/scratch/seal_v2_report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
+bm.to_mesh(o.data);bm.free();o.data.update();Path('G:/Blender/blender-mcp/scratch/seal_v2_report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
 for name in ['hat_seal_v2_prepared','hat_seal_v2_candidate']:
  obj=bpy.data.objects.get(name)
  if obj:

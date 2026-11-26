@@ -1,5 +1,5 @@
 import bpy, json, numpy as np
-P=np.array(json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/earL_blob_work/picks.json')))
+P=np.array(json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/earL_blob_work/picks.json')))
 o=[]
 for nm in ('PlushEarL','PlushEarR'):
     e=bpy.data.objects[nm]; a=np.array([(e.matrix_world@v.co)[:] for v in e.data.vertices]); zt=a[:,2].max()

@@ -5,4 +5,4 @@ for o in bpy.data.objects:
   m=o.data;a=np.empty(3*len(m.vertices),np.float32);m.vertices.foreach_get('co',a);a=a.reshape(-1,3)
   mat=np.array(o.matrix_world);w=a@mat[:3,:3].T+mat[:3,3]
   print(o.name,len(a),len(m.polygons),[c.name for c in o.users_collection],o.hide_get(),np.round(w.min(0),3),np.round(w.max(0),3),np.round(mat,4).tolist())
-  np.savez('D:/Blender/blender-mcp/scratch/v5_ref_'+o.name+'.npz',a=a,w=w)
+  np.savez('G:/Blender/blender-mcp/scratch/v5_ref_'+o.name+'.npz',a=a,w=w)

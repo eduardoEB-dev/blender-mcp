@@ -1,6 +1,6 @@
 # ear top: replace straight guide walls z ZE..PL with original's shape (ear rising into cuff), clipped to ear outline
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 EAR=globals().get('EAR','V5_PlushEarL'); ZE=globals().get('ZE',259.95); PL=264.98076; H=0.25; TOPX=0.35

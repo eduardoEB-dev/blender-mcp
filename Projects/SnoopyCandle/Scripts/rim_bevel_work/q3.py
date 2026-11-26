@@ -9,5 +9,5 @@ for nm in ['HatCuff','_SC_Piece','_SC_Rest']:
     print(nm, m.sum(), W[:,2].max())
     if nm=='_SC_Rest':
         nn=np.empty(n*3); me.vertices.foreach_get('normal',nn)
-        np.save('D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/rim_bevel_work/hat_n.npy',nn.reshape(-1,3)@np.linalg.inv(M[:3,:3]))
+        np.save('G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/rim_bevel_work/hat_n.npy',nn.reshape(-1,3)@np.linalg.inv(M[:3,:3]))
         print(M)

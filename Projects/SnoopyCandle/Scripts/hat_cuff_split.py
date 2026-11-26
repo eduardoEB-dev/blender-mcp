@@ -2,7 +2,7 @@
 # ref cuff, skin pushed out 1.5 mm, cuff/cap faces exact. hat = _SC_Rest - cutter; HatCuff = _SC_Rest ∩ cutter. Manifold.
 import bpy, bmesh, numpy as np
 from pathlib import Path
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\hat_cuff_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\hat_cuff_work"
 path=Path(bpy.data.filepath); assert path.name=='SnoopyCandle_V4.blend', path
 if bpy.context.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 assert 'HatCuff' not in bpy.data.objects

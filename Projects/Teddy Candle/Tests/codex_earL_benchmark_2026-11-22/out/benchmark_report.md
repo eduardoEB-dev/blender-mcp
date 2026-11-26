@@ -4,7 +4,7 @@
 
 ## Sources and scale
 
-Blender 5.1.2 ran headless for all 12 launches. Both inputs came from `D:/Blender/blender-mcp/Projects/Teddy Candle`. Production files and the live session were outside the benchmark.
+Blender 5.1.2 ran headless for all 12 launches. Both inputs came from `G:/Blender/blender-mcp/Projects/Teddy Candle`. Production files and the live session were outside the benchmark.
 
 | File | SHA-256 |
 | --- | --- |

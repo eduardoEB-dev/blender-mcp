@@ -16,5 +16,5 @@ for i in range(NA):
   hit=bvh.ray_cast(Vector((C[0],C[1],z0+j*dz)),u,90)
   if hit[0] is not None and hit[1].dot(u)<-.5:R[i,j]=hit[3]
 a=np.empty(len(h.data.vertices)*3);h.data.vertices.foreach_get('co',a);a=a.reshape(-1,3);m=np.array(h.matrix_world);v=a@m[:3,:3].T+m[:3,3]
-np.savez(r'D:/Blender/blender-mcp/scratch/hat_overlap_source.npz',v=v,R=R,m=m)
+np.savez(r'G:/Blender/blender-mcp/scratch/hat_overlap_source.npz',v=v,R=R,m=m)
 print(json.dumps({'cuff_inner_radial_samples':int(np.isfinite(R).sum()),'grid_samples':R.size}))

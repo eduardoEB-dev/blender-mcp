@@ -12,4 +12,4 @@ for p in back[::max(1,len(back)//350)]:
 samples=np.array(samples);print('samples',len(samples))
 for lo,hi in [(230,238),(238,245),(245,253),(253,263)]:
  a=samples[(samples[:,2]>=lo)&(samples[:,2]<hi),3];print('z',lo,hi,'surface depth relative eye back',np.percentile(a,[0,50,100]).tolist() if len(a) else [])
-np.savez('D:/Blender/blender-mcp/scratch/eye_contour_surface.npz',samples=samples,n=n,back=back)
+np.savez('G:/Blender/blender-mcp/scratch/eye_contour_surface.npz',samples=samples,n=n,back=back)

@@ -1,7 +1,7 @@
 import bpy, os
 
-PNG_SRC = r"d:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\BuzzChestPlate.png"
-OUT_DIR  = r"d:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\Buzz_SVGs"
+PNG_SRC = r"G:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\BuzzChestPlate.png"
+OUT_DIR  = r"G:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\Buzz_SVGs"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Detect source PNG dimensions

@@ -1,7 +1,7 @@
 # Loops lean: bottom ends 2 deg past boxes. Move those corners Body_Lower -> Belt, shifted 0.15 + 0.05 up to close the old 0.1 notch gap.
 import bpy, bmesh, json, math
 from mathutils import Vector, Matrix
-D=json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_belt.json"))
+D=json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_belt.json"))
 st,sb=D['top'],D['bot']; c=D['c']; sc=bpy.context.scene; GAP=.1
 pbot=lambda x,y:x*sb[0]+y*sb[1]+sb[2]
 PATCH=[('L1',-153.3,-150.2,-1.15,19.9,24.6)]  # L2 checked, not clipped

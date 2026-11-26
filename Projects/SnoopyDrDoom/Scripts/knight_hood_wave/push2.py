@@ -1,5 +1,5 @@
 import bpy,numpy as np
-B=r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/'
+B=r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/'
 f=np.load(B+'faired.npz');Y=f['Y'];Tm=f['Tm']
 d=np.load(B+'shell.npz');lens=d['lens'];flat=d['flat']
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend')

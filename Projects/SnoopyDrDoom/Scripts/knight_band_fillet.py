@@ -1,7 +1,7 @@
 # Roll the square ledge corner above left medal into a round nose, like the band end at arc 22. Cutter = fillet swept along arc.
 # Globals: APPLY. Ledge height from picks hood_ledge_L, same fit as knight_band_ring.py.
 import bpy, bmesh, json, math, numpy as np
-HERE = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+HERE = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 P_ = json.load(open(HERE + r"\knight_band_restore.json"))['L']; FL = P_['fillet']
 PK = json.load(open(HERE + r"\knight_cut_picks.json"))
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)

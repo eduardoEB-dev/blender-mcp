@@ -19,7 +19,7 @@ report={'rotation_deg_each':9.5647742429,'left_back_center_shift_mm':[-1.3304069
 for name in names:
  o=bpy.data.objects[name];bm=bmesh.new();bm.from_mesh(o.data);bad=sum(not e.is_manifold for e in bm.edges);bm.free();assert bad==0,(name,bad)
 head['eye_contour_fit_report']=json.dumps(report);head['seat_boolean_report']='Contour-aligned rigid eye assemblies; locally rebuilt shallow seats, nominal 0.2mm clearance; nose unchanged';head['current_eye_clearance_cutters']='_FIT_CUT_EyeL_CONTOUR_V2, _FIT_CUT_EyeR_CONTOUR_V2'
-Path('D:/Blender/blender-mcp/scratch/eye_contour_fit_report.json').write_text(json.dumps(report,indent=2))
+Path('G:/Blender/blender-mcp/scratch/eye_contour_fit_report.json').write_text(json.dumps(report,indent=2))
 bpy.ops.object.select_all(action='DESELECT')
 for name in names[1:]:bpy.data.objects[name].select_set(True)
 bpy.context.view_layer.objects.active=bpy.data.objects['EyeL_black']

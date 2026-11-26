@@ -7,9 +7,9 @@
 import bpy, bmesh, math, os
 from mathutils import Vector
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Crown\Scripts\crown_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Crown\Scripts\crown_lib.py", encoding="utf-8").read())
 umap()
-STL = r"D:\Blender\blender-mcp\Projects\Crown\STL"
+STL = r"G:\Blender\blender-mcp\Projects\Crown\STL"
 BACK_U = 6.0                     # top layer branch starts this far (arc) before gold band end
 GAP = 0.15                       # glue gap between stacked layers
 DU = 0.4                         # height map cell (mm, u + z)

@@ -1,5 +1,5 @@
 import bpy,bmesh,numpy as np
-o=bpy.data.objects['TMP_HoodShell_Fixed'];d=np.load(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/shell.npz')
+o=bpy.data.objects['TMP_HoodShell_Fixed'];d=np.load(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/shell.npz')
 bm=bmesh.from_edit_mesh(o.data) if o.mode=='EDIT' else None
 if bm is None: bm=bmesh.new();bm.from_mesh(o.data)
 M=np.array(o.matrix_world);V=np.array([v.co[:] for v in bm.verts]);W=V@M[:3,:3].T+M[:3,3]

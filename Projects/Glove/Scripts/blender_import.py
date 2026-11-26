@@ -1,7 +1,7 @@
 import bpy, bmesh
 assert bpy.data.filepath.endswith('Glove.blend'), bpy.data.filepath
 print(bpy.context.mode)
-R='D:/Blender/blender-mcp/Projects/Glove/STL/'
+R='G:/Blender/blender-mcp/Projects/Glove/STL/'
 col=bpy.data.collections['Glove_Build']
 tan=bpy.data.materials['Tan']; blk=bpy.data.materials['Black']
 for old in ('GloveFront','GloveBack'):

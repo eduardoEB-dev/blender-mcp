@@ -1,5 +1,5 @@
 # apply _TMP_HatSlopeR -> V5_HatRest (backup V5_HatRest_BEFORE_BACKSLOPE kept hidden), drop temps, save
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
 H=D['V5_HatRest']; N=D['_TMP_HatSlopeR']
 assert 'V5_HatRest_BEFORE_BACKSLOPE' in D
 old=H.data; me=N.data; N.data=bpy.data.meshes.new('_dummy'); H.data=me; me.name='V5_HatRest'

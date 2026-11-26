@@ -1,5 +1,5 @@
 import numpy as np,json
-SC='D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/'
+SC='G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/'
 PICK_KEY='arm_l_circle'
 exec(open(SC+'knight_arm_circle.py').read())
 A=bpy.data.objects['_A'];B=bpy.data.objects['_B']

@@ -29,7 +29,7 @@ def render(name, head):
                 camera.location=focus+Vector((35,65,0))
                 camera.rotation_euler=(focus-camera.location).to_track_quat('-Z','Y').to_euler()
             camdata.ortho_scale=scale
-            scene.render.filepath=f'D:/Blender/blender-mcp/scratch/head_gap_{name}_{case}.png'
+            scene.render.filepath=f'G:/Blender/blender-mcp/scratch/head_gap_{name}_{case}.png'
             bpy.ops.render.render(scene=scene.name,write_still=True)
     finally:
         for ob in keep+[camera]:

@@ -4,8 +4,8 @@
 import bpy, bmesh, json, math, numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-P_ = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_band_restore.json"))['L']
-RG = P_['ring']; PK = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_cut_picks.json"))
+P_ = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_band_restore.json"))['L']
+RG = P_['ring']; PK = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_cut_picks.json"))
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)
 u = np.cross([0, 0, 1.], n); u /= np.linalg.norm(u); v = np.cross(n, u)
 R = 8.0; sc = bpy.context.scene

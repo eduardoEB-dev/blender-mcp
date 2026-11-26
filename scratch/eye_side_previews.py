@@ -1,6 +1,6 @@
 import bpy,os,numpy as np
 from mathutils import Vector
-out=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles';s=bpy.context.scene;r=s.render;sh=s.display.shading
+out=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles';s=bpy.context.scene;r=s.render;sh=s.display.shading
 state=(r.engine,r.filepath,r.resolution_x,r.resolution_y,r.resolution_percentage,s.camera,sh.light,sh.color_type);h={o:o.hide_render for o in s.objects}
 o=bpy.data.objects['EyeL_black'];d=bpy.data.objects['EyeL_dome'];b=bpy.data.objects['EyeL_black_SIDE_BACKUP'];bd=bpy.data.objects['EyeL_dome_SIDE_BACKUP'];bM=b.matrix_world.copy();bdM=bd.matrix_world.copy();b.matrix_world=o.matrix_world;bd.matrix_world=d.matrix_world
 n=Vector((.25256,.91693,-.30897)).normalized();ex=(Vector((1,0,0))-n*n.x).normalized();p=[o.matrix_world@Vector(v) for v in o.bound_box];T=sum(p,Vector())/8

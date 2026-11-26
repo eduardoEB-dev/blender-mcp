@@ -1,7 +1,7 @@
 # hat underside ramp: from brim outline (z264.98) easing down to flat 259.62 at EarL front; left side only (t<TMAX).
 # head refilled = cutter ∩ prism(head flat cap at 259.62) - EarL. Results in _TMP_HatR / _TMP_HeadR (live untouched).
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils.kdtree import KDTree
 PL=264.98076; ZL=259.62; out=[]
 nb=np.array([-0.56,0.84]); nb/=np.linalg.norm(nb); td=np.array([nb[1],-nb[0]]); TMAX=globals().get('TMAX',380.0)

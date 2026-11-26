@@ -20,4 +20,4 @@ for e in be:
     vs={v.index for x in comp for v in x.verts};W=V[list(vs)]
     ends=[v for v in vs if len(adj[bm.verts[v]])==1]
     print(len(comp),'ends',len(ends),[V[i].round(1).tolist() for i in ends],'nf',dict(collections.Counter(len(x.link_faces) for x in comp)),'picks',sum(i in vs for i in pk),W.min(0).round(1).tolist(),W.max(0).round(1).tolist())
-np.savez(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/h5_pk.npz',pk=pk)
+np.savez(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/h5_pk.npz',pk=pk)

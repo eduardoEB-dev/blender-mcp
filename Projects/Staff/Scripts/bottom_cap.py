@@ -1,7 +1,7 @@
 # Bottom cap: 2.5" turned finial (tip -> bead -> bulb -> neck -> bead -> top collar), dowel socket from top.
 # Rounded tip with small flat (kid-safe, stands). Prints upright (tip down), all overhangs <= 45°, no supports.
 import bpy, math, os
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
 
 def bezier(p0, p1, p2, p3, n=24):
     return [tuple((1-t)**3 * a + 3*(1-t)**2*t * b + 3*(1-t)*t**2 * c_ + t**3 * d for a, b, c_, d in zip(p0, p1, p2, p3))

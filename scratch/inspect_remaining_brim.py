@@ -13,4 +13,4 @@ for name in ['_SC_Rest','_SC_Piece','PlushHat']:
  for v in o.data.vertices:kd.insert(o.matrix_world@v.co,v.index)
  kd.balance();ds=[kd.find(Vector(p))[2] for p in P]
  print(name,'matches',sum(d<.002 for d in ds),'max vertex distance',max(ds),'props',dict(o.items()))
-Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_remaining_picks.json').write_text(json.dumps(P,indent=2))
+Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_remaining_picks.json').write_text(json.dumps(P,indent=2))

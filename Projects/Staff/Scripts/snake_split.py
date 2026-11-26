@@ -6,7 +6,7 @@
 import bpy, bmesh, math, os
 import numpy as np
 from mathutils import Vector, Matrix
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
 
 c = coll("Staff")
 CUT = {"Left": 134.0, "Right": 78.0}       # cut height above tail tip (crossings; snake at +y there)

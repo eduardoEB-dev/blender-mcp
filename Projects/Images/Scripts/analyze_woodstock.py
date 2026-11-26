@@ -1,6 +1,6 @@
 import bpy, numpy as np
 
-PNG_SRC = r"D:\Blender\blender-mcp\Projects\Images\Woodstock.png"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\Images\Woodstock.png"
 
 img = bpy.data.images.load(PNG_SRC)
 W, H = img.size

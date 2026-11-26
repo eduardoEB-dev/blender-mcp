@@ -6,7 +6,7 @@ VIEWS={'side':(-90,10),'frontside':(-40,25),'top':(-60,60)}
 # Globals: NAME, OBJS (names to show), TARGET, ORTHO, VIEWS {name:(az,el)}, ZEBRA (0/1), ZK stripe count
 import bpy, math, os
 from mathutils import Vector
-sc = bpy.context.scene; OUT = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
+sc = bpy.context.scene; OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
 show = set(OBJS); hid = {}
 for ob in bpy.data.objects:
     if ob.type == 'MESH': hid[ob.name] = ob.hide_render; ob.hide_render = ob.name not in show
@@ -47,7 +47,7 @@ NAME=r"2026-11-15_earL-blob/compare_R"; OBJS=['PlushDog','PlushEarR']; TARGET=(3
 VIEWS={'side':(90,10),'frontside':(40,25),'top':(60,60)}
 import bpy, math, os
 from mathutils import Vector
-sc = bpy.context.scene; OUT = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
+sc = bpy.context.scene; OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
 show = set(OBJS); hid = {}
 for ob in bpy.data.objects:
     if ob.type == 'MESH': hid[ob.name] = ob.hide_render; ob.hide_render = ob.name not in show

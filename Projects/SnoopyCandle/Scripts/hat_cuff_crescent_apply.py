@@ -1,7 +1,7 @@
 # Swap crescent-cut hat/cuff (world seated coords, from hat_cuff_crescent*.py) into _SC_Rest / HatCuff. Keeps both transforms.
 import bpy, bmesh, numpy as np
 from pathlib import Path
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\hat_cuff_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\hat_cuff_work"
 path=Path(bpy.data.filepath); assert path.name=='SnoopyCandle_V4.blend'
 if bpy.context.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 bk=path.with_name('SnoopyCandle_V4_pre_cuff_crescent.blend')

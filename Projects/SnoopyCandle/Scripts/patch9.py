@@ -2,7 +2,7 @@
 # (y 6..12 at belly line) ending in corner at its back edge -> sticks out. Biharmonic re-fair of side-back patch (both sides),
 # 2 outer rings fixed -> continuous convex curve arm -> back, corner pushed in. Arm (y < 7) and collar (z > 88) outside patch.
 import bmesh
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair()
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair()
 Y0, Y1, Z0, Z1, XMIN = 7.0, 24.0, 60.0, 88.0, 12.0
 o = bpy.data.objects["Remix"]
 if o.mode != 'OBJECT':

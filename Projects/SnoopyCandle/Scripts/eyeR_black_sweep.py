@@ -2,7 +2,7 @@ import bpy, bmesh, numpy as np
 from mathutils import Vector as V2, Vector, Matrix
 from mathutils.geometry import delaunay_2d_cdt
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 TOFF=0.15; CAP=15.0; SWEEP=3.0; STEP=0.1
 if bpy.context.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 assert bpy.context.mode=='OBJECT'

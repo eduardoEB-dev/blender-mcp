@@ -6,7 +6,7 @@ from mathutils.bvhtree import BVHTree
 G=globals(); STEP=G.get("ES_STEP",0.08); BACK=G.get("ES_BACK",1.5); MARGIN=G.get("ES_MARGIN",4.0)
 dog=bpy.data.objects["PlushDog"]; M=dog.matrix_world; Mi=M.inverted()
 bvh=BVHTree.FromObject(dog,bpy.context.evaluated_depsgraph_get())
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 for E in ("L","R"):
     cu=bpy.data.objects["EyeRim"+E]; Mc=cu.matrix_world
     P=np.array([tuple(Mc@p.co.xyz) for p in cu.data.splines[0].points])

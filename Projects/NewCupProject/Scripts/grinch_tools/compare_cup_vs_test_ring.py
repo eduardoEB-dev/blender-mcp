@@ -1,6 +1,6 @@
 import bpy, bmesh, math, mathutils
 from mathutils.bvhtree import BVHTree
-D=r"d:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/"
+D=r"G:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/"
 def load(p):
     bpy.ops.wm.stl_import(filepath=p); o=bpy.context.selected_objects[0]
     vs=[v.co for v in o.data.vertices]

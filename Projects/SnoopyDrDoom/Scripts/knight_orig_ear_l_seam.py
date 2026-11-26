@@ -3,7 +3,7 @@ from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 d=np.load('new/orig.npz'); V,F=d['V'],d['F']
 cr=np.load('creases.npz'); V1,V2,CH=cr['V1'],cr['V2'],cr['CH']
-P=json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_ear_l_picks.json'))
+P=json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_ear_l_picks.json'))
 picks=np.array([p for p in P if not (abs(p[0]-180.96)<0.1)])
 # loop pieces
 conn=np.array([(178.72,4.36,110),(179.14,0.03,110),(180.38,-1.98,109),(183.88,-7.61,109),(184.95,-9.53,110),(185.66,-10.73,111)])

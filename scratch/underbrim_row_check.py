@@ -1,6 +1,6 @@
 import bpy, bmesh, numpy as np, math
 from mathutils import Vector
-OUT=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_underbrim-row'
+OUT=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_underbrim-row'
 C=Vector((242.7,-59.5,262.8)); CW=Vector((262,-35,263))
 res={}
 for nm in ['hat_BEFORE_UNDERBRIM_SMOOTH','_SC_Rest_Rebuild']:

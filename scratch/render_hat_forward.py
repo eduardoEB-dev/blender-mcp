@@ -11,7 +11,7 @@ scene.render.engine='BLENDER_WORKBENCH'
 scene.render.resolution_x=1000;scene.render.resolution_y=1000;scene.render.resolution_percentage=100
 scene.display.shading.light='STUDIO';scene.display.shading.color_type='MATERIAL'
 scene.display.shading.show_shadows=True;scene.display.shading.show_cavity=True
-out=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_hat-candle')
+out=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_hat-candle')
 out.mkdir(parents=True,exist_ok=True)
 try:
  for label,position in [('front34',(430,-280,470)),('back34',(430,280,470)),('top',(240.7,5,600))]:

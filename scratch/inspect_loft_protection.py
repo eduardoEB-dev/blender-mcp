@@ -2,7 +2,7 @@ import bpy,numpy as np
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-root=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+root=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 d=np.load(root/'Scripts/brim_original_loft.npz')
 print('keys',list(d.keys()))
 anchor=np.array([240.71409606933594,0,0])

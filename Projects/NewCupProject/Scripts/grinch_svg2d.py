@@ -2,7 +2,7 @@ import re, sys, numpy as np
 from shapely.geometry import Polygon, MultiPolygon
 from shapely.ops import unary_union
 from shapely import make_valid
-SRC = r"D:/gimp-mcp/Projects/SVG/SVGs Drafts/Grinch_v1"
+SRC = r"G:/gimp-mcp/Projects/SVG/SVGs Drafts/Grinch_v1"
 def bez(p0,p1,p2,p3,n=8):
     t=np.linspace(0,1,n+1)[1:,None]
     return ((1-t)**3*p0+3*(1-t)**2*t*p1+3*(1-t)*t**2*p2+t**3*p3)

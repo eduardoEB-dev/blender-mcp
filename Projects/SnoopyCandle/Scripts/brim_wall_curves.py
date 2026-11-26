@@ -1,9 +1,9 @@
 # Brim wall (2026-11-15): split ordered brim picks ring into top crease + underside line, resample, save rulings.
 #   .venv python brim_wall_curves.py <out.npz> [N]
-import sys; sys.path.insert(0, r"D:\Blender\blender-mcp\Projects\Workflows\Seam Cut")
+import sys; sys.path.insert(0, r"G:\Blender\blender-mcp\Projects\Workflows\Seam Cut")
 import numpy as np, sc_core
 out = sys.argv[1]; N = int(sys.argv[2]) if len(sys.argv) > 2 else 400
-Q = np.asarray(sc_core.order_picks(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Parts\Brim.md")['points'])
+Q = np.asarray(sc_core.order_picks(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Parts\Brim.md")['points'])
 K = len(Q); iL = int(np.argmin(Q[:, 0])); iR = int(np.argmax(Q[:, 1]))     # tips: left-most, back-most (R end)
 a1 = [(iL + k) % K for k in range((iR - iL) % K + 1)]; a2 = [(iR + k) % K for k in range((iL - iR) % K + 1)][::-1]
 A1, A2 = Q[a1], Q[a2]                                                        # both L tip -> R tip

@@ -3,7 +3,7 @@
 import bpy, bmesh, math
 from mathutils import Vector
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Crown\Scripts\crown_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Crown\Scripts\crown_lib.py", encoding="utf-8").read())
 N_SEG = 360
 PHI_END = band_end()
 
@@ -28,5 +28,5 @@ print(f"perim {perimeter():.1f}  band arc {arc:.1f}  phi_end {math.degrees(PHI_E
 
 bpy.ops.object.select_all(action='DESELECT'); band.select_set(True)
 bpy.context.view_layer.objects.active = band
-bpy.ops.wm.stl_export(filepath=r"D:\Blender\blender-mcp\Projects\Crown\STL\base_band.stl",
+bpy.ops.wm.stl_export(filepath=r"G:\Blender\blender-mcp\Projects\Crown\STL\base_band.stl",
                       export_selected_objects=True, global_scale=1.0, apply_modifiers=True)

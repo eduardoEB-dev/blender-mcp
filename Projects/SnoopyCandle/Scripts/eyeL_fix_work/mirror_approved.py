@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,os,json
 from mathutils import Matrix
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 if bpy.context.mode=='EDIT_MESH':bpy.ops.object.mode_set(mode='OBJECT')
 left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black']

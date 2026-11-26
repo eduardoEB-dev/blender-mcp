@@ -2,7 +2,7 @@
 from pathlib import Path
 import numpy as np,json,zipfile,uuid,math,sys,re
 from xml.sax.saxutils import escape
-ROOT=Path(r'D:\Blender\blender-mcp');W=ROOT/'Projects/SnoopyCandle/Scripts/olaf_print_work';DEST=W/'OlafCandleHolder_X2D_prepared.3mf'
+ROOT=Path(r'G:\Blender\blender-mcp');W=ROOT/'Projects/SnoopyCandle/Scripts/olaf_print_work';DEST=W/'OlafCandleHolder_X2D_prepared.3mf'
 TEMPLATE=ROOT/'Projects/SnoopyCandle/STL/Olaf/OlafCandleHolder.3mf'
 X2D=ROOT/'Projects/SnoopyCandle/STL/Final -Etsy/Beagle Dog Bowl Candle Holder X2D - Final.3mf'
 CACHE=W/'reduced_cache' if (W/'reduced_cache').exists() else W

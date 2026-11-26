@@ -1,6 +1,6 @@
 from pathlib import Path
 import subprocess,json
-W=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work\eye_color_fix');src=W.parent.parent.parent/'STL/Olaf/OlafCandleHolder_X2D_optimized.3mf'
+W=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work\eye_color_fix');src=W.parent.parent.parent/'STL/Olaf/OlafCandleHolder_X2D_optimized.3mf'
 assert src.exists(),src
 for plate in [0]:
  out=W/'slice_all';out.mkdir(exist_ok=True)

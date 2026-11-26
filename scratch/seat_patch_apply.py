@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
 x=bpy.data.objects['PlushDog'];backup=bpy.data.objects['head_PRE_SEAT_SMOOTH_BACKUP']
-s=np.load(r'D:\Blender\blender-mcp\scratch\seat_clean_patch.npz');nb=int(s['boundary']);loop=s['loop'];pts=s['pts'];world=s['world'];M=x.matrix_world.inverted()
+s=np.load(r'G:\Blender\blender-mcp\scratch\seat_clean_patch.npz');nb=int(s['boundary']);loop=s['loop'];pts=s['pts'];world=s['world'];M=x.matrix_world.inverted()
 bm=bmesh.new();bm.from_mesh(backup.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table()
 original_verts=list(bm.verts);boundary=[original_verts[int(i)] for i in loop];remove=[bm.faces[int(i)] for i in s['faces']]
 original_positions={v:v.co.copy() for v in bm.verts}
@@ -33,4 +33,4 @@ new=bpy.data.meshes.new('PlushDog_local_clean_seat_patches');bm.to_mesh(new);bm.
 if x.data.attributes.get('.sculpt_mask'):x.data.attributes.remove(x.data.attributes['.sculpt_mask'])
 x['seat_patch_rebuild_report']=json.dumps(report)
 print(json.dumps(report))
-open(r'D:\Blender\blender-mcp\scratch\seat_patch_rebuild_report.json','w').write(json.dumps(report,indent=2))
+open(r'G:\Blender\blender-mcp\scratch\seat_patch_rebuild_report.json','w').write(json.dumps(report,indent=2))

@@ -28,6 +28,6 @@ for lo in range(-180,180,10):
  if len(s):bins.append({'angle':lo,'n':len(s),'overlap_pct':round(float(np.mean(s[:,2]>.02)*100),1),'depth_median':round(float(np.median(s[:,2])),3),'worst_gap':round(float(s[:,2].min()),3)})
 report['angular_bins']=bins
 from pathlib import Path
-Path(r'D:/Blender/blender-mcp/scratch/cuff_overlap_report.json').write_text(json.dumps(report,indent=2))
-np.save(r'D:/Blender/blender-mcp/scratch/cuff_overlap_samples.npy',a)
+Path(r'G:/Blender/blender-mcp/scratch/cuff_overlap_report.json').write_text(json.dumps(report,indent=2))
+np.save(r'G:/Blender/blender-mcp/scratch/cuff_overlap_samples.npy',a)
 print(json.dumps(report))

@@ -7,12 +7,12 @@ BOWL_H = 37.0
 OVERALL_H = BOWL_Z + BOWL_H
 PAW_Z = 17.5                     # paw outline z 6..31 (was 22 @ H45: centered on wall below rim)
 HOLE_TIP_R = 6.0                 # cone ceiling apex 25.7 -> flat Ø12 at z 19.7; pocket floor z 25 -> 5.3 floor
-PAW_SVG = r"D:\Blender\blender-mcp\Projects\SnoopyCap\Images\SnoopyPaw.svg"   # 2026-11-01 user paw (was ellipse pad + 4 toes)
+PAW_SVG = r"G:\Blender\blender-mcp\Projects\SnoopyCap\Images\SnoopyPaw.svg"   # 2026-11-01 user paw (was ellipse pad + 4 toes)
 PAW_W = 30.0                     # svg fit width -> ~30 x 22.6 (old 28 x 25)
 BOWL_BULGE_A = 0.0              # bulge tried 2026-10-31 (5.374 -> Ø142 convex), user REJECTED: keep straight taper
 
 cur = bpy.data.objects["Bowl"].location.copy()   # remix placement (flat head top center)
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts", "bowl.py"), encoding="utf-8").read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts", "bowl.py"), encoding="utf-8").read())
 for n in ("Bowl", "Paw"):
     bpy.data.objects[n].location = cur
 jar = bpy.data.objects["L_Jar"]

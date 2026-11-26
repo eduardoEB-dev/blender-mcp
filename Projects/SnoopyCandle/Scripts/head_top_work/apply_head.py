@@ -2,7 +2,7 @@
 import bpy, bmesh, numpy as np, os
 from mathutils import Vector
 from collections import defaultdict
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work'
 ZS=float(globals().get('ZS',160.0)); GAP=0.75
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend') and bpy.context.mode=='OBJECT'
 bk=bpy.data.filepath.replace('.blend','_pre_head_rebuild.blend')

@@ -4,7 +4,7 @@ import numpy as np, re, json, sys, os
 from scipy import ndimage as nd
 from scipy.spatial import cKDTree
 from scipy.interpolate import griddata
-SRC = r"D:\gimp-mcp\Projects\SVG\Scripts\SnoopyHead"; SVG = r"D:\gimp-mcp\Projects\SVG\SnoopyHeadSVGs"
+SRC = r"G:\gimp-mcp\Projects\SVG\Scripts\SnoopyHead"; SVG = r"G:\gimp-mcp\Projects\SVG\SnoopyHeadSVGs"
 sys.path.insert(0, SRC)
 from feat import feature_mask
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt

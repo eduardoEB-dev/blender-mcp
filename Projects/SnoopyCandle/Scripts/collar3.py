@@ -3,8 +3,8 @@
 # size from old collar: circumference 131.4 -> dia 41.8, height 10.8. Pockets as collar.py. STL re-exported.
 import bmesh, math, os
 import numpy as np
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params
-src = open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read()
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params
+src = open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read()
 exec(src[src.index("def pocket_cutters"):src.index("for ob, zf, up in")] + src[src.index("def export"):src.index('export([collar], "Collar.stl")')])
 DIA = 131.4 / math.pi                # old collar circumference
 BEAD = 2.0                           # mid-height radius - face-edge radius

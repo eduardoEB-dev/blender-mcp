@@ -12,7 +12,7 @@ TIP={"R":TIP_R,"L":np.array([2*MIRX-TIP_R[0],TIP_R[1],TIP_R[2]])}
 TAPER=G.get("RIM_TAPER",0)  # 0 = full width to the ends (user: one piece w/ lid line, no taper)
 GAP=G.get("RIM_GAP",{"L":(210,222.5),"R":(318.5,330)})  # bottom start 3 deg off lid so no piece runs under lid overhang (user: same both eyes); top end -> TIP
 o=bpy.data.objects["PlushDog"]; M=o.matrix_world; Mi=M.inverted()
-rings=json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eye_rings.json"))
+rings=json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eye_rings.json"))
 if o.mode=='EDIT':
     import bmesh; bvh=BVHTree.FromBMesh(bmesh.from_edit_mesh(o.data))  # read-only, user may be picking verts
 else: bvh=BVHTree.FromObject(o,bpy.context.evaluated_depsgraph_get())

@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np
 from mathutils import Vector
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 d=np.load(W+'/fix.npz')
 B=d['B']
 src=bpy.data.objects['_TMP_Head_BackSeat_Curved']

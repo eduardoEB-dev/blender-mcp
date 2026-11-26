@@ -11,4 +11,4 @@ print('piece world bbox', [tuple(bpy.data.objects['_SC_Piece'].matrix_world@Vect
 # Save picks in workspace for repair script.
 from pathlib import Path
 import json
-Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_extension_picks.json').write_text(json.dumps(P,indent=2))
+Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_extension_picks.json').write_text(json.dumps(P,indent=2))

@@ -8,7 +8,7 @@ import numpy as np, json
 from mathutils import Vector, Matrix
 from mathutils.geometry import delaunay_2d_cdt
 
-SCRIPTS = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+SCRIPTS = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 POCKET, DEPTH = globals().get("POCKET", 6.0), 3.2    # same as earnose.py
 KEY, KEY_L = globals().get("KEY", 5.7), 6.2
 KEY_OFF = globals().get("KEY_OFF", 4.5)   # key centre from leg centre (pockets 3 apart)

@@ -19,7 +19,7 @@ def Dtop(t):
         if f(m)<0: lo=m
         else: hi=m
     return lo
-J=json.load(open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\conn_picks.json'))
+J=json.load(open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\conn_picks.json'))
 B=np.array(J['B']); B=B[np.argsort(B[:,2])]
 ZC=P.get('zcut',None)
 if ZC is not None:   # keep B only up to zcut

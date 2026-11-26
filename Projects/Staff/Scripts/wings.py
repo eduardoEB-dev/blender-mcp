@@ -6,7 +6,7 @@
 import bpy, bmesh, math, os
 import numpy as np
 from mathutils import Vector, Matrix
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
 
 c = coll("Staff")
 RES = 0.2                                   # heightfield grid (mm)
@@ -136,7 +136,7 @@ if FEATHERS:
 # Fit to 7" span + our arm: u' = 22 + (u - 22) * S_U, v' = 5 + (v - 5) * S_V (SVG arm top 54.2 -> ours 42.1),
 # then undo outward stretch (built X = WING_CLR_R + (u - WING_CLR_R) * K).
 SVG_FEATHERS = globals().get("SVG_FEATHERS", True)
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "svg_wing.py"), encoding="utf-8").read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "svg_wing.py"), encoding="utf-8").read())
 S_U, S_V = (TIP_X - 22.0) / (119.4 - 22.0), (42.1 - 5.0) / (54.2 - 5.0)
 SVG_DROP = {"row3": 4.6}                         # row 3 shifted down: top feather (row3_a) edge just under arm centerline; rows 1-2 already under arm
 SVG_STRETCH = {"row1": 1.63, "row2": 1.64, "row3": 1.33}   # inner: user pick (37.2 -> 39.9) + 10% of middle-row length (~3.6) more coverage; middle: top tip reaches arm end (|x| 71); outer = arm length (~79) ~ 2x middle

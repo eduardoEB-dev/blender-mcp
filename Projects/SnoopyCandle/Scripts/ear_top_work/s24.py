@@ -1,5 +1,5 @@
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 out=[]
 for n in ('_TMP_E1','_TMP_K','_TMP_E2b','_TMP_Loft','_TMP_EarNew'): out.append(stats(D[n]))
 def booleanX(a,b,op):

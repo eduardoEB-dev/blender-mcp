@@ -5,7 +5,7 @@ import bmesh, math, os
 import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params
 BULGE_MIN = 1.2                      # min bead bulge (rounded look)
 PLAN_SMOOTH = 80                     # [1 2 1] passes on edge outlines: body top squarish -> corner ridges otherwise
 os.makedirs(STL, exist_ok=True)

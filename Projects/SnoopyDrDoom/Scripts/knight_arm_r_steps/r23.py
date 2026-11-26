@@ -1,5 +1,5 @@
 import time,numpy as np
-SC='D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/'
+SC='G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/'
 PICK_KEY='arm_r_circle'
 exec(open(SC+'knight_arm_circle.py').read())
 lc=bpy.context.view_layer.layer_collection.children['Work'];lc.hide_viewport=False

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from mathutils import Vector
 
-root = Path('D:/Blender/blender-mcp/Projects/FigureSupport')
+root = Path('G:/Blender/blender-mcp/Projects/FigureSupport')
 if bpy.context.object and bpy.context.object.mode != 'OBJECT':
     bpy.ops.object.mode_set(mode='OBJECT')
 original = bpy.data.objects['support_figurine']

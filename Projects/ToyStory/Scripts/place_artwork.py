@@ -2,9 +2,9 @@ import bpy, bmesh, numpy as np, os
 from collections import deque
 
 CUP_NAME   = "EFCooler_Cup"
-IMAGE_PATH = r"d:\Blender\Images\SnoopyWSCloudsPNG.png"
-OUT_BLEND  = r"d:\Blender\SnoopyCupProj.blend"
-OUT_DIR    = r"d:\Blender\Export"
+IMAGE_PATH = r"G:\Blender\Images\SnoopyWSCloudsPNG.png"
+OUT_BLEND  = r"G:\Blender\SnoopyCupProj.blend"
+OUT_DIR    = r"G:\Blender\Export"
 
 ART_X_MIN, ART_X_MAX =  3.0, 87.0   # 84mm wide, nearly full cup width
 ART_Z_MIN, ART_Z_MAX = 54.0, 113.0  # 59mm tall  →  84/59 = 1.42 matches image ratio

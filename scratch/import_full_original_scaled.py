@@ -2,7 +2,7 @@ import bpy,json,numpy as np
 from mathutils import Vector
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 if bpy.context.object and bpy.context.object.mode!='OBJECT':bpy.ops.object.mode_set(mode='OBJECT')
-path=r'D:/Blender/blender-mcp/Projects/SnoopyCandle/STL/Olaf/plush dog 3d model 2.stl'
+path=r'G:/Blender/blender-mcp/Projects/SnoopyCandle/STL/Olaf/plush dog 3d model 2.stl'
 bpy.ops.wm.stl_import(filepath=path,global_scale=1.0,use_scene_unit=False)
 o=bpy.context.object;o.name='Olaf_FULL_ORIGINAL_Scaled'
 ref=bpy.data.objects['PlushHat'];o.matrix_world=ref.matrix_world.copy();o.location.x+=400;o.location.y+=250

@@ -2,7 +2,7 @@
 import bpy, math, os
 from mathutils import Vector
 
-OUT = r"D:\Blender\blender-mcp\Projects\Crown\Renders"
+OUT = r"G:\Blender\blender-mcp\Projects\Crown\Renders"
 NAME = globals().get("PREVIEW_NAME", "preview")
 TARGET = Vector(globals().get("PREVIEW_TARGET", (0, 0, 8)))
 DIST = globals().get("PREVIEW_DIST", 420)

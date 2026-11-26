@@ -4,7 +4,7 @@ import json
 import struct
 from pathlib import Path
 
-folder = Path('D:/Blender/blender-mcp/Projects/FigureSupport/STL')
+folder = Path('G:/Blender/blender-mcp/Projects/FigureSupport/STL')
 folder.mkdir(parents=True, exist_ok=True)
 collection = bpy.data.collections.get('Peanuts Bases - Lightweight')
 if collection is None or len(collection.objects) != 3:

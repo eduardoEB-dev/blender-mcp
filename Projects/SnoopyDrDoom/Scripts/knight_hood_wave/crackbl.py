@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np
 from mathutils.kdtree import KDTree
-B=r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/'
+B=r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/'
 R=RR
 src=bpy.data.objects['TMP_HoodShell_Wave'];assert src.mode=='OBJECT' and len(src.data.vertices)==294260
 dele=np.load(B+'dele.npy');seeds=np.load(B+'seeds.npy');ring=set(np.load(B+'ringv.npy').tolist())

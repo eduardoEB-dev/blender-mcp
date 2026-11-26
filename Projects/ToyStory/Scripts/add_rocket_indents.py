@@ -37,8 +37,8 @@ Z_FIN_TOP = 56.0   # where fin's leading edge leaves the body
 Z_FIN_TIP = 42.0   # fin outer tip Z (swept down to here)
 Z_MIN     = 38.0   # exhaust base (2mm below channel bottom)
 
-BLEND_PATH  = r"d:\Blender\RocketCup.blend"
-BACKUP_PATH = r"d:\Blender\RocketCup_backup.blend"
+BLEND_PATH  = r"G:\Blender\RocketCup.blend"
+BACKUP_PATH = r"G:\Blender\RocketCup_backup.blend"
 
 # ── Restore from backup ─────────────────────────────────────────────────────
 print("Restoring from backup...")

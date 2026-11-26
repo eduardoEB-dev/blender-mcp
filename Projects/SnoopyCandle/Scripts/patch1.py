@@ -1,5 +1,5 @@
 # Patch 1 (user cleaned old-arm leftovers by hand, -X side): close leg-top hole + small foot holes. Works on edited mesh (no re-import).
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
 o = bpy.data.objects["Remix"]
 bm = bmesh.new(); bm.from_mesh(o.data)
 done = 0

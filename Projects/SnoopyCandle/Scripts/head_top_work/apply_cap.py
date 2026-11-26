@@ -1,7 +1,7 @@
 # replace PlushDog above ZC with cap rings (cap.npz). backup blend first.
 import bpy, bmesh, numpy as np, shutil, os
 from mathutils import Vector, Matrix
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 assert bpy.context.mode=='OBJECT'
 bk=bpy.data.filepath.replace('.blend','_pre_head_top.blend')

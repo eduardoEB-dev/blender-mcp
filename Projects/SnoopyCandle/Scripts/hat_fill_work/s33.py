@@ -1,10 +1,10 @@
 # hat bottom = flat plane at ZL: hat ∪ prism(old flat footprint, ZL..PL+0.3) − head − ears − brim
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 import shutil
 PL=264.98076; ZL=globals().get('ZL',259.62); out=[]
 tmp=r"C:/Users/eduar/AppData/Local/Temp/claude/7403c20d23d06083/56c2bdbe-f897-44ad-8ae3-1bf827835726/scratchpad/pre_hat.blend"
-shutil.copy(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V5_pre_earLtop.blend",tmp)
+shutil.copy(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V5_pre_earLtop.blend",tmp)
 with bpy.data.libraries.load(tmp) as (a,b): b.objects=['V5_HatRest']
 ob=b.objects[0]; me0=ob.data; bpy.data.objects.remove(ob)
 bm=bmesh.new(); bm.from_mesh(me0)

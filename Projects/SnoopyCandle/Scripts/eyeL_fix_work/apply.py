@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,os
 from mathutils import Vector
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend') and bpy.context.mode=='OBJECT'
 bk=bpy.data.filepath.replace('.blend','_pre_eyeL_tip_fix.blend')
 if not os.path.exists(bk):bpy.ops.wm.save_as_mainfile(filepath=bk,copy=True)

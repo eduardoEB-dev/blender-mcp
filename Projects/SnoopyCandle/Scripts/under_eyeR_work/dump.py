@@ -1,5 +1,5 @@
 import bpy, numpy as np
-OUT=r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work/'
+OUT=r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work/'
 def W(n):
     o=bpy.data.objects[n]; M=np.array(o.matrix_world)
     v=np.array([x.co[:] for x in o.data.vertices]); v=v@M[:3,:3].T+M[:3,3]

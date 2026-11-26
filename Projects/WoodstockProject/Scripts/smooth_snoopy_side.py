@@ -1,9 +1,9 @@
 import bpy, numpy as np, os
 from collections import defaultdict
 
-PNG_SRC = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.png"
-OUT_SVG = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.svg"
-PREVIEW = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide_preview.png"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.png"
+OUT_SVG = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.svg"
+PREVIEW = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide_preview.png"
 
 SCALE = 8          # upscale factor baked into output coordinates (bigger canvas = smoother curve math)
 SIMPLIFY_EPS = 1.6 * SCALE / 8.0   # Douglas-Peucker tolerance, in output units

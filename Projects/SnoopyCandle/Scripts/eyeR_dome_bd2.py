@@ -2,7 +2,7 @@ import bpy, bmesh, numpy as np
 from mathutils import Vector as V2, Matrix
 from mathutils.geometry import delaunay_2d_cdt
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 b=np.load(S+r"\domebuild_R2.npz"); f=np.load(P+r"\eye_split_R.npz")
 O,e1,e2,n=f['O'],f['e1'],f['e2'],f['n']
 ring,inner=b['ring'],b['inner']; R=len(ring)

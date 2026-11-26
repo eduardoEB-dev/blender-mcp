@@ -2,7 +2,7 @@
 # Globals: SRC (object name), MODE 'test' | 'real'. Params knight_belt.json. Manifold solver.
 import bpy, bmesh, json, math
 from mathutils import Vector
-D=json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_belt.json"))
+D=json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_belt.json"))
 st,sb=D['top'],D['bot']; c=D['c']; GAP=0.1
 ptop=lambda x,y:x*st[0]+y*st[1]+st[2]
 pbot=lambda x,y:x*sb[0]+y*sb[1]+sb[2]

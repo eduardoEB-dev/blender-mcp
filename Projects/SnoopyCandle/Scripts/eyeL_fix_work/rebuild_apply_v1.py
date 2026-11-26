@@ -1,7 +1,7 @@
 import bpy,bmesh,numpy as np,os,json
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend') and bpy.context.mode=='OBJECT'
 o=bpy.data.objects['EyeL_black'];B=np.load(W+'/basis.npy')
 if not o.get('eyeL_prerebuild_mesh'):

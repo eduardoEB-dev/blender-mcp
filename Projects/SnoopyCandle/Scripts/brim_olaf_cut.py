@@ -3,7 +3,7 @@
 import bpy, bmesh, numpy as np, os
 from mathutils import Matrix
 from pathlib import Path
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_brim_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_brim_work"
 path=Path(bpy.data.filepath); assert path.name=='SnoopyCandle_V4.blend', path
 bk=path.with_name('SnoopyCandle_V4_pre_olaf_brim_cut.blend')
 if not bk.exists(): bpy.ops.wm.save_as_mainfile(filepath=str(bk),copy=True)

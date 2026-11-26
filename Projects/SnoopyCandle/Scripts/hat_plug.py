@@ -8,7 +8,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 ZF = globals().get("HAT_ZF", 173.0)    # flat floor; <= 173.3 (L ear top), <= 177 (R ear top)
 CLR = globals().get("HAT_CLR", 0.1)
-OUTLINE = globals().get("HAT_OUTLINE", r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\_hat_outline.npy")
+OUTLINE = globals().get("HAT_OUTLINE", r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\_hat_outline.npy")
 O = bpy.data.objects["PlushDog"]; po = bpy.data.objects["_SC_Piece"]; ro = bpy.data.objects["_SC_Rest"]; cu = bpy.data.objects["_SC_Cutter"]
 assert O.mode == 'OBJECT'
 out = []

@@ -4,7 +4,7 @@ from pathlib import Path
 from mathutils import Vector,Matrix
 from mathutils.bvhtree import BVHTree
 
-ROOT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+ROOT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 hat=bpy.data.objects['_SC_Rest'];brim=bpy.data.objects['_SC_Piece']
 assert not brim.get('deeper_insert_mm'),'Insert already extended'
 if bpy.context.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')

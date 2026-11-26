@@ -2,7 +2,7 @@
 # to PICKS_FILE, same as getCoords.py but no pasting into chat. Run again for the next batch. See Project.md.
 import bpy, bmesh, os, datetime
 
-PICKS_FILE = r"D:\Blender\blender-mcp\Projects\MyProject\Picks.md"   # <- set per job
+PICKS_FILE = r"G:\Blender\blender-mcp\Projects\MyProject\Picks.md"   # <- set per job
 
 obj = bpy.context.active_object
 bm = bmesh.from_edit_mesh(obj.data)

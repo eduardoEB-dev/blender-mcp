@@ -4,8 +4,8 @@ import json
 from mathutils import Vector
 from pathlib import Path
 
-root = Path('D:/Blender/blender-mcp/Projects/FigureSupport')
-source = 'D:/gimp-mcp/Projects/SVG/SVGPeanuts/Drafts/Peanuts_v1/Peanuts_Black.svg'
+root = Path('G:/Blender/blender-mcp/Projects/FigureSupport')
+source = 'G:/gimp-mcp/Projects/SVG/SVGPeanuts/Drafts/Peanuts_v1/Peanuts_Black.svg'
 if bpy.data.collections.get('Peanuts Bases - Through Cut'):
     raise RuntimeError('Engraved collection exists; inspect before rerunning')
 originals = bpy.data.collections['Peanuts Bases - Draft']

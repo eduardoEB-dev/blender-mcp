@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_rim-bevel"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_rim-bevel"
 sc=bpy.context.scene; H=bpy.data.objects['_SC_Rest']
 allm=[x for x in sc.objects if x.type=='MESH' and not x.hide_render]
 c0=tuple(H.color); H.color=(0.86,0.86,0.84,1)

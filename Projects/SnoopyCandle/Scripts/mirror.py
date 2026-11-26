@@ -2,7 +2,7 @@
 # -> voxel remesh (fuses seam, fixes leftover non-manifold edges). Rest of figure was symmetric within 0.5 (measured).
 import bmesh, os
 from mathutils import Matrix
-MAIN = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
+MAIN = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
 assert os.path.normcase(bpy.data.filepath) == os.path.normcase(MAIN), bpy.data.filepath
 bpy.ops.wm.save_as_mainfile(filepath=MAIN.replace(".blend", "_halfR.blend"), copy=True)   # backup before mirror
 VOXEL = 0.4

@@ -15,5 +15,5 @@ for label,o in [('current',h),('prior_band',old),('cuff',c)]:
    hit=b.ray_cast(Vector((C[0],C[1],266+j*.25))+u*110,-u,75)
    if hit[0] is not None and hit[1].dot(u)>.1:R[i,j]=110-hit[3]
  fields[label]=R
-np.savez(r'D:/Blender/blender-mcp/scratch/band_end_source.npz',v=v,m=m,**fields)
+np.savez(r'G:/Blender/blender-mcp/scratch/band_end_source.npz',v=v,m=m,**fields)
 print(json.dumps({k:int(np.isfinite(x).sum()) for k,x in fields.items()}))

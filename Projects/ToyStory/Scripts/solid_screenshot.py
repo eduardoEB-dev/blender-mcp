@@ -10,7 +10,7 @@ for area in bpy.context.screen.areas:
         break
 
 # Use scene render output path then opengl render
-bpy.context.scene.render.filepath = r"d:\Blender\blender-mcp\CupProjects\cup_solid.png"
+bpy.context.scene.render.filepath = r"G:\Blender\blender-mcp\CupProjects\cup_solid.png"
 bpy.context.scene.render.image_settings.file_format = 'PNG'
 
 for area in bpy.context.screen.areas:

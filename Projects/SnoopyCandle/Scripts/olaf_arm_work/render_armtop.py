@@ -1,7 +1,7 @@
 import bpy, math, os, numpy as np
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
-P=np.load("D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work/armL_top_picks.npy")
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
+P=np.load("G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work/armL_top_picks.npy")
 sc=bpy.context.scene
 me=bpy.data.meshes.new('_picks'); 
 import bmesh

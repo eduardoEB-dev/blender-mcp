@@ -1,5 +1,5 @@
 import bpy, numpy as np, shutil
-P='D:/Blender/blender-mcp/Projects/SnoopyCandle/'
+P='G:/Blender/blender-mcp/Projects/SnoopyCandle/'
 bpy.ops.wm.save_as_mainfile(filepath=P+'Blender/SnoopyCandle_V4_pre_rim_bevel.blend', copy=True)
 o=bpy.data.objects['_SC_Rest']; me=o.data; n=len(me.vertices)
 idx=np.load(P+'Scripts/rim_bevel_work/fillet_idx.npy'); new=np.load(P+'Scripts/rim_bevel_work/fillet_new.npy')

@@ -9,7 +9,7 @@ B = bpy.data.objects.get('Original_DogKnight_whole')
 if B:
     assert len(B.data.vertices) == 98589; m = B.data; bpy.data.objects.remove(B); bpy.data.meshes.remove(m); print('backup deleted')
 TARGETS = ['Original_DogKnight']; LEG_NAME = 'Clean_Leg_L'; PICK_KEY = 'leg_l_seam'; H = -1.55; SEAM_C = (-0.25, -1.25); KEY_ANG = 120
-src = open(r"D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_leg_cut.py", encoding='utf-8').read()
+src = open(r"G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_leg_cut.py", encoding='utf-8').read()
 loc = O.location.copy(); O.location = (0, 0, 0)
 try:
     exec(src, globals())

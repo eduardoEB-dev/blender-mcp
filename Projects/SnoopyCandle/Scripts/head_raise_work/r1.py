@@ -1,7 +1,7 @@
 import bpy, math, os
 from mathutils import Vector
 D=bpy.data.objects; sc=bpy.context.scene
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-19_head-raise"; os.makedirs(OUT,exist_ok=True)
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-19_head-raise"; os.makedirs(OUT,exist_ok=True)
 state={o.name:(o.hide_render,tuple(o.color)) for o in D}
 cols={'_TMP_HeadC':(0.85,0.75,0.6,1),'_TMP_HatNew':(0.45,0.55,0.8,1),'V5_Brim':(0.8,0.35,0.3,1)}
 eng=sc.render.engine; cam0=sc.camera

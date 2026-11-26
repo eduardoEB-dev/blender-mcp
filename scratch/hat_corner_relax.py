@@ -1,5 +1,5 @@
 import bpy,bmesh,numpy as np,json
-h=bpy.data.objects['_SC_Rest_Rebuild'];s=np.load(r'D:/Blender/blender-mcp/scratch/hat_corner_mirror_source.npz');v=s['v'];C=np.array([234.3045,2.6945]);q=v[:,:2]-C;r=np.linalg.norm(q,axis=1);th=np.degrees(np.arctan2(q[:,1],q[:,0]));z=v[:,2]
+h=bpy.data.objects['_SC_Rest_Rebuild'];s=np.load(r'G:/Blender/blender-mcp/scratch/hat_corner_mirror_source.npz');v=s['v'];C=np.array([234.3045,2.6945]);q=v[:,:2]-C;r=np.linalg.norm(q,axis=1);th=np.degrees(np.arctan2(q[:,1],q[:,0]));z=v[:,2]
 ad=lambda t:np.abs((th-t+180)%360-180)
 w=np.clip((10-np.minimum(ad(21),ad(-122)))/5,0,1)*np.clip((z-265)/5,0,1)*np.clip((308-z)/4,0,1)*np.clip((r-55)/2,0,1);w=w*w*(3-2*w)
 bm=bmesh.new();bm.from_mesh(h.data);bm.verts.ensure_lookup_table();ids=np.where(w>0)[0];sel=[bm.verts[int(i)] for i in ids];orig=np.array([p.co[:] for p in sel])

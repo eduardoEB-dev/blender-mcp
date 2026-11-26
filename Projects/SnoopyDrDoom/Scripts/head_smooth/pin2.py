@@ -6,7 +6,7 @@ R = float(sys.argv[1])
 d = np.load('Clean_Head.npz'); H = d['V']; F = d['F']; n = len(H)
 c = np.load('contact.npy')
 neck = (H[:, 2] < 170.5) & (np.linalg.norm(H[:, :2] - [201.5, -154.0], axis=1) < 7.5)
-txt = open(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Smooth/Head.md').read()
+txt = open(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Smooth/Head.md').read()
 groups = [np.array(json.loads(m.group(0))) for m in re.finditer(r'\[\[.*?\]\]', txt, re.S)]
 names = ['nose', 'L eye+brow', 'R brow', 'R eye']
 t = cKDTree(H); E = np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]])

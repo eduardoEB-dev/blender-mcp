@@ -5,7 +5,7 @@ m=o.data
 co=np.empty(len(m.vertices)*3,np.float32)
 m.vertices.foreach_get('co',co)
 co=co.reshape(-1,3)
-u,raw,delta=np.load('D:/Blender/blender-mcp/scratch/green_end_adjust.npy')
+u,raw,delta=np.load('G:/Blender/blender-mcp/scratch/green_end_adjust.npy')
 x,y,z=co.T
 min_x,max_x=416,426
 mask=(y<-u[0])&(y>-u[-1])&(x>min_x)&(x<max_x)&(z<272.0)

@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import Counter
 from mathutils import Vector
 P=Path(bpy.data.filepath);assert P.name=='SnoopyCandle_V4.blend'
-OUT=Path(globals().get('EXPORT_OUT',r'D:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts'))
+OUT=Path(globals().get('EXPORT_OUT',r'G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts'))
 groups={
 'Body':{n:n for n in ['PlushDog','PlushArmL','PlushArmR','PlushFeet','PlushTail']},
 'Face':{n:n for n in ['PlushNose','PlushTongue','PlushEarL','PlushEarR','EyeL_dome','EyeL_black','EyeR_dome','EyeR_black']},

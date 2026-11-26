@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 C=242.15; FALL=3.0
 f=np.load(P+r"\eye_split_R.npz"); O,e1,e2,n=f['O'],f['e1'],f['e2'],f['n']
 b=np.load(S+r"\domebuild_R3.npz"); ring,hr=b['ring'],b['hr']; out=np.load(S+r"\ring_out.npy"); N=len(ring)

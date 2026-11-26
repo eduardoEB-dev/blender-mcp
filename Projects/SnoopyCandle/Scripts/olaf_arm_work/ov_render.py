@@ -1,8 +1,8 @@
 import bpy, math, os, numpy as np
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
 D=bpy.data.objects['PlushDog']; me=D.data; me.calc_loop_triangles()
-ov=set(np.load(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work\ov_faces.npy").tolist())
+ov=set(np.load(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work\ov_faces.npy").tolist())
 pf=np.zeros(len(me.polygons),bool)
 for i,l in enumerate(me.loop_triangles):
     if i in ov: pf[l.polygon_index]=True

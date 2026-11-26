@@ -1,7 +1,7 @@
 # Copy collar, hood round it, chain + fused medals from Original_DogKnight as separate object Collar_Copy, in place on Knight_Work.
 # Overlaps on purpose, user fixes crossings after. Knight_Work not touched. Faces = knight_collar_faces.npy (knight_collar_mask.py).
 import bpy, numpy as np
-HERE = r"D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+HERE = r"G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 O = bpy.data.objects['Original_DogKnight']; K = bpy.data.objects['Knight_Work']; nk = len(K.data.vertices)
 assert 'Collar_Copy' not in bpy.data.objects, 'already there'

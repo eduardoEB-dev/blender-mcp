@@ -4,7 +4,7 @@
 import bpy, bmesh, math, os
 from mathutils import Vector, Matrix
 
-OUT = r"D:\Blender\blender-mcp\Projects\Cat In Hat\GLB\Hero"
+OUT = r"G:\Blender\blender-mcp\Projects\Cat In Hat\GLB\Hero"
 os.makedirs(OUT, exist_ok=True)
 
 def srgb(h):

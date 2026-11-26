@@ -20,7 +20,7 @@ views={'wback':(-60,90,30),'wside':(-100,10,15),'wfront':(-50,-90,20),'wtop':(-1
 for k,(dx,dy,dz) in views.items():
     cam.location=tgt+Vector((dx,dy,dz));d=tgt-cam.location
     cam.rotation_euler=d.to_track_quat('-Z','Y').to_euler();cd.lens=32
-    sc.render.filepath=rf'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Renders/2026-11-14_shoulder-arm-r/{TAG}_{k}.png'
+    sc.render.filepath=rf'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Renders/2026-11-14_shoulder-arm-r/{TAG}_{k}.png'
     bpy.ops.render.render(write_still=True)
 bpy.data.objects.remove(cam);bpy.data.cameras.remove(cd)
 for n,c in cols.items(): bpy.data.objects[n].color=c

@@ -1,6 +1,6 @@
 import numpy as np
 from collections import defaultdict
-SD=r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work/'
+SD=r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work/'
 a=np.array([0,-0.913,0.407]);a/=np.linalg.norm(a)
 e1=np.array([1.,0,0]); e2=np.cross(a,e1); e2=-e2 if e2[2]<0 else e2
 P=lambda X: np.stack([X@e1,X@e2],-1)

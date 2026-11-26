@@ -4,7 +4,7 @@
 import bpy, bmesh, math, random
 from mathutils import Vector, Matrix
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 SEED = 23
 SOCKET_EXTRA = 0.5
 PAD_CLR = 0.15                     # glue gap between pad and hat wall

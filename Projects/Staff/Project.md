@@ -119,7 +119,7 @@ Stack top→down: ball (+collar) → connector (+wings in side slots, +lower col
 - Socket Ø16.225, 30 deep (floor z 33.5), open top
 
 ### Wings — arm + feathers from traced SVG (`wings.py`, `svg_wing.py`)
-- Feathers: user-traced `D:\gimp-mcp\Projects\SVG\Staff\Final\Left_Wing.svg` (mm, ref_ball Ø44.45, arm, row1 a–d, row2 a–g, row3 a–h + spines)
+- Feathers: user-traced `G:\gimp-mcp\Projects\SVG\Staff\Final\Left_Wing.svg` (mm, ref_ball Ø44.45, arm, row1 a–d, row2 a–g, row3 a–h + spines)
 - SVG wing span 119.4 from axis (≈9.4") → fit to 7": u' = 22 + (u−22)·0.687, v' = 5 + (v−5)·0.754 (SVG arm top 54.2 → our arm 42.1); our arm kept (SVG arm not used)
 - Each feather: exact outline, near-flat face (dome 0.55), rounding only in 0.8 mm edge band (seam), spine ridge, light vane grooves (0.12 deep, 2.2 pitch); layered row3 (back) → row2 → row1 (front), within row a over b over c…
 - Feather shapes unmodified; **row 3 shifted down 4.6** so top feather (row3_a) edge sits just under arm centerline; rows 1–2 unshifted (already under arm)
@@ -154,7 +154,7 @@ Stack top→down: ball (+collar) → connector (+wings in side slots, +lower col
 - Objects: Wing_R_Front/Back, Wing_L_Front/Back, WingPeg_R1–4 / L1–4 (red, shown in place)
 
 ### Snakes (v5, `snakes.py`)
-- Source: user SVG `D:\gimp-mcp\Projects\SVG\Staff\Final\Left_Snake.svg` (front view, true scale via ref_ball): spine, outline, eye, mouth
+- Source: user SVG `G:\gimp-mcp\Projects\SVG\Staff\Final\Left_Snake.svg` (front view, true scale via ref_ball): spine, outline, eye, mouth
 - **Kept SVG size** (user): 198 tall (7.8", not 5"), body Ø12 → tapers to Ø3.2 rounded tail; z 463.2–665.7 (raised 8.4: mouths level w/ bottom ring)
 - Smooth (no scales); eye bumps + open-mouth slit from SVG
 - 3D path v4 (smooth, user: no ugly bends): above neck peak = SVG (planar y 0, pushed out); below = constant-rate helix (twist 517.5°, eased in over 35), neck-loop radius decays smoothly (45) to helix radius = dowel r + 0.3 + body r, steady z drop → **~1.4 turns/snake, 3 crossings**; body radius = SVG width, monotone taper + smoothed; v5: upper-neck push eases 1 → 0.7·DU with zero slope at neck peak (no handoff kink) + gaussian smoothing of ρ/z (cylindrical, no coil shrink); min bend radius 3.61× body r

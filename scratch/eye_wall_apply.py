@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,json
 from mathutils import Vector
-p=np.load(r'D:\Blender\blender-mcp\scratch\eye_wall_rebuild.npz');src=np.load(r'D:\Blender\blender-mcp\scratch\EyeL_black_side_source.npz');left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black'];backup=bpy.data.objects['EyeL_black_SIDE_BACKUP']
+p=np.load(r'G:\Blender\blender-mcp\scratch\eye_wall_rebuild.npz');src=np.load(r'G:\Blender\blender-mcp\scratch\EyeL_black_side_source.npz');left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black'];backup=bpy.data.objects['EyeL_black_SIDE_BACKUP']
 bm=bmesh.new();bm.from_mesh(backup.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();oldverts=list(bm.verts);orig={v:v.co.copy() for v in bm.verts};front=[bm.verts[int(i)] for i in p['front']];back=[bm.verts[int(i)] for i in p['back']];M=left.matrix_world.inverted()
 for v,w in zip(back,p['newback']):v.co=M@Vector(w)
 remove=[bm.faces[int(i)] for i in p['faces']];bmesh.ops.delete(bm,geom=remove,context='FACES_ONLY')
@@ -42,5 +42,5 @@ for i,v in enumerate(left.data.vertices):
  if oldid is not None and oldid not in backids:right.data.vertices[i].co=right_original.vertices[oldid].co;fixed+=1
 right.data.update()
 report={'objects':['EyeL_black','EyeR_black'],'vertices_each':len(me.vertices),'front_seam_vertices_fixed':len(front),'white_domes':'unchanged','new_wall_vertices_each':len(p['rows'])*N,'back_outline_vertices_each':len(back),'max_outline_move_mm':float(np.max(np.linalg.norm(p['newback']-src['w'][p['back']],axis=1))),'nonmanifold_edges':0,'parts_separate':True,'head_cuts':'none','right_front_inside_vertices_restored_exactly':fixed}
-print(json.dumps(report));open(r'D:\Blender\blender-mcp\scratch\eye_side_report.json','w').write(json.dumps(report,indent=2))
+print(json.dumps(report));open(r'G:\Blender\blender-mcp\scratch\eye_side_report.json','w').write(json.dumps(report,indent=2))
 for o in [left,right]:o['side_smoothing_report']=json.dumps(report)

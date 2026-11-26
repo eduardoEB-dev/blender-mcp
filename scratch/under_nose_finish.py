@@ -1,5 +1,5 @@
 import bpy,bmesh,json,numpy as np
-head=bpy.data.objects['PlushDog'];report=json.load(open(r'D:\Blender\blender-mcp\scratch\under_nose_fix_report.json'));results=[]
+head=bpy.data.objects['PlushDog'];report=json.load(open(r'G:\Blender\blender-mcp\scratch\under_nose_fix_report.json'));results=[]
 for name in ['PlushNose','_FIT_CUT_Nose']:
  part=bpy.data.objects[name];probe=bpy.data.objects.new('_under_nose_clearance_check',head.data.copy());bpy.context.scene.collection.objects.link(probe);probe.matrix_world=head.matrix_world.copy();probe.hide_render=True
  md=probe.modifiers.new('Check clearance only','BOOLEAN');md.solver='MANIFOLD';md.operation='INTERSECT';md.object=part
@@ -10,7 +10,7 @@ report['clearance_checks']=results;report['lower_groove']='Original centre-creas
 # Validate final body and preserve existing component count.
 bm=bmesh.new();bm.from_mesh(head.data);bad=sum(not e.is_manifold for e in bm.edges);assert bad==0;assert bm.calc_volume(signed=True)>0;bm.free();assert not head.modifiers;assert '.sculpt_mask' not in head.data.attributes
 assert bpy.context.mode=='OBJECT';report['nonmanifold_edges']=bad;report['vertices']=len(head.data.vertices)
-head['under_nose_fix_report']=json.dumps(report);open(r'D:\Blender\blender-mcp\scratch\under_nose_fix_report.json','w').write(json.dumps(report,indent=2))
+head['under_nose_fix_report']=json.dumps(report);open(r'G:\Blender\blender-mcp\scratch\under_nose_fix_report.json','w').write(json.dumps(report,indent=2))
 for ob in bpy.context.selected_objects:ob.select_set(False)
 head.select_set(True);bpy.context.view_layer.objects.active=head
 bpy.ops.wm.save_as_mainfile(filepath=bpy.data.filepath)

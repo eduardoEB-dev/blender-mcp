@@ -68,6 +68,6 @@ b.free()
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
 me.calc_loop_triangles(); bv=BVHTree.FromPolygons([d.matrix_world@v.co for v in me.vertices],[t.vertices[:] for t in me.loop_triangles])
-pk=np.load(r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_blob_earR_picks.npy')
+pk=np.load(r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_blob_earR_picks.npy')
 left=sum(bv.find_nearest(Vector(x))[3]<0.01 for x in pk)
 print('hull pts',n,'removed mm3',round(v0-v1,1),'bad',bad,'shells',sorted(sh,reverse=True)[:5],'picks still on head',left,'/',len(pk))

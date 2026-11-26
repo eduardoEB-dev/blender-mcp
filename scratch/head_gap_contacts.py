@@ -1,4 +1,4 @@
-exec(open('D:/Blender/blender-mcp/scratch/head_gap_verify.py').read().split('for n in names[:2]:')[0])
+exec(open('G:/Blender/blender-mcp/scratch/head_gap_verify.py').read().split('for n in names[:2]:')[0])
 old=build(names[0])
 p,f,new=build(names[1])
 contacts=new.overlap(hat)

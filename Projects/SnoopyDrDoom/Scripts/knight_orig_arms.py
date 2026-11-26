@@ -5,7 +5,7 @@
 import bpy, bmesh, json, math, sys, numpy as np
 from mathutils import Vector, Matrix
 ARGS = sys.argv[sys.argv.index('--') + 1:]; SP = ARGS[0] + '/'
-A_ = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"; sc = bpy.context.scene
+A_ = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"; sc = bpy.context.scene
 for o in list(bpy.data.objects):
     bpy.data.objects.remove(o)
 PK = json.load(open(A_ + 'knight_cut_picks.json')); KEYS = json.load(open(SP + 'armkeys.json'))

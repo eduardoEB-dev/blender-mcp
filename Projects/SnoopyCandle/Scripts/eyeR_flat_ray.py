@@ -2,7 +2,7 @@ import bpy,numpy as np
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 f=np.load(P+r"\eye_split_R.npz"); O,e1,e2,n=f['O'],f['e1'],f['e2'],f['n']
 o=bpy.data.objects['EyeR_black']; Mw=np.array(bpy.data.objects['PlushDog'].matrix_world)
 V=np.array([v.co[:] for v in o.data.vertices]); W=(Mw[:3,:3]@V.T).T+Mw[:3,3]

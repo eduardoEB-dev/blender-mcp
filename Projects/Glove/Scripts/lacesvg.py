@@ -1,7 +1,7 @@
 """Read gimp-mcp lace SVGs (M/L/C/Z, evenodd). Returns per-path list of rings in viewBox units; ring_mask rasterizes."""
 import re, numpy as np
 from PIL import Image, ImageDraw
-ROOT='D:/gimp-mcp/Projects/BetterResolution/Glove/SVG/Laces/Final/'
+ROOT='G:/gimp-mcp/Projects/BetterResolution/Glove/SVG/Laces/Final/'
 def rings(d,n=6):
     tok=re.findall(r'[MLCZz]|-?\d+\.?\d*(?:e-?\d+)?',d); i=0; out=[]; cur=[]; cmd=None
     while i<len(tok):

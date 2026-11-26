@@ -19,7 +19,7 @@ def Dtop(t):
         if f(m)<0: lo=m
         else: hi=m
     return lo
-J=json.load(open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\conn_picks.json'))
+J=json.load(open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\conn_picks.json'))
 B=np.array(J['B']); B=B[np.argsort(B[:,2])]
 qB=B-c; dB=qB@n; vB=qB-np.outer(dB,n); thB=np.degrees(np.arctan2(vB@w,vB@u))%360
 # end column: vertical piece at B-bottom theta from arm rim (d0) up to B bottom, then B

@@ -7,7 +7,7 @@ RMAX, ZMIN, ZMAX = 11.3, 85.0, 99.6
 d = np.load(S + r"\body.npz"); p = np.load(S + r"\pristine.npz")
 def polys(L, St, T): return [L[s:s + t] for s, t in zip(St, T)]
 VO = d['VO']; PO = polys(d['LO'], d['SO'], d['TO']); VP = p['V']; PP = polys(p['L'], p['S'], p['T'])
-NJ = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_neck_seam.json"))
+NJ = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_neck_seam.json"))
 Lp = np.array(NJ['loop']); lc = Lp.mean(0); ln = np.linalg.svd(Lp - lc)[2][2]; ln *= np.sign(ln[2]); cx, cy = 201.95, 4.98
 def cents(V, P): return np.array([V[q].mean(0) for q in P])
 cO, cP = cents(VO, PO), cents(VP, PP)

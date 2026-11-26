@@ -1,7 +1,7 @@
 # signed gap: green segment vs PREV_Shoulder_R3 (+ = segment outside surface = hollow)
 import bpy, numpy as np, json
 from mathutils import Vector
-G=np.array(json.load(open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\green_line.json')))
+G=np.array(json.load(open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\green_line.json')))
 o=bpy.data.objects['PREV_Shoulder_R3']
 import bmesh
 from mathutils.bvhtree import BVHTree

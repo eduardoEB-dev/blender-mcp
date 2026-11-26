@@ -2,7 +2,7 @@
 import bpy,json,math,os
 from pathlib import Path
 from mathutils import Matrix,Vector
-W=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_print-optimize');OUT.mkdir(parents=True,exist_ok=True)
+W=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_print-optimize');OUT.mkdir(parents=True,exist_ok=True)
 # The builder's geometry and layout routines are pure Python up to config creation.
 s={};source=(W.parent/'build_olaf_print.py').read_text();exec(source[:source.index('# Five PLA Basic')],s)
 objects=s['objects'];mapping={'Hat':'_SC_Rest','HatBrim':'_SC_Piece'}

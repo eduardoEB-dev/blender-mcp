@@ -1,5 +1,5 @@
 # round bottom outer edge (R RB) and band-top convex corner (R RT) in sector A0..A1 -> _TMP_HatSlopeB
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
 import math
 ZL=259.62; PL=264.98076; XA=392.0; XB=514.25; RB=globals().get('RB',1.5); RT=globals().get('RT',0.8); SEG=6
 def zc(x):

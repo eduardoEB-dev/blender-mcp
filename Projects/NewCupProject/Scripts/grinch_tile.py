@@ -9,7 +9,7 @@ from shapely.geometry import box
 import numpy as np
 sys.path.insert(0, sys.argv[1]); from grinch_svg2d import L, load_file
 
-TEXT_SVG = r"D:/gimp-mcp/Projects/SVG/SVGs Drafts/SantaHatesYou_v4.svg"
+TEXT_SVG = r"G:/gimp-mcp/Projects/SVG/SVGs Drafts/SantaHatesYou_v4.svg"
 WIDTH = 56.0                  # grinch arc width (mm)
 Z_TOP = 116.84 - 3.592        # grinch top: 3.592mm below cup top (z 116.84)
 TEXT_W = 35.19                # text width (mm); None = largest that clears grinch

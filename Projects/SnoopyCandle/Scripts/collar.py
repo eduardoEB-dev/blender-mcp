@@ -7,8 +7,8 @@ import bmesh, math, os
 import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-MAIN = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
-STL = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\STL"
+MAIN = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
+STL = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL"
 assert os.path.normcase(bpy.data.filepath) == os.path.normcase(MAIN)
 Z_BOT, Z_TOP = 87.4, 98.2
 LIP, BULGE = 0.6, 2.0                # collar edge overhang past body/neck section; bead bulge at mid height

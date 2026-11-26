@@ -6,7 +6,7 @@ from shapely.ops import unary_union
 from shapely.affinity import affine_transform
 sys.path.insert(0, sys.argv[1]); from svg2d import load_file
 
-SVG = r"D:/gimp-mcp/Projects/SVG/Providence/Drafts/Providence_v1/Providence"  # <SVG>_<Color>.svg
+SVG = r"G:/gimp-mcp/Projects/SVG/Providence/Drafts/Providence_v1/Providence"  # <SVG>_<Color>.svg
 COLORS = ("Pink", "White", "Navy")
 HEIGHT = 70.0                 # logo height (mm), width follows svg aspect
 Z_RECESS = 31.5               # spigot recess edge (wall leaves R below this)

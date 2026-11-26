@@ -3,7 +3,7 @@ from mathutils import Vector as V2
 from mathutils.geometry import delaunay_2d_cdt
 from collections import Counter
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 DEPTH=1.0; OVER=0.35
 f=np.load(P+r"\eye_split_R.npz"); O,e1,e2,n=f['O'],f['e1'],f['e2'],f['n']
 d=np.load(S+r"\cutbuild.npz"); pts,nb,Dp=d['pts'],d['nb'],d['Dp']

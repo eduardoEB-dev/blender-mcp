@@ -33,7 +33,7 @@ for name in ['_TMP_HatFS3','_TMP_Hat_GreenCurve']:
         overlaps.append((i,j))
     print(name,len(t),'nonadjacent triangle hits',len(overlaps))
     if overlaps:
-        np.save('D:/Blender/blender-mcp/scratch/green_pairs'+name+'.npy',v[t[np.array(overlaps)]])
+        np.save('G:/Blender/blender-mcp/scratch/green_pairs'+name+'.npy',v[t[np.array(overlaps)]])
     print('assembly intersections', {n:len(tree.overlap(b)) for n,b in head.items()})
 o=bpy.data.objects['_TMP_Hat_GreenCurve']
 bm=bmesh.new()

@@ -3,7 +3,7 @@ import bpy,bmesh,numpy as np,json,gc
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-W=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=W/'print_meshes';OUT.mkdir(exist_ok=True)
+W=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=W/'print_meshes';OUT.mkdir(exist_ok=True)
 ONLY=globals().get('ONLY',['Hat'])
 ratios={'Hat':.2,'HatCuff':.25,'HatBrim':.3,'PlushFeet':.25,'PlushArmL':.3,'PlushArmR':.3,'PlushDog':.5,'PlushEarL':.35,'PlushEarR':.35,'EyeL_black':.4,'EyeR_black':.4,'EyeL_dome':.4,'EyeR_dome':.4}
 report={}

@@ -8,7 +8,7 @@ import bpy, bmesh, numpy as np
 from pathlib import Path
 from mathutils import Vector
 DRY=globals().get('DRY',1); Y45=globals().get('Y45',65.5); K=globals().get('K',0.2); DP=globals().get('DP',6.0); CL=0.1
-BK=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V4_pre_tail_pin.blend"
+BK=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V4_pre_tail_pin.blend"
 if bpy.context.object and bpy.context.object.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 sc=bpy.context.scene.collection
 n=Vector((0,1,-K)).normalized(); P0=Vector((240,Y45,45))

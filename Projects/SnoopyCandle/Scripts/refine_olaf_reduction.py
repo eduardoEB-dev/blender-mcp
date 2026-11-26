@@ -4,8 +4,8 @@ import bpy,bmesh,numpy as np,json,gc
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-W=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=W/'reduction_checked';OUT.mkdir(exist_ok=True)
-code=Path(r'D:\Blender\blender-mcp\Projects\Workflows\Reduce Num Of Vertices\bl_reduce.py').read_text();exec(code.rsplit('\nmain()',1)[0])
+W=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=W/'reduction_checked';OUT.mkdir(exist_ok=True)
+code=Path(r'G:\Blender\blender-mcp\Projects\Workflows\Reduce Num Of Vertices\bl_reduce.py').read_text();exec(code.rsplit('\nmain()',1)[0])
 lookup={'Hat':'_SC_Rest','HatBrim':'_SC_Piece'}
 names=['PlushDog','PlushArmL','PlushArmR','PlushFeet','PlushTail','PlushNose','PlushTongue','PlushEarL','PlushEarR','EyeL_dome','EyeL_black','EyeR_dome','EyeR_black','Hat','HatBrim','HatCuff']
 meshes={p.stem:{k:v for k,v in np.load(p).items()} for p in W.glob('*.npz')};report={}

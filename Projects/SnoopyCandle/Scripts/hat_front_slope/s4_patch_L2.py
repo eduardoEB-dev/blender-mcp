@@ -6,7 +6,7 @@ from mathutils.bvhtree import BVHTree
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
 G=globals(); C=(454.3,3.9); RS=62.0
-_LOG=open(r'D:/Blender/blender-mcp/scratch/s4_log.txt','w')
+_LOG=open(r'G:/Blender/blender-mcp/scratch/s4_log.txt','w')
 def print(*a):
     _LOG.write(' '.join(map(str,a))+chr(10)); _LOG.flush()
 THL,THR=G.get('THL',228.9),G.get('THR',233.0); U0=G.get('U0',0.12); ZTOP=G.get('ZTOP',266.2); RMIN=G.get('RMIN',59.0)

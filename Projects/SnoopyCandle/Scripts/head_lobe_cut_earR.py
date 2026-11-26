@@ -21,7 +21,7 @@ me=bpy.data.meshes.new_from_object(d.evaluated_get(bpy.context.evaluated_depsgra
 d.modifiers.clear(); old=d.data; d.data=me; assert d.data==me; bpy.data.meshes.remove(old)
 bpy.data.objects.remove(c,do_unlink=True)
 v1,bad=vol(d.data)
-pts=np.load(r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_blob_earR_picks.npy')
+pts=np.load(r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_blob_earR_picks.npy')
 inside=((pts[:,0]>=X0)&(pts[:,1]>=y0)&(pts[:,1]<=y1)&(pts[:,2]>=zt)).sum()
 print('ear top',round(zt,3),'y',round(y0,2),round(y1,2),'removed mm3',round(v0-v1,1),'bad',bad,'verts',len(d.data.vertices),'picks in cutter',inside,'/',len(pts))
 if '_BlobHL' in bpy.data.objects: bpy.data.objects.remove(bpy.data.objects['_BlobHL'])

@@ -6,11 +6,11 @@ import bpy, bmesh, os, math
 from mathutils import Matrix, Vector
 
 TAG = globals().get("PB_TAG", "")
-_src = open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\Scripts\bucket.py", encoding="utf-8").read()
+_src = open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\Scripts\bucket.py", encoding="utf-8").read()
 exec(_src.split("\nc = coll(")[0])                # bucket math only (seam heights)
 SEAM1 = bands[1][1]                                # Ring5 red (below) / Ring4 white (above)
 FIT_Z = 23.0
-OUT = os.path.join(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder", {"": "A1 mini", "_X2D": "X2D"}[TAG])
+OUT = os.path.join(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder", {"": "A1 mini", "_X2D": "X2D"}[TAG])
 os.makedirs(OUT, exist_ok=True)
 P = "CH%s_" % TAG
 PARTS = [("BandBot", "CupHolder_1_BandBottom", True), ("BandTop", "CupHolder_2_BandTop", False),

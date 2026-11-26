@@ -1,6 +1,6 @@
 import json, zipfile, re
 from pathlib import Path
-root=Path(r'D:\Blender\blender-mcp')
+root=Path(r'G:\Blender\blender-mcp')
 wf=root/'Projects/Workflows/3MF_Print_Optimize'
 src=Path(r'C:\Users\eduar\Downloads\YOSHI_OEUF_multipart.3mf')
 tpl=root/'Projects/NewCupProject/Final/Etsy Snoopy/Snoopy Cooler Cup X2D - Etsy.3mf'

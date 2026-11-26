@@ -3,7 +3,7 @@
 import bpy, math, os
 from mathutils import Vector
 
-OUT = r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\Renders"
+OUT = r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\Renders"
 TAG = globals().get("PB_TAG", "")
 NAME = globals().get("PREVIEW_NAME", "bucket" + TAG.lower())
 TARGET = Vector({"": (400, 0, 80), "_X2D": (800, 0, 90)}[TAG])

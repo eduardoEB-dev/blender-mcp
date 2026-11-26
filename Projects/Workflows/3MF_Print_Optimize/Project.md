@@ -6,7 +6,7 @@ The user dictates prompts, so expect garbled words (for example "X3D" means X2D,
 
 ## Where this fits
 
-Model in Blender → export STLs → user arranges plates in Bambu Studio and saves a 3mf → **this workflow (print optimize)** → test print → `D:\gimp-mcp\Projects\Workflow\3MF_Release\3MF_Release_Workflow.md` (metadata and renders for publishing).
+Model in Blender → export STLs → user arranges plates in Bambu Studio and saves a 3mf → **this workflow (print optimize)** → test print → `G:\gimp-mcp\Projects\Workflow\3MF_Release\3MF_Release_Workflow.md` (metadata and renders for publishing).
 
 ## Printers (user's)
 
@@ -21,7 +21,7 @@ Filament is usually Bambu PLA Basic. Read the actual printer, plate and filament
 
 ## Tools
 
-Everything is in `D:\Blender\blender-mcp\Projects\Workflows\3MF_Print_Optimize\`. Run the tools with `python -I` (Python 3.11 with numpy).
+Everything is in `G:\Blender\blender-mcp\Projects\Workflows\3MF_Print_Optimize\`. Run the tools with `python -I` (Python 3.11 with numpy).
 
 | File | Use |
 |---|---|

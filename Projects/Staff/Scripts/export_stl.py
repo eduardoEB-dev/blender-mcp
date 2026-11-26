@@ -1,7 +1,7 @@
 # Export printable parts -> STL/ in print orientation (min z 0, centered), mm, manifold check. Run inside Blender.
 import bpy, bmesh, math, os
 from mathutils import Matrix, Vector
-OUT = r"D:\Blender\blender-mcp\Projects\Staff\STL"
+OUT = r"G:\Blender\blender-mcp\Projects\Staff\STL"
 sc = bpy.context.scene
 print("blender", bpy.app.version_string, "unit", sc.unit_settings.system, sc.unit_settings.scale_length)
 RX = lambda d: Matrix.Rotation(math.radians(d), 4, 'X')

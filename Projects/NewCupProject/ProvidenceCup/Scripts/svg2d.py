@@ -2,7 +2,7 @@ import re, sys, numpy as np
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 from shapely import make_valid
-SVG = r"D:/gimp-mcp/Projects/SVG/SVGs Drafts/Snoopy"
+SVG = r"G:/gimp-mcp/Projects/SVG/SVGs Drafts/Snoopy"
 ART = f"{SVG}/Snoopy_v1/Snoopy"                                   # <ART>_<Color>.svg
 TEXT = f"{SVG}/MerryChristmas/MerryChristmas_v1/MerryChristmas"  # <TEXT>_<Color>.svg
 ART_COLORS = ("Black", "Green", "Red", "White", "Yellow")

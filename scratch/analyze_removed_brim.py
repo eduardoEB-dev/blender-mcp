@@ -3,7 +3,7 @@ from pathlib import Path
 from mathutils import Vector
 from mathutils.kdtree import KDTree
 from mathutils.bvhtree import BVHTree
-root=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle');hat=bpy.data.objects['_SC_Rest'];brim=bpy.data.objects['_SC_Piece']
+root=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle');hat=bpy.data.objects['_SC_Rest'];brim=bpy.data.objects['_SC_Piece']
 kd=KDTree(len(brim.data.vertices))
 for v in brim.data.vertices:kd.insert(hat.matrix_world@v.co,v.index)
 kd.balance()

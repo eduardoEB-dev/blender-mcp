@@ -1,7 +1,7 @@
 # render ORIGINAL (pre_head_top backup, temp object) and PlushDog_Rebuild from identical cameras
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-top\sbs"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-top\sbs"
 os.makedirs(OUT,exist_ok=True)
 sc=bpy.context.scene; rb=bpy.data.objects['PlushDog_Rebuild']
 allm=[x for x in sc.objects if x.type=='MESH']; hr={x.name:x.hide_render for x in allm}

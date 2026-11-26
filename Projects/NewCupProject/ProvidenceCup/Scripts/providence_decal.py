@@ -10,7 +10,7 @@ import bpy, bmesh, json, math, sys, os
 from mathutils import Vector
 
 TRIS, OUT = map(os.path.abspath, sys.argv[sys.argv.index("--") + 1:][:2])
-CUP = r"d:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cup.stl"
+CUP = r"G:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cup.stl"
 R = 41.91            # cup outer radius (z 35..116)
 EMBED = 0.2          # bodies sink into wall
 WHITE_H, COLOR_H = 0.8, 0.6

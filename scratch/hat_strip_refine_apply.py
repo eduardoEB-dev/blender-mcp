@@ -1,5 +1,5 @@
 import bpy,numpy as np,json
-h=bpy.data.objects['_SC_Rest_Rebuild'];s=np.load(r'D:/Blender/blender-mcp/scratch/hat_strip_source.npz');v=np.load(r'D:/Blender/blender-mcp/scratch/hat_strip_target.npy')
+h=bpy.data.objects['_SC_Rest_Rebuild'];s=np.load(r'G:/Blender/blender-mcp/scratch/hat_strip_source.npz');v=np.load(r'G:/Blender/blender-mcp/scratch/hat_strip_target.npy')
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 assert len(v)==len(h.data.vertices)
 a=np.empty(v.size);h.data.vertices.foreach_get('co',a);a=a.reshape(-1,3);m=np.array(h.matrix_world)

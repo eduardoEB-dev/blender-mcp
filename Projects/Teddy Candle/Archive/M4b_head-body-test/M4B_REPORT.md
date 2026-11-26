@@ -1,6 +1,6 @@
 # M4b: Teddy head/body test (2026-11-21)
 
-Engine: staged M3 `plane_cut.py` 0.2-m3b (SHA e32ea49d…, unchanged), harness `run_cut.py` (8b443b78…). Scratch: this folder. Renders: `D:\Blender\blender-mcp\Projects\Teddy Candle\Renders\2026-11-21_head-body-test\`.
+Engine: staged M3 `plane_cut.py` 0.2-m3b (SHA e32ea49d…, unchanged), harness `run_cut.py` (8b443b78…). Scratch: this folder. Renders: `G:\Blender\blender-mcp\Projects\Teddy Candle\Renders\2026-11-21_head-body-test\`.
 Originals untouched (SHA-256 checked before and after): TeddyFull.stl 3ed3b721…, GLB 04a67613…, 3MF 8acdc776….
 
 ## Repair (scratch copy -> repaired/teddy_R.stl, teddy_repair.py)

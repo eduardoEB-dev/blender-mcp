@@ -1,5 +1,5 @@
 import bpy,numpy as np
-p=np.load(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/patch.npz')
+p=np.load(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/patch.npz')
 V=p['V'];F=p['F']
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend')
 old=bpy.data.objects.get('TMP_HoodWave')

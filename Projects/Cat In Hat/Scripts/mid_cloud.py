@@ -4,7 +4,7 @@
 import bpy, bmesh, math, random
 from mathutils import Vector
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 SEED = 11
 GROOVE = 3.2                       # brim edge depth into cloud (1/8 in)
 DR = BRIM_D / 2 - 58.5             # radial shift vs original 117 brim (puff radii below tuned for it)

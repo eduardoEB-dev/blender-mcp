@@ -1,6 +1,6 @@
 # hat bottom follows head: fill = (hat bottom footprint prism down to ZB) ∩ original − head − ears − brim − cuff; union into hat
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils import Vector, Matrix
 PL=264.98076; ZB=globals().get('ZB',240.0); out=[]
 def clean(o,minv=1.0):

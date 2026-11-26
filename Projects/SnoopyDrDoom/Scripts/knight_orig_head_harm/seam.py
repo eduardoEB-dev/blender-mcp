@@ -12,7 +12,7 @@ for k in range(3,lt.max()+1):
         tri.append(np.c_[vi[st[sel]],vi[st[sel]+j],vi[st[sel]+j+1]]); fid.append(sel)
 F=np.vstack(tri); FID=np.concatenate(fid)
 print('tris',len(F))
-txt=open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Head.md').read()
+txt=open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Head.md').read()
 rows=[tuple(map(float,m)) for m in re.findall(r'^\| \d+ \| ([-\d.]+) \| ([-\d.]+) \| ([-\d.]+) \|',txt,re.M)]
 tr=cKDTree(V)
 import json

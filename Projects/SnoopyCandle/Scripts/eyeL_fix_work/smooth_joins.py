@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,json
 from mathutils import Vector
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 o=bpy.data.objects['EyeL_black'];was_edit=o.mode=='EDIT'
 if was_edit:bpy.ops.object.mode_set(mode='OBJECT')

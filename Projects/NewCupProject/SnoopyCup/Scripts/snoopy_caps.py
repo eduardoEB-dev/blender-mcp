@@ -9,7 +9,7 @@ Run: blender -b --factory-startup --python grinch_caps.py -- <captris.json>
 """
 import bpy, bmesh, json, math, os, sys, zipfile
 
-ROOT = r"d:/Blender/blender-mcp/Projects/NewCupProject"
+ROOT = r"G:/Blender/blender-mcp/Projects/NewCupProject"
 CAP = f"{ROOT}/NewSTL/cap.stl"
 OUT = f"{ROOT}/GrinchCup"
 TEXT_DEPTH = 0.6      # 3 layers @ 0.2

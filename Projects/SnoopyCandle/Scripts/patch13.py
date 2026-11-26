@@ -3,7 +3,7 @@
 # Works in EDIT mode (bmesh.from_edit_mesh) or OBJECT mode.
 import numpy as np, bmesh
 from mathutils import kdtree
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\dent_pts.py").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\dent_pts.py").read())
 o = bpy.data.objects["Remix"]; me = o.data; edit = o.mode == 'EDIT'
 if edit:
     bm = bmesh.from_edit_mesh(me); bm.verts.ensure_lookup_table()

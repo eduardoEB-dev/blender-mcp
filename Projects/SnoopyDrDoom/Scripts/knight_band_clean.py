@@ -1,7 +1,7 @@
 # Clean start under user's line above left medal: one straight surface from the line down to seat edge r 8, removes ledge, fillet, fins.
 # Swept cutter, profile from seat edge to line. Line = picks clean_line_L joined to hood_ledge_L for the rest of the arc. Globals: APPLY.
 import bpy, bmesh, json, math, numpy as np
-HERE = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+HERE = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 P_ = json.load(open(HERE + r"\knight_band_restore.json"))['L']; CL = P_['clean']
 PK = json.load(open(HERE + r"\knight_cut_picks.json"))
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)

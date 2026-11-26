@@ -56,7 +56,7 @@ bm = bmesh.new(); bm.from_mesh(me)
 print("non-manifold", sum(1 for e in bm.edges if not e.is_manifold), "boundary", sum(1 for e in bm.edges if e.is_boundary)); bm.free()
 
 # blend: biharmonic re-fair of shoulder zone (taper creases / pinch gone), collar kept (patch below collar bottom)
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair()
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair()
 FAIR_Z0, FAIR_Z1, FAIR_PAD = 70.0, 88.0, 6.5
 bm = bmesh.new(); bm.from_mesh(o.data)
 for sx in (-1, 1):

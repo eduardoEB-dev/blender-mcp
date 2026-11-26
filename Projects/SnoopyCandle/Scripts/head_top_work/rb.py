@@ -2,7 +2,7 @@ PRE='90_cap2'
 OBJ='PlushDog'
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-top"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-top"
 PRE=globals().get('PRE','x')
 sc=bpy.context.scene; d=bpy.data.objects[globals().get('OBJ','PlushDog_Rebuild')]
 allm=[x for x in sc.objects if x.type=='MESH']; hr={x.name:x.hide_render for x in allm}

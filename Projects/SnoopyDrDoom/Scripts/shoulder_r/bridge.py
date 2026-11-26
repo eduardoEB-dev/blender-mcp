@@ -3,7 +3,7 @@ import bpy, numpy as np, json
 P=globals().get('PRM',{})
 NT,NS=P['nt'],P['ns']; CMAX=P['cmax']; ZC=P['zcut']; ZT=P.get('ztop',81.22); M=P.get('m',12); N=P.get('n',40); KT=P.get('kt',0.5)
 o=bpy.data.objects['PREV_Shoulder_R2']; V=np.array([v.co for v in o.data.vertices]).reshape(NT,NS,3)
-J=json.load(open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\conn_picks.json'))
+J=json.load(open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\conn_picks.json'))
 B=np.array(J['B']); B=B[np.argsort(B[:,2])]
 def cut(B,z):
     k=int(np.searchsorted(B[:,2],z)); f=(z-B[k-1,2])/(B[k,2]-B[k-1,2]); return B[k-1]+f*(B[k]-B[k-1]),k

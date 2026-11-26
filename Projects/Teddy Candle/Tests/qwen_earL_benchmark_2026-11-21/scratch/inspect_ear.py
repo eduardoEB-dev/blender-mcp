@@ -1,8 +1,8 @@
 import bpy, bmesh, json, math
 from mathutils import Vector
 
-SRC = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl"
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\ear_profile.json"
+SRC = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\ear_profile.json"
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.wm.stl_import(filepath=SRC)

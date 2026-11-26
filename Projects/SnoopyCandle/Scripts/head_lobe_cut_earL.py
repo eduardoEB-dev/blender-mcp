@@ -72,7 +72,7 @@ b.free()
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
 me.calc_loop_triangles(); bv=BVHTree.FromPolygons([d.matrix_world@v.co for v in me.vertices],[t.vertices[:] for t in me.loop_triangles])
-import json; pk=np.array(json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/earL_blob_work/picks.json')))
+import json; pk=np.array(json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/earL_blob_work/picks.json')))
 left=sum(bv.find_nearest(Vector(x))[3]<0.01 for x in pk)
 print('zt',round(zt,3),'hull pts',n,'removed mm3',round(v0-v1,1),'bad',bad,'shells',sorted(sh,reverse=True)[:5],'picks still on head',left,'/',len(pk))
 

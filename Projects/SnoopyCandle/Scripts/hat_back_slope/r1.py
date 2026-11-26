@@ -2,7 +2,7 @@
 import bpy, math
 from mathutils import Vector
 OBJ=globals().get('OBJ','_TMP_HatSlopeB'); TAG=globals().get('TAG','b'); VIEWS=globals().get('VIEWS',None)
-OUT=r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Renders/2026-11-20_hat-back-slope/"
+OUT=r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Renders/2026-11-20_hat-back-slope/"
 sc=bpy.context.scene; show={OBJ,'V5_Brim'}
 st={o.name:o.hide_render for o in bpy.data.objects}
 for o in bpy.data.objects: o.hide_render = o.name not in show

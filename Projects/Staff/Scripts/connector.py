@@ -1,7 +1,7 @@
 # Center connector: 1-piece lathe body (Ø44.45 ball + top ring/pin + bottom flare collar),
 # blind dowel socket from below, 2 horizontal teardrop wing sockets (side insert). Prints upright, no supports.
 import bpy, math, os
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
 
 c = coll("Staff")
 prof = conn_outer_prof()

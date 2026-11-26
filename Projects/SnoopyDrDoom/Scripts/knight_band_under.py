@@ -4,7 +4,7 @@
 import bpy, bmesh, json, math, numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-P_ = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_band_restore.json"))[SIDE]
+P_ = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_band_restore.json"))[SIDE]
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)
 u = np.cross([0, 0, 1.], n); u /= np.linalg.norm(u); v = np.cross(n, u)
 R = P_.get('r', 8.0); UP = P_['under']; FLOOR = P_.get('floor', -4.2); T_CLEAR = UP['clear']; T_MIN = -3.0; T_TOP = UP['top']

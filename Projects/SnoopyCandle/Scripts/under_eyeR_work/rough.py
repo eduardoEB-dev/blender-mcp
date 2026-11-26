@@ -1,6 +1,6 @@
 import numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.collections import PolyCollection
-D=np.load(r'%s/parts.npz'%r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work',allow_pickle=True)
+D=np.load(r'%s/parts.npz'%r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work',allow_pickle=True)
 V=D['v0'];F=D['f0']
 a=np.array([0,-0.913,0.407]);a/=np.linalg.norm(a)
 e1=np.array([1.,0,0]); e2=np.cross(a,e1)  # screen right=x, up
@@ -36,5 +36,5 @@ for k,(val,lab,vm) in enumerate([(mx,'max dihedral deg',40),(np.log10(asp),'log1
     for j in [3,4]:
         E=D['v%d'%j]; ax[k].plot(*P(E[::7]).T,',',color='w',alpha=.3)
     ax[k].grid(True,alpha=.3)
-plt.tight_layout(); plt.savefig(r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work/rough.png',dpi=70)
+plt.tight_layout(); plt.savefig(r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work/rough.png',dpi=70)
 print(len(idx))

@@ -3,7 +3,7 @@ from mathutils import Vector
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 o=bpy.data.objects['PlushNose'];pass
 backup=bpy.data.objects['nose_PRE_SMOOTH_BACKUP']
-fit=np.load(r'D:\Blender\blender-mcp\scratch\nose_smooth_ellipsoid.npz');A=fit['Aworld'];c=fit['center'];n=fit['n'];plane=float(fit['plane']);M=fit['M'];Mi=np.linalg.inv(M)
+fit=np.load(r'G:\Blender\blender-mcp\scratch\nose_smooth_ellipsoid.npz');A=fit['Aworld'];c=fit['center'];n=fit['n'];plane=float(fit['plane']);M=fit['M'];Mi=np.linalg.inv(M)
 bm=bmesh.new();bm.from_mesh(o.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table()
 original=list(bm.verts);source={v:v.co.copy() for v in original}
 def wp(v):return (M@np.r_[v.co[:],1])[:3]
@@ -37,5 +37,5 @@ new=bpy.data.meshes.new('PlushNose_smooth_outer_surface');bm.to_mesh(new);bm.fre
 # Original surface displacement uses stable retained vertex references before BMesh conversion.
 report={'object':o.name,'original_vertices':len(original),'new_vertices':len(new.vertices),'outer_vertices_smoothed':len(moved),'backing_attachment_vertices_fixed':len(locked),'nonmanifold_edges':bad,'backup':backup.name,'method':'smooth fitted ellipsoid outer surface with local subdivision; backing and key holes retained','head_cuts':'undone; filled head kept for review'}
 o['nose_smoothing_report']=json.dumps(report)
-open(r'D:\Blender\blender-mcp\scratch\nose_smooth_report.json','w').write(json.dumps(report,indent=2))
+open(r'G:\Blender\blender-mcp\scratch\nose_smooth_report.json','w').write(json.dumps(report,indent=2))
 print(json.dumps(report))

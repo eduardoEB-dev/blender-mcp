@@ -18,5 +18,5 @@ while remaining:
   prev=loop[-1];loop.append(nxt)
  remaining-=set(loop);loops.append(loop)
 print('loops',[(len(l),w[l].min(0).tolist(),w[l].max(0).tolist()) for l in loops])
-np.savez(r'D:\Blender\blender-mcp\scratch\nose_outline_loops.npz',**{'loop'+str(i):l for i,l in enumerate(loops)})
+np.savez(r'G:\Blender\blender-mcp\scratch\nose_outline_loops.npz',**{'loop'+str(i):l for i,l in enumerate(loops)})
 bm.free()

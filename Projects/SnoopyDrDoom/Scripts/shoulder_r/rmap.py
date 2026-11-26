@@ -16,5 +16,5 @@ for i,t in enumerate(TH):
         st=c+d*n+30*e
         hit=bvh.ray_cast(Vector(st),Vector(-e),30)
         if hit[0] is not None: R[i,j]=30-hit[3]
-json.dump({'TH':TH.tolist(),'D':D.tolist(),'R':np.where(np.isnan(R),-1,R).tolist(),'u':u.tolist(),'w':w.tolist()},open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\rmap.json','w'))
+json.dump({'TH':TH.tolist(),'D':D.tolist(),'R':np.where(np.isnan(R),-1,R).tolist(),'u':u.tolist(),'w':w.tolist()},open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\rmap.json','w'))
 print('ok')

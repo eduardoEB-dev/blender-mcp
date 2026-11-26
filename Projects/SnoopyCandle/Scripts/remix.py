@@ -10,7 +10,7 @@ CUT_Z = 190.0                       # flat top, just above eyes (eye tops ~186)
 for _o in [o_ for o_ in bpy.data.objects if o_.name.startswith(("Remix", "Snoopy1", "ArmR", "ArmCut", "Sphere", "Cylinder", "Cube"))]:
     bpy.data.objects.remove(_o, do_unlink=True)   # also leftovers of failed runs
 bpy.ops.object.select_all(action='DESELECT')
-bpy.ops.wm.stl_import(filepath=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\ExampleSTL\Snoopy1.stl")
+bpy.ops.wm.stl_import(filepath=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\ExampleSTL\Snoopy1.stl")
 o = bpy.context.selected_objects[0]; o.name = "Remix"; o.data.name = "Remix"
 o.data.transform(Matrix.Scale(REMIX_S, 4) @ Matrix.Translation((NECK_C[0], NECK_C[1], 0)))
 link(o, "Parts", "white")

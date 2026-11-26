@@ -130,5 +130,5 @@ bm2.free()
 cup.data.update()
 print("Cup after post-process: %d verts" % len(cup.data.vertices))
 
-bpy.ops.wm.save_as_mainfile(filepath=r"d:\Blender\RocketCup.blend")
+bpy.ops.wm.save_as_mainfile(filepath=r"G:\Blender\RocketCup.blend")
 print("Saved")

@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-top"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-top"
 sc=bpy.context.scene; d=bpy.data.objects[globals().get('OBJ','PlushDog_Rebuild')]
 parts=[bpy.data.objects[n] for n in ('EyeL_black','EyeR_black','EyeL_dome','EyeR_dome','PlushNose','PlushTongue')]
 allm=[x for x in sc.objects if x.type=='MESH']; hr={x.name:x.hide_render for x in allm}

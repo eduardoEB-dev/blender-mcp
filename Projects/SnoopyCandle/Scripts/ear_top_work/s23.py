@@ -1,6 +1,6 @@
 # ear top: continue ear side surface upward (per-vertex slope from z ZA->ZE section), loft to PL, trim by cuff/hat/brim/head
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils import Vector
 ZE=259.9; ZA=globals().get('ZA',258.4); PL=264.98076; MAXOFF=globals().get('MAXOFF',3.0); out=[]
 def clean(o):

@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"; os.makedirs(OUT,exist_ok=True)
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"; os.makedirs(OUT,exist_ok=True)
 sc=bpy.context.scene; keep=[o for o in sc.objects if o.type=='MESH' and o.visible_get() and abs(o.matrix_world.translation.x-240.7)<1 and not o.name.startswith('Olaf_')]
 hid=[o for o in sc.objects if o.type=='MESH' and o not in keep and not o.hide_render]
 for o in hid: o.hide_render=True

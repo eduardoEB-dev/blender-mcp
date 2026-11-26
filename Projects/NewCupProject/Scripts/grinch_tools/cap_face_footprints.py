@@ -7,7 +7,7 @@ def stl(p):
 def footprint(tris, z, tol=2e-3):
     sel=tris[np.all(np.abs(tris[:,:,2]-z)<tol,axis=1)]
     return unary_union([Polygon(t[:,:2]).buffer(1e-4) for t in sel if Polygon(t[:,:2]).area>1e-9]).buffer(-1e-4)
-new=stl(r"d:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cap.stl")
+new=stl(r"G:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cap.stl")
 print("new cap bounds",new.reshape(-1,3).min(0).round(3),new.reshape(-1,3).max(0).round(3),"tris",len(new))
 newf=footprint(new,new[:,:,2].min())
 res={"new_face":newf}

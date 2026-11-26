@@ -16,7 +16,7 @@ X0,X1=477.25,490.13
 Y1=48.33
 STEP_ORIGIN=Vector((485.93109130859375,55.01530075073242,0))
 STEP_NORMAL=Vector((-.48560718,-.87417715,0))
-DATA="D:/Blender/blender-mcp/scratch"
+DATA="G:/Blender/blender-mcp/scratch"
 def smooth(t):
     t=max(0.,min(1.,t))
     return t*t*(3-2*t)

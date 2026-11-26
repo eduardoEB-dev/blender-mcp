@@ -3,7 +3,7 @@ from scipy.interpolate import RBFInterpolator
 from scipy.spatial import cKDTree
 from matplotlib.path import Path
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 f=np.load(S+r"\fitdata.npz"); r=np.load(P+r"\eye_split_R_r.npz")
 U,T,front,blk=f['U'],f['T'],f['front'],f['blk']
 ring=r['white_ring']; path=Path(ring)

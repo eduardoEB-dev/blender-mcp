@@ -2,7 +2,7 @@
 import bpy, bmesh, math
 from mathutils import Vector
 assert bpy.data.filepath.endswith('Glove.blend'), bpy.data.filepath
-R='D:/Blender/blender-mcp/Projects/Glove/STL/'; OUT='@@OUT@@'
+R='G:/Blender/blender-mcp/Projects/Glove/STL/'; OUT='@@OUT@@'
 col=bpy.data.collections['Glove_Build']; M=bpy.data.materials
 for nm,mat,rt in (('GloveFront_Clean',M['Tan'],.42),('GloveBack_Clean',M['Tan'],.42),('Ribbons_Front',M['Black'],1)):
     o=bpy.data.objects.get(nm)

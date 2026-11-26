@@ -1,5 +1,5 @@
 import bpy, bmesh
-D = r"d:/Blender/blender-mcp/Projects/NewCupProject/GrinchCup"
+D = r"G:/Blender/blender-mcp/Projects/NewCupProject/GrinchCup"
 for lid in ("Merry Grinchmas", "Mean One"):
     bpy.ops.wm.open_mainfile(filepath=f"{D}/Grinch Cap {lid}.blend")
     obs = [o for o in bpy.data.objects if o.type == 'MESH']

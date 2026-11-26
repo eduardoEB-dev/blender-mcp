@@ -11,7 +11,7 @@ def morph(a,r,op):
     f=np.max if op=='d' else np.min; fill=-1e9 if op=='d' else 1e9
     for k in range(r): a=f([_sh(a,dx,dz,fill) for dx,dz in (SQ if k%2 else PL)],axis=0)
     return a
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\head_top_work'
 ITER=int(globals().get('ITER',40)); PIN=float(globals().get('PIN',0.8)); APPLY=globals().get('APPLY',True)
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend') and bpy.context.mode=='OBJECT'
 bk=bpy.data.filepath.replace('.blend','_pre_face_smooth.blend')

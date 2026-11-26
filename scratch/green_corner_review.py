@@ -42,7 +42,7 @@ def review(prefix, objs):
             cam.location=loc
             cam.rotation_euler=(Vector(tgt)-Vector(loc)).to_track_quat('-Z','Y').to_euler()
             camdata.ortho_scale=scale
-            tmp.render.filepath="D:/Blender/blender-mcp/scratch/"+prefix+"_"+name+".png"
+            tmp.render.filepath="G:/Blender/blender-mcp/scratch/"+prefix+"_"+name+".png"
             bpy.ops.render.render(scene=tmp.name,write_still=True)
     finally:
         for obj in copied:

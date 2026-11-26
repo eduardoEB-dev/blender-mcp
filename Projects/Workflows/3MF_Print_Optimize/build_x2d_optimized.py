@@ -6,8 +6,8 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tmf_common import load, objects_cfg, plates, eff, non_manifold, world_parts
 
-X2D = r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\X2D"
-A1M = r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini.3mf"
+X2D = r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\X2D"
+A1M = r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini.3mf"
 
 STLS = [
     "CupHolder_1_BandBottom.stl",

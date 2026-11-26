@@ -1,7 +1,7 @@
 import bpy, numpy as np
 from mathutils import Matrix
 from mathutils.bvhtree import BVHTree
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_tongue_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_tongue_work"
 out=[bpy.data.filepath]
 D=bpy.data.objects['PlushDog']; MW=D.matrix_world
 me=D.data; dv=np.array([MW@x.co for x in me.vertices]); me.calc_loop_triangles()

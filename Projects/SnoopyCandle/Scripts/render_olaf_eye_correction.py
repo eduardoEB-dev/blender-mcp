@@ -1,7 +1,7 @@
 import bpy,zipfile,re,json,xml.etree.ElementTree as E
 from pathlib import Path
 from mathutils import Matrix,Vector
-W=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_print-optimize');OUT.mkdir(exist_ok=True)
+W=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_print-optimize');OUT.mkdir(exist_ok=True)
 # Render the rebuilt package's actual transforms and filament assignments.
 z=zipfile.ZipFile(W.parent.parent/'STL/Olaf/OlafCandleHolder_X2D_optimized.3mf');main=z.read('3D/3dmodel.model').decode();ms=E.fromstring(z.read('Metadata/model_settings.config'));z.close()
 def meta(o,k):return next((m.get('value') for m in o.findall('metadata') if m.get('key')==k),None)

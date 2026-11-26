@@ -15,6 +15,6 @@ for name in ['_TMP_Hat_GreenCurve']:
     ts=ts.reshape(-1,3)
     bbox=(co[:,0]>403)&(co[:,0]<431)&(co[:,1]>-56)&(co[:,1]<-38)&(co[:,2]>257)&(co[:,2]<277)
     xyz=co[ts[np.any(bbox[ts],axis=1)]]
-    np.save('D:/Blender/blender-mcp/scratch/green_'+name+'.npy',xyz)
+    np.save('G:/Blender/blender-mcp/scratch/green_'+name+'.npy',xyz)
     print(name,len(xyz))
 

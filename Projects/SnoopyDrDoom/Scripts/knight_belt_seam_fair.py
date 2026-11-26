@@ -1,7 +1,7 @@
 # After knight_belt_seam.py: smooth Body_Lower skin over old notch outlines, below seam only.
 import bpy, bmesh, json, math
 import numpy as np
-A = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+A = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 D = json.load(open(A + "knight_belt.json")); Sm = json.load(open(A + "knight_belt_seam.json"))
 sb = D['bot']; c = D['c']; TH = np.array(Sm['th']); HS = np.array(Sm['h'])
 L = bpy.data.objects['Body_Lower']; bm = bmesh.new(); bm.from_mesh(L.data)

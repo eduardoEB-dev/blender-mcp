@@ -7,7 +7,7 @@
 import bmesh, math, os
 import numpy as np
 from mathutils import Matrix
-MAIN = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
+MAIN = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
 assert os.path.normcase(bpy.data.filepath) == os.path.normcase(MAIN)
 BELLY = [(38, 36.0), (50, 33.0), (62, 28.0), (74, 24.0), (86, 20.0), (95, 18.0)]
 ARM_R = [(86, 9.0), (72, 10.0), (60, 11.0), (50, 11.5)]

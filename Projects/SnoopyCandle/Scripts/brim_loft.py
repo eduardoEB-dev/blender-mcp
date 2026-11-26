@@ -2,7 +2,7 @@
 # Seam traced on PlushHat edges through Parts/Brim.md picks; skin split along it; both pieces closed by ONE lofted face
 # between top-crease and underside halves of the seam (triangles use only seam verts -> coarse, no new interior geometry).
 #   .venv python brim_loft.py <hat_src.npz> <out.npz>
-import sys; sys.path.insert(0, r"D:\Blender\blender-mcp\Projects\Workflows\Seam Cut")
+import sys; sys.path.insert(0, r"G:\Blender\blender-mcp\Projects\Workflows\Seam Cut")
 import numpy as np, sc_core
 from collections import Counter
 src, outp = sys.argv[1], sys.argv[2]
@@ -19,7 +19,7 @@ for (a, b), ks in [(e, ks) for e, ks in edge_use(F).items() if len(ks) > 2]:
     if t1[(i + 1) % 3] == b: F[k1] = [c, a, dd]; F[k2] = [c, dd, b]
     else: F[k1] = [c, b, dd]; F[k2] = [c, dd, a]
     print(f"src fix: flipped diagonal at {V[a].round(2).tolist()}")
-Q = np.asarray(sc_core.order_picks(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Parts\Brim.md")["points"])
+Q = np.asarray(sc_core.order_picks(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Parts\Brim.md")["points"])
 # tips trimmed (Brim.md): densify straight across gaps > 3 mm so the trace cuts across the tip instead of following the crease round the lobe/tail
 QQ = []
 for a_, b_ in zip(Q, np.r_[Q[1:], Q[:1]]):

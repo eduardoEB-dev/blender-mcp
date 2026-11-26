@@ -3,7 +3,7 @@
 import numpy as np, sys
 from scipy import ndimage as nd
 from skimage import measure
-D=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"; CLR=0.12; SP=0.12
+D=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"; CLR=0.12; SP=0.12
 def sdf(mask,st):
     s=(nd.distance_transform_edt(~mask)-nd.distance_transform_edt(mask))*st
     return nd.gaussian_filter(s,1.5)

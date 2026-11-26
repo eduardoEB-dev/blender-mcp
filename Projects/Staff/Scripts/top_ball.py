@@ -1,7 +1,7 @@
 # Top ball: Ø31.75 sphere sitting directly on connector ring (no collar); 2 mm 45° foot cone = print-safe underside.
 # Pin hole from below. Prints upright, no supports.
 import bpy, math, os
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
 
 c = coll("Staff")
 R = TOP_BALL_D / 2

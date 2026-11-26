@@ -1,7 +1,7 @@
 import bpy, os, math
 
-PNG_SRC = r"d:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\BuzzChestPlate.png"
-OUT_DIR  = r"d:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\Buzz_SVGs"
+PNG_SRC = r"G:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\BuzzChestPlate.png"
+OUT_DIR  = r"G:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\Buzz_SVGs"
 
 # Get PNG dimensions
 img = bpy.data.images.load(PNG_SRC)

@@ -6,7 +6,7 @@ o=bpy.data.objects['_SC_Rest_Rebuild'];edit=o.mode=='EDIT'
 if edit:bpy.ops.object.mode_set(mode='OBJECT')
 bm=bmesh.new();bm.from_mesh(o.data);M=o.matrix_world;Mi=M.inverted();verts=list(bm.verts);kd=KDTree(len(verts))
 for i,v in enumerate(verts):kd.insert(M@v.co,i)
-kd.balance();D=np.load('D:/Blender/blender-mcp/scratch/seal_v2_target.npz');layers=np.concatenate([D['P'][None,:,:],D['rows']],axis=0)
+kd.balance();D=np.load('G:/Blender/blender-mcp/scratch/seal_v2_target.npz');layers=np.concatenate([D['P'][None,:,:],D['rows']],axis=0)
 pairs=[];distances=[]
 for a,b in [(2972,2973),(3094,3095)]:
  for row in layers:

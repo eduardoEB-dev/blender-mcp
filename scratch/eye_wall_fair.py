@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,heapq,json
 from mathutils import Vector
-p=np.load(r'D:\Blender\blender-mcp\scratch\eye_wall_loops.npz');a=np.load(r'D:\Blender\blender-mcp\scratch\eye_side_adjustment.npz');src=np.load(r'D:\Blender\blender-mcp\scratch\EyeL_black_side_source.npz');w=src['w'];n=src['n'];left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black'];bm=bmesh.new();bm.from_mesh(bpy.data.objects['EyeL_black_SIDE_BACKUP'].data);tag=bm.faces.layers.int.new('eye_side_wall');origid=bm.verts.layers.int.new('eye_original_index');bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();fs=[bm.faces[int(i)] for i in p['faces']];
+p=np.load(r'G:\Blender\blender-mcp\scratch\eye_wall_loops.npz');a=np.load(r'G:\Blender\blender-mcp\scratch\eye_side_adjustment.npz');src=np.load(r'G:\Blender\blender-mcp\scratch\EyeL_black_side_source.npz');w=src['w'];n=src['n'];left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black'];bm=bmesh.new();bm.from_mesh(bpy.data.objects['EyeL_black_SIDE_BACKUP'].data);tag=bm.faces.layers.int.new('eye_side_wall');origid=bm.verts.layers.int.new('eye_original_index');bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();fs=[bm.faces[int(i)] for i in p['faces']];
 for i,v in enumerate(bm.verts):v[origid]=i
 wall={v.index for f in fs for v in f.verts};adj={i:[] for i in wall}
 for e in {e for f in fs for e in f.edges}:
@@ -48,4 +48,4 @@ for obj,mirror in [(left,False),(right,True)]:
  mesh.normals_split_custom_set(normals);mesh.attributes.remove(flags);mesh.attributes.remove(mesh.attributes['eye_original_index']);mesh.update()
 report={'objects':['EyeL_black','EyeR_black'],'vertices_each':len(new.vertices),'wall_vertices_smoothed_each':int(sum(weight>0)),'vertices_fixed_each':int(sum(weight==0)),'front_seam_vertices_fixed':int(sum(weight[p['front']]==0)),'white_domes':'unchanged','back_outline_vertices_each':len(p['back']),'max_outline_move_mm':float(np.linalg.norm(delta,axis=1).max()),'nonmanifold_edges':0,'parts_separate':True,'head_cuts':'none','method':'fair oval perimeter, local geodesic fade along original sidewall; front rim and all other vertices pinned'}
 for o in [left,right]:o['side_smoothing_report']=json.dumps(report)
-print(json.dumps(report));open(r'D:\Blender\blender-mcp\scratch\eye_side_report.json','w').write(json.dumps(report,indent=2))
+print(json.dumps(report));open(r'G:\Blender\blender-mcp\scratch\eye_side_report.json','w').write(json.dumps(report,indent=2))

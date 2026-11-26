@@ -4,7 +4,7 @@ fitted parts for the pocket assessment."""
 import bpy, json, sys
 from pathlib import Path
 here = Path(__file__).parent
-SRC = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle.blend"
+SRC = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle.blend"
 assert bpy.data.filepath.lower() == SRC.lower()
 KEEP = ["_TMP_Head_V5SmoothEyes_UpperFace", "V5_PlushTongue", "V5_PlushNose", "V5_PlushEarL", "V5_PlushEarR",
         "V5_EyeL_black", "V5_EyeL_dome", "V5_EyeR_black", "V5_EyeR_dome", "V5_PlushArmL", "V5_PlushArmR"]

@@ -1,5 +1,5 @@
 # Patch 2: close belly / under-mitten hole (+ tiny pinch next to it), -X side. Run after patch1 (edited mesh, no re-import).
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
 o = bpy.data.objects["Remix"]
 bm = bmesh.new(); bm.from_mesh(o.data)
 for loop in boundary_loops(bm):

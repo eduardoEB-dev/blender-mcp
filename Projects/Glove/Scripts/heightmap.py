@@ -1,6 +1,6 @@
 """STL -> front/back height maps at 0.1 mm (front = -Y, X right, Z up), scaled to 101.6 tall."""
 import numpy as np, struct, os
-ROOT=r'D:/Blender/blender-mcp/Projects/Glove'
+ROOT=r'G:/Blender/blender-mcp/Projects/Glove'
 p=ROOT+'/STL/baseball glove 3d model.stl'
 n=struct.unpack('<I',open(p,'rb').read(84)[80:84])[0]
 a=np.memmap(p,dtype=np.dtype([('n','<3f4'),('v','<9f4'),('a','<u2')]),mode='r',offset=84,shape=(n,))

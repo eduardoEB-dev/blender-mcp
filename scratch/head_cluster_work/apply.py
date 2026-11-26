@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work');head=bpy.data.objects['PlushDog'];source=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];bm=bmesh.new();bm.from_mesh(source.data);mark=bm.verts.layers.int.new('cluster_patch_normal');
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work');head=bpy.data.objects['PlushDog'];source=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];bm=bmesh.new();bm.from_mesh(source.data);mark=bm.verts.layers.int.new('cluster_patch_normal');
 for v in bm.verts:v[mark]=-1
 bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();original=list(bm.verts);originalpos={v:v.co.copy() for v in original};Mi=head.matrix_world.inverted();prepared=[];normaldata=[];offset=0
 for label in json.load(open(W/'config.json')):

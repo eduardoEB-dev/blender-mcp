@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_tongue-split"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_tongue-split"
 sc=bpy.context.scene; t=bpy.data.objects['PlushTongue']; d=bpy.data.objects['PlushDog']
 allm=[x for x in sc.objects if x.type=='MESH' and not x.hide_render]; hr={x.name:x.hide_render for x in allm}
 t.color=(0.9,0.2,0.25,1); 

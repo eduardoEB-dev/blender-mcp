@@ -27,7 +27,7 @@ Pasting into chat (old way) still works: Claude appends each paste as a batch to
 
 ## Tools
 
-All in `D:\Blender\blender-mcp\Projects\Workflows\Seam Cut\`. Start with `python -I`; the CLI re-runs itself in `.venv` (numpy, scipy, scikit-image, pyamg).
+All in `G:\Blender\blender-mcp\Projects\Workflows\Seam Cut\`. Start with `python -I`; the CLI re-runs itself in `.venv` (numpy, scipy, scikit-image, pyamg).
 
 | File | Use |
 |---|---|

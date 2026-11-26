@@ -16,7 +16,7 @@ Target look: the ears in `Projects\SnoopyCandle\Blender\SnoopyCandle_V4.blend` (
 
 ## Tools
 
-Everything is in `D:\Blender\blender-mcp\Projects\Workflows\Smooth Surface\`. Run with `python -I`.
+Everything is in `G:\Blender\blender-mcp\Projects\Workflows\Smooth Surface\`. Run with `python -I`.
 
 | File | Use |
 |---|---|

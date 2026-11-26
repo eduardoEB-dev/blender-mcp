@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,json,os
 from mathutils import Vector
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend') and bpy.context.mode=='OBJECT'
 o=bpy.data.objects['EyeL_black']
 if not o.get('eyeL_taper_source_mesh'):

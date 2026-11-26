@@ -12,8 +12,8 @@ This is an **execution task**, not just a planning or research task. Produce act
 
 - OS: Windows
 - Blender: `C:\Program Files\Blender Foundation\Blender 5.1\blender.exe`
-- Workspace: `D:\Blender\blender-mcp`
-- Project: `D:\Blender\blender-mcp\Projects\Teddy Candle`
+- Workspace: `G:\Blender\blender-mcp`
+- Project: `G:\Blender\blender-mcp\Projects\Teddy Candle`
 
 Use Blender's background/headless Python interface. Do not use the live Blender MCP connection.
 
@@ -35,11 +35,11 @@ These are read-only references. Do not modify shared skills, workflows, configur
 
 **Genuine source STL:**
 
-`D:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl`
+`G:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl`
 
 **Tripo segmentation reference:**
 
-`D:\Blender\blender-mcp\Projects\Teddy Candle\GLB\teddy bear 3d model.glb`
+`G:\Blender\blender-mcp\Projects\Teddy Candle\GLB\teddy bear 3d model.glb`
 
 Ear.L corresponds to the +X-side ear, identified as `tripo_part_8` in the GLB.
 
@@ -59,7 +59,7 @@ Its height is approximately 1 Blender coordinate unit, representing a 100 mm int
 
 Create and use:
 
-`D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\codex_earL_benchmark_2026-11-22`
+`G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\codex_earL_benchmark_2026-11-22`
 
 Organize it into:
 

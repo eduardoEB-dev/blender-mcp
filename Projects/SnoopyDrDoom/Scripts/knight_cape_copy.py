@@ -2,7 +2,7 @@
 # Source: edge tip traced by slices along SRC path. Piece = Ref inside a box swept along that tip, warped onto target spine.
 # Base mesh = Knight_Work_preedgeL (no tusk). Globals: APPLY.
 import bpy, bmesh, json, math, numpy as np
-HERE = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+HERE = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 P_ = json.load(open(HERE + r"\knight_band_restore.json"))['L']; CP = P_['copy']
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)
 u = np.cross([0, 0, 1.], n); u /= np.linalg.norm(u); v = np.cross(n, u); sc = bpy.context.scene

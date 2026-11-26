@@ -1,5 +1,5 @@
 # polar profile cutter: per angle, round bottom outer corner (R) + soften band-top convex corner (gauss min). base _TMP_HatSlope -> _TMP_HatSlopeR
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
 import math
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
@@ -88,7 +88,7 @@ if sv<0: K.data.flip_normals(); K.data.update()
 st=stats(K)
 print(st)
 Rr=mk('_TMP_HatSlopeR',boolean(base,K,'DIFFERENCE')); print(stats(Rr))
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 r=comps_info(Rr); print("comps",len(r),"crumb vol",sum(x[0] for x in r[1:]))
 if len(r)>1:
     drop=set(i for _,_,_,ids in r[1:] for i in ids)

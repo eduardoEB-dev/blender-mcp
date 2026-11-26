@@ -2,7 +2,7 @@ import bpy,bmesh,json,numpy as np
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-ROOT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+ROOT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 hat=bpy.data.objects['_SC_Rest']
 if bpy.context.mode!='OBJECT':bpy.ops.object.mode_set(mode='OBJECT')
 path=Path(bpy.data.filepath);backup=path.with_name('SnoopyCandle_V4_pre_internal_brim_joint.blend')

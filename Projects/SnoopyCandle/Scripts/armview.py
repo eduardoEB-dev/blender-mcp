@@ -2,7 +2,7 @@
 # Globals: NAME, OBJS (names to show), TARGET, ORTHO, VIEWS {name:(az,el)}, ZEBRA (0/1), ZK stripe count
 import bpy, math, os
 from mathutils import Vector
-sc = bpy.context.scene; OUT = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
+sc = bpy.context.scene; OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
 show = set(OBJS); hid = {}
 for ob in bpy.data.objects:
     if ob.type == 'MESH': hid[ob.name] = ob.hide_render; ob.hide_render = ob.name not in show

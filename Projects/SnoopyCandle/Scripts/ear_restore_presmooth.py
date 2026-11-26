@@ -1,6 +1,6 @@
 # Restore EAR mesh from Blender/PreSmooth/<EAR>_presmooth.stl (world coords), welding by exact position.
 import bpy, numpy as np, struct, bmesh
-EAR=globals()['EAR']; p=rf"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\PreSmooth\{EAR}_presmooth.stl"
+EAR=globals()['EAR']; p=rf"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\PreSmooth\{EAR}_presmooth.stl"
 raw=open(p,'rb').read()
 if raw[:5]==b'solid' and b'facet' in raw[:300]:
     import re; tri=np.array(re.findall(rb'vertex\s+(\S+)\s+(\S+)\s+(\S+)',raw),float).reshape(-1,3,3)

@@ -1,6 +1,6 @@
 import numpy as np, json, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from scipy.spatial import cKDTree
-P=np.array(json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Parts/hoodieHorizontal.md')))
+P=np.array(json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Parts/hoodieHorizontal.md')))
 def sec(V,F,axis,val):
     s=V[:,axis]-val; sf=s[F]; m=(sf.min(1)<0)&(sf.max(1)>0); out=[]
     for f in F[m]:

@@ -1,7 +1,7 @@
 import bpy,math
 from mathutils import Vector
 assert bpy.data.filepath.endswith('GloveV2.blend')
-O='D:/Blender/blender-mcp/Projects/Glove/Images/V2/'
+O='G:/Blender/blender-mcp/Projects/Glove/Images/V2/'
 sc=bpy.context.scene; r=sc.render; r.engine='BLENDER_WORKBENCH'; r.resolution_x=r.resolution_y=800; r.image_settings.file_format='PNG'
 s=sc.display.shading; s.light='STUDIO'; s.color_type='MATERIAL'; s.show_shadows=True; s.show_cavity=True; s.cavity_type='BOTH'
 cam=bpy.data.objects.get('_cam') or bpy.data.objects.new('_cam',bpy.data.cameras.new('_cam'))

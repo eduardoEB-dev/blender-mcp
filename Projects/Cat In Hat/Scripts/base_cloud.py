@@ -4,7 +4,7 @@
 import bpy, bmesh, math, random
 from mathutils import Vector
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 SEED = 7
 MOUND_BACK = 18.0                  # rear mound top shift back (+Y), curved (replaces straight MOUND_TILT lean)
 

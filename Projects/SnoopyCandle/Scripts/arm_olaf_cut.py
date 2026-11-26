@@ -2,7 +2,7 @@
 # Cutters from olaf_arm_cutter.py. One object per arm, in place, same transform as PlushDog.
 import bpy, bmesh, numpy as np, os
 from pathlib import Path
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
 path=Path(bpy.data.filepath); assert path.name=='SnoopyCandle_V4.blend', path
 if bpy.context.object and bpy.context.object.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 bk=path.with_name('SnoopyCandle_V4_pre_arm_split.blend')

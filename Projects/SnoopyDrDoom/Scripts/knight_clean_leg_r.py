@@ -1,6 +1,6 @@
 # Leg R piece from the whole original: same plane + keys as knight_leg_cut.py. New objects Clean_Leg_R + GlueKey_Clean_Leg_R1/2 in collection Clean, in place.
 TARGETS = ['Knight_Clean']; LEG_NAME = 'Clean_Leg_R'
-src = open(r"D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_leg_cut.py", encoding='utf-8').read().replace("bpy.ops.object.mode_set(mode='OBJECT')", "pass")
+src = open(r"G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_leg_cut.py", encoding='utf-8').read().replace("bpy.ops.object.mode_set(mode='OBJECT')", "pass")
 exec(src, globals())
 col = bpy.data.collections['Clean']
 for n in ('Clean_Leg_R', 'GlueKey_Clean_Leg_R1', 'GlueKey_Clean_Leg_R2'):

@@ -14,4 +14,4 @@ k=bpy.data.objects['Knight_Work_preflap']
 print('before restore',len(bpy.data.objects['Knight_Work'].data.vertices))
 import bmesh as _b
 _m=_b.new(); _m.from_mesh(k.data); _m.to_mesh(bpy.data.objects['Knight_Work'].data); _m.free()
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_flap_fix.py",encoding='utf-8').read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_flap_fix.py",encoding='utf-8').read())

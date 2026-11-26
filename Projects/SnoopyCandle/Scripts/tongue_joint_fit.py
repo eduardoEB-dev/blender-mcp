@@ -60,6 +60,6 @@ T['joint_smoothed']=True
 for o in [new,body,cut]:bpy.data.objects.remove(o,do_unlink=True)
 bd.free();bt.free();cutbm.free()
 bpy.ops.wm.save_mainfile()
-Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_tongue_work\fit_result.json').write_text(json.dumps(report,indent=2))
+Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_tongue_work\fit_result.json').write_text(json.dumps(report,indent=2))
 print(json.dumps(report,indent=2))
 

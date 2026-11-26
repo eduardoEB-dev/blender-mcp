@@ -180,7 +180,7 @@ Keep across all steps: 91.9 W x 20 D max x 101.6 H, front + back halves printed 
 
 Step 1 status (2026-11-04): pass 3, whole front laced, **awaiting user OK**. Not done: back laces (`Laces_Back.svg`), side SVGs unused.
 - Pass 2 rejected on right dash row (too high, thin, spread) + left/bottom missing
-- SVGs: `D:\gimp-mcp\Projects\BetterResolution\Glove\SVG\Laces\Final`. Fused silhouettes, so not used as outlines. `lace_warp.py` + `lace_mask.npz` now only widen the fill area
+- SVGs: `G:\gimp-mcp\Projects\BetterResolution\Glove\SVG\Laces\Final`. Fused silhouettes, so not used as outlines. `lace_warp.py` + `lace_mask.npz` now only widen the fill area
 - `Scripts/ref_warp.py`: warps FrontView photo to body (pocket corners, X's, slit ends, loop) -> `ref_warp.npy` + mm grids. Trace here. Never pin the warp to guessed lace positions
 - `Scripts/lace_paths.py`: TOP, RIGHT, LOWER centerlines + CREASE valleys for dash rows. Side wraps = rhythm from photo, not exact
 - `Scripts/clean_body.py`: strokes + mask filled, right flank low-passed, creases cut, overshoot rolled off above 10.5 -> `maps_clean.npz`, `STL/Glove*_Clean_raw.stl`

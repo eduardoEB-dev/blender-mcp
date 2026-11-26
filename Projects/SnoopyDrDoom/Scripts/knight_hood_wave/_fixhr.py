@@ -1,5 +1,5 @@
 import bpy,json
-d=json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/_hr.json'))
+d=json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/_hr.json'))
 ch=[]
 for o in bpy.data.objects:
     if o.name in d and o.hide_render!=d[o.name]:o.hide_render=d[o.name];ch.append(o.name)

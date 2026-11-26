@@ -2,7 +2,7 @@
 # Strip region per y: zlow(y)-PAD .. zup(y)+PAD from loop extremes. Height field |x|(y,z) grid H, dense biharmonic over strip,
 # verts set onto solved surface (soft edge), Laplacian seam band SEAM mm. Both sides.
 import numpy as np
-if "LOOP" not in globals(): exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\dent3_loop.py").read())
+if "LOOP" not in globals(): exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\dent3_loop.py").read())
 o = bpy.data.objects["Remix"]; assert o.mode == 'OBJECT'
 me = o.data; n = len(me.vertices)
 co = np.empty(n * 3); me.vertices.foreach_get("co", co); co = co.reshape(-1, 3); co0 = co.copy()

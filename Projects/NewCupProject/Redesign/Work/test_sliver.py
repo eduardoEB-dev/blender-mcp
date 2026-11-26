@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0, r"D:/Blender/blender-mcp/Projects/NewCupProject/Redesign/Scripts")
+import sys; sys.path.insert(0, r"G:/Blender/blender-mcp/Projects/NewCupProject/Redesign/Scripts")
 import bpy, bmesh
 from mathutils.geometry import normal, area_tri
 ob = bpy.data.objects["Cup_v3"]

@@ -2,7 +2,7 @@ import bpy, bmesh, json
 from collections import defaultdict
 
 bpy.ops.wm.read_factory_settings()
-bpy.ops.wm.stl_import(filepath='D:/Blender/blender-mcp/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/inputs/TeddyFull_orig.stl')
+bpy.ops.wm.stl_import(filepath='G:/Blender/blender-mcp/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/inputs/TeddyFull_orig.stl')
 
 # find the imported mesh object (largest vertex count = comp0)
 mesh_objs = [o for o in bpy.data.objects if o.type == 'MESH']
@@ -45,7 +45,7 @@ report = {
     'nm_samples': nm_samples,
     'open_z_dist': dict(z_dist)
 }
-out = 'D:/Blender/blender-mcp/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/diag.json'
+out = 'G:/Blender/blender-mcp/Projects/Teddy Candle/Tests/qwen_earL_benchmark_2026-11-21/scratch/diag.json'
 with open(out, 'w') as f:
     json.dump(report, f)
 print('DONE')

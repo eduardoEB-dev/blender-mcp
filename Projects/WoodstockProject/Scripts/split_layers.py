@@ -1,7 +1,7 @@
 import bpy, numpy as np, os
 
-PNG_SRC = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\WoodstockFlying.png"
-OUT_DIR  = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Layers"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\WoodstockFlying.png"
+OUT_DIR  = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Layers"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # ---------- load full-res image ----------

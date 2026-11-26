@@ -1,9 +1,9 @@
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 SAVE=dict(globals())
 # rebuild raw loft (no trim) by running s23 with TRIM=() into a separate obj
 TRIM=()
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/ear_top_work/s23.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/ear_top_work/s23.py").read())
 RAW=D['_TMP_Loft']; RAW.name='_TMP_LoftRaw'
 for nm_ in ('V5_HatCuff','V5_HatRest','V5_Brim','V5_PlushDog_Rebuild','V5_PlushEarR'):
     m=boolean(RAW,D[nm_],'INTERSECT'); o=mk('_TMP_X_'+nm_,m)

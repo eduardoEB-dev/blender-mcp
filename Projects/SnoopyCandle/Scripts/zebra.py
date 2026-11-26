@@ -20,7 +20,7 @@ for ob in bpy.data.objects:
     if ob.type == 'MESH' and ob is not z: hidden[ob.name] = ob.hide_render; ob.hide_render = True
 eng = sc.render.engine; sc.render.engine = 'BLENDER_EEVEE_NEXT' if 'BLENDER_EEVEE_NEXT' in [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items] else 'BLENDER_EEVEE'
 cam = bpy.data.objects["PreviewCam"]; cam.data.ortho_scale = ORTHO; sc.camera = cam
-T = Vector(TARGET); OUT = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
+T = Vector(TARGET); OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
 for v, (az, el) in VIEWS.items():
     a, e = math.radians(az), math.radians(el)
     cam.location = T + 300 * Vector((math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e)))

@@ -3,7 +3,7 @@ from pathlib import Path
 import copy,json,re,uuid,zipfile,hashlib
 import numpy as np
 import xml.etree.ElementTree as E
-ROOT=Path(r'D:\Blender\blender-mcp');W=ROOT/'Projects/SnoopyCandle/Scripts/olaf_print_work';WORK=W/'eye_color_fix';WORK.mkdir(exist_ok=True)
+ROOT=Path(r'G:\Blender\blender-mcp');W=ROOT/'Projects/SnoopyCandle/Scripts/olaf_print_work';WORK=W/'eye_color_fix';WORK.mkdir(exist_ok=True)
 FINAL=ROOT/'Projects/SnoopyCandle/STL/Olaf/OlafCandleHolder_X2D_optimized.3mf'
 backup=WORK/'OlafCandleHolder_X2D_before_eye_color_fix.3mf'
 if not backup.exists():backup.write_bytes(FINAL.read_bytes())

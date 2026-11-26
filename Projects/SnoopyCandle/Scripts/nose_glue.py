@@ -1,6 +1,6 @@
 import bpy, bmesh, json, re, numpy as np
 from mathutils import Vector, Matrix
-t=open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Parts\Nose.md").read()
+t=open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Parts\Nose.md").read()
 P=np.array(sum([json.loads(m.group(0)) for m in re.finditer(r"\[\[.*?\]\]",t,re.S)],[]))
 c=P.mean(0);u,s,vt=np.linalg.svd(P-c);n=vt[2]
 if n[1]>0: n=-n

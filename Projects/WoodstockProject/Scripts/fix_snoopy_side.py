@@ -1,7 +1,7 @@
 import bpy, numpy as np, os
 
-PNG_SRC = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.png"
-OUT_SVG = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.svg"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.png"
+OUT_SVG = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide.svg"
 
 orig = bpy.data.images.load(PNG_SRC)
 W, H = orig.size
@@ -56,7 +56,7 @@ with open(OUT_SVG, 'w', encoding='utf-8') as f:
 print(f"-> {OUT_SVG}  ({os.path.getsize(OUT_SVG)//1024} KB, {len(paths):,} paths)")
 
 # preview PNG of the cleaned mask, for visual verification
-PREVIEW = r"d:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide_preview.png"
+PREVIEW = r"G:\Blender\blender-mcp\Projects\WoodstockProject\Images\SnoopySide_preview.png"
 out_img = bpy.data.images.new("preview", width=W, height=H, alpha=True)
 arr = np.zeros((H, W, 4), dtype=np.float32)
 arr[..., 0] = avg[0]; arr[..., 1] = avg[1]; arr[..., 2] = avg[2]

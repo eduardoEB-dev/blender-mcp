@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
 sc=bpy.context.scene; D=bpy.data.objects['PlushDog']; R,L=bpy.data.objects['PlushArmR'],bpy.data.objects['PlushArmL']
 allm=[x for x in sc.objects if x.type=='MESH' and not x.hide_render]
 col={x.name:tuple(x.color) for x in (D,R,L)}

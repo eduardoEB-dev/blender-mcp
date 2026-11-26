@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,json
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend') and bpy.context.mode=='OBJECT'
-left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black'];adjust=np.load(r'D:\Blender\blender-mcp\scratch\eye_side_adjustment.npz');delta=adjust['delta'];allowed=adjust['allowed']
+left=bpy.data.objects['EyeL_black'];right=bpy.data.objects['EyeR_black'];adjust=np.load(r'G:\Blender\blender-mcp\scratch\eye_side_adjustment.npz');delta=adjust['delta'];allowed=adjust['allowed']
 assert len(delta)==len(left.data.vertices)==len(right.data.vertices)
 for name in ['EyeL_black','EyeR_black','EyeL_dome','EyeR_dome']:
  src=bpy.data.objects[name];backupname=name+'_SIDE_BACKUP';assert not bpy.data.objects.get(backupname),'Refusing repeated side pass'
@@ -19,4 +19,4 @@ for obj,flip in [(left,False),(right,True)]:
   if any(allowed[i] for i in f.vertices):
    depth=np.array([(obj.matrix_world@obj.data.vertices[i].co)[:] for i in f.vertices])@np.array([-.25256 if flip else .25256,.91693,-.30897]);f.use_smooth=bool(np.ptp(depth)>.003)
  row={'object':obj.name,'vertices_changed':int(sum(allowed)),'vertices_fixed':int(sum(~allowed)),'max_displacement_mm':float(np.linalg.norm(change,axis=1).max()),'nonmanifold_edges':bad,'front_eyelid_details':'fixed','domes':'unchanged'};obj['side_smoothing_report']=json.dumps(row);report.append(row)
-print(json.dumps(report));open(r'D:\Blender\blender-mcp\scratch\eye_side_report.json','w').write(json.dumps(report,indent=2))
+print(json.dumps(report));open(r'G:\Blender\blender-mcp\scratch\eye_side_report.json','w').write(json.dumps(report,indent=2))

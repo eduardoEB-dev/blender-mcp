@@ -23,5 +23,5 @@ for name in ['EyeL_black','EyeL_dome','EyeR_black','EyeR_dome','PlushNose','Glue
  report.append({'part':name,'interference_volume_mm3':volume,'intersection_faces':faces});print('FIT',json.dumps(report[-1]))
 assert all(r['interference_volume_mm3']<.001 for r in report),'Part interference detected'
 head['glue_fit_clearance_mm']=.2;head['glue_fit_cuts_report']=json.dumps(report);head['seat_boolean_report']='Eye and nose seats cut with nominal 0.2 mm glue clearance; fitted parts restored'
-open(r'D:\Blender\blender-mcp\scratch\glue_fit_report.json','w').write(json.dumps({'clearance_mm':.2,'fits':report,'groove_vertices':len(pinned),'groove_max_difference_mm':max(errs),'backup':backup.name},indent=2))
+open(r'G:\Blender\blender-mcp\scratch\glue_fit_report.json','w').write(json.dumps({'clearance_mm':.2,'fits':report,'groove_vertices':len(pinned),'groove_max_difference_mm':max(errs),'backup':backup.name},indent=2))
 print('VERIFIED')

@@ -1,7 +1,7 @@
 # Remix step 9b (after arm25.py): groove ring round new mitten bottom (deeper old-mitten cut) + faint vertical lines from collar
 # down body sides (edges of old arm cut strip, y ~-17 / ~+8). Weighted Laplacian, both sides; finger grooves + thumb masked.
 import numpy as np
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\arm25.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params/helpers
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\arm25.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params/helpers
 o = bpy.data.objects["Remix"]
 me = o.data; n = len(me.vertices)
 co = np.empty(n * 3); me.vertices.foreach_get("co", co); co = co.reshape(-1, 3)

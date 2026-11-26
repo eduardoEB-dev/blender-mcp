@@ -22,5 +22,5 @@ xyz=np.array([list(v.co) for v in bm.verts])
 bm.verts.index_update()
 tris=np.array([[loop.vert.index for loop in tri] for tri in bm.calc_loop_triangles()])
 bbox=(xyz[:,0]>=410)&(xyz[:,0]<=431)&(xyz[:,1]>=-45)&(xyz[:,1]<=-27)&(xyz[:,2]>252)
-np.save('D:/Blender/blender-mcp/scratch/head_gap_head.npy',xyz[tris[np.any(bbox[tris],axis=1)]])
+np.save('G:/Blender/blender-mcp/scratch/head_gap_head.npy',xyz[tris[np.any(bbox[tris],axis=1)]])
 

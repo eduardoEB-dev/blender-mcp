@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from mathutils import Vector
 from mathutils.kdtree import KDTree
 src=bpy.data.objects['hat_seal_v2_prepared'];live=bpy.data.objects['_SC_Rest_Rebuild'];assert len(live.data.vertices)==1129794
-bm=bmesh.new();bm.from_mesh(src.data);M=src.matrix_world;Mi=M.inverted();data=np.load('D:/Blender/blender-mcp/scratch/seal_v2_target.npz');P=data['P'];rows=data['rows']
+bm=bmesh.new();bm.from_mesh(src.data);M=src.matrix_world;Mi=M.inverted();data=np.load('G:/Blender/blender-mcp/scratch/seal_v2_target.npz');P=data['P'];rows=data['rows']
 boundary={v for e in bm.edges if e.is_boundary for v in e.verts};vs=list(boundary);kd=KDTree(len(vs))
 for i,v in enumerate(vs):kd.insert(M@v.co,i)
 kd.balance();L=[]

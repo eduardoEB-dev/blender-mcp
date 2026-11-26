@@ -1,6 +1,6 @@
 import zipfile
-p1=r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\X2D\CatInHatCH_X2D_optimized.3mf"
-p2=r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini_optimized.3mf"
+p1=r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\X2D\CatInHatCH_X2D_optimized.3mf"
+p2=r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini_optimized.3mf"
 z1=zipfile.ZipFile(p1); z2=zipfile.ZipFile(p2)
 print("V1 ENTRIES:",z1.namelist())
 print("A1M ENTRIES:",z2.namelist())

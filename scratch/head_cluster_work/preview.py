@@ -1,7 +1,7 @@
 import bpy,numpy as np,json
 from pathlib import Path
 from mathutils import Vector
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work');out=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles');s=bpy.context.scene;r=s.render;sh=s.display.shading;state=(r.engine,r.filepath,r.resolution_x,r.resolution_y,r.resolution_percentage,s.camera,sh.light,sh.color_type);h={o:o.hide_render for o in s.objects};cam=bpy.data.objects.new('cluster_check_camera',bpy.data.cameras.new('cluster_check_camera'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=19
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work');out=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles');s=bpy.context.scene;r=s.render;sh=s.display.shading;state=(r.engine,r.filepath,r.resolution_x,r.resolution_y,r.resolution_percentage,s.camera,sh.light,sh.color_type);h={o:o.hide_render for o in s.objects};cam=bpy.data.objects.new('cluster_check_camera',bpy.data.cameras.new('cluster_check_camera'));s.collection.objects.link(cam);s.camera=cam;cam.data.type='ORTHO';cam.data.ortho_scale=19
 try:
  r.engine='BLENDER_WORKBENCH';sh.light='STUDIO';sh.color_type='SINGLE';r.resolution_x=r.resolution_y=950;r.resolution_percentage=100
  for label in json.load(open(W/'config.json')):

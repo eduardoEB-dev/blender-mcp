@@ -2,7 +2,7 @@ import bpy, math, os
 from mathutils import Vector
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 sc=bpy.context.scene
-out=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_eye-left'
+out=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_eye-left'
 cam=bpy.data.objects['PreviewCam']; oldcam=sc.camera
 old=(sc.render.engine,sc.render.resolution_x,sc.render.resolution_y,sc.render.resolution_percentage,sc.render.filepath)
 hr={o:o.hide_render for o in sc.objects if o.type=='MESH'}

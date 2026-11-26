@@ -15,4 +15,4 @@ for p in list(b.data.polygons)[::30]:
   gaps.append(hit[3]-.001);pts.append(list(center))
 report={'brim_underside_samples_over_head':len(gaps),'vertical_head_gap_mm_p0_p10_p50_p90_p100':np.percentile(gaps,[0,10,50,90,100]).tolist() if gaps else None,'head_top_z':max((d.matrix_world@Vector(p)).z for p in d.bound_box),'hat_bottom_z':min((h.matrix_world@Vector(p)).z for p in h.bound_box)}
 from pathlib import Path
-Path(r'D:/Blender/blender-mcp/scratch/brim_sandwich_check.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
+Path(r'G:/Blender/blender-mcp/scratch/brim_sandwich_check.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))

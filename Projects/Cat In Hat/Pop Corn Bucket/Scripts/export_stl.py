@@ -5,7 +5,7 @@ import bpy, bmesh, os
 from mathutils import Matrix
 
 TAG = globals().get("PB_TAG", "")              # "" = A1 mini, "_X2D" = X2D (see bucket.py)
-OUT = os.path.join(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL", {"": "A1 mini", "_X2D": "X2D"}[TAG])
+OUT = os.path.join(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL", {"": "A1 mini", "_X2D": "X2D"}[TAG])
 os.makedirs(OUT, exist_ok=True)
 PARTS = [("PopcornBucket" + TAG, "PopcornBucket%s_OnePiece" % TAG)] + \
         [("PB%s_%s" % (TAG, n), "Color_%d_%s" % (i, n)) for i, n in enumerate(

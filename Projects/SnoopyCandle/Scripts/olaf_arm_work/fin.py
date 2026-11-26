@@ -4,7 +4,7 @@ D=bpy.data.objects['PlushDog']; MW=np.array(D.matrix_world)
 v=np.array([x.co for x in D.data.vertices])@MW[:3,:3].T+MW[:3,3]
 for zc in (10,15,20,25,30):
     m=v[:,2]<zc; print('z<',zc,m.sum(),v[m].min(0).round(1) if m.any() else '',v[m].max(0).round(1) if m.any() else '')
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
 a=np.load(W+r"\footref_8.npz"); b=np.load(W+r"\footref_12.npz")
 bvh=BVHTree.FromPolygons([tuple(x) for x in b['v']],[tuple(x) for x in b['t']])
 av=a['v']; sel=av[:,0]>236

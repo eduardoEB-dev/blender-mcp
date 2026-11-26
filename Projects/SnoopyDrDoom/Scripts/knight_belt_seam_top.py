@@ -4,7 +4,7 @@
 import bpy, bmesh, json, math
 import numpy as np
 from mathutils import Vector, Matrix
-A = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+A = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 D = json.load(open(A + "knight_belt.json")); Sm = json.load(open(A + "knight_belt_seam_top.json"))
 st, sb = D['top'], D['bot']; c = D['c']; sc = bpy.context.scene
 ptop = lambda x, y: x * st[0] + y * st[1] + st[2]

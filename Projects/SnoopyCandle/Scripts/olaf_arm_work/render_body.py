@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"; PRE=globals().get('PRE','body_s25')
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"; PRE=globals().get('PRE','body_s25')
 sc=bpy.context.scene; A=bpy.data.objects['PlushDog']; B=bpy.data.objects['PlushDog_Smooth']
 allm=[x for x in sc.objects if x.type=='MESH' and not x.hide_render]
 for x in allm: x.hide_render=x not in (A,B)

@@ -1,8 +1,8 @@
 import bpy, numpy as np, os
 from collections import deque
 
-PNG_SRC = r"d:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\buzzBadge.png"
-OUT_DIR  = r"d:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\Buzz_SVGs\Buzz_Badge"
+PNG_SRC = r"G:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\buzzBadge.png"
+OUT_DIR  = r"G:\Blender\blender-mcp\CupProjects\Images\Toy_Story_Layers\Buzz_SVGs\Buzz_Badge"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Exclude "STAR COMMAND" text — keep top 70% of image height

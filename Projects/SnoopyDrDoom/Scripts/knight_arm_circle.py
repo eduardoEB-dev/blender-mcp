@@ -5,7 +5,7 @@
 import numpy as np, json
 from mathutils import Vector, Matrix
 
-SCRIPTS = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+SCRIPTS = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 PICK_KEY = globals().get("PICK_KEY", "arm_l_circle")
 D = globals().get("D", 30.0)
 POCKET, DEPTH, KEY_W, KEY_L = 6.0, 3.2, 5.7, 6.2

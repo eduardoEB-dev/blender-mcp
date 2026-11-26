@@ -2,7 +2,7 @@ import bpy, bmesh, json, math, mathutils
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
 assert bpy.data.filepath.endswith('Glove.blend')
-R='D:/Blender/blender-mcp/Projects/Glove/'
+R='G:/Blender/blender-mcp/Projects/Glove/'
 J=json.load(open(R+'Scripts/emblem.json')); FL=J['floor']; PC=(2.2,36.2); TB,TG=2.0,.6
 def solid(polys,z0,z1,name,mat):
     bm=bmesh.new()

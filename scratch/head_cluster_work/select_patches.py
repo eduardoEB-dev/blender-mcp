@@ -1,7 +1,7 @@
 import bpy,bmesh,numpy as np,json
 from pathlib import Path
 from collections import Counter
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work');o=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];bm=bmesh.new();bm.from_mesh(o.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();face_sets=[]
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work');o=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];bm=bmesh.new();bm.from_mesh(o.data);bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();face_sets=[]
 for label in json.load(open(W/'config.json')):
  a=np.load(W/(label+'_fit.npz'));allowed=set(int(i) for i in a['allowed']);fs={f for f in bm.faces if any(v.index in allowed for v in f.verts)};edges=[e for e in bm.edges if sum(f in fs for f in e.link_faces)==1];ad={}
  for e in edges:

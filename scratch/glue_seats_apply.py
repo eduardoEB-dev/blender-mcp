@@ -29,13 +29,13 @@ def difference(cutter):
  if old.users==0:bpy.data.meshes.remove(old)
  results.append({'cutter':cutter.name,'vertices':len(new.vertices),'volume_mm3':vol,'nonmanifold_edges':0});print('CUT',json.dumps(results[-1]))
 # Smooth, clearance-expanded insertion envelopes for the full eye assemblies.
-s=np.load(r'D:\Blender\blender-mcp\scratch\eye_clearance_cutter.npz');K=int(s['K']);F=[list(range(K-1,-1,-1)),list(range(K,2*K))]+s['side'].tolist();W=s['world']
+s=np.load(r'G:\Blender\blender-mcp\scratch\eye_clearance_cutter.npz');K=int(s['K']);F=[list(range(K-1,-1,-1)),list(range(K,2*K))]+s['side'].tolist();W=s['world']
 for side in ['L','R']:
  pts=W.copy()
  if side=='R':pts[:,0]=2*242.8679428100586-pts[:,0]
  c=poly_obj('_FIT_CUT_Eye'+side,pts,F);difference(c)
 # Parallel offset of the approved analytic nose surface, clipped behind the backing with a glue gap.
-f=np.load(r'D:\Blender\blender-mcp\scratch\nose_smooth_ellipsoid.npz');A=f['Aworld'];center=f['center'];n=f['n'];plane=float(f['plane']);fitMi=np.linalg.inv(f['M']);eig,U=np.linalg.eigh(A);T=U@np.diag(1/np.sqrt(eig))
+f=np.load(r'G:\Blender\blender-mcp\scratch\nose_smooth_ellipsoid.npz');A=f['Aworld'];center=f['center'];n=f['n'];plane=float(f['plane']);fitMi=np.linalg.inv(f['M']);eig,U=np.linalg.eigh(A);T=U@np.diag(1/np.sqrt(eig))
 bm=bmesh.new();bmesh.ops.create_uvsphere(bm,u_segments=192,v_segments=96,radius=1)
 for v in bm.verts:
  q=center+T@np.array(v.co[:]);normal=A@(q-center);normal/=np.linalg.norm(normal);v.co=Vector(q+.205*normal)
@@ -71,5 +71,5 @@ for e in bm.edges:
   e.smooth=bool(e.calc_face_angle(0)<np.deg2rad(28))
 bm.to_mesh(new);bm.free();new.update();validate(new,'final')
 head['glue_fit_clearance_mm']=.2;head['glue_fit_cuts_report']=json.dumps(results);head['seat_boolean_report']='Eye and nose clearance seats cut after user approval; parts returned to fitted frame'
-open(r'D:\Blender\blender-mcp\scratch\glue_fit_report.json','w').write(json.dumps({'clearance_mm':.2,'cutters':[c.name for c in cutters],'cuts':results,'backup':backup.name},indent=2))
+open(r'G:\Blender\blender-mcp\scratch\glue_fit_report.json','w').write(json.dumps({'clearance_mm':.2,'cutters':[c.name for c in cutters],'cuts':results,'backup':backup.name},indent=2))
 print('READY_FOR_VERIFICATION',len(new.vertices))

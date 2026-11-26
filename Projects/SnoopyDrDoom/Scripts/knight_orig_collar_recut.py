@@ -12,7 +12,7 @@ assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 assert bpy.context.mode == 'OBJECT', bpy.context.mode
 O = bpy.data.objects['Original_DogKnight']; K = bpy.data.objects['Clean_Collar']; R0 = bpy.data.objects['_Restored']
 assert len(O.data.vertices) == NV0 and len(K.data.vertices) == NC0, (len(O.data.vertices), len(K.data.vertices))
-SD = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+SD = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 J = json.load(open(SD + r"\knight_collar_cut.json")); NJ = json.load(open(SD + r"\knight_neck_seam.json"))
 L = np.array(NJ['loop']); lc = L.mean(0); ln = np.linalg.svd(L - lc)[2][2]; ln *= np.sign(ln[2])
 cx, cy = J['centre']; th0 = np.array(J['theta_deg']); rw0 = np.array(J['r_wall']) + J['pad']; D = J['depth_below_neck_cap']; ZT = J['zt']

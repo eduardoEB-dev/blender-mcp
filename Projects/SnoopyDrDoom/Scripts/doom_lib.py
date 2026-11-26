@@ -3,8 +3,8 @@
 import bpy, bmesh, math
 from mathutils import Vector, Matrix
 
-CANDLE_V3 = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V3.blend"
-SNOOPY1 = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\ExampleSTL\Snoopy1.stl"
+CANDLE_V3 = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V3.blend"
+SNOOPY1 = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\ExampleSTL\Snoopy1.stl"
 REMIX_S = 8.7                       # candle remix: Snoopy1 x8.7, neck center -> x0 y0 (remix.py)
 NECK_C = (-7.75, -12.8)
 CANDLE_CUT_Z = 190.0                # candle head flat-top cut

@@ -9,5 +9,5 @@ bm.verts.ensure_lookup_table();bm.normal_update();w=np.array([(h.matrix_world@v.
 for i,p in enumerate(w):kd.insert(Vector(p),i)
 kd.balance();hits=[kd.find(Vector(p)) for p in pts];ids=[v[1] for v in hits];print('match',ids,'distances',[x[2] for x in hits]);N=h.matrix_world.to_3x3().inverted().transposed();normals=np.array([(N@bm.verts[i].normal).normalized()[:] for i in ids]);print('normals',normals.tolist())
 local=np.where(np.linalg.norm(w-pts.mean(0),axis=1)<9)[0];print('local vertices',len(local))
-h.data.calc_loop_triangles();np.savez(r'D:\Blender\blender-mcp\scratch\cheek_triangle_source.npz',pts=pts,ids=ids,w=w,normals=normals,local=local,M=np.array(h.matrix_world),tri=np.array([t.vertices[:] for t in h.data.loop_triangles]))
+h.data.calc_loop_triangles();np.savez(r'G:\Blender\blender-mcp\scratch\cheek_triangle_source.npz',pts=pts,ids=ids,w=w,normals=normals,local=local,M=np.array(h.matrix_world),tri=np.array([t.vertices[:] for t in h.data.loop_triangles]))
 if h.mode!='EDIT':bm.free()

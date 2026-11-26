@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work\before_audit');o=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];me=o.data;me.calc_loop_triangles();world=np.array([(o.matrix_world@v.co)[:] for v in me.vertices]);tri=np.array([t.vertices[:] for t in me.loop_triangles]);poly=np.array([t.polygon_index for t in me.loop_triangles]);bm=bmesh.new();bm.from_mesh(me);bm.verts.ensure_lookup_table()
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work\before_audit');o=bpy.data.objects['head_PRE_FOLDED_CLUSTER_BACKUP'];me=o.data;me.calc_loop_triangles();world=np.array([(o.matrix_world@v.co)[:] for v in me.vertices]);tri=np.array([t.vertices[:] for t in me.loop_triangles]);poly=np.array([t.polygon_index for t in me.loop_triangles]);bm=bmesh.new();bm.from_mesh(me);bm.verts.ensure_lookup_table()
 for v in bm.verts:v.tag=False
 component=np.full(len(world),-1,int);counts=[];vols=[]
 for seed in bm.verts:

@@ -6,7 +6,7 @@ import bpy, bmesh, math
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 BR_Z0, BR_H = 72.0 + 0.45 * HAT_RAISE, 6.0   # bracket bottom z (shares hat raise w/ lower + upper strings), bar height
 BR_HX, BR_HY, BR_BAR = 14.0, 8.0, 7.0   # bar centerline half-sizes, bar width
 HOLE_R, HOLE_D = 1.2, 4.5          # string holes Ø2.4 (fits Ø1.75 filament + glue), depth (couch, bracket)

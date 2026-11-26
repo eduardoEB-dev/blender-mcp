@@ -31,14 +31,14 @@ def shoot(filepath, view_rot, dist, loc):
 
 # Angle view — looking at grip band from front-left
 r1 = Euler((math.radians(70), 0, math.radians(-35)), 'XYZ').to_quaternion()
-shoot(r'd:\Blender\blender-mcp\CupProjects\v14_angle.png', r1, 120, (CX, CY, 57))
+shoot(r'G:\Blender\blender-mcp\CupProjects\v14_angle.png', r1, 120, (CX, CY, 57))
 
 # Bottom of rockets
 r2 = Euler((math.radians(85), 0, math.radians(-10)), 'XYZ').to_quaternion()
-shoot(r'd:\Blender\blender-mcp\CupProjects\v14_bottom.png', r2, 80, (CX, CY, 45))
+shoot(r'G:\Blender\blender-mcp\CupProjects\v14_bottom.png', r2, 80, (CX, CY, 45))
 
 # Wide view of grip band
 r3 = Euler((math.radians(75), 0, math.radians(-20)), 'XYZ').to_quaternion()
-shoot(r'd:\Blender\blender-mcp\CupProjects\v14_wide.png', r3, 200, (CX, CY, 57))
+shoot(r'G:\Blender\blender-mcp\CupProjects\v14_wide.png', r3, 200, (CX, CY, 57))
 
 print("Screenshots done")

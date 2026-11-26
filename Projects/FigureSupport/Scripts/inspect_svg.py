@@ -1,5 +1,5 @@
 import bpy,json
-source = 'D:/gimp-mcp/Projects/SVG/SVGPeanuts/Drafts/Peanuts_v1/Peanuts_Black.svg'
+source = 'G:/gimp-mcp/Projects/SVG/SVGPeanuts/Drafts/Peanuts_v1/Peanuts_Black.svg'
 before = set(bpy.data.objects)
 bpy.ops.import_curve.svg(filepath=source)
 objects = [o for o in bpy.data.objects if o not in before]

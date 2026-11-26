@@ -7,7 +7,7 @@ for old in list(bpy.data.objects):
  if old.name.startswith(('_EYE_POSE_','_EYE_NEW_SEAT_')):
   me=old.data;bpy.data.objects.remove(old,do_unlink=True)
   if me.users==0:bpy.data.meshes.remove(me)
-head=bpy.data.objects['PlushDog'];H=head.matrix_world.copy();Mi=H.inverted();D=np.load('D:/Blender/blender-mcp/scratch/eye_pose_target.npz')
+head=bpy.data.objects['PlushDog'];H=head.matrix_world.copy();Mi=H.inverted();D=np.load('G:/Blender/blender-mcp/scratch/eye_pose_target.npz')
 for side in ['L','R']:
  T=Matrix(D[side].tolist())
  for part in ['black','dome']:

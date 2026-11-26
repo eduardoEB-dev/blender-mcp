@@ -1,7 +1,7 @@
 # front-left slope: EarL front -> brim. 1) lift cut (bottom follows cuff: slow then steep, ends on existing brim-slope edge)
 # 2) polar profile cutter: band-tip/box envelope trim + ledge soften (no step) + R1.5 bottom round. V5_HatRest -> _TMP_HatFS2 (live untouched)
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 import math
 from mathutils.bvhtree import BVHTree
 from mathutils import Vector
@@ -98,7 +98,7 @@ for i,th in enumerate(pth):
     dl=np.maximum(rold-rn,0); rc=rn+0.05*np.clip(1-dl/0.05,0,1)
     rc=np.where(ok,rc,np.maximum(rc,rold)); rc[:kb]=rc[kb]
     RC[i]=rc
-np.savez(r'D:/Blender/blender-mcp/scratch/fs_prof.npz',pth=pth,ZS=np.array(ZS),RO=RO,RC=RC,ZB=ZB)
+np.savez(r'G:/Blender/blender-mcp/scratch/fs_prof.npz',pth=pth,ZS=np.array(ZS),RO=RO,RC=RC,ZB=ZB)
 if G.get('ONLYPROF'): raise ValueError('profile only')
 nT=len(pth); V=[]
 for i,th in enumerate(pth):

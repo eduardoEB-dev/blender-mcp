@@ -1,6 +1,6 @@
 # Restore PlushEarR/L meshes from Blender/SnoopyCandle_V4_pre_earR_lobe_cut.blend (pre-smooth originals).
 import bpy, bmesh
-src=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V4_pre_earR_lobe_cut.blend"
+src=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V4_pre_earR_lobe_cut.blend"
 names=['PlushEarR','PlushEarL']
 with bpy.data.libraries.load(src,link=False) as (a,b): b.meshes=[bpy.data.objects[n].data.name for n in names] if False else []
 with bpy.data.libraries.load(src,link=False) as (a,b): b.objects=list(names)

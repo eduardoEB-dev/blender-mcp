@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work')
+import sys; sys.path.insert(0,r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work')
 from common import *
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.collections import PolyCollection

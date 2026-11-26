@@ -1,7 +1,7 @@
 import numpy as np, json
 from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation as R
-x=np.load(r'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_band_sym.npy')
+x=np.load(r'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_band_sym.npy')
 m0=np.array([.966,-.259,0]); p0=np.array([1.7,4.8,87])
 def T(p):
     p=p-[200,0,0]; Q=p-2*((p-p0)@m0)[:,None]*m0

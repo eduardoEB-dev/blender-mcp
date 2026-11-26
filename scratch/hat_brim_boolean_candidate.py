@@ -1,7 +1,7 @@
 import bpy,bmesh,json,time
 from pathlib import Path
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
-h=bpy.data.objects['_SC_Rest_Rebuild'];brim=bpy.data.objects['_SC_Piece'];before=json.loads(Path(r'D:/Blender/blender-mcp/scratch/hat_brim_boolean_before.json').read_text())
+h=bpy.data.objects['_SC_Rest_Rebuild'];brim=bpy.data.objects['_SC_Piece'];before=json.loads(Path(r'G:/Blender/blender-mcp/scratch/hat_brim_boolean_before.json').read_text())
 backup=h.copy();backup.data=h.data.copy();backup.name='hat_BEFORE_BRIM_BOOLEAN';bpy.context.collection.objects.link(backup);backup.hide_set(True);backup.hide_render=True
 candidate=h.copy();candidate.data=h.data.copy();candidate.name='hat_BRIM_BOOLEAN_CANDIDATE';bpy.context.collection.objects.link(candidate)
 mod=candidate.modifiers.new('Seated brim seat cut','BOOLEAN');mod.object=brim;mod.operation='DIFFERENCE';mod.solver='MANIFOLD'
@@ -24,4 +24,4 @@ report={'candidate_vertices':len(me.vertices),'candidate_faces':len(me.polygons)
 valid=bad==0 and removed>.01 and 0.5*before['hat']['volume_mm3']<vol<before['hat']['volume_mm3']
 report['valid']=valid
 candidate.hide_set(True);candidate.hide_render=True
-Path(r'D:/Blender/blender-mcp/scratch/hat_brim_boolean_candidate_report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
+Path(r'G:/Blender/blender-mcp/scratch/hat_brim_boolean_candidate_report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))

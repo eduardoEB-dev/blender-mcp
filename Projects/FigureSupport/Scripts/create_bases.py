@@ -4,7 +4,7 @@ import bmesh
 import json
 from pathlib import Path
 
-root = Path('D:/Blender/blender-mcp/Projects/FigureSupport')
+root = Path('G:/Blender/blender-mcp/Projects/FigureSupport')
 target = root / 'Blender/Peanuts_Bases_Draft.blend'
 if bpy.data.collections.get('Peanuts Bases - Draft'):
     raise RuntimeError('Draft collection already exists; inspect before rebuilding')

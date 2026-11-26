@@ -8,4 +8,4 @@ assert np.max(np.abs(np.array(b.location)-np.array(list(b['seated_loc']))))<1e-4
 assert len(h.modifiers)==0 and len(b.modifiers)==0,'Unexpected modifiers; inspect before cut'
 report={'hat':stats(h),'brim':stats(b),'brim_location':list(b.location),'cuff_location':list(c.location)}
 from pathlib import Path
-Path(r'D:/Blender/blender-mcp/scratch/hat_brim_boolean_before.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
+Path(r'G:/Blender/blender-mcp/scratch/hat_brim_boolean_before.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))

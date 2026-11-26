@@ -5,7 +5,7 @@
 import bpy, bmesh, json, math, sys, numpy as np
 from mathutils import Vector, Matrix
 ARGS = sys.argv[sys.argv.index('--') + 1:]; SP = ARGS[0] + '/'
-A = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+A = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 D = json.load(open(A + "knight_belt.json")); Sm = json.load(open(A + "knight_belt_seam_top.json"))
 st, sb = D['top'], D['bot']; c = D['c']; sc = bpy.context.scene; INSET = 3.2
 for o in list(bpy.data.objects):

@@ -1,8 +1,8 @@
 import bpy, numpy as np, os
 from collections import deque
 
-PNG_SRC = r"D:\Blender\blender-mcp\Projects\Images\Woodstock.png"
-OUT_DIR = r"D:\Blender\blender-mcp\Projects\Images"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\Images\Woodstock.png"
+OUT_DIR = r"G:\Blender\blender-mcp\Projects\Images"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 img = bpy.data.images.load(PNG_SRC)

@@ -1,7 +1,7 @@
 import bpy, mathutils, bmesh
 from mathutils.bvhtree import BVHTree
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.wm.stl_import(filepath=r"d:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cup.stl")
+bpy.ops.wm.stl_import(filepath=r"G:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cup.stl")
 o=bpy.context.selected_objects[0]; bm=bmesh.new(); bm.from_mesh(o.data); t=BVHTree.FromBMesh(bm)
 z=108.0
 while z<=117:

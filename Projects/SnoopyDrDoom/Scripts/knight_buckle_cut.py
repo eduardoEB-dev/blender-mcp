@@ -3,7 +3,7 @@
 import bpy, bmesh, json
 from mathutils import Vector, Matrix
 import math
-D = json.load(open("D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_buckle.json"))
+D = json.load(open("G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_buckle.json"))
 c0, u, v, n = [Vector(D[k]) for k in ('c0', 'u', 'v', 'n')]
 BACK = -2.9; TOP = 7.0; GAP = .1; sc = bpy.context.scene
 assert 'DoomSnoopy' in bpy.data.filepath

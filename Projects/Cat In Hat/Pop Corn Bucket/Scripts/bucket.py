@@ -6,7 +6,7 @@
 # Objects: PopcornBucket (whole solid) + PB_* color bands (same seams) -> load as parts in Bambu Studio.
 import bpy, bmesh, math
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 
 # size variant (set before exec): TAG "" = A1 mini (bed 180), "_X2D" = X2D (bed ~256)
 TAG = globals().get("PB_TAG", "")

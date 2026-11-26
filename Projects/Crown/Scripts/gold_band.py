@@ -6,7 +6,7 @@
 import bpy, bmesh, math
 from mathutils import Vector
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Crown\Scripts\crown_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Crown\Scripts\crown_lib.py", encoding="utf-8").read())
 N_SEG = 480
 LIP_IN = 0.4                     # lip stops short of base inner face (scalp side)
 RAIL_R = 1.1                     # half-round rail radius
@@ -28,7 +28,7 @@ VINE_W = (0.6, 0.55)             # center vines half-width: left, right (left sl
 VINE_TH = 250.0                 # vine blends into volute curl here (deg, ccw from right; curl bottom) -> Y junction
 VINE_R, VINE_A1 = 2.4, 30.0      # vine arc over curl: radius (~curl outer edge curvature), end angle (deg)
 VINE_X = 0.55                # vine centerline |x| while rising through the center opening (L+R side by side)
-CENTER_SVG = r"D:\Blender\blender-mcp\Projects\Crown\Images\CrownCenter_v3.svg"   # user-drawn center pattern
+CENTER_SVG = r"G:\Blender\blender-mcp\Projects\Crown\Images\CrownCenter_v3.svg"   # user-drawn center pattern
 ORN_H = 8.6                      # center ornament outline height (fits frieze)
 ORN_PULL = 0.53                  # pull SVG halves inward (each): center vines (raw |x| 0.98) ~0.5 apart after grow
 ORN_PULL_X0 = 0.9                # |x| below this (bottom bar only) compressed instead of shifted (no fold-over)
@@ -316,5 +316,5 @@ print(f"gold arc {arc_len:.1f}  beads {n}  z {min(zs):.1f}..{max(zs):.1f}  manif
 
 bpy.ops.object.select_all(action='DESELECT'); gold.select_set(True)
 bpy.context.view_layer.objects.active = gold
-bpy.ops.wm.stl_export(filepath=r"D:\Blender\blender-mcp\Projects\Crown\STL\gold_band.stl",
+bpy.ops.wm.stl_export(filepath=r"G:\Blender\blender-mcp\Projects\Crown\STL\gold_band.stl",
                       export_selected_objects=True, global_scale=1.0, apply_modifiers=True)

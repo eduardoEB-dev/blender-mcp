@@ -1,6 +1,6 @@
 # ear top v3: polar loft. r(theta) from ear sections at ZE and ZA, extrapolate radially up to PL, trim cuff/hat/brim, union with E1
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils import Vector
 ZE=259.9; ZA=globals().get('ZA',258.4); PL=264.98076; SMIN=globals().get('SMIN',-0.6); MAXOFF=globals().get('MAXOFF',1.0); NA=720; out=[]
 def clean(o):

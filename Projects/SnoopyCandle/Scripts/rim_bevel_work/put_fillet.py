@@ -1,5 +1,5 @@
 import bpy, bmesh, numpy as np
-P='D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/rim_bevel_work/'
+P='G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/rim_bevel_work/'
 o=bpy.data.objects['_SC_Rest']; D=np.load(P+'hat_fillet.npz'); V,F=D['V'],D['F']
 M=np.array(o.matrix_world); L=(V-M[:3,3])@np.linalg.inv(M[:3,:3]).T
 me=bpy.data.meshes.new(o.name); me.vertices.add(len(L)); me.vertices.foreach_set('co',L.ravel())

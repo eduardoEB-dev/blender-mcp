@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json,time
 from pathlib import Path
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 if bpy.context.object and bpy.context.object.mode!='OBJECT':bpy.ops.object.mode_set(mode='OBJECT')
-h=bpy.data.objects['_SC_Rest_Rebuild'];s=np.load(r'D:/Blender/blender-mcp/scratch/original_hat_source.npz');m=np.array(bpy.data.objects['PlushHat'].matrix_world);sv=s['v']@m[:3,:3].T+m[:3,3]
+h=bpy.data.objects['_SC_Rest_Rebuild'];s=np.load(r'G:/Blender/blender-mcp/scratch/original_hat_source.npz');m=np.array(bpy.data.objects['PlushHat'].matrix_world);sv=s['v']@m[:3,:3].T+m[:3,3]
 created=[]
 def mk(name,v,f):
  me=bpy.data.meshes.new(name);me.from_pydata(v,[],f);me.update();o=bpy.data.objects.new(name,me);bpy.context.scene.collection.objects.link(o);created.append(o);return o
@@ -21,4 +21,4 @@ candidate.hide_set(True);candidate.hide_render=True
 for o in created:
  me=o.data;bpy.data.objects.remove(o,do_unlink=True)
  if me.users==0:bpy.data.meshes.remove(me)
-Path(r'D:/Blender/blender-mcp/scratch/hat_underside_candidate_report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
+Path(r'G:/Blender/blender-mcp/scratch/hat_underside_candidate_report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))

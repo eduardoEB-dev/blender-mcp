@@ -4,7 +4,7 @@ import bpy,bmesh,numpy as np,struct,time
 from mathutils import Vector
 assert bpy.data.filepath.endswith('GloveV2.blend')
 W=r"C:/Users/eduar/AppData/Local/Temp/claude/7403c20d23d06083/6a01ea2b-0d28-4725-b87c-ff69bb2d39d8/scratchpad/"
-R='D:/Blender/blender-mcp/Projects/Glove/'
+R='G:/Blender/blender-mcp/Projects/Glove/'
 OFF=np.array([0.0021762847900390625,0.00159454345703125,50.802504511550069]); DEPTH=2.5
 m=np.load(W+'mf.npz'); p=np.load(W+'plan.npz')
 a,b,c=p['co']; Cx,Cz=p['C']

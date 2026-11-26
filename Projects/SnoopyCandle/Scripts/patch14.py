@@ -2,7 +2,7 @@
 # noarms2.py fair (unconverged CG). Height field X(y,z)=|x| of outer side on 0.5 mm grid; region = above line-1.5, below z TOPZ,
 # y Y0..Y1 -> biharmonic solve (dense, fixed 2+ rings outside) -> verts moved in x to new surface (blend 1.5 mm at edge). Both sides.
 import numpy as np
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\dent2_pts.py").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\dent2_pts.py").read())
 o = bpy.data.objects["Remix"]; assert o.mode == 'OBJECT'
 me = o.data; n = len(me.vertices)
 co = np.empty(n * 3); me.vertices.foreach_get("co", co); co = co.reshape(-1, 3); co0 = co.copy()

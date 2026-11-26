@@ -4,7 +4,7 @@ from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-ROOT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+ROOT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 WORK=ROOT/'Scripts'/'protected_brim_work'
 WORK.mkdir(exist_ok=True)
 PYTHON=ROOT.parent/'Workflows'/'Seam Cut'/'.venv'/'Scripts'/'python.exe'

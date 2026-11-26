@@ -1,6 +1,6 @@
 import bpy, math, os, numpy as np
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
 sc=bpy.context.scene; o=bpy.data.objects['PlushFeet']
 allm=[x for x in sc.objects if x.type=='MESH' and not x.hide_render]
 for x in allm: x.hide_render=(x!=o)

@@ -1,7 +1,7 @@
 # Preview _SC_Rest_Smooth from hat_feat_T180.npz (world, seated): minus exact recess cyl, seated brim, seated cuff (cres5), PlushDog. Manifold.
 import bpy, bmesh, numpy as np
 from mathutils import Matrix
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\hat_cuff_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\hat_cuff_work"
 H=bpy.data.objects['_SC_Rest']; sc=bpy.context.scene
 def mk(name,V,F):
     me=bpy.data.meshes.new(name); me.from_pydata([tuple(x) for x in V],[],[tuple(x) for x in F]); me.update()

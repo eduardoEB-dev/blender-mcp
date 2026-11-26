@@ -1,7 +1,7 @@
 import bpy, bmesh, json, math, time
 from mathutils import Vector
 
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\inspect_orig.json"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\inspect_orig.json"
 t0 = time.time()
 res = {}
 
@@ -21,7 +21,7 @@ def stats(obj):
             "min": mn, "max": mx, "dims": [mx[i]-mn[i] for i in range(3)]}
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
-p = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl"
+p = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl"
 bpy.ops.wm.stl_import(filepath=p)
 stl_objs = [o for o in bpy.data.objects if o.type == 'MESH']
 res["orig_stl"] = [stats(o) for o in stl_objs]

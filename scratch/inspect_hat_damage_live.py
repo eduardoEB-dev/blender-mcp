@@ -16,6 +16,6 @@ for name in ['_SC_Rest','_SC_Piece','PlushHat']:
   print(label,'bounds',[(round(min(p[i] for p in pts),5),round(max(p[i] for p in pts),5)) for i in range(3)] if pts else None)
  if badverts:
   from pathlib import Path
-  (Path(r'D:\Blender\blender-mcp\scratch')/(name+'_damage.json')).write_text(json.dumps([list(o.matrix_world@v.co) for v in badverts],indent=2))
+  (Path(r'G:\Blender\blender-mcp\scratch')/(name+'_damage.json')).write_text(json.dumps([list(o.matrix_world@v.co) for v in badverts],indent=2))
  print('matrix',list(map(list,o.matrix_world)))
  bm.free()

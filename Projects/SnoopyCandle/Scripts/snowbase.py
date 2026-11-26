@@ -3,7 +3,7 @@
 import bpy, bmesh, math, random
 import numpy as np
 from mathutils import Vector, noise, kdtree
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\grassbase.py", encoding="utf-8").read().split("old = bpy.data.objects.get")[0])
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\grassbase.py", encoding="utf-8").read().split("old = bpy.data.objects.get")[0])
 
 CROP = 40.0                      # trap-check height
 RND = 7.0                        # rim round radius (soft snow edge)

@@ -5,7 +5,7 @@
 import bpy, bmesh, math
 from mathutils import Vector, Matrix
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 W = 1.2                  # wall thickness (horizontal): 3 lines @ 0.4 nozzle (ref balloon is 0.4 vase)
 LIP = 4.0                # spigot height
 SPIG_T = 1.2             # spigot thickness

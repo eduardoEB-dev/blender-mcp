@@ -1,6 +1,6 @@
 # flat hat bottom v2: polar footprint r=max(slab, cuffIn+0.5) ; prism ZL..PL+0.3 ; hat=Hat ∪ prism − ears − brim − cuff ; head=head − prism
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib2.py").read())
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 PL=264.98076; ZL=globals().get('ZL',259.62); NA=1440; out=[]

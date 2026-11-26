@@ -15,4 +15,4 @@ for i,x in enumerate(xs):
         h=F.ray_cast(Vector((x,y,ZP+0.5)),Vector((0,0,-1)))
         if h[0] is not None and abs(h[0].z-ZP)<0.01:
             G[i,j]=1; TF[i,j]=thick(F,Vector((x,y,ZP+0.5)),Vector((0,0,-1))); TB[i,j]=thick(B,Vector((x,y,ZP-0.5)),Vector((0,0,1)))
-np.savez("D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work/biscuit_map.npz",xs=xs,ys=ys,G=G,TF=TF,TB=TB); print("saved")
+np.savez("G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work/biscuit_map.npz",xs=xs,ys=ys,G=G,TF=TF,TB=TB); print("saved")

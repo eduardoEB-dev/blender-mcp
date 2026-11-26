@@ -18,7 +18,7 @@ Heavy imported reference mesh → **this workflow** → lighter `.blend` that's 
 
 ## Tools
 
-Everything is in `D:\Blender\blender-mcp\Projects\Workflows\Reduce Num Of Vertices\`. Run with `python -I`.
+Everything is in `G:\Blender\blender-mcp\Projects\Workflows\Reduce Num Of Vertices\`. Run with `python -I`.
 
 | File | Use |
 |---|---|

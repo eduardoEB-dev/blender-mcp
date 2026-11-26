@@ -7,7 +7,7 @@ dog=bpy.data.objects['PlushDog']; M=dog.matrix_world.copy()
 for n in ('_FeetSrc','_FeetSrc_Smooth'):
     o=bpy.data.objects.get(n)
     if o: me=o.data; bpy.data.objects.remove(o,do_unlink=True); bpy.data.meshes.remove(me)
-bk=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V4_pre_foot_split.blend"
+bk=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle_V4_pre_foot_split.blend"
 tmp=os.path.join(os.environ['TEMP'],'pre_foot_split_copy.blend'); shutil.copy(bk,tmp)
 with bpy.data.libraries.load(tmp) as (src,dst): dst.objects=['PlushDog']
 o=dst.objects[0]; o.name='_FeetSrc'; o.data.name='_FeetSrc'

@@ -1,7 +1,7 @@
 import bpy, mathutils, bmesh, math
 from mathutils.bvhtree import BVHTree
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.wm.stl_import(filepath=r"d:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cup.stl")
+bpy.ops.wm.stl_import(filepath=r"G:/Blender/blender-mcp/Projects/NewCupProject/NewSTL/cup.stl")
 o=bpy.context.selected_objects[0]; me=o.data
 vs=[v.co for v in me.vertices]
 print("faces",len(me.polygons),"min",[round(min(v[i] for v in vs),3) for i in range(3)],"max",[round(max(v[i] for v in vs),3) for i in range(3)])

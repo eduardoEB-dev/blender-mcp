@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys
 import numpy as np,json
-ROOT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts');OUT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT.mkdir(exist_ok=True)
+ROOT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts');OUT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_print_work');OUT.mkdir(exist_ok=True)
 if len(sys.argv)>1:ROOT=Path(sys.argv[1])
 if len(sys.argv)>2:OUT=Path(sys.argv[2]);OUT.mkdir(exist_ok=True)
 manifest=json.loads((ROOT/'export_manifest.json').read_text())

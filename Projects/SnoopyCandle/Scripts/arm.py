@@ -6,7 +6,7 @@
 #  -> voxel remesh (fuse) -> seam smoothing (grooves kept crisp).
 import bmesh
 from mathutils import Matrix
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\remix.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\remix.py", encoding="utf-8").read())
 
 FOOT_GAP_Y = -45.0                  # foot is in front of this (gap between foot and hand) -> never cut
 BELLY = [(38, 36.0), (50, 33.0), (62, 28.0), (74, 24.0), (86, 20.0), (95, 18.0)]   # body half-width without arm vs z

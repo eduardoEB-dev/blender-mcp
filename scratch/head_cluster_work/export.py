@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.kdtree import KDTree
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work');assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work');assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 h=bpy.data.objects['PlushDog']
 if bpy.context.mode!='OBJECT':bpy.ops.object.mode_set(mode='OBJECT')
 assert not bpy.data.objects.get('head_PRE_FOLDED_CLUSTER_BACKUP'),'Cleanup backup already exists'

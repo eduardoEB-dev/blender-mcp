@@ -5,7 +5,7 @@ import bpy, bmesh, json, math
 from mathutils import Vector
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 assert bpy.context.mode == 'OBJECT', bpy.context.mode
-D = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\\"
+D = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\\"
 P = json.load(open(D + 'knight_orig_pins.json')); MF = json.load(open(D + 'knight_orig_medal_frames.json')); CJ = json.load(open(D + 'knight_orig_chain.json'))
 O = bpy.data.objects['Original_DogKnight']; assert len(O.data.vertices) == NV0, len(O.data.vertices)
 

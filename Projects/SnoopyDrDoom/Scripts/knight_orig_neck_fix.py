@@ -6,7 +6,7 @@ from mathutils import Vector
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 O = bpy.data.objects['Original_DogKnight']; assert O.mode == 'OBJECT'
 me = O.data; assert len(me.vertices) == NV0 == 136087, len(me.vertices)
-J = json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_neck_seam.json"))
+J = json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_neck_seam.json"))
 Mi = O.matrix_world.inverted(); s = O.scale[0]
 L = np.array([tuple(Mi @ Vector(p)) for p in J['loop']])
 cen = L.mean(0); n = np.linalg.svd(L - cen)[2][2]

@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-W=Path(r'D:\Blender\blender-mcp\scratch\head_cluster_work');s=np.load(W/'audit_source.npz');ids=np.load(W/'remaining_surface_candidates.npy');p=s['w'][s['tri'][ids]].mean(1);dist=np.full(len(ids),float('inf'));nearest=np.full(len(ids),'',dtype='U40')
+W=Path(r'G:\Blender\blender-mcp\scratch\head_cluster_work');s=np.load(W/'audit_source.npz');ids=np.load(W/'remaining_surface_candidates.npy');p=s['w'][s['tri'][ids]].mean(1);dist=np.full(len(ids),float('inf'));nearest=np.full(len(ids),'',dtype='U40')
 for name in ['_FIT_CUT_EyeL','_FIT_CUT_EyeR','_FIT_CUT_Nose','_FIT_CUT_GlueKey12','_FIT_CUT_GlueKey13']:
  o=bpy.data.objects[name];bm=bmesh.new();bm.from_mesh(o.data)
  for v in bm.verts:v.co=o.matrix_world@v.co

@@ -1,6 +1,6 @@
 import bpy,os
 from mathutils import Vector
-out=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles';s=bpy.context.scene;r=s.render;sh=s.display.shading
+out=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles';s=bpy.context.scene;r=s.render;sh=s.display.shading
 state=(r.engine,r.filepath,r.resolution_x,r.resolution_y,r.resolution_percentage,s.camera,sh.light,sh.color_type);h={o:o.hide_render for o in s.objects}
 c=bpy.data.objects.new('under_nose_check_camera',bpy.data.cameras.new('under_nose_check_camera'));s.collection.objects.link(c);s.camera=c;c.data.type='ORTHO';c.data.ortho_scale=18;T=Vector((242.3,-77.8,213.3));c.location=T+Vector((80,-200,-15));c.rotation_euler=(T-c.location).to_track_quat('-Z','Y').to_euler()
 try:

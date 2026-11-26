@@ -5,7 +5,7 @@ for n in ('PlushFootL','PlushFootR'):
     o=bpy.data.objects[n]
     if 'seated_loc' not in o: o['seated_loc']=list(o.location)
     o.location=Vector(o['seated_loc'])+Vector((0,0,DZ))
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
 sc=bpy.context.scene; keep=[o for o in sc.objects if o.type=='MESH' and o.visible_get() and o.name.startswith(('PlushDog','PlushFoot')) and o.name!='PlushDog_Smooth']
 hid=[o for o in sc.objects if o.type=='MESH' and o not in keep and not o.hide_render]
 for o in hid: o.hide_render=True

@@ -4,9 +4,9 @@
 import numpy as np, re, json, sys
 from scipy import ndimage as nd
 from matplotlib.path import Path
-sys.path.insert(0, r"D:\Blender\blender-mcp\Projects\Workflows\Seam Cut")
+sys.path.insert(0, r"G:\Blender\blender-mcp\Projects\Workflows\Seam Cut")
 import sc_core
-D=r"D:\Blender\blender-mcp\Projects\SnoopyCandle"
+D=r"G:\Blender\blender-mcp\Projects\SnoopyCandle"
 DEPTH=0.8; CLR=0.12; TH=float(sys.argv[2]) if len(sys.argv)>2 else 0.35
 txt=open(D+r"\Parts\Eyes.md").read(); blocks=re.findall(r'\[\[.*?\]\]',txt,re.S)
 import tempfile, os

@@ -1,4 +1,4 @@
-import sys; sys.path.insert(0,r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work')
+import sys; sys.path.insert(0,r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/under_eyeR_work')
 from common import *
 from PIL import Image, ImageDraw
 F=np.load(SD+'frame.npz'); c0,ax,b1,b2,R=[F[k] for k in 'c0 ax b1 b2 R'.split()]

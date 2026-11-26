@@ -1,6 +1,6 @@
 import bpy, math, os
 from mathutils import Vector
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-15_arm-split"
 sc=bpy.context.scene; R,L=bpy.data.objects['PlushArmR'],bpy.data.objects['PlushArmL']; RS,LS=bpy.data.objects['PlushArmR_Smooth'],bpy.data.objects['PlushArmL_Smooth']
 m0=(RS.matrix_world.copy(),LS.matrix_world.copy()); RS.matrix_world=R.matrix_world.copy(); LS.matrix_world=L.matrix_world.copy()
 keep=[o for o in sc.objects if o.type=='MESH' and o.visible_get() and abs(o.matrix_world.translation.x-240.7)<1 and abs(o.matrix_world.translation.y)<1 and not o.name.startswith('Olaf_')]

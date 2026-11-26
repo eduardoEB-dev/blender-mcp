@@ -6,7 +6,7 @@
 import bmesh, time
 import numpy as np
 from mathutils import Vector
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
 TAN = globals().get("TAN", 0.7)
 DEPTH = 6                           # BFS rings used for tangent direction
 SIDE, SIDE_FADE = 25.0, 3.0

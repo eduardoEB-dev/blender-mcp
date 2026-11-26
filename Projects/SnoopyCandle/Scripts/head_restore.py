@@ -4,8 +4,8 @@
 import bmesh, os
 import numpy as np
 from mathutils.bvhtree import BVHTree
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params
-src = open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read()
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read().split("o = bpy.data")[0])  # params
+src = open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\collar.py", encoding="utf-8").read()
 exec(src[src.index("def pocket_cutters"):src.index("for ob, zf, up in")])
 BACKUP = MAIN.replace(".blend", "_halfR.blend")
 head = bpy.data.objects["RemixHead"]

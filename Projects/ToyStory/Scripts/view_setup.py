@@ -29,7 +29,7 @@ for area in bpy.context.screen.areas:
             bpy.ops.render.opengl(write_still=True)
         break
 
-bpy.context.scene.render.filepath = r"d:\Blender\blender-mcp\CupProjects\cup_front.png"
+bpy.context.scene.render.filepath = r"G:\Blender\blender-mcp\CupProjects\cup_front.png"
 for area in bpy.context.screen.areas:
     if area.type == 'VIEW_3D':
         with bpy.context.temp_override(area=area):

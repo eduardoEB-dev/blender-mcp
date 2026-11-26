@@ -19,7 +19,7 @@ brim.matrix_world=hat.matrix_world.copy()
 for key in ['deeper_insert_mm','insertion_direction','insert_beyond_marked_mm','whole_lower_brim','rear_right_hat_limit_y']:
  if key in brim:del brim[key]
 bpy.context.view_layer.update()
-exec(Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_manual_patch.py').read_text())
+exec(Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_manual_patch.py').read_text())
 brim.matrix_world=exploded_matrix
 bpy.ops.object.select_all(action='DESELECT')
 hat.select_set(True);bpy.context.view_layer.objects.active=hat

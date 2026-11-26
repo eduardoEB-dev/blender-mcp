@@ -6,11 +6,11 @@
 import bpy, bmesh, math, os
 import numpy as np
 from mathutils import Vector, Matrix
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
-exec(open(os.path.join(r"D:\Blender\blender-mcp\Projects\Staff\Scripts", "svg_wing.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "staff_lib.py")).read())
+exec(open(os.path.join(r"G:\Blender\blender-mcp\Projects\Staff\Scripts", "svg_wing.py")).read())
 
 c = coll("Staff")
-SVG = load(r"D:\gimp-mcp\Projects\SVG\Staff\Final\Left_Snake.svg")   # u = left of axis, v = height rel CONN_Z
+SVG = load(r"G:\gimp-mcp\Projects\SVG\Staff\Final\Left_Snake.svg")   # u = left of axis, v = height rel CONN_Z
 GAP = 0.3                                   # body <-> dowel: near-touching, constant (smooth); glue at tail
 HEAD_Y = 0.0                                # head mid-plane (side plane, wings above)
 HEAD_GAP = 0.8                              # snout tip <-> connector bottom ring

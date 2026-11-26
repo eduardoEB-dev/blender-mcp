@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw
 from scipy import ndimage as ni
 from scipy.interpolate import RBFInterpolator as RBF
 G,X0,Z0=.1,-47.,-1.
-IMG='D:/gimp-mcp/Projects/BetterResolution/Glove/SVG/Laces/Images/FrontView.png'
+IMG='G:/gimp-mcp/Projects/BetterResolution/Glove/SVG/Laces/Images/FrontView.png'
 # reference px -> mesh mm
 LM=[((785,750),(2.2,55.2)),((545,805),(-14.3,50.2)),((1020,805),(18.7,50.2)),((785,1215),(2.2,17.2)),
     ((840,365),(8.2,82.1)),((1040,435),(20.7,78)),((1195,560),(31,71)),((600,335),(-9.3,83)),((700,200),(0,94.75)),

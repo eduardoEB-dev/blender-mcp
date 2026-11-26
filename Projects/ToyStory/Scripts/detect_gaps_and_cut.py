@@ -211,5 +211,5 @@ bm2.to_mesh(cup.data)
 bm2.free()
 cup.data.update()
 
-bpy.ops.wm.save_as_mainfile(filepath=r"d:\Blender\RocketCup.blend")
+bpy.ops.wm.save_as_mainfile(filepath=r"G:\Blender\RocketCup.blend")
 print("Saved to RocketCup.blend")

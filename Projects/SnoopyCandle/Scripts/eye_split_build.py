@@ -6,7 +6,7 @@
 import bpy, bmesh, numpy as np
 from mathutils import Matrix
 G=globals(); CAP=G.get("ES_CAP",12.0); CLR=0.12
-D=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+D=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 dog=bpy.data.objects["PlushDog"]; col=dog.users_collection[0]
 def grid_solid(name,mask,bot,top,us,vs,frame,stride=1):
     m=mask[::stride,::stride]; b=bot[::stride,::stride] if np.ndim(bot) else np.full(m.shape,float(bot))

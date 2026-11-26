@@ -1,9 +1,9 @@
 import bpy, numpy as np, os
 from collections import defaultdict, deque
 
-PNG_SRC = r"D:\Blender\blender-mcp\Projects\Images\Woodstock.png"
-OUT_SVG = r"D:\Blender\blender-mcp\Projects\Images\Woodstock_Black_Outline.svg"
-PREVIEW = r"D:\Blender\blender-mcp\Projects\Images\Woodstock_Black_Outline_preview.png"
+PNG_SRC = r"G:\Blender\blender-mcp\Projects\Images\Woodstock.png"
+OUT_SVG = r"G:\Blender\blender-mcp\Projects\Images\Woodstock_Black_Outline.svg"
+PREVIEW = r"G:\Blender\blender-mcp\Projects\Images\Woodstock_Black_Outline_preview.png"
 
 SCALE = 8
 SIMPLIFY_EPS = 3.2 * SCALE / 8.0

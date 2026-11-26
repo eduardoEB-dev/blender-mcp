@@ -1,8 +1,8 @@
 """Merge EmblemGold into EmblemBlack as parts of ONE object (plate 2), like SnoopyCandle Head.
 Original 3mf untouched. Plate 1 objects + geometry copied byte for byte."""
 import re, sys, zipfile
-SRC = r'd:\Blender\blender-mcp\Projects\Glove\STL\GloveOrnament.3mf'
-DST = r'd:\Blender\blender-mcp\Projects\Glove\STL\GloveOrnament_EmblemMerged.3mf'
+SRC = r'G:\Blender\blender-mcp\Projects\Glove\STL\GloveOrnament.3mf'
+DST = r'G:\Blender\blender-mcp\Projects\Glove\STL\GloveOrnament_EmblemMerged.3mf'
 GOLD_EXTRUDER = 3            # filament 3 = silk gold
 # offset of gold origin from black origin, from STL source offsets (shared coords)
 BLACK_Y, BLACK_Z = -0.003467559814453125, 1.0000001192092896

@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np
 from mathutils import Vector
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 d=np.load(W+'/fix.npz');B=d['B'];o=bpy.data.objects['PlushDog'];o.data=bpy.data.meshes[o['eyeL_tip_original_mesh']].copy()
 u=np.linspace(-4.5,4.5,46);v=np.linspace(-4,4,41);x,y=np.meshgrid(u,v);x=x.ravel();y=y.ravel();coef=d['coef'];z=np.c_[np.ones(len(x)),x,y,x*x,x*y,y*y]@coef
 rr=np.sqrt((x/4.5)**2+(y/4)**2);z+=.08+30*np.maximum(rr-.5,0)**3

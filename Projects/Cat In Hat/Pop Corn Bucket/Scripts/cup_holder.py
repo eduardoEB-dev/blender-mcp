@@ -9,7 +9,7 @@ import bpy, bmesh, math
 from mathutils import Vector, Matrix
 
 TAG = globals().get("PB_TAG", "")
-_src = open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\Scripts\bucket.py", encoding="utf-8").read()
+_src = open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\Scripts\bucket.py", encoding="utf-8").read()
 exec(_src.split("\nc = coll(")[0])              # bucket constants + R(), dx(), Z0, bands ... (no geometry built)
 SEAMS = [b for a, b in bands]                      # seam z: [Z0, seam1, ...]
 PLATE_OBJ = "PopcornBucket" + TAG

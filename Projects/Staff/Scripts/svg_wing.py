@@ -2,7 +2,7 @@
 # u = outward distance from staff axis (mm), v = height above connector ball center (mm); via ref_ball circle.
 import re
 
-SVG_PATH = r"D:\gimp-mcp\Projects\SVG\Staff\Final\Left_Wing.svg"
+SVG_PATH = r"G:\gimp-mcp\Projects\SVG\Staff\Final\Left_Wing.svg"
 
 def _sample(d, n=12):
     toks = re.findall(r'[MLCZ]|-?\d*\.?\d+(?:e-?\d+)?', d)

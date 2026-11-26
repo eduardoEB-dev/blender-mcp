@@ -1,7 +1,7 @@
 import bpy, numpy as np, os
 
-PNG_SRC = r"d:\Blender\Images\Toy_Story_logo.svg.png"
-OUT_DIR  = r"d:\Blender\Images\Toy_Story_Layers"
+PNG_SRC = r"G:\Blender\Images\Toy_Story_logo.svg.png"
+OUT_DIR  = r"G:\Blender\Images\Toy_Story_Layers"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # Load image

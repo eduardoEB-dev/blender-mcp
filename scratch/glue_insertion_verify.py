@@ -13,4 +13,4 @@ for name,n in [('EyeL_black',(.25256,.91693,-.30897)),('EyeL_dome',(.25256,.9169
    results.append({'part':name,'outward_offset_mm':d,'interference_mm3':vol});assert vol<.001,(name,d,vol)
  finally:bpy.data.objects.remove(probe,do_unlink=True)
 print(json.dumps({'insertion_poses_checked':len(results),'maximum_interference_mm3':max(r['interference_mm3'] for r in results)}))
-report=json.load(open(r'D:\Blender\blender-mcp\scratch\glue_fit_report.json'));report['insertion_path_checks']=results;open(r'D:\Blender\blender-mcp\scratch\glue_fit_report.json','w').write(json.dumps(report,indent=2))
+report=json.load(open(r'G:\Blender\blender-mcp\scratch\glue_fit_report.json'));report['insertion_path_checks']=results;open(r'G:\Blender\blender-mcp\scratch\glue_fit_report.json','w').write(json.dumps(report,indent=2))

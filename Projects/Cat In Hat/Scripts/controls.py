@@ -9,7 +9,7 @@
 import bpy, bmesh, math
 from mathutils import Vector, Matrix
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 FIL_R, HOLE_R = 0.875, 1.2               # Ø1.75 filament shaft (preview), Ø2.4 socket holes (fits 1.75 + glue, 1/16" brass)
 KNOB_R = 2.2                              # ball knobs Ø4.4
 KNOB_FLAT, KNOB_HOLE = 0.9, 1.2           # knob flat below center (bed ring 0.8 wide: 0.47 vanished in slicer), straight hole above flat (+ cone)

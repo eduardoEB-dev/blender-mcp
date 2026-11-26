@@ -1,7 +1,7 @@
 import bpy,bmesh,numpy as np,json
 from mathutils import Vector
 from mathutils.geometry import delaunay_2d_cdt
-h=bpy.data.objects['PlushDog'];source=bpy.data.objects['head_CHEEK_BACKUP'];s=np.load(r'D:\Blender\blender-mcp\scratch\cheek_local_patch.npz');bm=bmesh.new();bm.from_mesh(source.data);mark=bm.verts.layers.int.new('cheek_patch_node');
+h=bpy.data.objects['PlushDog'];source=bpy.data.objects['head_CHEEK_BACKUP'];s=np.load(r'G:\Blender\blender-mcp\scratch\cheek_local_patch.npz');bm=bmesh.new();bm.from_mesh(source.data);mark=bm.verts.layers.int.new('cheek_patch_node');
 for v in bm.verts:v[mark]=-1
 bm.verts.ensure_lookup_table();bm.faces.ensure_lookup_table();origverts=list(bm.verts);orig={v:v.co.copy() for v in bm.verts};nb=int(s['nb']);bdy=[bm.verts[int(i)] for i in s['loop']];Mi=h.matrix_world.inverted();vo,eo,fo,ids,_,_=delaunay_2d_cdt([Vector(p) for p in s['uv']],[(i,(i+1)%nb) for i in range(nb)],[list(range(nb))],1,1e-9);assert all(len(x)==1 for x in ids)
 verts=[]
@@ -24,4 +24,4 @@ for poly in me.polygons:
  for li in poly.loop_indices:
   index=attr.data[me.loops[li].vertex_index].value
   if index>=0:loops[li]=(N@Vector(s['normals'][index])).normalized()
-me.normals_split_custom_set(loops);me.attributes.remove(attr);me.update();r={'object':h.name,'old_faces_replaced':len(remove),'new_patch_faces':len(newfaces),'old_patch_interior_vertices_replaced':len(origverts)-len(retained),'retained_original_vertices_fixed':len(retained),'new_patch_vertices':len(s['uv'])-nb,'new_total_vertices':len(me.vertices),'nonmanifold_edges':bad,'backup':source.name,'nose_eyes_groove':'unchanged'};h['cheek_triangle_fix_report']=json.dumps(r);open(r'D:\Blender\blender-mcp\scratch\cheek_triangle_report.json','w').write(json.dumps(r,indent=2));print(json.dumps(r))
+me.normals_split_custom_set(loops);me.attributes.remove(attr);me.update();r={'object':h.name,'old_faces_replaced':len(remove),'new_patch_faces':len(newfaces),'old_patch_interior_vertices_replaced':len(origverts)-len(retained),'retained_original_vertices_fixed':len(retained),'new_patch_vertices':len(s['uv'])-nb,'new_total_vertices':len(me.vertices),'nonmanifold_edges':bad,'backup':source.name,'nose_eyes_groove':'unchanged'};h['cheek_triangle_fix_report']=json.dumps(r);open(r'G:\Blender\blender-mcp\scratch\cheek_triangle_report.json','w').write(json.dumps(r,indent=2));print(json.dumps(r))

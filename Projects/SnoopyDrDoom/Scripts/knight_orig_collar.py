@@ -8,7 +8,7 @@ from mathutils import Vector
 assert bpy.data.filepath.lower().endswith('doomsnoopy.blend'), bpy.data.filepath
 O = bpy.data.objects['Original_DogKnight']; assert O.mode == 'OBJECT', O.mode
 assert len(O.data.vertices) == NV0, len(O.data.vertices)
-SD = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+SD = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 J = json.load(open(SD + r"\knight_collar_cut.json")); NJ = json.load(open(SD + r"\knight_neck_seam.json"))
 L = np.array(NJ['loop']); lc = L.mean(0); ln = np.linalg.svd(L - lc)[2][2]; ln *= np.sign(ln[2])
 Mw = O.matrix_world; Mi = Mw.inverted()

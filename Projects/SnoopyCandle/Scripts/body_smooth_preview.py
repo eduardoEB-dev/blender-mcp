@@ -1,7 +1,7 @@
 # PlushDog_Smooth preview from body_smooth_work/<OUT> (world verts, same topology as PlushDog). Replaces stale preview. +DX X.
 import bpy, numpy as np
 from mathutils import Matrix, Vector
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\body_smooth_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\body_smooth_work"
 OUT=globals().get('OUT','out_s25.npz'); DX=223.0
 D=bpy.data.objects['PlushDog']; X=np.load(__import__('os').path.join(W,OUT))['v']; assert len(X)==len(D.data.vertices)
 old=bpy.data.objects.get('PlushDog_Smooth')

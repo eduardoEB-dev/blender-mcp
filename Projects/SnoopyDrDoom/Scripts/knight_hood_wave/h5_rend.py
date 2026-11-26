@@ -21,7 +21,7 @@ try:
         for o in objs:o.hide_render=False
         for k,(dv,dist) in views.items():
             cam.location=T+dv.normalized()*dist;cam.rotation_euler=(T-cam.location).to_track_quat('-Z','Y').to_euler();cd.lens=50
-            sc.render.filepath=rf'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/h5_{tag}_{k}.png'
+            sc.render.filepath=rf'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/h5_{tag}_{k}.png'
             bpy.ops.render.render(write_still=True)
         for o in objs:o.hide_render=True
     bpy.data.objects.remove(cam);bpy.data.cameras.remove(cd);bpy.data.objects.remove(mk);bpy.data.meshes.remove(me)

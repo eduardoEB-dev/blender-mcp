@@ -11,4 +11,4 @@ for name,src in zip(names,b.objects):
 for key in ['deeper_insert_mm','insertion_direction','insert_beyond_marked_mm']:
  ob=bpy.data.objects['_SC_Piece']
  if key in ob:del ob[key]
-exec(Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_deeper_insert.py').read_text())
+exec(Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_deeper_insert.py').read_text())

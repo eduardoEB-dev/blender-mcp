@@ -9,7 +9,7 @@ from pathlib import Path
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 DRY=globals().get('DRY',1); HP=10.0; DP=6.0; CL=0.1; CX=240.714
-W="D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work"
+W="G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work"
 if bpy.context.object and bpy.context.object.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 sc=bpy.context.scene.collection; dog=bpy.data.objects['PlushDog']; MD=dog.matrix_world.copy(); s3=MD.to_scale()[0]**3
 def wbm(o):

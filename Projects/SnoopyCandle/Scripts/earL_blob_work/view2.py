@@ -5,7 +5,7 @@ NAME=r"2026-11-15_earL-blob/before_L_withhat"; OBJS=vis; TARGET=(178,-24,262); O
 VIEWS={'frontside':(-40,25),'side':(-90,10)}
 import bpy, math, os
 from mathutils import Vector
-sc = bpy.context.scene; OUT = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
+sc = bpy.context.scene; OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders"
 show = set(OBJS); hid = {}
 for ob in bpy.data.objects:
     if ob.type == 'MESH': hid[ob.name] = ob.hide_render; ob.hide_render = ob.name not in show

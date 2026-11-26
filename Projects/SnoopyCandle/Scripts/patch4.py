@@ -4,7 +4,7 @@
 import bmesh
 import numpy as np
 from mathutils import Vector
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\holefill.py", encoding="utf-8").read())
 CAP = ((-25.6, -22.6, 53.6), (-25.4, -22.4, 58.0))   # capsule axis (right side), mirrored for left
 CAP_R = 4.5
 RINGS = 2

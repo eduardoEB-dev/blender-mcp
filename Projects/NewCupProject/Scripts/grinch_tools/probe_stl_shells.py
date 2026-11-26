@@ -1,6 +1,6 @@
 import bpy, bmesh, math
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.wm.stl_import(filepath=r"d:/Blender/blender-mcp/Projects/NewCupProject/GrinchCup/mergedWithText.stl")
+bpy.ops.wm.stl_import(filepath=r"G:/Blender/blender-mcp/Projects/NewCupProject/GrinchCup/mergedWithText.stl")
 o=bpy.context.selected_objects[0]; me=o.data
 vs=[v.co for v in me.vertices]
 mn=[min(v[i] for v in vs) for i in range(3)]; mx=[max(v[i] for v in vs) for i in range(3)]

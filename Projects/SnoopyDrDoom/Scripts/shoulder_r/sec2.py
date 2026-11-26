@@ -18,5 +18,5 @@ for ang in ANG:
                 if all(abs(q[0])<35 and -12<q[1]<25 for q in p): segs.append(p)
         pl[name]=segs; bm.free()
     res['planes'][ang]=pl
-json.dump(res,open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\sec2.json','w'))
+json.dump(res,open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\shoulder_r\sec2.json','w'))
 print('ok')

@@ -3,7 +3,7 @@ import bpy, numpy as np, time
 S = r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\146d35e6-28d9-40c2-ad90-75e4b2e9f495\scratchpad"
 t = time.time()
 for o in list(bpy.data.objects): bpy.data.objects.remove(o)
-bpy.ops.wm.stl_import(filepath=r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\STL\Example STL\medieval dog knight 3d model - original.stl")
+bpy.ops.wm.stl_import(filepath=r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\STL\Example STL\medieval dog knight 3d model - original.stl")
 O = bpy.context.selected_objects[0]; print('imported', O.name, len(O.data.vertices), 'secs', round(time.time() - t, 1))
 MO = np.load(S + r"\poly.npz")['MO']
 from mathutils import Matrix

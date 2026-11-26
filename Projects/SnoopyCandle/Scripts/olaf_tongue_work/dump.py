@@ -1,6 +1,6 @@
 # Parse Olaf ref 3MF -> olaf_arm_work/obj<id>.npz (v,t) + print bbox/shells per object
 import re, sys, os, zipfile, numpy as np
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\plush dog 3d model.3mf"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\plush dog 3d model.3mf"
 W=os.path.dirname(os.path.abspath(__file__))
 s=zipfile.ZipFile(P).read('3D/3DModel.model').decode()
 for m in re.finditer(r'<object id="(\d+)"[^>]*>(.*?)</object>',s,re.S):

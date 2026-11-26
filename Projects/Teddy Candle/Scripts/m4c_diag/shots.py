@@ -1,6 +1,6 @@
 import bpy, numpy as np, os
 from mathutils import Vector
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Renders\2026-11-21_m4c-fillparts-diag"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Renders\2026-11-21_m4c-fillparts-diag"
 os.makedirs(OUT, exist_ok=True)
 
 def bbox(objs):

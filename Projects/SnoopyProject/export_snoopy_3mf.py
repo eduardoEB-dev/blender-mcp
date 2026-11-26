@@ -1,6 +1,6 @@
 """
 Export each Snoopy part as its own 3MF file.
-Output: D:/Blender/Export/Snoopy/<name>.3mf
+Output: G:/Blender/Export/Snoopy/<name>.3mf
 Unit: millimeter (1 Blender unit = 1mm convention).
 
 NOTE: Print brims (5mm width, 0.2mm gap) are slicer settings, not model geometry.
@@ -9,7 +9,7 @@ Set them in Bambu Studio / PrusaSlicer per-part after importing these files.
 import bpy, bmesh, zipfile, os
 from mathutils import Vector
 
-OUT_DIR = r"D:\Blender\Export\Snoopy"
+OUT_DIR = r"G:\Blender\Export\Snoopy"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 CONTENT_TYPES = '''<?xml version="1.0" encoding="UTF-8"?>

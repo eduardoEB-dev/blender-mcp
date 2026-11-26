@@ -1,6 +1,6 @@
 import bpy,bmesh,json,math
 from mathutils import Vector
-P=json.loads(open(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_extension_picks.json').read())
+P=json.loads(open(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_extension_picks.json').read())
 u=Vector((85.9,33.8,0)).normalized();nf=Vector((u.y,-u.x,0));base=Vector((200.942952,-52.8,0))
 o=bpy.data.objects['_SC_Piece'];vs=[o.matrix_world@v.co for v in o.data.vertices]
 on=[p for p in vs if abs((p-base).dot(nf))<.003]

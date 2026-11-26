@@ -25,5 +25,5 @@ for v in bm.verts:
     if not b.tag:b.tag=True;stack.append(b)
  if len(comp)<500 and any(inside[v.index] for v in comp):small.append([len(comp),w[[v.index for v in comp]].min(0).tolist(),w[[v.index for v in comp]].max(0).tolist()])
 print('detached fragments in region',small)
-np.savez(r'D:\Blender\blender-mcp\scratch\under_nose_patch_source.npz',w=w,faces=np.array([f.index for f in fs]),bd=np.array([[v.index for v in e.verts] for e in bd]),near=near,inside=inside)
+np.savez(r'G:\Blender\blender-mcp\scratch\under_nose_patch_source.npz',w=w,faces=np.array([f.index for f in fs]),bd=np.array([[v.index for v in e.verts] for e in bd]),near=near,inside=inside)
 bm.free()

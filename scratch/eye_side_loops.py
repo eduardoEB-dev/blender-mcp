@@ -1,7 +1,7 @@
 import bpy,bmesh,numpy as np
 from collections import Counter
 for name in ['EyeL_dome','EyeL_black','EyeR_dome','EyeR_black']:
- s=np.load('D:/Blender/blender-mcp/scratch/'+name+'_side_source.npz');w=s['w'];n=s['n'];d=w@n;plane=d.max();bm=bmesh.new();bm.from_mesh(bpy.data.objects[name].data);bm.verts.ensure_lookup_table()
+ s=np.load('G:/Blender/blender-mcp/scratch/'+name+'_side_source.npz');w=s['w'];n=s['n'];d=w@n;plane=d.max();bm=bmesh.new();bm.from_mesh(bpy.data.objects[name].data);bm.verts.ensure_lookup_table()
  planar={f for f in bm.faces if all(d[v.index]>plane-.003 for v in f.verts)}
  ed=[e for e in bm.edges if sum(f in planar for f in e.link_faces)==1];ad={}
  for e in ed:
@@ -17,4 +17,4 @@ for name in ['EyeL_dome','EyeL_black','EyeR_dome','EyeR_black']:
    prev=loop[-1];loop.append(nxt)
   remaining-=set(loop);loops.append(loop)
  print('loops',[(len(l),np.ptp(w[l],axis=0).round(3).tolist()) for l in loops])
- np.savez('D:/Blender/blender-mcp/scratch/'+name+'_side_loops.npz',**{'loop'+str(i):l for i,l in enumerate(loops)});bm.free()
+ np.savez('G:/Blender/blender-mcp/scratch/'+name+'_side_loops.npz',**{'loop'+str(i):l for i,l in enumerate(loops)});bm.free()

@@ -3,7 +3,7 @@
 # Globals: SIDE ('L'), APPLY (True = replace Knight_Work + backup, False = make _band_test).
 import bpy, bmesh, json, math, os, numpy as np
 from mathutils import Matrix
-HERE = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+HERE = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 P_ = json.load(open(os.path.join(HERE, 'knight_band_restore.json')))[SIDE]
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)
 u = np.cross([0, 0, 1.], n); u /= np.linalg.norm(u); v = np.cross(n, u)

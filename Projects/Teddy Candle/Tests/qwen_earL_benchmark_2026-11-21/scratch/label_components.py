@@ -3,7 +3,7 @@ Identify which is Ear.L.
 Headless, read-only."""
 import bpy, json, os
 
-STL = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl"
+STL = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Archive\2026-11-21_preFillParts\TeddyFull_orig.stl"
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 # Import STL (Blender 5.1: wm.stl_import is the operator)
@@ -88,7 +88,7 @@ for i, comp in enumerate(components):
     print(f"comp{i}: nverts={len(comp)} dims={['%.3f'%d for d in dims]} "
           f"z=[{minz:.3f}..{maxz:.3f}] x=[{minx:.3f}..{maxx:.3f}] vol={abs(vol):.4f}")
 
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\components.json"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Tests\qwen_earL_benchmark_2026-11-21\scratch\components.json"
 with open(OUT, "w") as f:
     json.dump(out, f, indent=2)
 print(f"wrote {OUT}")

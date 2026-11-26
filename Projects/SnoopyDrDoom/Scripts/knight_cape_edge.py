@@ -1,7 +1,7 @@
 # Cape's rolled edge carried over the left medal top: round nose swept along arc, thins out to the right, bottom stays above medal rim.
 # Section at arc a (r,t in medal frame): round nose facing the medal, tail runs out and sinks under the rim line. Globals: APPLY, EXPECT.
 import bpy, bmesh, json, math, numpy as np
-HERE = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+HERE = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 P_ = json.load(open(HERE + r"\knight_band_restore.json"))['L']; ED = P_['edge']
 PK = json.load(open(HERE + r"\knight_cut_picks.json"))
 c, n = np.array(P_['centre']), np.array(P_['axis'], float); n /= np.linalg.norm(n)

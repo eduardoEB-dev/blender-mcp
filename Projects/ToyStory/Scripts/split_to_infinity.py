@@ -1,7 +1,7 @@
 import bpy, numpy as np, os
 
-PNG_SRC = r"d:\Blender\blender-mcp\CupProjects\Images\ToInfinity.png"
-OUT_DIR  = r"d:\Blender\blender-mcp\CupProjects\Images\ToInfinity_Layers"
+PNG_SRC = r"G:\Blender\blender-mcp\CupProjects\Images\ToInfinity.png"
+OUT_DIR  = r"G:\Blender\blender-mcp\CupProjects\Images\ToInfinity_Layers"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 orig = bpy.data.images.load(PNG_SRC)

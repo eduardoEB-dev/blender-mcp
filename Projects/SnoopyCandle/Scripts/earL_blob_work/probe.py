@@ -1,6 +1,6 @@
 import bpy, json, numpy as np
 from mathutils.kdtree import KDTree
-P=np.array(json.load(open(r'D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/earL_blob_work/picks.json')))
+P=np.array(json.load(open(r'G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/earL_blob_work/picks.json')))
 out=[bpy.data.filepath, 'mode', bpy.context.mode, 'active', getattr(bpy.context.active_object,'name',None), 'n',len(P)]
 for o in bpy.data.objects:
     if o.type!='MESH' or not o.visible_get(): continue

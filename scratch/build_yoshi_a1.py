@@ -1,5 +1,5 @@
 from pathlib import Path
-root=Path(r'D:\Blender\blender-mcp')
+root=Path(r'G:\Blender\blender-mcp')
 src=(root/'Projects/Workflows/3MF_Print_Optimize/x2d_to_a1mini.py').read_text()
 src=src.replace('    assert w <= BED and h <= BED', '''    if w > BED-16 or h > BED-16:
         assert not multi, 'manual multicolor arrangement needed'

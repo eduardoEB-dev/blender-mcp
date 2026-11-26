@@ -3,7 +3,7 @@
 import bpy, numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\body_smooth_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\body_smooth_work"
 if bpy.context.object and bpy.context.object.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 D=bpy.data.objects['PlushDog']; me=D.data; me.calc_loop_triangles(); MW=D.matrix_world
 v=np.array([MW@x.co for x in me.vertices]); t=np.array([tuple(l.vertices) for l in me.loop_triangles])

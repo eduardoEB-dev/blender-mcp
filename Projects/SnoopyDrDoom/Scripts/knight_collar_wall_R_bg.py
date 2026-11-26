@@ -7,7 +7,7 @@ import bpy, bmesh, json, sys, numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 src, out = sys.argv[sys.argv.index('--') + 1:][:2]
-SD = r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
+SD = r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts"
 J = json.load(open(SD + r"\knight_collar_cut.json")); NJ = json.load(open(SD + r"\knight_neck_seam.json"))
 L = np.array(NJ['loop']); lc = L.mean(0); ln = np.linalg.svd(L - lc)[2][2]; ln *= np.sign(ln[2])
 cx, cy = J['centre']; th0 = np.array(J['theta_deg']); rw0 = np.array(J['r_wall']) + J['pad']; D = J['depth_below_neck_cap']; ZT = J['zt']

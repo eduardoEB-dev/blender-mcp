@@ -23,7 +23,7 @@ Model in Blender → **this workflow** → files go into the website code. Print
 
 ## Tools
 
-Everything is in `D:\Blender\blender-mcp\Projects\Workflows\Create Web Asset\`. Run with `python -I`. Blender runs headless on a temp copy of the file, separate from any live Blender session, so it never disturbs what the user has open.
+Everything is in `G:\Blender\blender-mcp\Projects\Workflows\Create Web Asset\`. Run with `python -I`. Blender runs headless on a temp copy of the file, separate from any live Blender session, so it never disturbs what the user has open.
 
 | File | Use |
 |---|---|

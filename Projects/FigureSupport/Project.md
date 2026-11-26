@@ -30,7 +30,7 @@ Current version: [Peanuts_Bases_ThroughCut.blend](Blender/Peanuts_Bases_ThroughC
 ### Earlier recessed version
 Latest version: [Peanuts_Bases_Engraved.blend](Blender/Peanuts_Bases_Engraved.blend). User requested PEANUTS SVG engraving, scaled down as needed to keep bases compact. Each front apron extends only 6 mm; final draft depths are 61, 81, and 71 mm in measurement-table order. Widths and slots are unchanged. SVG lettering is recessed 0.8 mm, approximately 56.17, 82.29, and 69.23 mm wide respectively. All three meshes have zero non-manifold edges after engraving; material removal was verified. Smallest-base render checked in [Engraving_Preview.png](Blender/Engraving_Preview.png). Plain drafts remain saved separately and hidden in the engraved scene.
 
-Logo source: `D:/gimp-mcp/Projects/SVG/SVGPeanuts/Drafts/Peanuts_v1/Peanuts_Black.svg`. Imported SVG geometry was welded to remove coincident points before boolean subtraction. Footprint stability and physical slot fit still need checking.
+Logo source: `G:/gimp-mcp/Projects/SVG/SVGPeanuts/Drafts/Peanuts_v1/Peanuts_Black.svg`. Imported SVG geometry was welded to remove coincident points before boolean subtraction. Footprint stability and physical slot fit still need checking.
 
 Three plain draft bases modeled and saved in [Peanuts_Bases_Draft.blend](Blender/Peanuts_Bases_Draft.blend). Original scene preserved in [Before_Peanuts_Bases.blend](Blender/Before_Peanuts_Bases.blend); existing Hot Wheels object is hidden in the draft scene. All three draft meshes have zero non-manifold edges. Physical fit and stability remain unverified.
 

@@ -4,7 +4,7 @@ import bmesh
 import json
 from pathlib import Path
 
-root = Path('D:/Blender/blender-mcp/Projects/FigureSupport')
+root = Path('G:/Blender/blender-mcp/Projects/FigureSupport')
 if bpy.data.collections.get('Peanuts Bases - Lightweight'):
     raise RuntimeError('Lightweight collection already exists')
 source = bpy.data.collections['Peanuts Bases - Through Cut']

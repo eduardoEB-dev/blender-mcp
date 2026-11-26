@@ -1,6 +1,6 @@
 import zipfile
-p=r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini.3mf"
-o=r"D:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini_optimized.3mf"
+p=r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini.3mf"
+o=r"G:\Blender\blender-mcp\Projects\Cat In Hat\Pop Corn Bucket\STL\CupHolder\A1 mini\CatInHatCH_A1_Mini_optimized.3mf"
 zo=zipfile.ZipFile(o); zb=zipfile.ZipFile(p)
 print("BASE ENTRIES:")
 for n in zb.namelist():

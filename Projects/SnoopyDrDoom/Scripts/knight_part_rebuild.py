@@ -1,6 +1,6 @@
 # Rebuild a cut eye/brow from uncut skin without touching the head. Globals: NAME, SIDE, JSON, REF_NPZ, DRY.
 import numpy as np, json
-src = open("D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_eye_cut.py", encoding="utf-8").read()
+src = open("G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_eye_cut.py", encoding="utf-8").read()
 exec(src.split('kw = bpy.data.objects["Knight_Work"]')[0], globals())
 d = np.load(REF_NPZ); V = d["v"]; F = d["f"]
 cen0 = np.array(P3(cu, cv, -1.0)); near = np.linalg.norm(V - cen0, axis=1) < RBALL + 3

@@ -3,7 +3,7 @@
 import bpy, bmesh, math, os
 from mathutils import Vector, Matrix
 
-OUT = r"D:\Blender\blender-mcp\Projects\Cat In Hat\STL\Print"
+OUT = r"G:\Blender\blender-mcp\Projects\Cat In Hat\STL\Print"
 os.makedirs(OUT, exist_ok=True)
 FLIP = Matrix.Rotation(math.pi, 4, 'X')
 # (object, file name, orientation): 'up' as modeled, 'flip' upside down, 'lay' stick axis -> X (lying on bed)

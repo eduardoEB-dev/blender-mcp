@@ -5,7 +5,7 @@
 import bpy, bmesh, math
 from mathutils import Vector, Matrix
 
-exec(open(r"D:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
+exec(open(r"G:\Blender\blender-mcp\Projects\Cat In Hat\Scripts\cloud_lib.py", encoding="utf-8").read())
 Z0 = COUCH_BOT                     # bottom (z 15)
 HW, HD = 25.0, 15.0                # design half-size; geometry scaled by COUCH_SCALE about (0, 0, Z0)
 ARM_IN = 19.5                      # arm inner x

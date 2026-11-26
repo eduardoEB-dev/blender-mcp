@@ -6,7 +6,7 @@
 import numpy as np, json
 from mathutils import Vector
 from mathutils.kdtree import KDTree
-SCRIPTS = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+SCRIPTS = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 DRY = globals().get("DRY", True); SIDE = globals().get("SIDE", "r"); NAME = globals().get("NAME", "Eye_R")
 INSET, FLOOR_BELOW, LET_D, TOP = 0.12, 1.2, 0.4, 3.0   # eye inset per side, floor below deepest crease, letter depth, prism top (must clear dome)
 

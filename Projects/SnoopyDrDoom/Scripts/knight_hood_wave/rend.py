@@ -10,7 +10,7 @@ views={'tr':(25,-15,45),'tl':(-30,-25,40),'top':(5,-5,60),'low':(15,-45,12)}
 for k,(dx,dy,dz) in views.items():
     cam.location=tgt+Vector((dx,dy,dz));d=tgt-cam.location
     cam.rotation_euler=d.to_track_quat('-Z','Y').to_euler();cd.lens=50
-    sc.render.filepath=rf'D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/r_{k}.png'
+    sc.render.filepath=rf'G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/r_{k}.png'
     bpy.ops.render.render(write_still=True)
 bpy.data.objects.remove(cam);bpy.data.cameras.remove(cd)
 sc.camera,sc.render.engine,sc.render.resolution_x,sc.render.resolution_y,sc.render.filepath,sc.display.shading.light,sc.display.shading.color_type=old

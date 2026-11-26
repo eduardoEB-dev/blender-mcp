@@ -14,4 +14,4 @@ for target_name in ['_SC_Rest_Rebuild']:
   finally:
    bpy.data.objects.remove(temp,do_unlink=True)
    if me is not None and me.users==0:bpy.data.meshes.remove(me)
-Path(r'D:/Blender/blender-mcp/scratch/ear_hat_interference_exact.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))
+Path(r'G:/Blender/blender-mcp/scratch/ear_hat_interference_exact.json').write_text(json.dumps(report,indent=2));print(json.dumps(report))

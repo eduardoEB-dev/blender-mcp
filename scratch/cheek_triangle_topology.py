@@ -1,5 +1,5 @@
 import bpy,bmesh,numpy as np
-h=bpy.data.objects['PlushDog'];s=np.load(r'D:\Blender\blender-mcp\scratch\cheek_triangle_source.npz');bm=bmesh.new();bm.from_mesh(bpy.data.objects['head_CHEEK_BACKUP'].data);bm.verts.ensure_lookup_table();bm.normal_update();local=set(int(i) for i in s['local']);seed=set(int(i) for i in s['ids'])
+h=bpy.data.objects['PlushDog'];s=np.load(r'G:\Blender\blender-mcp\scratch\cheek_triangle_source.npz');bm=bmesh.new();bm.from_mesh(bpy.data.objects['head_CHEEK_BACKUP'].data);bm.verts.ensure_lookup_table();bm.normal_update();local=set(int(i) for i in s['local']);seed=set(int(i) for i in s['ids'])
 for v in bm.verts:v.tag=False
 for v in bm.verts:
  if v.tag:continue

@@ -1,7 +1,7 @@
 import bpy,numpy as np,json
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 print(bpy.data.filepath,bpy.context.mode)
 o=bpy.data.objects['EyeL_black'];src=bpy.data.meshes[o['eyeL_tip_original_mesh']];src.calc_loop_triangles();B=np.load(W+'/basis.npy');p=np.array([(o.matrix_world@v.co)[:] for v in src.vertices])@B;f=np.array([t.vertices[:] for t in src.loop_triangles]);np.savez(W+'/rebuild_source.npz',p=p,f=f,B=B)
 bvh=BVHTree.FromPolygons([Vector(v) for v in p],f.tolist(),all_triangles=True)

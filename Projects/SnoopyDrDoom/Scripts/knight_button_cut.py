@@ -1,7 +1,7 @@
 # Pouch button -> gold part Button_Pouch: prism on traced seam along pouch face normal, flat back, recess in Belt.
 import bpy, bmesh, json
 from mathutils import Vector, Matrix
-D=json.load(open(r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_button.json"))
+D=json.load(open(r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Scripts\knight_button.json"))
 c0,u,v,n=[Vector(D[k]) for k in ('c0','u','v','n')]; C=D['C']; O=D['outline']
 BACK=-0.9; GAP=0.1; TOP=3.0; sc=bpy.context.scene
 B=bpy.data.objects['Belt']; assert B.mode=='OBJECT' and len(B.data.vertices)==EXPECT and 'DoomSnoopy' in bpy.data.filepath

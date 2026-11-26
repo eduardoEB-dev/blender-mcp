@@ -5,7 +5,7 @@ import bpy,bmesh,numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-ROOT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+ROOT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 helpers=(ROOT/'Scripts/protected_brim_joint.py').read_text()
 exec(helpers[:helpers.index('\ndef main():')])
 

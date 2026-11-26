@@ -1,5 +1,5 @@
 import numpy as np, re, json
-txt=open(r'D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Head.md').read()
+txt=open(r'G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Head.md').read()
 rows=np.array([tuple(map(float,m)) for m in re.findall(r'^\| \d+ \| ([-\d.]+) \| ([-\d.]+) \| ([-\d.]+) \|',txt,re.M)])
 B=[(1,66),(67,88),(89,117),(118,159),(160,182),(183,193),(194,236),(237,266),(267,293),(294,313),(314,341)]
 strays={34,66,132,236}

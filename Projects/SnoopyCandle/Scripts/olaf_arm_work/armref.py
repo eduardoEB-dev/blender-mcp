@@ -2,7 +2,7 @@
 import bpy, numpy as np
 from mathutils import Matrix
 from mathutils.bvhtree import BVHTree
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
 D=bpy.data.objects['PlushDog']; MW=D.matrix_world
 z=np.load(W+r"\obj6.npz"); v,t=z['v'],z['t']
 M=np.array(MW@Matrix.Scale(0.01,4)); w=v@M[:3,:3].T+M[:3,3]

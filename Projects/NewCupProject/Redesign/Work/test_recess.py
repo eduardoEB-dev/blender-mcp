@@ -1,5 +1,5 @@
 import sys, os
-sys.path.insert(0, r"D:/Blender/blender-mcp/Projects/NewCupProject/Redesign/Scripts")
+sys.path.insert(0, r"G:/Blender/blender-mcp/Projects/NewCupProject/Redesign/Scripts")
 import bpy
 import cup_v3_features as F
 ob = F.recess()

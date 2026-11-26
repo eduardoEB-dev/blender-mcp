@@ -1,6 +1,6 @@
 import bpy, numpy as np, os, dlib
 from mathutils import Vector
-OUT = r"D:\Blender\blender-mcp\Projects\Teddy Candle\Renders\2026-11-21_m4d-tail-test"
+OUT = r"G:\Blender\blender-mcp\Projects\Teddy Candle\Renders\2026-11-21_m4d-tail-test"
 os.makedirs(OUT, exist_ok=True)
 NS = dlib.NS
 

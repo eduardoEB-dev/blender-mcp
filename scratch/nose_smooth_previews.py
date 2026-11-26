@@ -1,6 +1,6 @@
 import bpy,os,math
 from mathutils import Vector
-out=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles'
+out=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-16_head-wrinkles'
 s=bpy.context.scene;r=s.render;sh=s.display.shading
 state=(r.engine,r.filepath,r.resolution_x,r.resolution_y,r.resolution_percentage,s.camera,sh.light,sh.color_type);h={o:o.hide_render for o in s.objects}
 o=bpy.data.objects['PlushNose'];b=bpy.data.objects['nose_PRE_SMOOTH_BACKUP'];oldM=b.matrix_world.copy();b.matrix_world=o.matrix_world.copy()

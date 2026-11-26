@@ -84,7 +84,7 @@ Scripts: `Scripts/` — fully scripted build (Cat In Hat style); fallback = hand
   - wraps base outer face (0.1 gap), 2 mm wall; lip caps base top, wall continues up to z 22
   - bottom → top: bottom rail, 141 beads (Ø4.2 + tiny Ø1.6), middle rail, frieze, quarter-round top rail
   - frieze (v6, per [Images/traced.png](Images/traced.png) + side close-up): acanthus running scroll, full length
-    - center (v8): user SVG [Images/CrownCenter_v3.svg](Images/CrownCenter_v3.svg) (copy of D:\gimp-mcp\Projects\SVG\SVGs Drafts)
+    - center (v8): user SVG [Images/CrownCenter_v3.svg](Images/CrownCenter_v3.svg) (copy of G:\gimp-mcp\Projects\SVG\SVGs Drafts)
       → raster height map w/ exact outline distance; strokes grown 0.2/side (~1.4 wide, gaps ~0.6), profile = rod w/ flat
         back (straight sides 0.5×half-width + round top, ~1 mm proud); ~26.6 × 8.6 mm, wrapped onto frieze;
         running scroll starts at its ends

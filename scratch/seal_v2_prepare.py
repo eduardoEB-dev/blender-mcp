@@ -2,7 +2,7 @@
 # Rerun-safe: restores _SC_Rest_Rebuild mesh from _SC_Rest_Rebuild_BEFORE_BOTTOM_SEAL if present.
 import bpy, bmesh, numpy as np, math, builtins
 _log=[]
-LOG = r"D:/Blender/blender-mcp/scratch/seal_v2_log.txt"
+LOG = r"G:/Blender/blender-mcp/scratch/seal_v2_log.txt"
 def print(*a):
     _log.append(" ".join(map(str, a))); open(LOG, "w").write(chr(10).join(_log)); builtins.print(*a)
 from mathutils import Vector
@@ -101,7 +101,7 @@ for a in range(-180, 180, 10):
     if m.any(): print('th %4d n%4d H %.2f..%.2f' % (a, m.sum(), H[m].min(), H[m].max()))
 if DIAG: raise ValueError('diag stop')
 
-np.savez('D:/Blender/blender-mcp/scratch/seal_v2_boundary.npz',P=P,C=C,NH=NH)
+np.savez('G:/Blender/blender-mcp/scratch/seal_v2_boundary.npz',P=P,C=C,NH=NH)
 mesh=bpy.data.meshes.new('hat_seal_v2_prepared');bm.to_mesh(mesh);bm.free()
 bo=bpy.data.objects.new('hat_seal_v2_prepared',mesh);bpy.context.collection.objects.link(bo);bo.matrix_world=M.copy();bo.hide_set(True);bo.hide_render=True
 # Store ordered seam coordinates to map back to its vertices.

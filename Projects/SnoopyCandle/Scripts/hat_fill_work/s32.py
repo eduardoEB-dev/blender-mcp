@@ -1,4 +1,4 @@
-exec(open(r"D:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
+exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work/lib.py").read())
 assert bpy.context.mode=='OBJECT'
 o=D['V5_HatRest']; old=o.data; new=D['_TMP_HatNew'].data; o.data=new; assert o.data==new; new.name='V5_HatRest'
 if old.users==0: bpy.data.meshes.remove(old)

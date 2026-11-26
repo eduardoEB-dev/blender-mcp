@@ -3,7 +3,7 @@
 # flat back on nose at crease plane, 2 x 3 mm square pockets + separate keys.
 # Globals: DRY (True = run on temp copies, report only)
 import numpy as np, json
-src = open("D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_leg_cut.py", encoding="utf-8").read()
+src = open("G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/knight_leg_cut.py", encoding="utf-8").read()
 POCKET, KEY = 3.0, 2.7
 RMIN, RMAX = 4.5, 7.2      # loop radius about seam centre, read inside cut()
 exec(src.split("TARGETS = globals()")[0], globals())

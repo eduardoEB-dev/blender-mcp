@@ -12,4 +12,4 @@ for name,src in zip(names,b.objects):
 for key in ['deeper_insert_mm','insertion_direction','insert_beyond_marked_mm','whole_lower_brim','rear_right_hat_limit_y']:
  ob=bpy.data.objects['_SC_Piece']
  if key in ob:del ob[key]
-exec(Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_boundary_fix.py').read_text())
+exec(Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_boundary_fix.py').read_text())

@@ -93,7 +93,7 @@ assert all(me.vertices[i].co==orig[i] for i in locked)
 moved=sum(me.vertices[i].co!=orig[i] for i in allowed)
 report={'object':o.name,'method':method,'eligible_vertices':len(allowed),'smoothed_vertices':moved,'locked_vertices':len(locked),'feature_locked_vertices':len(features),'locked_max_displacement':0,'deleted_interior_faces':deleted,'mode':o.mode,'mask_removed':me.attributes.get('.sculpt_mask') is None,'backup':backup.name}
 o['below_nose_smoothing_report']=json.dumps(report)
-open(r'D:\Blender\blender-mcp\scratch\head_below_nose_report.json','w').write(json.dumps(report,indent=2))
+open(r'G:\Blender\blender-mcp\scratch\head_below_nose_report.json','w').write(json.dumps(report,indent=2))
 print('RESULT',json.dumps(report))
 bpy.ops.wm.save_as_mainfile(filepath=bpy.data.filepath)
 

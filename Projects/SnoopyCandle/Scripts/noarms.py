@@ -7,10 +7,10 @@ import bmesh, math, os
 import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-exec(open(r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair(), _cg
+exec(open(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\patch4.py", encoding="utf-8").read().split("o = bpy.data")[0])  # fair(), _cg
 _cg0 = _cg
 def _cg(H, b, x0): return _cg0(H, b, x0, iters=80000, tol=1e-6)
-MAIN = r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
+MAIN = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\SnoopyCandle.blend"
 assert os.path.normcase(bpy.data.filepath) == os.path.normcase(MAIN)
 LINE = [(-19.41, -28.21, 54.62), (-18.73, -27.95, 57.4), (-18.68, -27.11, 59.8), (-17.90, -26.73, 61.8), (-17.41, -26.12, 63.79),
         (-17.41, -25.33, 65.39), (-17.10, -24.73, 67.0), (-16.59, -24.27, 68.60), (-15.89, -23.93, 70.2), (-15.50, -23.13, 72.2),

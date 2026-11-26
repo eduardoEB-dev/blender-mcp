@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np,json
 from mathutils import Vector
-x=bpy.data.objects['PlushNose'];backup=bpy.data.objects['nose_PRE_SMOOTH_BACKUP'];fit=np.load(r'D:\Blender\blender-mcp\scratch\nose_smooth_ellipsoid.npz')
+x=bpy.data.objects['PlushNose'];backup=bpy.data.objects['nose_PRE_SMOOTH_BACKUP'];fit=np.load(r'G:\Blender\blender-mcp\scratch\nose_smooth_ellipsoid.npz')
 A=fit['Aworld'];c=fit['center'];n=fit['n'];plane=float(fit['plane']);M=fit['M'];Mi=np.linalg.inv(M)
 eig,U=np.linalg.eigh(A);T=U@np.diag(1/np.sqrt(eig))
 bm=bmesh.new();bmesh.ops.create_uvsphere(bm,u_segments=192,v_segments=96,radius=1)
@@ -34,8 +34,8 @@ def boolean(obj,cutter,op):
  if old.users==0:bpy.data.meshes.remove(old)
  return new
 try:
- source=np.load(r'D:\Blender\blender-mcp\scratch\nose_outline_source.npz')['w']
- loops=np.load(r'D:\Blender\blender-mcp\scratch\nose_outline_loops.npz')
+ source=np.load(r'G:\Blender\blender-mcp\scratch\nose_outline_source.npz')['w']
+ loops=np.load(r'G:\Blender\blender-mcp\scratch\nose_outline_loops.npz')
  for key in ['loop1','loop2']:
   points=source[loops[key]];uv=np.c_[points@e1,points@e2];lo=uv.min(0)-.15;hi=uv.max(0)+.15
   vertices=[]
@@ -53,7 +53,7 @@ try:
   f.use_smooth=bool(abs(p@n-plane)>.002)
  x.data=new
  report={'vertices':len(new.vertices),'nonmanifold_edges':bad,'clean_elliptical_back_rim':True,'original_attachment_voids_restored':True,'backup':backup.name,'head':'filled, no seat cuts','parts':'kept separate for inspection'}
- x['nose_smoothing_report']=json.dumps(report);print(json.dumps(report));open(r'D:\Blender\blender-mcp\scratch\nose_smooth_report.json','w').write(json.dumps(report,indent=2))
+ x['nose_smoothing_report']=json.dumps(report);print(json.dumps(report));open(r'G:\Blender\blender-mcp\scratch\nose_smooth_report.json','w').write(json.dumps(report,indent=2))
 finally:
  for ob in [box,orig,cand]:
   data=ob.data;bpy.data.objects.remove(ob,do_unlink=True)

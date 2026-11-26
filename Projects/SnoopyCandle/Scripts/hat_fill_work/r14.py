@@ -1,7 +1,7 @@
 import bpy, math, os
 from mathutils import Vector
 D=bpy.data.objects; sc=bpy.context.scene
-OUT=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-20_hat-fill"
+OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-20_hat-fill"
 F=D['Olaf_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
 state={o.name:(o.hide_render,tuple(o.color)) for o in D}; eng=sc.render.engine; cam0=sc.camera
 new=['V5_PlushDog_Rebuild','V5_HatRest','V5_Brim','V5_HatCuff','V5_PlushEarL','V5_PlushEarR','V5_EyeL_black','V5_EyeL_dome','V5_EyeR_black','V5_EyeR_dome','V5_PlushNose']

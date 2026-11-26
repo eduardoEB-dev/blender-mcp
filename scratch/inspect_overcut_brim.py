@@ -14,6 +14,6 @@ for name in ['_SC_Piece','_SC_Rest','PlushHat']:
  for v in o.data.vertices:kd.insert(o.matrix_world@v.co,v.index)
  kd.balance();ds=[kd.find(Vector(q))[2] for q in p]
  print(name,'matches',sum(d<.002 for d in ds),'max distance',max(ds))
-Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_overcut_picks.json').write_text(json.dumps(p,indent=2))
+Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\brim_overcut_picks.json').write_text(json.dumps(p,indent=2))
 for i,q in enumerate(p):
  if i<20:print(q)

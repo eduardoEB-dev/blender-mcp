@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from mathutils import Vector
 h=bpy.data.objects['PlushDog'];assert bpy.context.mode=='OBJECT' and not bpy.data.objects.get('head_CHEEK_BACKUP')
 b=h.copy();b.data=h.data.copy();b.name='head_CHEEK_BACKUP';bpy.context.scene.collection.objects.link(b);b.hide_set(True);b.hide_render=True
-s=np.load(r'D:\Blender\blender-mcp\scratch\cheek_triangle_adjustment.npz');ids=s['ids'];original=[v.co.copy() for v in h.data.vertices];inverse=h.matrix_world.inverted().to_3x3();n=Vector(s['n']);allowed=set(int(i) for i in ids)
+s=np.load(r'G:\Blender\blender-mcp\scratch\cheek_triangle_adjustment.npz');ids=s['ids'];original=[v.co.copy() for v in h.data.vertices];inverse=h.matrix_world.inverted().to_3x3();n=Vector(s['n']);allowed=set(int(i) for i in ids)
 for i,d in zip(ids,s['delta']):h.data.vertices[int(i)].co=original[int(i)]+inverse@(n*float(d))
 bm=bmesh.new();bm.from_mesh(h.data);bm.verts.ensure_lookup_table();bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces))
 for e in bm.edges:
@@ -19,4 +19,4 @@ for f in h.data.polygons:
   if i in target:loops[k]=loops[k].lerp(target[i],weights[i]).normalized()
 h.data.normals_split_custom_set(loops);h.data.update()
 r={'object':h.name,'vertices_adjusted':len(ids),'vertices_fixed':len(original)-len(ids),'max_displacement_mm':float(max(abs(s['delta']))),'nonmanifold_edges':bad,'backup':b.name,'nose_eyes_and_groove':'unchanged'}
-h['cheek_triangle_fix_report']=json.dumps(r);open(r'D:\Blender\blender-mcp\scratch\cheek_triangle_report.json','w').write(json.dumps(r,indent=2));print(json.dumps(r))
+h['cheek_triangle_fix_report']=json.dumps(r);open(r'G:\Blender\blender-mcp\scratch\cheek_triangle_report.json','w').write(json.dumps(r,indent=2));print(json.dumps(r))

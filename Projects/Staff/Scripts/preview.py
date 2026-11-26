@@ -3,7 +3,7 @@
 import bpy, math, os
 from mathutils import Vector
 
-OUT = r"D:\Blender\blender-mcp\Projects\Staff\Renders"
+OUT = r"G:\Blender\blender-mcp\Projects\Staff\Renders"
 os.makedirs(OUT, exist_ok=True)
 NAME = globals().get("PREVIEW_NAME", "preview")
 TARGET = Vector(globals().get("PREVIEW_TARGET", (0, 0, 700)))

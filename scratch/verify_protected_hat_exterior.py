@@ -2,7 +2,7 @@ import bpy,bmesh,json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-root=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+root=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 hat=bpy.data.objects['_SC_Rest'];brim=bpy.data.objects['_SC_Piece'];source=bpy.data.objects['PlushHat']
 def bv(ob,matrix):
  ob.data.calc_loop_triangles()

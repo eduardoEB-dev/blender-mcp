@@ -1,7 +1,7 @@
 # reflection zebra of OBJS. globals: NAME, OBJS, TARGET, VIEWS {name:(az,el)}, ORTHO, ZK
 import bpy, math, os
 from mathutils import Vector
-sc=bpy.context.scene; OUT=r"D:\Blender\blender-mcp\Projects\SnoopyDrDoom\Renders\2026-11-14_shoulder-arm-r"
+sc=bpy.context.scene; OUT=r"G:\Blender\blender-mcp\Projects\SnoopyDrDoom\Renders\2026-11-14_shoulder-arm-r"
 if bpy.context.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 hid={ob.name:ob.hide_render for ob in bpy.data.objects}
 for ob in bpy.data.objects: ob.hide_render = ob.name not in OBJS

@@ -1,7 +1,7 @@
 """Resume pocket extraction from already verified candidate core and aperture."""
 from pathlib import Path
 import textwrap
-source=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\protected_brim_joint.py').read_text()
+source=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\protected_brim_joint.py').read_text()
 exec(source[:source.index('\ndef main():')])
 hat=bpy.data.objects['_SC_Rest'];brim=bpy.data.objects['_SC_Piece'];original=bpy.data.objects['PlushHat']
 B=bpy.data.objects['_PJ_visible_brim'];ref=bpy.data.objects['_PJ_original'];sweep=bpy.data.objects['_PJ_internal_slide_channel']

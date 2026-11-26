@@ -26,4 +26,4 @@ live.data=obj.data.copy();live.data.name='_SC_Rest_Rebuild_SealedPlaneV2'
 # Preserve selection and visibility of the existing assembly.
 print(json.dumps(report))
 from pathlib import Path
-Path('D:/Blender/blender-mcp/scratch/seal_v2_report.json').write_text(json.dumps(report,indent=2))
+Path('G:/Blender/blender-mcp/scratch/seal_v2_report.json').write_text(json.dumps(report,indent=2))

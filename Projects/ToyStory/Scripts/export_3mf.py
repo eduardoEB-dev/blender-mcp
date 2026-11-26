@@ -1,7 +1,7 @@
 import bpy, bmesh, zipfile, os
 from mathutils import Matrix
 
-OUTPUT = r"d:\Blender\Export\SnoopyCupProj.3mf"
+OUTPUT = r"G:\Blender\Export\SnoopyCupProj.3mf"
 
 # ---- helpers ----
 def triangulated_world_verts_tris(obj):

@@ -1,7 +1,7 @@
 # Blender Projects — OpenCode Instructions
 
 ## Session startup
-1. Read D:\Blender\blender-mcp\Active.md to identify the active project.
+1. Read G:\Blender\blender-mcp\Active.md to identify the active project.
 2. Read Projects/<Name>/Project.md for the Context block.
 3. Review the relevant workflow documentation under Projects/Workflows when needed.
 4. Before modifying Blender geometry, verify the correct .blend file is open using bpy.data.filepath.
@@ -11,7 +11,7 @@ For long or tool-heavy sessions (large mesh analyses, many tool calls), especial
 
 ## Shared workflows
 Workflow documentation is located at:
-D:\Blender\blender-mcp\Projects\Workflows
+G:\Blender\blender-mcp\Projects\Workflows
 
 Available workflows:
 - 3MF_Print_Optimize

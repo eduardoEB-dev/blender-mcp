@@ -4,7 +4,7 @@
 import numpy as np, json
 from mathutils import Vector
 from mathutils.kdtree import KDTree
-SCRIPTS = "D:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
+SCRIPTS = "G:/Blender/blender-mcp/Projects/SnoopyDrDoom/Scripts/"
 DRY = globals().get("DRY", True); NAME = globals().get("NAME", "Eye_R")
 J = json.load(open(OLD_JSON))
 c0, ax, a, b = (np.array(J[k]) for k in ("c0", "ax", "a", "b")); cu, cv = J["cu"], J["cv"]

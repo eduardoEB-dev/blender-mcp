@@ -11,7 +11,7 @@ PREVIEW = "_TMP_Hat_GreenCurve"
 Y_START, Y_END = -39.67, -51.76
 Z_JOIN = 270.3
 X_MIN, X_MAX = 403.0, 427.0
-LOG = "D:/Blender/blender-mcp/scratch/green_corner_build.log"
+LOG = "G:/Blender/blender-mcp/scratch/green_corner_build.log"
 
 def log(*values):
     with open(LOG, "a") as stream:
@@ -42,7 +42,7 @@ def wall_x(y, z, right):
 def center(y):
     return (wall_x(y, Z_JOIN, False) + wall_x(y, Z_JOIN, True)) / 2
 
-source_triangles = np.load("D:/Blender/blender-mcp/scratch/green__TMP_HatFS3.npy")
+source_triangles = np.load("G:/Blender/blender-mcp/scratch/green__TMP_HatFS3.npy")
 
 def profile_parameter(points, xc):
     points=np.array(points)

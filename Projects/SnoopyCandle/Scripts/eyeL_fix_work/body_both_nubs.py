@@ -1,6 +1,6 @@
 import bpy,bmesh,numpy as np
 from mathutils import Vector
-W=r'D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
+W=r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\eyeL_fix_work'
 assert bpy.data.filepath.endswith('SnoopyCandle_V4.blend')
 if bpy.context.mode=='EDIT_MESH':bpy.ops.object.mode_set(mode='OBJECT')
 d=np.load(W+'/fix.npz');B=d['B'];o=bpy.data.objects['PlushDog']

@@ -1,6 +1,6 @@
 import numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 S=r"C:\Users\eduar\AppData\Local\Temp\claude\7403c20d23d06083\ad985e47-23e9-4c82-9881-99e00647a7d9\scratchpad"
-P=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
+P=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts"
 c=np.load(S+r"\eyeR_cur.npz"); d=np.load(P+r"\eye_split_R.npz"); r=np.load(P+r"\eye_split_R_r.npz")
 O,e1,e2,n=d['O'],d['e1'],d['e2'],d['n']
 X=c['V']-O; U=np.c_[X@e1,X@e2,X@n]; isl=c['isl']; T=c['tri']

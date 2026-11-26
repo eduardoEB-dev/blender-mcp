@@ -38,7 +38,7 @@ if cup:
 scene.render.engine = 'BLENDER_WORKBENCH'
 scene.render.resolution_x = 700
 scene.render.resolution_y = 900
-scene.render.filepath = r"d:\Blender\Images\preview_front.png"
+scene.render.filepath = r"G:\Blender\Images\preview_front.png"
 scene.render.image_settings.file_format = 'PNG'
 
 bpy.ops.render.render(write_still=True)

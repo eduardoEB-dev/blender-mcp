@@ -4,7 +4,7 @@ import bmesh
 import json
 from pathlib import Path
 
-root = Path('D:/Blender/blender-mcp/Projects/FigureSupport')
+root = Path('G:/Blender/blender-mcp/Projects/FigureSupport')
 if bpy.context.object and bpy.context.object.mode != 'OBJECT':
     bpy.ops.object.mode_set(mode='OBJECT')
 collection = bpy.data.collections['Peanuts Bases - Lightweight']

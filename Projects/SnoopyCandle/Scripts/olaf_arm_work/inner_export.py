@@ -3,7 +3,7 @@ import bpy, bmesh, numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 if bpy.context.object and bpy.context.object.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
-W=r"D:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
+W=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\olaf_arm_work"
 def seated_bvh(n):
     o=bpy.data.objects[n]; M=o.matrix_world.copy(); M.translation=Vector(o['seated_loc'])
     bm=bmesh.new(); bm.from_mesh(o.data); bm.transform(M); t=BVHTree.FromBMesh(bm); bm.free(); return t,M

@@ -2,7 +2,7 @@ import bpy,bmesh,numpy as np,json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-ROOT=Path(r'D:\Blender\blender-mcp\Projects\SnoopyCandle')
+ROOT=Path(r'G:\Blender\blender-mcp\Projects\SnoopyCandle')
 def boolean(ob,cut,op):
  m=ob.modifiers.new('body footprint','BOOLEAN');m.object=cut;m.operation=op;m.solver='MANIFOLD'
  bpy.context.view_layer.update();me=bpy.data.meshes.new_from_object(ob.evaluated_get(bpy.context.evaluated_depsgraph_get()));ob.modifiers.clear();ob.data=me

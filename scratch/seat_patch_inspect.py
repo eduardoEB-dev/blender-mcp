@@ -25,5 +25,5 @@ while remaining:
    if v not in seen:seen.add(v);stack.append(v)
  remaining-=seen;comps.append(seen)
 print('BOUNDARY components',[(len(c),[np.min(w[[v.index for v in c]],axis=0).round(2).tolist(),np.max(w[[v.index for v in c]],axis=0).round(2).tolist()]) for c in comps])
-np.savez(r'D:\Blender\blender-mcp\scratch\seat_patch_source.npz',w=w,inside=inside,faces=np.array([f.index for f in fs]),bd=np.array([[v.index for v in e.verts] for e in bd]))
+np.savez(r'G:\Blender\blender-mcp\scratch\seat_patch_source.npz',w=w,inside=inside,faces=np.array([f.index for f in fs]),bd=np.array([[v.index for v in e.verts] for e in bd]))
 bm.free()
