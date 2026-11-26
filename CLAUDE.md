@@ -1,6 +1,7 @@
 # Blender MCP repo
 
 ## Session start
+Blender work only. 3MF print optimizing (`Projects/Workflows/3MF_Print_Optimize`): skip this, follow its `WORKFLOW.md`.
 1. Read `Active.md` → active project name.
 2. Read that project's `Projects/<Name>/Project.md` → `## Context` block (Blend, Current part, Next).
 3. Check Blender has that blend open (`bpy.data.filepath`) before editing.

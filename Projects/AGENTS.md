@@ -1,6 +1,9 @@
 # Blender Projects — OpenCode Instructions
 
-## Session startup
+Repo is G:\Blender\blender-mcp.
+
+## Session startup (Blender work only)
+3MF print optimizing: skip these steps; read and follow Projects\Workflows\3MF_Print_Optimize\WORKFLOW.md.
 1. Read G:\Blender\blender-mcp\Active.md to identify the active project.
 2. Read Projects/<Name>/Project.md for the Context block.
 3. Review the relevant workflow documentation under Projects/Workflows when needed.
@@ -14,7 +17,7 @@ Workflow documentation is located at:
 G:\Blender\blender-mcp\Projects\Workflows
 
 Available workflows:
-- 3MF_Print_Optimize
+- 3MF_Print_Optimize (follow its WORKFLOW.md, not Project.md)
 - Create Web Asset
 - Rebuild Jagged Surfaces
 - Reduce Num Of Vertices

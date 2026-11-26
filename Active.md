@@ -1,7 +1,9 @@
 # Active project
 
-Active: Teddy
+Active: Olaf Candle
 
-Blender: Teddy.blend
+Blender: `Projects/SnoopyCandle/Blender/OlafCandle.blend`
 
-Project file: `Projects/Teddy Candle/Project.md`
+Project file: `Projects/SnoopyCandle/Project.md`
+
+Current workflow: `Projects/Workflows/Rebuild Jagged Surfaces/Project.md`

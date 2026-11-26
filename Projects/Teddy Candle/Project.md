@@ -2,7 +2,7 @@
 
 ## Context
 - Blend: `Projects/Teddy Candle/Blender/Teddy.blend` (backup `Teddy_backup_2026-11-21_preimport.blend` = empty pre-import)
-- Current part: M4g tail joint ENGINEERING PROTOTYPE built (2026-11-21), disposable — scene `M4g_TailJointPrototype` (PG_Body_L005 + PG_Tail, assembled + separated), L+0.05 provisional; all checks pass. STLs + report `Tests/M4g_tail_joint_prototype_2026-11-21/`. Production geometry NOT replaced. M4f coupons still the physical test.
+- Current part: Arm cut mating faces verified clean (2026-11-24) — Arm.L PASS (0/3 repair attempts), Arm.R PASS (0/3). Working copy `Blender/Teddy_armcuts_2026-11-24.blend`. Renders `Renders/2026-11-24_arm-cuts/inspect_armL_cutface_003.png` + `inspect_armR_cutface_001.png`. QA: both arms have pre-existing Tripo source issues (no UV, ~26-29 degenerate faces, ~12-13 dup verts) — NOT introduced by cuts. M4g tail joint prototype + M4f coupons still pending (unchanged).
 - Next: user physical fit test (M4f coupons, PLA/PETG) → confirm clearance → only then production. Other joints wait.
 
 ## Inputs (never modify)
