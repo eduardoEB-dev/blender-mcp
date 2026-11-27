@@ -23,6 +23,7 @@ Available workflows:
 - Reduce Num Of Vertices
 - Seam Cut
 - Smooth Surface
+- SVG Can Opener (SVG layer set -> multi-color can-tab opener keychain 3MF)
 
 Read the relevant workflow's Project.md before applying its procedures.
 
