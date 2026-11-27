@@ -54,8 +54,9 @@ g.add_argument("--width-mm", type=float, help="art width (default: auto size, se
 g.add_argument("--height-mm", type=float, help="art height")
 ap.add_argument("--opener", default="A", help="slot candidate letter from candidates.png (A = recommended)")
 ap.add_argument("--opener-angle", type=float, help="force slot side: outward direction in degrees (270 = bottom, 0 = right, 90 = top, 180 = left)")
-ap.add_argument("--prefer-angle", type=float, default=270.0, help="side the ranking leans toward (default 270 = bottom, user preference)")
-ap.add_argument("--prefer-weight", type=float, default=0.1, help="ranking penalty, mm^2 per degree away from --prefer-angle (0 = pure flatness)")
+ap.add_argument("--lever-weight", type=float, default=1.0, help="ranking penalty, mm^2 per degree away from the nearest END of the body's long axis (slot on a short end = long lever, body clears the can). 0 = pure flatness")
+ap.add_argument("--prefer-angle", type=float, help="optional extra lean toward one side (e.g. 180 = left, start of left-to-right text). Default: none")
+ap.add_argument("--prefer-weight", type=float, default=0.1, help="mm^2 per degree away from --prefer-angle (only if --prefer-angle given)")
 ap.add_argument("--opener-shift", type=float, default=0.0, help="slide the slot along its edge, mm (+ = counter-clockwise)")
 ap.add_argument("--tab-angle", type=float, help="keychain tab direction in degrees (default: opposite the slot)")
 ap.add_argument("--tab-shift", type=float, default=0.0, help="slide the tab sideways, mm")
@@ -169,6 +170,20 @@ def rot_to_down(geom, ang):  # outward direction `ang` -> -Y (270 deg)
     return rotate(geom, 270 - ang, origin=(0, 0))
 def rot_back(geom, ang): return rotate(geom, ang - 270, origin=(0, 0))
 
+# Lever rule: a can opener is a lever. The slot hooks the pull tab and the user pushes the FAR end, so the slot
+# must sit on a SHORT END of the body (long axis points away from it). Slot on a long side = short lever, and the
+# long body sticks out sideways over the can top and hits the rim / other tab. Long axis = long side of the
+# minimum rotated rectangle of the body outline.
+def adiff(u, v): return abs((u - v + 180) % 360 - 180)
+_mrr = list(core.minimum_rotated_rectangle.exterior.coords)[:4]
+_e = max(((_mrr[i], _mrr[i + 1]) for i in range(2)), key=lambda e: math.dist(*e))
+LONG_ANG = math.degrees(math.atan2(_e[1][1] - _e[0][1], _e[1][0] - _e[0][0])) % 180   # 0..180
+LONG_LEN = math.dist(*_e); SHORT_LEN = min(math.dist(_mrr[0], _mrr[1]), math.dist(_mrr[1], _mrr[2]))
+ASPECT = LONG_LEN / SHORT_LEN
+END_ANGS = (LONG_ANG, LONG_ANG + 180)
+def lever_off(ang): return min(adiff(ang, e) for e in END_ANGS) if ASPECT >= 1.15 else 0.0   # near-round: any side
+print(f"long axis: {LONG_ANG:.0f}/{LONG_ANG + 180:.0f} deg, {LONG_LEN:.1f} x {SHORT_LEN:.1f} mm (aspect {ASPECT:.2f}); slot goes on a short END")
+
 def block_at(Q, c):
     strip = Q.intersection(box(c - BLOCK_W / 2, -1e4, c + BLOCK_W / 2, 1e4))
     if strip.is_empty: return None, None
@@ -190,8 +205,8 @@ def score(ang, shift=None):
         y0, blk = block_at(Q, c)
         if blk is None: continue
         added = blk.difference(Q).area
-        da = abs((ang - a.prefer_angle + 180) % 360 - 180)
-        cost = added + 0.15 * abs(c - mid) + a.prefer_weight * da
+        cost = added + 0.15 * abs(c - mid) + a.lever_weight * lever_off(ang)
+        if a.prefer_angle is not None: cost += a.prefer_weight * adiff(ang, a.prefer_angle)
         if best is None or cost < best[0]: best = (cost, float(c), float(y0), added)
     return best
 
@@ -203,10 +218,11 @@ for cost, t in order:   # keep sides at least 45 deg apart
     if all(min(abs(t - u), 360 - abs(t - u)) >= 45 for u, *_ in cands): cands.append((t, *sc[t]))
     if len(cands) == 3: break
 LET = "ABC"
-print("opener slot candidates (added = mm^2 added to flatten that side; ranking also leans to --prefer-angle):")
+print("opener slot candidates (added = mm^2 added to flatten that side; off-axis = deg away from a long-axis end):")
 for k, (t, cost, c, y0, added) in enumerate(cands):
     side = {0: "right", 90: "top", 180: "left", 270: "bottom"}.get(int(round(t / 90) * 90) % 360, "")
-    print(f"  {LET[k]}: angle {t:5.1f} deg (~{side}), added {added:6.1f} mm2{'   <- recommended' if k == 0 else ''}")
+    kind = "END (long lever)" if lever_off(t) <= 30 else "SIDE (short lever, body hits can)"
+    print(f"  {LET[k]}: angle {t:5.1f} deg (~{side}), added {added:6.1f} mm2, off-axis {lever_off(t):4.0f} deg, {kind}{'   <- recommended' if k == 0 else ''}")
 
 if a.opener_angle is not None:
     OA = a.opener_angle % 360; best = score(OA, None)
@@ -220,6 +236,7 @@ else:
 _, SC, SY0, ADDED = best
 print(f"slot: {src}, angle {OA:.1f} deg, edge flattened with {ADDED:.1f} mm2 added")
 if ADDED > 120: print("WARNING: a lot of material added to flatten that side; check candidates.png / ASK the user")
+if lever_off(OA) > 30: print(f"WARNING: slot is {lever_off(OA):.0f} deg off the long axis (on a long SIDE): short lever, body will hit the can. ASK the user")
 
 # body in the rotated frame: core + block (concave corners rounded), then rotate back
 Q = rot_to_down(core, OA)

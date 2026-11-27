@@ -60,13 +60,27 @@ The folder is `G:\Blender\blender-mcp\Projects\<Name>\`, where `<Name>` is the `
 
 ## Picking the slot side (important)
 
-Every logo has a different shape, so the slot cannot always go on the same side. The script tries every direction (every 5°) and measures how much material it must **add** to make a flat 26 mm edge there. Less added means a flatter side. It keeps the 3 best sides at least 45° apart, as **A, B, C**. The ranking leans toward the **bottom** (`--prefer-angle 270`), because that's the user's preference when it's close.
+### Rule 1: the slot goes on a SHORT END (lever rule). This beats flatness.
+A can opener is a **lever**: the slot hooks the can's pull tab, and the user pushes down on the **far end**. So:
+- **Slot on a short end** (the long axis points away from the slot): the whole body length is the lever, so it's easy to lift the tab. The body points away from the tab, so it clears the can top. **Correct.**
+- **Slot on a long side** (e.g. the bottom of a wide banner like Spurs): the lever is only as long as the body is tall, and the long body sticks out sideways over the can, where it hits the rim and the can top. **Wrong**, even when that side is the flattest.
+- Wide logo or text (Spurs, Coke): the slot goes on the **left or right end**. For text, the start of the text (left of the first letter) is a good default. Example: Spurs = left of the "S", keychain on the right end.
+- Tall logo (Capybara): the long axis is vertical, so the slot goes on the **bottom or top end** (Capybara = bottom, under the belly).
+- Near-round logo (aspect < 1.15): there's no long axis, so pick by flatness only.
+
+The script finds the long axis (the long side of the smallest rotated box around the body) and prints it, e.g. `long axis: 0/180 deg, 65.9 x 34.8 mm (aspect 1.90)`. Every side gets a penalty of `--lever-weight` (default 1.0) mm² per degree away from the nearest long-axis end.
+
+### Rule 2: among the ends, the flattest wins
+The script tries every direction (every 5°) and measures how much material it must **add** to make a flat 26 mm edge there. Less added means a flatter side. It keeps the 3 best sides at least 45° apart, as **A, B, C**. Each candidate line says `END (long lever)` or `SIDE (short lever, body hits can)`.
+- **Never recommend a `SIDE` candidate.** If A is a `SIDE`, something is off (odd shape): **ASK** the user.
+- If the build prints `WARNING: slot is .. deg off the long axis`, stop and **ASK**.
+- `--prefer-angle` (optional, no default) adds a lean toward one side, e.g. `--prefer-angle 180` to break a tie toward the left end.
 
 - `candidates.png` shows the art with the three 26×24 slot blocks drawn as boxes, labelled A (red), B (blue) and C (green). The slot mouth is on the box side nearest the letter.
 - Angles: 0 = right, 90 = top, 180 = left, 270 = bottom.
 - Typical results:
-  - **Spurs_v4**: A = bottom (260°, 16.6 mm² added), B = left end (195°, 12.2, Coke-style short-end slot), C = top (70°).
-  - **Capybara**: A = bottom (270°, 12.6) under the feet and belly, which is the flattest side.
+  - **Spurs_v4**: A = left end (195°, 12.2 mm² added, END), B = right end (330°, SIDE/borderline), C = top (65°, SIDE). Build **A**. An earlier version put the slot on the bottom (long side), and the user rejected it: it would hit the can.
+  - **Capybara**: A = bottom (270°, 12.6, END) under the feet and belly, B = top (90°, 63.6, END), C = right (SIDE).
 - **ASK the user which candidate (A/B/C)** after the dry run. Show `candidates.png` and say which is recommended (A) and why (mm² added). Exception: if the user already named a side, use it (`--opener-angle`).
 
 ## Steps
@@ -115,7 +129,8 @@ Every logo has a different shape, so the slot cannot always go on the same side.
 | `--opener A\|B\|C` | Which slot candidate to build (default A) |
 | `--opener-angle 270` | Force the slot side by angle (0 right, 90 top, 180 left, 270 bottom). Overrides `--opener` |
 | `--opener-shift 5` | Slide the slot along its edge in mm (+ = counter-clockwise around the body) |
-| `--prefer-angle 270` / `--prefer-weight 0.1` | Which side the ranking leans to, and how hard (mm² per degree). `--prefer-weight 0` = pure flatness |
+| `--lever-weight 1.0` | Penalty in mm² per degree away from a long-axis end (lever rule). `0` = pure flatness (don't, unless the user asks) |
+| `--prefer-angle 180` / `--prefer-weight 0.1` | Optional extra lean toward one side (no default) and how hard |
 | `--tab-angle 90` / `--tab-shift -4` | Keychain tab direction (default: opposite the slot), slide it sideways in mm |
 | `--width-mm 62` / `--height-mm 32` | Art size (only one of the two; the aspect ratio is kept). Default: auto size |
 | `--outline White` | Body/base color: wins overlaps, fills gaps |
@@ -145,6 +160,7 @@ Every logo has a different shape, so the slot cannot always go on the same side.
 - **One solid mesh can't be multi-color.** Every color must be its own closed shell **and** its own 3MF part with its own filament (the reason the Coke/Spurs example STLs failed).
 - Colors **touch** the body top (z = 4); they don't sink into it. Separate parts must not overlap, because Bambu would have to decide which part wins.
 - The slot needs a **truly flat** edge. The tool clips only under the slot block so the rest of the outline stays untouched. An earlier version clipped across the whole body and cut a piece off the logo.
+- **Lever rule (user feedback, Spurs_v4):** a slot on the long bottom side was flattest but wrong: short lever, and the wide body hits the can. The slot must be on a short end of the long axis, with the keychain on the other end. Flatness only decides between the ends.
 - Concave sides (Spurs bottom arch) get two small "feet" each side of the slot mouth where the block fills the curve. That's expected.
 - The slot probes check 6 points: slot gap and notch must be empty; roof, floor and side/back walls must be solid. This catches a boolean that silently failed.
 
@@ -153,4 +169,5 @@ Every logo has a different shape, so the slot cannot always go on the same side.
 | Date | Layer set | Output | Result |
 |---|---|---|---|
 | 2026-11-27 | `G:\gimp-mcp\Projects\Spurs\Final\Spurs_v4` (`--outline White --clean-px 0.5 --min-area-px 10`) | `Projects\Spurs_v4\Spurs_v4 Can Opener.3mf` | Tool test by Claude. Art 62.93×31.78, body 65.9×39.7×4, slot A bottom 260° (16.6 mm²), tab top, 6 filaments, validation PASS, probes OK. Not printed |
+| 2026-11-27 | Spurs_v4 rebuild (same options) | `Projects\Spurs_v4\Spurs_v4 Can Opener.3mf` | User: the bottom slot hits the can, it should go left of the "S". Added the lever rule. Now slot A = left end 195°, tab = right end 15°, body 69.1×34.8×4, validation PASS, probes OK. Not printed |
 | 2026-11-27 | `G:\gimp-mcp\Projects\Capibara\Final\Adorable Capybara` (defaults, base Brown2) | `Projects\Capibara\Capibara Can Opener.3mf` | Tool test by Claude. Art 33.0×45.2, body 36.0×55.2×4, slot A bottom 270° (12.6 mm²), tab top, 5 filaments, validation PASS, probes OK. Not printed |
