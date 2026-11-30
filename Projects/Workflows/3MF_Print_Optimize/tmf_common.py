@@ -15,6 +15,13 @@ def model_settings(z):
 def _meta(block):
     return dict(re.findall(r'<metadata key="([^"]+)" value="([^"]*)"/>', block))
 
+def snapin_skip(objs):
+    """Object ids the art/lid direction rules skip in a Snap-In Logo cup (cup_insert.py): the flat '* Insert' logos
+    (art on top, no front) and the pocketed cup (its art is the pocket, always made at the front; side paint misleads)."""
+    nm = {o: v["meta"].get("name", "") for o, v in objs.items()}
+    if not any(n.endswith("Insert") for n in nm.values()): return set()
+    return {o for o, n in nm.items() if n.endswith("Insert") or "cup" in n.lower()}
+
 def objects_cfg(ms):
     """{object id: {'meta': {...} incl. overrides, 'parts': [{'id','subtype','meta'}]}} from model_settings.config"""
     out = {}
@@ -151,3 +158,33 @@ def art_direction(parts):
 
 def ang_diff(a, b):
     return abs((a - b + 180) % 360 - 180)
+
+def lid_hole(parts, step=0.5):
+    # parts: list of (verts world, tris, ...)  e.g. painted_parts() rows
+    """Round lid lying flat with one off-centre through-hole (straw hole): returns (angle deg, offset/R) or None."""
+    V = np.vstack([p[0] for p in parts]); lo, hi = V.min(0), V.max(0); w, h = (hi - lo)[:2]; H = (hi - lo)[2]
+    if not (w > 50 and abs(w - h) < 0.05 * w and H < 0.5 * w): return None
+    ctr = (lo + hi) / 2; R = w / 2; z0 = lo[2]
+    n = int(np.ceil(w / step)) + 1; cov = np.zeros((n, n), bool)
+    gx = lo[0] + np.arange(n) * step; gy = lo[1] + np.arange(n) * step
+    for p in parts:
+        v, t = p[0], p[1]; tri = v[t]
+        bed = (tri[:, :, 2].max(1) < z0 + 0.05)
+        for a, b, c in tri[bed][:, :, :2]:
+            x0, x1 = np.searchsorted(gx, min(a[0], b[0], c[0])), np.searchsorted(gx, max(a[0], b[0], c[0]))
+            y0, y1 = np.searchsorted(gy, min(a[1], b[1], c[1])), np.searchsorted(gy, max(a[1], b[1], c[1]))
+            if x1 <= x0 or y1 <= y0: continue
+            X, Y = np.meshgrid(gx[x0:x1], gy[y0:y1], indexing="ij")
+            d = (b[1] - c[1]) * (a[0] - c[0]) + (c[0] - b[0]) * (a[1] - c[1])
+            if abs(d) < 1e-12: continue
+            l1 = ((b[1] - c[1]) * (X - c[0]) + (c[0] - b[0]) * (Y - c[1])) / d
+            l2 = ((c[1] - a[1]) * (X - c[0]) + (a[0] - c[0]) * (Y - c[1])) / d
+            cov[x0:x1, y0:y1] |= (l1 >= -1e-6) & (l2 >= -1e-6) & (l1 + l2 <= 1 + 1e-6)
+    X, Y = np.meshgrid(gx, gy, indexing="ij"); r = np.hypot(X - ctr[0], Y - ctr[1])
+    hole = (~cov) & (r < 0.8 * R)
+    if hole.sum() * step * step < 5: return None                 # no hole (< 5 mm2)
+    if cov[(r < 0.8 * R)].mean() < 0.8: return None              # not a mostly solid disc on the bed
+    hx, hy = X[hole].mean() - ctr[0], Y[hole].mean() - ctr[1]
+    off = np.hypot(hx, hy) / R
+    if off < 0.15: return None                                   # centred hole: no direction
+    return float(np.degrees(np.arctan2(hy, hx)) % 360), float(off), float(hole.sum() * step * step)

@@ -179,6 +179,34 @@ for pn, pname, ids in plates:
         newp.append(("%s%s" % (pname, " %d/%d" % (k + 1, len(bins)) if pname else ""), bn, bw, bh, multi))
     print("plate %d: %.0fx%.0f mm too big -> repacked onto %d plate(s)" % (pn, w, h, len(bins)))
 
+# AMS limit: filaments a plate really uses (object/part filament + painted colours) must fit the printer's AMS.
+# Never drop or remap colours here: stop and ASK (merge colours in Bambu Studio, or use a printer with more slots).
+AMS_MAX = {"A1mini": 4, "A1": 4, "X2D": 8}
+amax = AMS_MAX.get(a.printer.replace(" ", ""))
+if amax:
+    pp = tc.painted_parts(zs); over = []; alluse = set()
+    for pn, pname, ids in plates:
+        used = set()
+        for oid in ids:
+            o = objs.get(oid, {"meta": {}, "parts": []}); own = int(o["meta"].get("extruder", "1")); used.add(own)
+            used |= {int(q["meta"]["extruder"]) for q in o["parts"] if "extruder" in q["meta"]}
+            for _, _, codes in pp.get(oid, []):
+                for code in set(codes):
+                    if code: used |= {own if s_ == 0 else s_ for s_ in tc.paint_states(code)}
+        alluse |= used
+        if len(used) > amax: over.append((pn, sorted(used)))
+    col = lambda i: "%d %s" % (i, b["filament_colour"][i - 1] if i <= nf else "?")
+    for pn, u in over:
+        fail.append("plate %d uses %d filaments (%s) but the %s AMS holds %d: ASK the user which colours to merge "
+                    "(merge in Bambu Studio, save a new 3mf, plan that file) or print on X2D. Do not drop or remap colours."
+                    % (pn, len(u), ", ".join(col(i) for i in u), a.printer, amax))
+    if not over and len(alluse) > amax:
+        warn.append("file uses %d filaments in total (%s); each plate fits the %d-slot AMS: load the right spools per plate"
+                    % (len(alluse), ", ".join(col(i) for i in sorted(alluse)), amax))
+    elif not over and max(alluse) > amax:
+        warn.append("filament slot(s) %s are above %d: map them to AMS slots when sending the print"
+                    % (",".join(str(i) for i in sorted(alluse) if i > amax), amax))
+
 npl = len(newp); COLS = math.ceil(math.sqrt(npl))
 wx = [str(t["wipe_tower_x"][0])] * npl; wy = [str(t["wipe_tower_y"][0])] * npl
 delta = {}

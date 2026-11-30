@@ -46,9 +46,10 @@ def analyze(oid):
     paint = {k: sum(p[k] for _, _, _, p in parts) for k in ("paint_color", "paint_supports", "paint_seam")}
     V = [v for v, _ in norm]; allv = np.concatenate(V)
     tri = np.concatenate([v[t] for v, t in norm])                    # (n,3,3)
+    pix = np.concatenate([np.full(len(t), i) for i, (_, t) in enumerate(norm)])   # part index per face
     cr = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0])
     ar = np.linalg.norm(cr, axis=1) / 2; ok = ar > 1e-12
-    tri, cr, ar = tri[ok], cr[ok], ar[ok]
+    tri, cr, ar, pix = tri[ok], cr[ok], ar[ok], pix[ok]
     n = cr / (2 * ar[:, None]); nz = n[:, 2]
     zmin, zmax = allv[:, 2].min(), allv[:, 2].max()
     lo, hi = allv.min(0), allv.max(0); size = hi - lo
@@ -72,6 +73,23 @@ def analyze(oid):
     # overhangs: down-facing, slope from horizontal below 30 deg (Bambu-style threshold), not on bed
     ov = (nz < -math.cos(math.radians(30))) & (fzmin > zmin + 0.3)
     ov45 = (nz < -math.cos(math.radians(45))) & (fzmin > zmin + 0.3)
+    # a part's bottom resting on another part's top (art stacked on a keychain body) is not an overhang
+    if len(norm) > 1 and ov45.any():
+        cen0 = tri.mean(1); upi = np.where(nz > 0.985)[0]; rest = np.zeros(len(nz), bool)
+        for i in np.where(ov45)[0]:                                    # centroid inside another part's top face at same z?
+            u = upi[(pix[upi] != pix[i]) & (np.abs(tri[upi, :, 2].mean(1) - cen0[i, 2]) < 0.06)]
+            if not len(u): continue
+            A, B, C = tri[u, 0, :2], tri[u, 1, :2], tri[u, 2, :2]; p = cen0[i, :2]
+            d = lambda P, Q, R: (Q[:, 0] - P[:, 0]) * (R[1] - P[:, 1]) - (Q[:, 1] - P[:, 1]) * (R[0] - P[:, 0])
+            s1, s2, s3 = d(A, B, p), d(B, C, p), d(C, A, p)
+            rest[i] = bool((((s1 >= -1e-9) & (s2 >= -1e-9) & (s3 >= -1e-9)) | ((s1 <= 1e-9) & (s2 <= 1e-9) & (s3 <= 1e-9))).any())
+        ov &= ~rest; ov45 &= ~rest
+    # keychain / plaque / sign: low flat body with thin colour parts (or paint) on top
+    bz = [(v[:, 2].min(), v[:, 2].max(), np.ptp(v[:, 0]) * np.ptp(v[:, 1])) for v, _ in norm]
+    body = max(range(len(bz)), key=lambda i: bz[i][2])
+    art = [i for i, (lo_, hi_, _) in enumerate(bz) if i != body and lo_ >= bz[body][1] - 0.3 and hi_ - lo_ <= 1.5]
+    h_all = float(zmax - zmin); span = float(max(np.ptp(allv[:, 0]), np.ptp(allv[:, 1])))
+    plaque = h_all <= 12 and span >= 3 * h_all and (len(art) > 0 or any(p[3]["paint_color"] for p in parts))
     ov_area, ov45_area = ar[ov].sum(), ar[ov45].sum()
     # overhang over the model (support would start on the part) - 2 mm grid heuristic
     on_model = False
@@ -99,12 +117,12 @@ def analyze(oid):
     return dict(size=size, h=float(size[2]), total=float(total), contact=float(contact), top_flat=float(top_flat),
                 foot_w=float(foot_w), foot_span=foot_span,
                 ov=float(ov_area), ov45=float(ov45_area), on_model=on_model, shallow=float(shallow), cover=cover,
-                shape=shape, nm=nm, tris=int(len(ar)), mods=mods, paint=paint)
+                shape=shape, nm=nm, tris=int(len(ar)), mods=mods, paint=paint, plaque=plaque, art=len(art))
 
 plan = {"source": os.path.abspath(a.src), "plates": [p[0] for p in pls_sel], "use": a.use,
         "printer": cfg.get("printer_model"), "global": {}, "objects": {}, "notes": []}
 lh_max = float((cfg.get("max_layer_height") or ["0.28"])[0]) if isinstance(cfg.get("max_layer_height"), list) else float(cfg.get("max_layer_height") or 0.28)
-ask = []; any_support = False
+ask = []; any_support = False; any_plaque = False
 multi_any = False
 for pn, pname, ids in pls_sel:
     print("-" * 78)
@@ -149,8 +167,16 @@ for pn, pname, ids in pls_sel:
         # layer height / stair-stepping (limited by nozzle; painted parts keep >= 0.16 on 0.4+ nozzles)
         painted = r["paint"]["paint_color"] > 0
         cur = float(E("layer_height") or 0.2)
+        if r["plaque"]:
+            any_plaque = True
+            print("     keychain/plaque: flat body, %s on top" % ("%d colour part(s)" % r["art"] if r["art"] else "painted art"))
+            want("ironing_type", "top", "keychain/plaque: iron the art tops flat (Spurs v4 tops came out rough)")
+            flag.append("keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings")
         if cur > lh_max:
             want("layer_height", "%g" % min(0.12, lh_max), "%g is above the %s nozzle max %g" % (cur, nozzle, lh_max))
+        elif r["plaque"]:
+            if float(nozzle) >= 0.4 and cur < 0.16:
+                want("layer_height", "0.16", "keychain/plaque: thin art = few layers; 0.12 only adds colour swaps and ooze")
         elif painted and float(nozzle) >= 0.4:
             if cur < 0.16: want("layer_height", "0.16", "painted: thinner layers multiply colour swaps (purge, time)")
             elif r["shape"] == "round" or r["shallow"] > 0.15:
@@ -225,7 +251,9 @@ for pn, pname, ids in pls_sel:
         lh = [float(plan["objects"][i]["set"].get("layer_height", eff("layer_height", objs[i]["meta"], cfg)))
               for i in ids if i in plan["objects"]]
         if len(set(lh)) > 1:
-            m = "%g" % min(lh)
+            m = min(lh)
+            if "painted" in exts and float(nozzle) >= 0.4: m = max(m, 0.16)   # painted plate keeps >= 0.16 (colour swaps)
+            m = "%g" % m
             for i in ids:
                 if i in plan["objects"]:
                     plan["objects"][i]["set"]["layer_height"] = m
@@ -242,6 +270,25 @@ elif len(pls_sel) == len(pls):
         if str(eff(k, {}, cfg)) != v: plan["global"][k] = v; plan["notes"].append("%s=%s: %s" % (k, v, why))
 else:
     plan["notes"].append("single-plate scope: global settings untouched")
+# keychain / plaque art on top: hot nozzle oozes at every colour swap and drags blobs/strings over the raised art
+if any_plaque:
+    if str(eff("reduce_crossing_wall", {}, cfg)) != "1":
+        plan["global"]["reduce_crossing_wall"] = "1"
+        plan["notes"].append("reduce_crossing_wall=1: keychain/plaque, travel around raised art instead of over it")
+    CAP = {"PLA": 210, "PETG": 240}
+    ft = cfg.get("filament_type", []); fid = cfg.get("filament_settings_id", [])
+    for k in ("nozzle_temperature", "filament_tower_interface_print_temp"):
+        vals = cfg.get(k)
+        if not isinstance(vals, list) or not ft or len(vals) % len(ft): continue
+        nv = len(vals) // len(ft); new = list(vals)
+        for i, t in enumerate(ft):
+            cap = CAP.get(t)
+            if cap is None or (i < len(fid) and "Silk" in fid[i]): continue      # silk/other types keep their own temps
+            for j in range(i * nv, (i + 1) * nv):
+                if float(new[j]) > cap: new[j] = str(cap)
+        if new != vals:
+            plan["global"][k] = new
+            plan["notes"].append("%s capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing" % k)
 if any_support and str(eff("support_top_z_distance", {}, cfg)) != "0.275":
     plan["global"]["support_top_z_distance"] = "0.275"
     plan["notes"].append("support_top_z_distance=0.275: user preference, easier support removal")

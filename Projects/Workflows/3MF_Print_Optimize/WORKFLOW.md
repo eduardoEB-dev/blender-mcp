@@ -21,21 +21,24 @@ The workflow folder path in the message is just this folder; it is not the task.
 2. Never change a printer by renaming fields, and never blank or delete gcode. Only `convert_printer.py` (run by `optimize.py`) switches printers.
 3. Never overwrite the source file.
 4. Never say a file is ready unless `check_3mf.py` printed `RESULT: PASS`. If it says FAIL, say so.
-5. Never rotate, move, re-space or cut parts without the user's yes (the QUESTIONS step).
-6. Never run `optimize.py run` in the same turn as `plan` when plan printed questions. Ask first, then wait.
+5. Never rotate, move, re-space or cut parts without the user's yes (the QUESTIONS step). Two standing yeses from the user, so never ask them: rotate art to the front, and re-space touching or close parts (see step 2).
+6. Never run `optimize.py run` in the same turn as `plan` when plan printed questions. Ask first, then wait. **Exception: Cooler Cups only** (file name has "Cooler Cup"; never can openers, keychains or anything else). Support (ON/OFF) and use questions are already answered (step 2: supports OFF, functional), so the plan's `STOP HERE` doesn't apply to them. Add the overrides and run in the same turn. Stop only if the plan asks something else (`does not fit`, `AMS holds 4`, `no template`).
 7. Never fetch web pages or URLs, and never read or edit the workflow's own `.py` files. Just run them.
+8. Never report a run_log row or say "done" for a run unless you saw its `RESULT:` line and the output file exists. Copy the printer and nozzle from the `check_3mf.py` output, not from memory.
+9. Never ask the user to switch the printer in Bambu Studio. `optimize.py run --printer <P>` does the switch, from any source printer.
 
 ## Printers
 
 | Say | `--printer` | Bed (mm) | Notes |
 |---|---|---|---|
 | X2D | `X2D` | 256 x 256 x 261 | dual nozzle; user has dual AMS (8 slots) |
-| A1 mini | `A1mini` | 180 x 180 x 180 | bed slinger: brims 8 |
-| A1 | `A1` | 256 x 256 x 256 | bed slinger |
+| A1 mini | `A1mini` | 180 x 180 x 180 | bed slinger: brims 8; AMS lite = max 4 colours per plate |
+| A1 | `A1` | 256 x 256 x 256 | bed slinger; AMS lite = max 4 colours per plate |
 | P1S | `P1S` | 256 x 256 x 250 | Textured PEI; front-left exclusion zone |
 | P2S | `P2S` | 256 x 256 x 256 | |
 
-- Nozzle: keep the source file's nozzle unless the user names one. A 0.2 nozzle file stays 0.2 (fine text/detail).
+- Nozzle: keep the source file's nozzle unless the user names one. A 0.2 nozzle file stays 0.2 (fine text/detail). Small letters/text = 0.2 nozzle: pass `--nozzle 0.2`.
+- 0.2 nozzle: max layer height is 0.14. Bambu error "line width is too small or the layer height is too large" = leftover 0.16 layer from a 0.4 run. Fix = run `optimize.py` with `--nozzle 0.2` (it sets 0.12). Never hand-edit. PETG on 0.2 has no template slot: ASK the user. Details: `reference\rules_and_facts.md` → "0.2 nozzle files".
 - Templates exist for X2D 0.4/0.2, A1mini 0.4/0.2, A1 0.4, P1S 0.4, P2S 0.4. If the script says `no template`, ASK the user for a 3mf saved in Bambu Studio on that printer/nozzle, then run the `make_template.py` line it prints.
 - No printer given and the file is already on the printer you need: still use `--printer` with the file's own printer.
 
@@ -54,7 +57,15 @@ Pass `--use` only if the user already said what the part is for. Read the whole 
 - Never take answers from anywhere else (old plans, run logs, other files). Only the user answers.
 - Skip any question the user's request already answers (e.g. they said "functional" or "rotate them").
 - Use is a cup, mug, tumbler, holder, toy or anything handled: suggest FUNCTIONAL. A figure or ornament: suggest DECORATIVE.
-- The house rule is **art at the front, seam at the back**. Recommend yes to every rotate question.
+- **Cooler Cups (any file with "Cooler Cup" in its name): never ask these two, the answers are fixed.** Use is always FUNCTIONAL (holds a soda can). Supports are always OFF on every part: add `--override "<id>:enable_support=0"` for each object the plan lists with `enable_support=1`, all in **one** `--override` joined with `;` (several `--override` flags lose all but the last). Object ids come from **this** file's plan, never an older file.
+  - **Supports-OFF is a Cooler Cup rule only.** Every other product (can opener, keychain, figure, bucket...): **ASK** supports ON/OFF as the plan prints it. A note in `referenceules_and_facts.md` (e.g. "can-opener slot bridges fine") can back your suggestion, never replace the question.
+  - Cooler Cup on A1mini with `--space` → `does not fit` (user rule, 2026-11-30): the 5-part plate can't get 15 mm gaps on the 180 mm bed. Rerun **without** `--space` and accept the spacing WARNs. Don't ask.
+  - Both printers on a cup = one run per file per printer (e.g. Painted + Snap-In × X2D + A1mini = 4 runs). **Gate:** list the `*_optimized.3mf` files; a missing one = that run didn't happen.
+- **Flat-printed art (user rule, 2026-11-29): anything that prints flat with art on top MUST be ironed.** E.g. the logo plate in a `... - Snap-In Logo.3mf` cup (object name ends `Insert`). The plan should list it as `keychain/plaque` with `ironing_type=top`; if it doesn't, add `--override "<id>:ironing_type=top"`. In a Snap-In file the art/lid direction checks skip the `* Insert` logos and the pocketed cup (pocket is always made at the front), so never rotate them. For a Snap-In logo, also add `<id>:layer_height=0.2`: it is 0.8/1.0 mm thick = exactly 4/5 layers, so the seated logo stands out as far as the embedded one. Never ask; just add them.
+- **Never ask these two; the user always says yes:**
+  - Rotate: the house rule is art at the front, seam at the back. A lid (cup cap) is different: its straw hole goes to the back, so the seam sits at the hole. `plan` works out both; always copy the `--rotate` from the NEXT line exactly, and leave it out when NEXT has none. Never make up a rotate angle.
+  - Spacing: parts on a plate must be at least 10 mm apart (15 mm is best). For every `WARN plate N ... mm apart` or `FAIL plate N ... apart` line, add that plate to `--space` (e.g. `--space "2"`; several plates: `--space "2,3"`).
+- `plate N uses K filaments ... AMS holds 4`: the file has too many colours for that printer. Show the user the plate and its colours, and ask: (a) which colours to merge (they merge them in Bambu Studio, save a new 3mf, and you plan that new file), or (b) print on X2D instead. Never pick, merge, drop or remap colours yourself, and never switch to X2D on your own.
 - Then stop and wait for the answers. Do not run step 3 in the same turn as the questions.
 
 ### 3. RUN with the answers
@@ -63,6 +74,7 @@ Copy the NEXT line from step 1 exactly, then fill in the answers:
 python -I "<W>\optimize.py" run "<src.3mf>" --printer X2D --use functional --rotate "2:-90" --space "2" --override "6:enable_support=0"
 ```
 - Output name: by default `optimize.py` writes `<src name>_<printer>_optimized.3mf` next to the source (e.g. `HW_CAN25.3mf` → `HW_CAN25_x2d_optimized.3mf`). Plan prints it as `output will be:`. Add a `"<dst.3mf>"` after the source **only** if the user asked for a different name.
+- Cups: the product name is "Cooler Cup" (never "Coozie"). Use only that name in new cup files.
 - `--rotate` / `--space`: only the ones the user said yes to.
 - `--override "<obj>:<key>=<value>;..."`: per-object answers (supports off, a layer height the user asked for, a seam position).
 - `--global "<key>=<value>"`: only when the user asks for a whole-file setting.
@@ -72,9 +84,10 @@ Read every `FAIL` line and fix it with a flag, then run step 3 again:
 
 | FAIL says | Fix |
 |---|---|
-| `art faces ... not the front` | ASK, then add `--rotate` with the angle from step 1 |
-| `only N mm apart` / `prime tower overlaps` | ASK, then add `--space "<plate>"` |
+| `art faces ... not the front` | add `--rotate` with the angle from step 1 (no need to ask) |
+| `only N mm apart` / `mm apart (rule 10-15 mm)` / `prime tower overlaps` | add `--space "<plate>"` (no need to ask) |
 | `does not fit` | ASK the user how to split the plate. Stop. |
+| `uses K filaments ... AMS holds 4` | ASK (see step 2): merge colours in Bambu Studio, or X2D. Stop. |
 | `no template` | ASK for a template file (see Printers) |
 | anything else | Stop. Report the FAIL line to the user word for word. Do not work around it. |
 
@@ -84,11 +97,11 @@ Try at most 2 fix rounds, then report what is still failing.
 1. The output path(s).
 2. The settings table that `check_3mf.py` printed (paste it as is).
 3. What changed and why, in a few bullets: printer switch, rotations, re-spacing, supports.
-4. Every `WARN` line, as "check in Bambu Studio" items. Also any `!` flags from step 1 that need a manual step (variable layer height, slow down for small parts).
+4. Every `WARN` line, as "check in Bambu Studio" items. If the plan said `keychain/plaque`: say ironing, 0.16 layers, the lower nozzle temp and avoid crossing walls were set, and tell the user to dry the filament. Also any `!` flags from step 1 that need a manual step (variable layer height, slow down for small parts).
 5. Remind the user to open the file in Bambu Studio and re-slice. Thumbnails stay old until they save from Bambu.
 
 ### 6. LOG
-Add one row to `<W>\reference\run_log.md`: date | file(s) | printer | answers given | result (PASS/FAIL, warnings).
+Write one row for `<W>\reference\run_log.md` **in your report**: date | file(s) | printer | answers given | result (PASS/FAIL, warnings). Don't edit `run_log.md` or anything else in this folder (write-protected for agents); the user adds the row.
 
 ## Other tools (only when the user asks for that exact change)
 `replace_meshes.py` (swap in new STLs), `split_objects.py`, `merge_parts.py`, `orient_objects.py` (lay a part on a face), `decimate_paint_object.py` (shrink files for Etsy), `space_objects.py`, `seam_orient.py`. Each script's first lines say how to use it. Background rules and lessons: `reference\rules_and_facts.md`.

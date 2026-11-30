@@ -143,7 +143,16 @@ if a.use:
             if dens < 15 or E("sparse_infill_pattern", oid) != "gyroid":
                 R("FAIL", "obj %s '%s' functional needs >= 15%% gyroid (has %s %s)" % (oid, nm, E("sparse_infill_density", oid), E("sparse_infill_pattern", oid)))
 # seam / art: art must face the front when the seam is on the back
+SKIP = tc.snapin_skip(objs)
 for oid, parts in pp.items():
+    if oid in SKIP: continue
+    lid = tc.lid_hole(parts)                       # cup lid: straw hole goes to the back (seam at the hole)
+    if lid:
+        if str(E("seam_position", oid)) == "back" and tc.ang_diff(lid[0], 90) > 30:
+            R("FAIL", "obj %s lid straw hole faces %.0f deg, not the back (90): run seam_orient.py report, rotate" % (oid, lid[0]))
+        elif str(E("seam_position", oid)) == "back":
+            R("PASS", "obj %s lid straw hole at the back, seam at the hole" % oid)
+        continue
     r = tc.art_direction(parts)
     if not r or r[1] < 0.5: continue
     if str(E("seam_position", oid)) == "back" and tc.ang_diff(r[0], 270) > 30:

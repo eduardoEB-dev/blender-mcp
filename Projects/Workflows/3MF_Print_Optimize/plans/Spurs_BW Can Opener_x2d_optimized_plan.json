@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_g8_0pwo6\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "4": {
+      "name": "Spurs_BW Can Opener",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "4",
+        "enable_support": "1",
+        "support_threshold_angle": "30",
+        "support_on_build_plate_only": "1",
+        "support_filament": "1",
+        "support_interface_filament": "1",
+        "flush_into_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "1769 mm2 overhang under 30deg",
+        "support_threshold_angle": "support only real overhangs",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": []
+}

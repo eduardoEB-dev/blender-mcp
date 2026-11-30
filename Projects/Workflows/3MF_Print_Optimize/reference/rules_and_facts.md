@@ -76,3 +76,29 @@ The metrics come from the mesh in its plate orientation:
 - **Prime tower size on painted parts = swap count × flush volume**, not precise Z / infill flush. Count same-nozzle swap pairs from `M620 S<n>A` in the gcode; merging near-identical paint colors (two blues, black + navy) is the big lever, then layer height (fewer layers), then the flush multiplier (manual in Bambu Flushing volumes dialog).
 - **More copies on a plate:** Bambu Studio has no add-instance / `+` (user 2026-11-21). Use right-click → Clone, then re-run the analyzer on the saved file: copies can come in without per-object overrides. Color swaps are shared across objects within a layer, so the tower barely grows with more cups.
 - **Rule out hardware before blaming settings:** HB cup white defects (2026-11-21) were a cardboard spool dragging in the AMS (feed resistance → extruder issues), not the 3mf. Ask about spool/feed/moisture when a known-good file prints badly.
+
+## Cooler Cups (user rule, 2026-11-27)
+- Always functional: it holds a can of soda.
+- Never supports on any cup part (cup, cap, handle, spigot, pins). The user prints them all without supports and they come out fine.
+- The product is called "Cooler Cup" in every file name and text.
+
+## Standing yeses (user rule, 2026-11-27, all files)
+- Always rotate art to the front with the seam at the back. Don't ask.
+- Always re-space plates whose parts are under 10 mm apart (target 15 mm). Don't ask.
+- Cup lids/caps: the art is on the flat top, so the art rule does not apply. Turn the lid so the **straw hole is at the back (+Y)**: the seam then sits at the hole. `seam_orient.py` finds the hole on the bed face (round flat part, off-centre hole). In all the cup files so far the hole is already at the back, so no rotation is needed. (User, 2026-11-27: the old art rule turned the Woodstock cap +45 deg, which was wrong.)
+
+## Keychains / plaques / signs with art on top (user rule, 2026-11-27)
+- Spurs v4 Can Opener (X2D, PLA, 6 colours on 1 nozzle) came out bad: colour specks and blobs on the art, strings, rough tops. Cause: 220°C ooze at every swap, dragged over the raised art; 0.12 layers = more swaps; no ironing.
+- `analyze_3mf.py` detects them automatically (body ≤ 12 mm tall, ≥ 3× wider than tall, thin parts or paint on top) and sets: `ironing_type=top`, 0.16 layers (never 0.12 on 0.4+ nozzles), global `reduce_crossing_wall=1`, nozzle temp capped at PLA 210 / PETG 240 (Silk keeps its own). Prints `keychain/plaque` in the plan.
+- A part's bottom resting on another part's top (art on the body) is not an overhang. The analyzer used to count it and turned supports on for flat keychains.
+- Can-opener slot (~10 mm roof over open air): the plan asks about supports. Bambu can bridge it, so supports OFF is fine.
+- Bad keychain prints: tell the user to dry the filament too (strings and fuzz = moisture). Specks, blobs and strings alone are not a reason to switch nozzles.
+- **Small letters/text (user, 2026-11-28): use the 0.2 nozzle.** On the 0.4 the TexasBasketballTeamColor_v4 Can Opener letters were too small to come out clean. Small text = 0.2 nozzle, even on keychains.
+
+## 0.2 nozzle files (user, 2026-11-28)
+- Usually the user re-saves the file in Bambu Studio on "X2D 0.2 nozzle", then asks to optimize it. Run `plan`/`run` with `--printer X2D --nozzle 0.2`. Never move a 0.2 file back to 0.4.
+- 0.2 limits: line width 0.22 (first layer 0.25), layer height **0.04 to 0.14 max**. The template process is `0.12mm Balanced Quality @BBL X2D 0.2 nozzle`.
+- **Bambu error "Slicing failed because the extrusion line width is too small or the layer height is too large"** = a per-object `layer_height` above 0.14 is left over from the 0.4 run (it was 0.16). Do NOT hand-edit it. Run `optimize.py run ... --nozzle 0.2`: the analyzer sets the object to 0.12. Check the settings table: the `layer` column must be ≤ 0.14.
+- For keychains/plaques on 0.2 the analyzer sets 0.12 layers, caps temp at 210 (PLA), and turns avoid crossing walls on. The 0.4-only "0.16 layers" rule does not apply.
+- PETG on 0.2: `templates/X2D_0.2.json` has PLA slots only, so `plan` FAILs with `PETG ... not in template`. Ask the user (do not pick): (a) rebuild the X2D_0.2 template from their PETG 0.2 file for this run and restore it after (same as the 0.4 PETG run on 2026-11-27), or (b) skip the PETG file.
+- Output name: default is `<src>_x2d_optimized.3mf`. If the source already ends in `_x2d_optimized_thumbnail`, the name gets doubled; that's fine unless the user asks to overwrite or rename.

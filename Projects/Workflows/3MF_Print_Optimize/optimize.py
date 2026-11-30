@@ -74,7 +74,7 @@ if a.mode == "plan":
     for oid, o in plan["objects"].items():
         print("obj %s '%s' plate %s: %s" % (oid, o["name"], o["plate"], ", ".join("%s=%s" % kv for kv in o["set"].items()) or "no change"))
         for f in o["flags"]: print("     ! " + f)
-    if plan["global"]: print("global:", plan["global"])
+    if plan["global"]: print("global:", {k: (sorted(set(v), key=v.index) if isinstance(v, list) else v) for k, v in plan["global"].items()})
     # questions
     q = list(pre_q)
     if not a.use: q.append("Use: FUNCTIONAL (handled/carried/used by kids/drinkware: 4 walls, 15% gyroid) or DECORATIVE (3 walls)?")

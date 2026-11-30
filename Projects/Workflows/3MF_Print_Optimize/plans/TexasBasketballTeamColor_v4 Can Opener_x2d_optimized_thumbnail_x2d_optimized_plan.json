@@ -1,0 +1,69 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_04tw5xge\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "nozzle_temperature": [
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210"
+    ],
+    "filament_tower_interface_print_temp": [
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210"
+    ]
+  },
+  "objects": {
+    "8": {
+      "name": "Spurs_v4 Can Opener",
+      "plate": 1,
+      "set": {
+        "layer_height": "0.12",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "layer_height": "0.16 is above the 0.2 nozzle max 0.14",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": [
+        "keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings",
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    }
+  },
+  "notes": [
+    "nozzle_temperature capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing",
+    "filament_tower_interface_print_temp capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing"
+  ],
+  "ask": [
+    "obj 8 'Spurs_v4 Can Opener': 400 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}
