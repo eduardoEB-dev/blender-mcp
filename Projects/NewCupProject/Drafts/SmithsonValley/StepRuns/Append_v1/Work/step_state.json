@@ -1,0 +1,108 @@
+{
+ "vars": {
+  "layers": "G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\Final\\SV",
+  "design": "SmithsonValley",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\StepRuns\\Append_v1",
+  "name": "SmithsonValley",
+  "lid": "G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\Final\\SVRound",
+  "lid_args": "--lid-place through --lid-rotate 0"
+ },
+ "i": 13,
+ "tries": 0,
+ "prev": {
+  "n": 13,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-02 | SV (cup 53.88x57.63mm) + SVRound (lid 76.71x76.70mm through/rot0) | Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final.3mf | PASS (3MF x3 6 meshes; cup tris 741210)"
+  ]
+ },
+ "facts": [
+  "Src is always the plain cup base; step.py passes it, --work and --dry-run itself. Everything stays in Drafts\\<Name>\\, never Final\\.",
+  "Never --force. A redo moves the old files to Drafts\\<Name>\\old\\vN (prep step, user OK), nothing is deleted.",
+  "CUP PIPELINE autopilot: the ONLY user stops are (1) add filaments, (2) Painted approval + custom colors, (3) a real blocker (2 failed tries, or a choice the docs + pipeline inputs can't answer). Every other ASK card: decide yourself per G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\Cup_Pipeline_Workflow.md -> Autopilot table, then approve with --said \"autopilot: <what + why>\".",
+  "CUP PIPELINE: when this run says ALL STEPS DONE, go back: python -I \"G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\step.py\" run \"G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\StepRuns\\Pipeline_v1\"",
+  "CUP PIPELINE Lid hole rule: flush, art never over the straw hole",
+  "2026-12-02 step9 lid preview: user re-chose centered on hole (2026-12-02: 'allow the logo to have the hole in the middle of the svg... it does not have to be placed below it') -> lid art centered on straw hole approved"
+ ],
+ "approvals": [
+  {
+   "step": "lid_pick",
+   "said": "autopilot: lid below, rotate 0 (centered under hole, upright) - biggest size, art never over straw hole"
+  },
+  {
+   "step": "lid_ok",
+   "said": "autopilot: lid art upright, straw hole on top, hole clear of art (flush)"
+  },
+  {
+   "step": "lid_pick",
+   "said": "user: center it on the hole - allow the logo to have the hole in the middle of the svg, it does not have to be placed below it"
+  },
+  {
+   "step": "lid_ok",
+   "said": "autopilot: user re-chose centered on hole (2026-12-02: 'allow the logo to have the hole in the middle'); preview shows SVRound upright, art centered over straw hole"
+  }
+ ],
+ "results": {
+  "prep": [
+   "PREP OK G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley (base Cooler Cup Base - Final.3mf, lid set G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\Final\\SVRound)"
+  ],
+  "cup_dry": [
+   "cup: object 8 'cup.stl' (3D/Objects/object_21.model), 354803 verts 709622 tris, z -58.42..58.42, front wall R 41.910",
+   "cup art: 53.88 x 57.63 mm, z -14.36..43.27 (local), 44.06..101.69 from cup bottom",
+   "Navy: raise 0.6 mm",
+   "White: raise 0.8 mm",
+   "decal Navy: tris 19926 vol 1273 nonmanifold 0",
+   "decal White: tris 9338 vol 431 nonmanifold 0",
+   "cup relief r 41.710..42.710 (wall 41.910)"
+  ],
+  "cup_write": [
+   "cup art: 53.88 x 57.63 mm, z -14.36..43.27 (local), 44.06..101.69 from cup bottom",
+   "cup relief r 41.710..42.710 (wall 41.910)",
+   "3MF validation PASS: 6 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\work\\Work\\cup_only.3mf"
+  ],
+  "lid_best": [
+   "lid: object 12 'cap.stl' (3D/Objects/object_29.model), 31687 verts 63374 tris, face z -11.50, face shells 1",
+   "face R 39.60, straw hole d 9.50 at 13.00 mm from center",
+   "45.8 x  45.8 mm  --lid-place below --lid-rotate 15",
+   "45.8 x  45.8 mm  --lid-place below --lid-rotate -15",
+   "45.8 x  45.8 mm  --lid-place below --lid-rotate 0",
+   "45.8 x  45.8 mm  --lid-place below --lid-rotate 30",
+   "45.8 x  45.8 mm  --lid-place miss --lid-rotate 15",
+   "45.8 x  45.8 mm  --lid-place below --lid-rotate 45",
+   "45.7 x  45.7 mm  --lid-place miss --lid-rotate 45",
+   "45.7 x  45.7 mm  --lid-place miss --lid-rotate 30",
+   "45.6 x  45.6 mm  --lid-place miss --lid-rotate 0",
+   "45.6 x  45.6 mm  --lid-place miss --lid-rotate -30",
+   "45.6 x  45.6 mm  --lid-place below --lid-rotate -45",
+   "45.6 x  45.6 mm  --lid-place below --lid-rotate -30",
+   "45.6 x  45.6 mm  --lid-place miss --lid-rotate -15",
+   "45.5 x  45.5 mm  --lid-place miss --lid-rotate -45",
+   "lid art (below, rotate 15): 45.83 x 45.83 mm, center 0.00,-15.67 mm (right,up from lid center; hole up)"
+  ],
+  "lid_dry": [
+   "lid art (through, rotate 0): 76.71 x 76.70 mm, center 0.00,0.00 mm (right,up from lid center; hole up)",
+   "Navy: 2298 mm2, 3 pieces",
+   "White: 2245 mm2, 1 pieces"
+  ],
+  "lid_write": [
+   "lid art (through, rotate 0): 76.71 x 76.70 mm, center 0.00,0.00 mm (right,up from lid center; hole up)",
+   "lid tris 63374 -> 77572",
+   "3MF validation PASS: 6 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final.3mf"
+  ],
+  "gates": [
+   "--- base: G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Cooler Cup Base - Final.3mf",
+   "3MF validation PASS: 6 mesh(es)",
+   "--- cup_only: G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\work\\Work\\cup_only.3mf",
+   "3MF validation PASS: 6 mesh(es)",
+   "--- final: G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final.3mf",
+   "3MF validation PASS: 6 mesh(es)",
+   "CUP TRIS base 709622 -> cup_only 741210 -> final 741210: PASS",
+   "STL PASS"
+  ]
+ }
+}

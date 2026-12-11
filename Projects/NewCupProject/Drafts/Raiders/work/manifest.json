@@ -1,0 +1,163 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\ManWithPatch\\ManWithPatch - Painted.3mf",
+ "filaments": [
+  "#FFFFFF",
+  "#8E9089",
+  "#000000",
+  "#B9BEC3",
+  "#FF0000"
+ ],
+ "plates": [
+  {
+   "name": "Cooler Cup",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Lid, Pins, & Handle",
+   "objects": [
+    "2",
+    "4",
+    "8"
+   ]
+  },
+  {
+   "name": "",
+   "objects": [
+    "10",
+    "12"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "2",
+   "name": "handlePin.stl",
+   "plate": "Lid, Pins, & Handle",
+   "role": "pin",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -6.2,
+     -6.2,
+     -5.25
+    ],
+    [
+     6.2,
+     6.2,
+     5.25
+    ]
+   ],
+   "tris": 2658,
+   "count": 2,
+   "hash": "3e67db2da9",
+   "label": "handlepin"
+  },
+  {
+   "id": "8",
+   "name": "cap.stl",
+   "plate": "Lid, Pins, & Handle",
+   "role": "cap",
+   "extruder": 4,
+   "painted": {
+    "1": 19395,
+    "2": 2456,
+    "3": 19544
+   },
+   "bbox": [
+    [
+     -41.6,
+     -41.6,
+     -11.5
+    ],
+    [
+     41.6,
+     41.6,
+     11.5
+    ]
+   ],
+   "tris": 112812,
+   "count": 1,
+   "hash": "2ca6f80316",
+   "label": "cap"
+  },
+  {
+   "id": "6",
+   "name": "cup.stl",
+   "plate": "Cooler Cup",
+   "role": "cup",
+   "extruder": 4,
+   "painted": {
+    "1": 18156,
+    "2": 7696,
+    "3": 41856
+   },
+   "bbox": [
+    [
+     -44.45,
+     -42.31,
+     -58.42
+    ],
+    [
+     44.45,
+     42.31,
+     58.42
+    ]
+   ],
+   "tris": 777330,
+   "count": 1,
+   "hash": "27c909570b",
+   "label": "cup"
+  },
+  {
+   "id": "10",
+   "name": "handle.stl",
+   "plate": "",
+   "role": "handle",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     -40.39,
+     -48.26,
+     -9.92
+    ],
+    [
+     40.39,
+     48.26,
+     9.92
+    ]
+   ],
+   "tris": 27464,
+   "count": 1,
+   "hash": "7001cd1d70",
+   "label": "handle"
+  },
+  {
+   "id": "12",
+   "name": "spigot.stl",
+   "plate": "",
+   "role": "spigot",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     -10.21,
+     -7.15,
+     -7.24
+    ],
+    [
+     10.21,
+     7.15,
+     7.24
+    ]
+   ],
+   "tris": 54016,
+   "count": 1,
+   "hash": "8b6dad261c",
+   "label": "spigot"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+def load_svg(path):  # M/C/L/H/V/Z paths, absolute or relative; potrace <g transform="translate() scale()">; evenodd -> shapely
+    txt = open(path).read()
+    rings = []
+    for d in re.findall(r'\sd="([^"]+)"', txt):
+        toks = re.findall(r'[MmCcLlHhVvZz]|-?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?', d)
+        i = 0; cmd = None; cur = start = np.zeros(2); ring = []
+        while i < len(toks):
+            if toks[i].isalpha(): cmd = toks[i]; i += 1
+            if cmd in "Zz":
+                if len(ring) > 2: rings.append(np.array(ring))
+                ring = []; cur = start; continue
+            rel = cmd.islower(); k = cmd.upper(); base = cur if rel else np.zeros(2)
+            if k in "HV":
+                v = float(toks[i]); i += 1
+                cur = np.array([v + (cur[0] if rel else 0), cur[1]]) if k == "H" else np.array([cur[0], v + (cur[1] if rel else 0)])
+                ring.append(cur); continue
+            n = 3 if k == "C" else 1
+            p = [base + np.array([float(toks[i + 2 * j]), float(toks[i + 2 * j + 1])]) for j in range(n)]; i += 2 * n
+            if k == "M":
+                if len(ring) > 2: rings.append(np.array(ring))
+                ring = [p[0]]; start = p[0]; cmd = "l" if rel else "L"
+            elif k == "C": ring.extend(bez(cur, *p))
+            else: ring.append(p[0])
+            cur = p[-1]
+        if len(ring) > 2: rings.append(np.array(ring))
+    gt = re.search(r'<g[^>]*transform="translate\(([-\d.eE]+)[ ,]+([-\d.eE]+)\)\s*scale\(([-\d.eE]+)[ ,]+([-\d.eE]+)\)"', txt)
+    if gt:
+        tx, ty, sx, sy = map(float, gt.groups()); rings = [r * [sx, sy] + [tx, ty] for r in rings]
+    g = None

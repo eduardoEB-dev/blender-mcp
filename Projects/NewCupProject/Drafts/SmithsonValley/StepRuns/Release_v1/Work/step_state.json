@@ -1,0 +1,67 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley",
+  "design": "SmithsonValley",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\StepRuns\\Release_v1",
+  "name": "SmithsonValley",
+  "group": "Teams",
+  "title": "Smithson Valley Cooler Cup",
+  "renders": "G:\\gimp-mcp\\Projects\\Cup\\Ad Images\\SmithsonValley\\Drafts",
+  "hero": "hero_cup_logo.png",
+  "html_dir": "G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\Release",
+  "npics": "6"
+ },
+ "i": 8,
+ "tries": 0,
+ "prev": {
+  "n": 8,
+  "id": "report",
+  "title": "Report + log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-04 | 4 files released | 6 pictures each"
+  ]
+ },
+ "facts": [
+  "step.py runs clean_3mf.py, check_3mf.py and release_audit.py itself. Titles, file names and descriptions are generic (no team/character/brand names, 'Cooler Cup' never 'Coozie').",
+  "Never overwrite a release; never write in the workflow folder (descriptions go in html_dir).",
+  "CUP PIPELINE autopilot: the ONLY user stops are (1) add filaments, (2) Painted approval + custom colors, (3) a real blocker (2 failed tries, or a choice the docs + pipeline inputs can't answer). Every other ASK card: decide yourself per G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\Cup_Pipeline_Workflow.md -> Autopilot table, then approve with --said \"autopilot: <what + why>\".",
+  "CUP PIPELINE: when this run says ALL STEPS DONE, go back: python -I \"G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\step.py\" run \"G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\StepRuns\\Pipeline_v1\"",
+  "Step 4 card: ONE description file smithson_valley_cooler_cup.html (snap-in files absent -> no snapin file). Generic, navy+white, 2 filaments."
+ ],
+ "approvals": [
+  {
+   "step": "title",
+   "said": "autopilot: pipeline state Title = Smithson Valley Cooler Cup"
+  }
+ ],
+ "results": {
+  "release": [
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup A1 mini.3mf  (6 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup A1 mini.3mf",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup X2D.3mf  (6 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup X2D.3mf",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup - Snap-In Logo A1 mini.3mf  (6 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup - Snap-In Logo A1 mini.3mf",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup - Snap-In Logo X2D.3mf  (6 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Final\\Teams\\SmithsonValley\\Smithson Valley Cooler Cup - Snap-In Logo X2D.3mf",
+   "RELEASE OK: 4/4 files DISCREPANCIES none, 6 pictures"
+  ],
+  "audit": [
+   "OK Smithson Valley Cooler Cup - Snap-In Logo A1 mini.3mf | \"Smithson Valley Cooler Cup - Snap-In Logo\" | 6 pictures | 11.7 MB",
+   "OK Smithson Valley Cooler Cup - Snap-In Logo X2D.3mf | \"Smithson Valley Cooler Cup - Snap-In Logo\" | 6 pictures | 11.7 MB",
+   "OK Smithson Valley Cooler Cup A1 mini.3mf | \"Smithson Valley Cooler Cup\" | 6 pictures | 11.2 MB",
+   "OK Smithson Valley Cooler Cup X2D.3mf | \"Smithson Valley Cooler Cup\" | 6 pictures | 11.2 MB",
+   "AUDIT PASS 4 files"
+  ]
+ }
+}

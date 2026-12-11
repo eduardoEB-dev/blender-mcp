@@ -1,0 +1,85 @@
+{
+ "vars": {
+  "cup": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final.3mf",
+  "design": "SmithsonValley",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\StepRuns\\Paint_v1",
+  "name": "SmithsonValley",
+  "need_fil": "Filaments for this cup (order doesn't matter: the script finds each one by its color):\n| Slot | Color | Hex | RGB | Status |\n|---|---|---|---|---|\n| 1 | Body | #FFFFFF | 255, 255, 255 | already in the 3MF |\n| 2 | Navy | #0D0F3C | 13, 15, 60 | **ADD** |"
+ },
+ "i": 11,
+ "tries": 0,
+ "prev": {
+  "n": 11,
+  "id": "report",
+  "title": "Report + log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-02 | SmithsonValley | PASS - Painted 6 meshes, filaments 1=#FFFFFF 2=#0D0F3C (Navy added); Snap-In 7 meshes, insert 54.13x57.62mm 1.000/0.800mm thick, pocket 54.18x57.92mm, wall 7.93mm, plate 5, 3 previews OK"
+  ]
+ },
+ "facts": [
+  "step.py runs cup_paint.py, validate_3mf.py and cup_insert.py itself. Never rerun paint once the user edited the Painted file.",
+  "Never --force, never overwrite: an existing Painted / Snap-In file = ASK the user.",
+  "CUP PIPELINE autopilot: the ONLY user stops are (1) add filaments, (2) Painted approval + custom colors, (3) a real blocker (2 failed tries, or a choice the docs + pipeline inputs can't answer). Every other ASK card: decide yourself per G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\Cup_Pipeline_Workflow.md -> Autopilot table, then approve with --said \"autopilot: <what + why>\".",
+  "CUP PIPELINE: when this run says ALL STEPS DONE, go back: python -I \"G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\step.py\" run \"G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\StepRuns\\Pipeline_v1\""
+ ],
+ "approvals": [
+  {
+   "step": "add_fil",
+   "said": "done"
+  },
+  {
+   "step": "approve",
+   "said": "ok"
+  }
+ ],
+ "results": {
+  "paint": [
+   "lid art: SVRound from G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\work\\Lid -> 3D/Objects/object_29.model",
+   "Navy: 5864/5864 triangles -> slot 2 (#0D0F3C, new)",
+   "White: 3932/3932 triangles -> slot 1 (#FFFFFF, existing filament)",
+   "cup art: SV from G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\work -> 3D/Objects/object_21.model",
+   "Navy: 20732/20732 triangles -> slot 2 (#0D0F3C, new)",
+   "White: 10856/10856 triangles -> slot 1 (#FFFFFF, existing filament)",
+   "NEED FILAMENTS (table saved for the next card)"
+  ],
+  "paint2": [
+   "lid art: SVRound from G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\work\\Lid -> 3D/Objects/object_29.model",
+   "Navy: 5864/5864 triangles -> slot 2 (#0D0F3C, recolored spare slot)",
+   "White: 3932/3932 triangles -> slot 1 (#FFFFFF, existing filament)",
+   "cup art: SV from G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\work -> 3D/Objects/object_21.model (re-centered by Bambu, shift [0.0, 0.4, 0.0] mm)",
+   "Navy: 20732/20732 triangles -> slot 2 (#0D0F3C, recolored spare slot)",
+   "White: 10856/10856 triangles -> slot 1 (#FFFFFF, existing filament)",
+   "painted 41384 triangles in 3D/Objects/object_29.model, 3D/Objects/object_21.model; filaments: 1=#FFFFFF, 2=#0D0F3C",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final - Painted.3mf"
+  ],
+  "validate": [
+   "3MF validation PASS: 6 mesh(es)"
+  ],
+  "saved": [
+   "3MF validation PASS: 6 mesh(es)",
+   "filaments: 1=#FFFFFF, 2=#0D0F3C",
+   "SLOT1 OK #FFFFFF"
+  ],
+  "snap_dry": [
+   "cup: objects ['2'] (3D/Objects/object_21.model), 370599 verts 741210 tris",
+   "paint 4: insert 1.000 mm thick (5.0 layers @0.2), seated pop 0.800 mm above wall (= relief pop)",
+   "paint 8: insert 0.800 mm thick (4.0 layers @0.2), seated pop 0.600 mm above wall (= relief pop)",
+   "insert: 54.13 x 57.62 mm flat, 1.00 mm max thick, bend factor 1.00477 (arc at r 42.110)",
+   "pocket: 54.18 x 57.92 mm (arc at wall), 2012 mm2 logo, clear 0.15 mm/side, 0 islands kept",
+   "wall under pocket min 7.93 mm"
+  ],
+  "snap_write": [
+   "paint 4: insert 1.000 mm thick (5.0 layers @0.2), seated pop 0.800 mm above wall (= relief pop)",
+   "paint 8: insert 0.800 mm thick (4.0 layers @0.2), seated pop 0.600 mm above wall (= relief pop)",
+   "insert: 54.13 x 57.62 mm flat, 1.00 mm max thick, bend factor 1.00477 (arc at r 42.110)",
+   "pocket: 54.18 x 57.92 mm (arc at wall), 2012 mm2 logo, clear 0.15 mm/side, 0 islands kept",
+   "wall under pocket min 7.93 mm",
+   "plate 5 'Snap-In Logo': 1 insert(s) at 306.0,-126.0",
+   "3MF validation PASS: 7 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Snap-In Logo.3mf",
+   "PAINTS 4 8: OK"
+  ]
+ }
+}

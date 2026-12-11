@@ -1,0 +1,88 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final - Painted.3mf",
+  "design": "SmithsonValley",
+  "args": "",
+  "printers": "X2D,A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley",
+  "stem": "SmithsonValley_Cooler_Cup_Final_Painted",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\StepRuns\\Opt_SmithsonValley_Cooler_Cup_Final_Painted_v1",
+  "name": "SmithsonValley_Cooler_Cup_Final_Painted",
+  "questions": "",
+  "use": "functional"
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-02 | SmithsonValley Cooler Cup - Final - Painted.3mf | X2D + A1mini (both PASS) | Cooler Cup rules: functional, supports OFF on 4/6/8 (X2D Peanuts_Figure_Supports / A1M WingsA1Mini) | 2 PASS, 0 FAIL, 0 WARN"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words.",
+  "CUP PIPELINE autopilot: the ONLY user stops are (1) add filaments, (2) Painted approval + custom colors, (3) a real blocker (2 failed tries, or a choice the docs + pipeline inputs can't answer). Every other ASK card: decide yourself per G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\Cup_Pipeline_Workflow.md -> Autopilot table, then approve with --said \"autopilot: <what + why>\".",
+  "CUP PIPELINE: when this run says ALL STEPS DONE, go back: python -I \"G:\\gimp-mcp\\Projects\\Workflow\\Cup Pipeline\\step.py\" run \"G:\\gimp-mcp\\Projects\\Teams\\SmithsonValley\\StepRuns\\Pipeline_v1\""
+ ],
+ "approvals": [],
+ "opt": {
+  "X2D": {
+   "rotate": "",
+   "space": [],
+   "over": [
+    "4:enable_support=0",
+    "6:enable_support=0",
+    "8:enable_support=0"
+   ],
+   "auto": [
+    "use functional (Cooler Cup rule)",
+    "supports OFF on 4, 6, 8 (Cooler Cup rule)"
+   ],
+   "questions": [],
+   "stop": [],
+   "skip": "",
+   "use": "functional"
+  },
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [
+    "4:enable_support=0",
+    "6:enable_support=0",
+    "8:enable_support=0"
+   ],
+   "auto": [
+    "use functional (Cooler Cup rule)",
+    "supports OFF on 4, 6, 8 (Cooler Cup rule)"
+   ],
+   "questions": [],
+   "stop": [],
+   "skip": "",
+   "use": "functional"
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab A1 mini 0.4 nozzle | nozzle 0.4 | 2 filaments",
+   "target  : Bambu Lab X2D 0.4 nozzle | 0.16mm High Quality @BBL X2D | bed Supertack Plate (template Peanuts_Figure_Supports.3mf)",
+   "AUTO X2D: use functional (Cooler Cup rule)",
+   "AUTO X2D: supports OFF on 4, 6, 8 (Cooler Cup rule)",
+   "source  : Bambu Lab A1 mini 0.4 nozzle | nozzle 0.4 | 2 filaments",
+   "target  : Bambu Lab A1 mini 0.4 nozzle | 0.16mm High Quality @BBL A1M | bed Supertack Plate (template WingsA1Mini.3mf)",
+   "AUTO A1mini: use functional (Cooler Cup rule)",
+   "AUTO A1mini: supports OFF on 4, 6, 8 (Cooler Cup rule)",
+   "PLAN OK (no questions left)"
+  ],
+  "run": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED X2D G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final - Painted_x2d_optimized.3mf: PASS",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\NewCupProject\\Drafts\\SmithsonValley\\SmithsonValley Cooler Cup - Final - Painted_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}
