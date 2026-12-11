@@ -109,7 +109,7 @@ def bez(p0, p1, p2, p3, n=8):
 def load_svg(path):  # M/C/L/Z paths, evenodd -> shapely   (same parser as holder / can opener)
     rings = []
     for d in re.findall(r'\sd="([^"]+)"', open(path).read()):
-        toks = re.findall(r'[MCLZ]|-?[\d.]+(?:e-?\d+)?', d)
+        toks = re.findall(r'[MCLQZ]|-?[\d.]+(?:e-?\d+)?', d)
         i = 0; cur = None; ring = []
         while i < len(toks):
             c = toks[i]; i += 1
@@ -117,11 +117,15 @@ def load_svg(path):  # M/C/L/Z paths, evenodd -> shapely   (same parser as holde
                 if len(ring) > 2: rings.append(np.array(ring))
                 cur = np.array([float(toks[i]), float(toks[i + 1])]); i += 2; ring = [cur]
             elif c == "C":
-                while i < len(toks) and toks[i] not in "MCLZ":
+                while i < len(toks) and toks[i] not in "MCLQZ":
                     p = [np.array([float(toks[i + 2 * k]), float(toks[i + 2 * k + 1])]) for k in range(3)]; i += 6
                     ring.extend(bez(cur, *p)); cur = p[2]
+            elif c == "Q":                    # quadratic -> cubic (svg_to_layers output, RolledOrBowledWide 2026-12-11)
+                while i < len(toks) and toks[i] not in "MCLQZ":
+                    q1, q2 = (np.array([float(toks[i + 2 * k]), float(toks[i + 2 * k + 1])]) for k in range(2)); i += 4
+                    ring.extend(bez(cur, cur + 2 / 3 * (q1 - cur), q2 + 2 / 3 * (q1 - q2), q2)); cur = q2
             elif c == "L":
-                while i < len(toks) and toks[i] not in "MCLZ":
+                while i < len(toks) and toks[i] not in "MCLQZ":
                     cur = np.array([float(toks[i]), float(toks[i + 1])]); i += 2; ring.append(cur)
             elif c == "Z":
                 if len(ring) > 2: rings.append(np.array(ring))
