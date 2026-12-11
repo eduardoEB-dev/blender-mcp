@@ -240,6 +240,10 @@ DO02 = a.nozzle02 == "yes" or (a.nozzle02 == "auto" and THIN[worst] > a.thin_lim
 if a.nozzle02 == "auto":
     print(f"0.2 nozzle: {'YES' if DO02 else 'no'} ({worst} {THIN[worst]:.1f}% {'>' if DO02 else '<='} {a.thin_limit:g}%)")
 else: print(f"0.2 nozzle: {'YES' if DO02 else 'no'} (--nozzle02 {a.nozzle02})")
+if THIN[worst] > 5:    # RolledOrBowled v2 2026-12-11: 43% thin Brown printed on a 0.4 nozzle and broke up. USER decides the fix.
+    tw = ", ".join(f"{c} {v:.0f}%" for c, v in THIN.items() if v > 5)
+    print(f"THIN LINES: {tw} narrower than a 0.4 nozzle line -> ASK the user (they decide): "
+          f"thicken (--thicken {worst}=0.3, check layout.png) or print with a 0.2 nozzle")
 
 # ======================= 5. layout image =======================
 from PIL import Image, ImageDraw, ImageChops
@@ -358,7 +362,8 @@ for p in [x.strip() for x in a.printers.split(",") if x.strip()]:
     if p not in PRINTERS: die(f"--printers {p}: pick from {list(PRINTERS)}")
     if p == "A1mini" and nf > 4: print(f"A1MINI SKIP {nf} filaments > 4 (AMS lite)"); continue
     for noz in ["0.4"] + (["0.2"] if DO02 else []):
-        if not os.path.exists(os.path.join(OPT, "templates", f"{p}_{noz}.json")): print(f"SKIP {p} {noz}: no template"); continue
+        if not os.path.exists(os.path.join(OPT, "templates", f"{p}_{noz}.json")): 
+            print(f"SKIP {p} {noz}: no template" + (f" -> THIN LINES print on 0.4 only: tell the user (thicken or 0.2 nozzle set in Bambu)" if noz == "0.2" else "")); continue
         targets.append((p, noz, os.path.join(OUT, f"{BASE} {PRINTERS[p]}{' 0.2 nozzle' if noz == '0.2' else ''}.3mf")))
 for _, _, f in targets:
     if os.path.exists(f) and not a.force: die(f"{f} exists; never overwrite (next vN or --force)")
@@ -384,6 +389,8 @@ for p, noz, final in targets:
     g = subprocess.run([sys.executable, "-I", CHECK, st], capture_output=True, text=True)
     gl = [ln for ln in (g.stdout + g.stderr).splitlines() if ln.startswith(("RESULT", "FAIL"))]
     print(f"{os.path.basename(final)}: check_3mf {gl[-1] if gl else '?'}")
+    for ln in (g.stdout or "").splitlines():
+        if ln.startswith("WARN"): print("  check_3mf " + ln)
     if not gl or not gl[-1].startswith("RESULT: PASS"): die(f"check_3mf failed on {st}; destination untouched:\n" + "\n".join(gl))
     os.replace(st, final); os.remove(conv); print(f"WROTE {final}")
 print("filaments: " + ", ".join(f"{i + 1}={c} {HEX[c]}" for i, c in enumerate(FIL)))

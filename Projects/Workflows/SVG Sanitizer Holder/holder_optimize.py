@@ -13,7 +13,7 @@ APPLY, CONVERT = os.path.join(OPT, "apply_3mf.py"), os.path.join(OPT, "convert_p
 VALIDATE = os.path.join(PROJECTS, "Workflows", "SVG Can Opener", "validate_3mf.py")
 IRON = {"ironing_type": "top"}
 SUFFIX = " - Colors.3mf"
-sys.path.insert(0, OPT); from tmf_common import x2d_fan_off   # X2D aux fan OFF (user rule 2026-12-04)
+sys.path.insert(0, OPT); from tmf_common import x2d_fan_off, thin_report  # X2D aux fan OFF (user rule 2026-12-04)
 
 args = sys.argv[1:]; apply = "--apply" in args; rest = [x for x in args if x != "--apply"]
 if len(rest) != 1 or rest[0].startswith("-") or args.count("--apply") > 1: sys.exit("ERROR: bad args " + repr(args) + "\n" + __doc__)
@@ -59,6 +59,8 @@ def check(staged, final):
     v = run([VALIDATE, staged], "validate_3mf")
     print([ln for ln in v.splitlines() if ln.startswith("3MF validation")][-1])
     os.replace(staged, final); print(f"WROTE {final}")
+    for lv, m in thin_report(final, "thicken those lines in the art SVG"):   # thin lines vs nozzle (2026-12-11)
+        if lv == "WARN": print(m)
 
 os.makedirs(work, exist_ok=True)
 plan = {"source": src, "use": "keychain/plaque", "global": FAN,

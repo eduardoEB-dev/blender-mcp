@@ -29,7 +29,7 @@
    "cmds": [["{wf}\\keychain.py", "{svg}", "--out-dir", "{out}", "--name", "{design}", "--dry-run", "{args}"]],
    "must": ["^@@ probe ", "^@@ part .*nonmanifold 0", "dry run done"],
    "forbid": ["^@@ probe .*(FAIL|BAD|ERROR)", "nonmanifold [1-9]", "^ERROR", "Traceback"],
-   "keep": ["^set:", "^art:", "^keychain:", "^keychain hole:", "^thin lines", "^0.2 nozzle", "WARNING", "^keep-main", "^merge", "probes"]
+   "keep": ["^set:", "^art:", "^keychain:", "^keychain hole:", "^thin lines", "^0.2 nozzle", "^THIN", "^thicken", "WARNING", "^keep-main", "^merge", "probes"]
   },
   {
    "id": "images",
@@ -46,7 +46,7 @@
    "needs_var": "printers",
    "doc": ["steps:4"],
    "show": ["dryrun"],
-   "do": "Ask the step-4 question with the RESULTS numbers (W x H x 4.0 mm, tab top, worst thin color %, 0.2 yes/no) and ASK WHICH PRINTER the customer has. Attach layout.png + preview_angle.png. Also ASK: border (a lip of plate sticking out past the art's own outline, --border mm)? Default NONE (--border 0): most art already has its own outline. Only add it if the user says so. STOP and wait.\nUser answers -> python -I step.py var \"{out}\" printers <X2D,A1mini | P1S | ...> then python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChanges -> python -I step.py set \"{out}\" --args \"..\" [--user-ok \"<their words>\"] then python -I step.py back \"{out}\" dryrun"
+   "do": "Ask the step-4 question with the RESULTS numbers (W x H x 4.0 mm, tab top, worst thin color %, 0.2 yes/no) and ASK WHICH PRINTER the customer has. Attach layout.png + preview_angle.png. RESULTS has a THIN LINES line -> also ASK: thicken (--thicken <Color>=0.3) or 0.2 nozzle? User decides. P1S/A1/P2S have no 0.2 template: say so. Also ASK: border (a lip of plate sticking out past the art's own outline, --border mm)? Default NONE (--border 0): most art already has its own outline. Only add it if the user says so. STOP and wait.\nUser answers -> python -I step.py var \"{out}\" printers <X2D,A1mini | P1S | ...> then python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChanges -> python -I step.py set \"{out}\" --args \"..\" [--user-ok \"<their words>\"] then python -I step.py back \"{out}\" dryrun"
   },
   {
    "id": "build",
@@ -56,7 +56,7 @@
    "cmds": [["{wf}\\keychain.py", "{svg}", "--out-dir", "{out}", "--name", "{design}", "--printers", "{printers}", "{args}"]],
    "must": ["^@@ part .*nonmanifold 0", "IRONING OK, .*PASS", "check_3mf RESULT: PASS \\(0 FAIL, 0 WARN\\)", "^WROTE ", "^filaments:"],
    "forbid": ["^@@ probe .*(FAIL|BAD|ERROR)", "nonmanifold [1-9]", "^ERROR", "Traceback", "validation FAIL", "check_3mf (RESULT: FAIL|failed)"],
-   "keep": ["^keychain:", "^0.2 nozzle", "IRONING OK", "check_3mf", "^WROTE", "^filaments:", "A1MINI SKIP", "^SKIP"]
+   "keep": ["^keychain:", "^0.2 nozzle", "^THIN", "^thicken", "IRONING OK", "check_3mf", "^WROTE", "^filaments:", "A1MINI SKIP", "^SKIP"]
   },
   {
    "id": "report",

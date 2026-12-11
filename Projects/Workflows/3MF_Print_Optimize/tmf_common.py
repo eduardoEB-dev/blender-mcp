@@ -210,7 +210,7 @@ def thin_features(z, objs, nozzle, min_area=2.0):
     Flat art: up-facing tris grouped by (filament, height), seen from above. Painted objects (cups):
     also side tris unwrapped around the object axis. Paint tris split between colours are skipped.
     Returns [(oid, filament, pct_thin, area_mm2, where)]; only multi-filament objects."""
-    from shapely import polygons, unary_union
+    from shapely import polygons, unary_union, coverage_union_all, area as shapely_area
     main = z.read("3D/3dmodel.model").decode("utf-8")
     items = {m.group(1): _mat(m.group(2)) for m in re.finditer(r'<item objectid="(\d+)"[^>]*?transform="([^"]+)"', main)}
     lw = nozzle * 1.05; cache = {}; out = []
@@ -229,16 +229,17 @@ def thin_features(z, objs, nozzle, min_area=2.0):
             t = np.array([x[:3] for x in tr], int)
             M = T @ (_mat(a["transform"]) if "transform" in a else np.eye(4)); v = v @ M[:3, :3].T + M[:3, 3]
             base = pfil.get(a["objectid"]) or ofil
-            fil = []
+            fil = []; pt = []
             for x in tr:
                 cd = (re.search(r'paint_color="([^"]*)"', x[3]) or [None, ""])[1]
+                pt.append(bool(cd))
                 if not cd: fil.append(base); continue
                 painted = True; s = paint_states(cd)
                 fil.append(None if len(s) != 1 else (base if 0 in s else str(next(iter(s)))))
-            pieces.append((v[t], np.array(fil, dtype=object)))
-        if len({f for _, F in pieces for f in F if f}) < 2: continue
+            pieces.append((v[t], np.array(fil, dtype=object), np.array(pt)))
+        if len({f for _, F, _ in pieces for f in F if f}) < 2: continue
         allv = np.concatenate([p[0].reshape(-1, 3) for p in pieces]); ctr = (allv.min(0) + allv.max(0)) / 2
-        for tri, F in pieces:
+        for tri, F, PT in pieces:
             n = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0]); ln = np.linalg.norm(n, axis=1); ok = ln > 1e-9
             nz = np.where(ok, n[:, 2] / np.where(ok, ln, 1), 0)
             for i in np.where(ok & (nz > 0.9))[0]:
@@ -246,14 +247,30 @@ def thin_features(z, objs, nozzle, min_area=2.0):
             if painted:
                 rr = np.hypot(tri[:, :, 0] - ctr[0], tri[:, :, 1] - ctr[1]); R = rr.max() if rr.size else 1
                 th = np.unwrap(np.arctan2(tri[:, :, 1] - ctr[1], tri[:, :, 0] - ctr[0]), axis=1)
-                for i in np.where(ok & (np.abs(nz) < 0.5) & (rr.mean(1) > 0.6 * R))[0]:
+                for i in np.where(ok & (np.abs(nz) < 0.5) & (rr.mean(1) > 0.6 * R) & PT)[0]:     # painted side art only (relief walls are not art)
                     if F[i]: groups.setdefault((F[i], "side"), []).append(np.c_[th[i] * rr[i].mean(), tri[i, :, 2]])
         res = {}
         for (f, where), tl in groups.items():
-            g = unary_union(polygons(np.array(tl))).buffer(0.01).buffer(-0.01)
+            P = polygons(np.array(tl)); P = P[shapely_area(P) > 1e-9]
+            try: g = coverage_union_all(P)                       # mesh tris don't overlap: fast
+            except Exception: g = unary_union(P)
+            g = g.buffer(0.01).buffer(-0.01)
             if g.area < min_area: continue
             kept = g.buffer(-lw / 2, 8).buffer(lw / 2, 8).intersection(g)
             r = res.setdefault(f, [0.0, 0.0, set()]); r[0] += g.area - kept.area; r[1] += g.area; r[2].add(where.split()[0])
         for f, (thin, area, wh) in res.items():
             out.append((oid, f, 100.0 * thin / area, area, "+".join(sorted(wh))))
+    return out
+
+def thin_report(path_or_zip, hint="thicken those lines in the art"):
+    """[(level, msg)] thin-line verdicts for a 3mf. WARN = ASK the user: thicken or finer nozzle (user decides).
+    Used by check_3mf + keychain / holder / can opener / cup builds."""
+    z = path_or_zip if isinstance(path_or_zip, zipfile.ZipFile) else zipfile.ZipFile(path_or_zip)
+    c = project_settings(z); objs = objects_cfg(model_settings(z)); noz = float(c["nozzle_diameter"][0])
+    fix = "0.2" if noz > 0.2 else "finer"; out = []
+    for oid, f, pct, ar, wh in thin_features(z, objs, noz):
+        msg = "THIN obj %s filament %s: %.0f%% of its %s area (%.0f mm2) narrower than one %.2f mm line (%g nozzle)" % (oid, f, pct, wh, ar, noz * 1.05, noz)
+        if pct > 10: out.append(("WARN", msg + ": lines will break up / vanish. ASK the user (they decide): %s, or print with a %s nozzle" % (hint, fix)))
+        elif pct > 5: out.append(("WARN", msg + ": some fine detail may drop out. Tell the user: %s or %s nozzle, they decide" % (hint, fix)))
+        else: out.append(("PASS", msg))
     return out

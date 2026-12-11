@@ -12,7 +12,7 @@ Do every step below without being asked. Stop and **ASK** only where a step says
 4. **Size = the SVG's own size** (SVG Creation sets it, e.g. 70 mm tall). Only use `--width-mm` / `--height-mm` if the user asks.
 5. **Keychain = real 4 mm hole in an r4 tab**, default on **top**, centered on a flat top edge.
 6. **Ironed top.** Every 3MF gets `ironing_type top` + seam back, inner-outer-inner walls, gyroid (same as the shipped holder faces). Done by the tool, not by hand.
-7. **Thin lines → 0.2 nozzle** (user rule, holder rule 11). The tool measures how much of each color is narrower than a 0.4 nozzle line (0.42 mm). Over **10%** → it also writes `... 0.2 nozzle.3mf` copies (auto). Keep the 0.4 files too. If a color is 3-10% thin, tell the user and offer `--nozzle02 yes`.
+7. **Thin lines → 0.2 nozzle** (user rule, holder rule 11). The tool measures how much of each color is narrower than a 0.4 nozzle line (0.42 mm). Over **10%** → it also writes `... 0.2 nozzle.3mf` copies (auto). Keep the 0.4 files too. If a color is 3-10% thin, tell the user and offer `--nozzle02 yes`. **`THIN LINES:` line (> 5%) = ASK the user, they decide (2026-12-11):** thicken (`--thicken <Color>=0.3`: widens only the thin lines into the base color, check layout.png magenta) or print with a 0.2 nozzle. `SKIP <printer> 0.2: no template` (P1S, A1, P2S) means NO 0.2 file is made: the thin lines would print on 0.4 and break up (RolledOrBowled v2) → say it, offer thicken.
 8. **One folder per design, versions inside:** `G:\Blender\blender-mcp\Projects\Keychain\<Name>\vN\` with `--out-dir` and `--name <Name>`. A re-run or variant = next `vN`. Never overwrite a version. Never make sibling folders like `<Name>_Big`.
 9. **Names:** use **Green Monster** (`GreenMonster`), never "Grinch", in output folders, `--name`, 3MF and object names.
 10. **Stages:** (1) **Dry run** → **ASK** (size/tab/thin lines OK?) → (2) **Build** (writes ironed 3MFs) → (3) **Bambu check** by the user → (4) **Renders** (Renders workflow). No color stop: colors come from the SVG hex.
@@ -97,6 +97,7 @@ Each 3MF: **1 object** `<Name> Keychain`, one **part per color** (Body = outline
 | `--clean-px 0.5 --min-area-px 10` | Keep finer details when small pieces vanish |
 | `--tab-angle 90` / `--tab-shift -4` | Tab direction (90 top, 180 left ...) / slide sideways, mm |
 | `--printers X2D,A1mini` | Which 3MFs (also A1, P1S, P2S). A1mini auto-skipped above 4 filaments |
+| `--thicken Brown=0.3` | Widen a color's thin lines (< 0.42 mm) by this many mm, into the base color only. Only when the user picks it |
 | `--nozzle02 auto\|yes\|no` / `--thin-limit 10` | 0.2 nozzle copies (auto = thin % over the limit) |
 
 ## Fixing problems
@@ -111,6 +112,7 @@ Each 3MF: **1 object** `<Name> Keychain`, one **part per color** (Body = outline
 | `A1MINI SKIP` | More than 4 colors: `--merge` near-identical shades (**ASK**) or X2D only |
 | `check_3mf failed` / `validation FAIL` | Report the lines, don't hand over a file |
 | Thin color 3-10% | Tell the user, offer `--nozzle02 yes` |
+| `THIN LINES:` / `SKIP .. 0.2: no template` | ASK: `--thicken <Color>=0.3` or 0.2 nozzle. User decides |
 
 ## Lessons learned
 

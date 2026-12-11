@@ -55,7 +55,7 @@
    "cmds": [["{wf}\\can_opener.py", "{layers}", "--out-dir", "{out}", "--opener", "{slot}", "{args}"]],
    "must": ["^@@ part .*nonmanifold 0", "^@@ slot probe", "3MF validation PASS", "^wrote .*Can Opener\\.3mf", "^filaments:"],
    "forbid": ["^@@ slot probe .*FAIL", "nonmanifold [1-9]", "^ERROR", "Traceback", "3MF validation (FAIL|ERROR)"],
-   "keep": ["^art: ", "^slot: ", "^body", "^keychain", "^WARNING", "3MF validation", "^filaments:", "^wrote "]
+   "keep": ["^art: ", "^slot: ", "^body", "^keychain", "^WARNING", "3MF validation", "^filaments:", "^wrote ", "^THIN"]
   },
   {
    "id": "report",

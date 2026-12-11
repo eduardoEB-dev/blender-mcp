@@ -415,6 +415,9 @@ if v.returncode: die("staged 3MF did not pass validation; destination untouched.
 os.replace(staged, OUT3MF)
 print("filaments: " + ", ".join(f"{i + 1}={c} {HEX[c]}" for i, c in enumerate(FIL)))
 print(f"wrote {OUT3MF}")
+sys.path.insert(0, os.path.dirname(CONVERT)); from tmf_common import thin_report   # thin lines vs nozzle (2026-12-11)
+for lv, m in thin_report(OUT3MF, "thicken those lines in the art SVG"):
+    if lv == "WARN": print(m)
 
 # ======================= 8. Project.md (repo rule: every project folder has one) =======================
 pm = os.path.join(OUT, "Project.md")

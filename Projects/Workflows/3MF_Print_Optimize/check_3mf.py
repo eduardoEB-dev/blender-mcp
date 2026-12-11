@@ -170,14 +170,7 @@ for oid, parts in pp.items():
         R("PASS", "obj %s art faces front, seam on back" % oid)
 
 # thin lines vs nozzle: never silently print lines the nozzle can't lay down. USER decides the fix.
-NOZ = float(c["nozzle_diameter"][0])
-for oid, f, pct, ar, wh in tc.thin_features(z, objs, NOZ):
-    msg = "obj %s filament %s: %.0f%% of its %s area (%.0f mm2) narrower than one %.2f mm line (%g nozzle)" % (oid, f, pct, wh, ar, NOZ * 1.05, NOZ)
-    if pct > 10:
-        R("WARN", msg + ": lines will break up / vanish. ASK the user (they decide): thicken those lines in the art "
-                        "(keychain: --thicken <Color>=0.3) or print with a %s nozzle." % ("0.2" if NOZ > 0.2 else "finer"))
-    elif pct > 3: R("WARN", msg + ": some fine detail may drop out. Tell the user (thicken or 0.2 nozzle), they decide.")
-    else: R("PASS", msg)
+for lv, msg in tc.thin_report(z, "thicken those lines in the art (keychain: --thicken <Color>=0.3)"): R(lv, msg)
 
 # ---------- 4. source comparison ----------
 if a.src:
