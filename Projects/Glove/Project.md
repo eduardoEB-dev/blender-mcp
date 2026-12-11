@@ -214,3 +214,13 @@ Step 1 status (2026-11-04): pass 3, whole front laced, **awaiting user OK**. Not
 **Step 6: export + test print.**
 - Export tan/black pairs cut face down; check supports and color swaps in Bambu; test emblem + pocket fit, then full print
 - Done when: printed ornament OK. Decide 0.4 vs 0.2 nozzle
+
+## Split + biscuits print file (2026-12-02)
+User: upright glove scarred a lot → split in half, flat on bed, biscuits (not pins).
+- Source `STL/GloveV2_P1S_Final.3mf` (unpainted tan, emblem plate 2), untouched
+- Cut plane y=4.6 (min overhang; loop y -2.3..4.2 stays whole on front)
+- `HalfA` front (pocket + loop) 91.9×101.4×23.3; `HalfB` back 88.8×89.4×14.1; both cut face down, watertight
+- 3 biscuits 20×8×2 (separate, flat). Slots 20.4×2.4×4.25 per half (0.2/side, 0.5 glue gap), angles 0/60/120 at x,z (5,-37) (11,8) (-31,-13), ≥1.5 wall behind
+- Overhang: upright 2230 mm² → A 1071, B 322 (incl. slot bridges)
+- `STL/Split/GloveV2_P1S_Split.3mf`: P1S, 0.12, plate 1 halves + biscuits, plate 2 emblem ironed. Supports: A on (tree, build plate only), B + biscuits off. PASS
+- Scripts: `Scripts/split/build2.py` (cut + slots + biscuits), `prev.py`, `slots.py`. Previews `Images/halves.png`, `Images/slots.png`
