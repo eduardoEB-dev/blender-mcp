@@ -21,6 +21,42 @@ def default_outline(svg):
     return min(cols, key=lambda c: lum(c[2]))[1] if cols else None
 
 
+SVGWF = r"G:\gimp-mcp\Projects\Workflow\SVG Creation"
+SVGROOT = r"G:\gimp-mcp\Projects\SVG"
+IMG = (".png", ".jpg", ".jpeg")
+
+
+def pre_init(E, rest):
+    """User gave an IMAGE (or a folder with one) instead of an SVG set: start SVG Creation as a holder run, then come back. Never ask for SVGs."""
+    if not rest or rest[0].startswith("-"): return False
+    src = os.path.abspath(rest[0])
+    if os.path.isdir(src):
+        if glob.glob(os.path.join(src, "*.svg")): return False
+        pics = [f for f in sorted(os.listdir(src)) if f.lower().endswith(IMG)]
+        if not pics: return False
+        if len(pics) > 1: E.die(f"{src} has {len(pics)} images ({', '.join(pics)}): init with the full path of ONE. Not clear which -> ASK the user.")
+        src = os.path.join(src, pics[0])
+    if not (src.lower().endswith(IMG) and os.path.isfile(src)): return False
+    design = rest[rest.index("--design") + 1] if "--design" in rest[:-1] else ""
+    if not re.fullmatch(r"[A-Za-z][A-Za-z0-9]*", design) or "grinch" in design.lower():
+        E.die("add --design <Name> (letters/digits only, never 'Grinch')")
+    proj = os.path.join(SVGROOT, design); run = os.path.join(proj, "StepRuns", design); final = os.path.join(proj, "Final", design)
+    sp = os.path.join(SVGWF, "step.py"); me = os.path.join(E.WF, "step.py")
+    if os.path.exists(os.path.join(run, "Work", "step_state.json")):
+        E.die(f"this image already has an SVG Creation run: {run}\n"
+              f"  Not finished -> go on: python -I \"{sp}\" next \"{run}\"\n"
+              f"  Finished -> python -I \"{me}\" init \"{final}\" --design {design}\n"
+              f"  User wants the SVGs redone -> python -I \"{sp}\" back \"{run}\" setup")
+    t, c = E.run_py([sp, "init", src, "--design", design, "--project", proj, "--target", "holder"], [])
+    if c: print(t); E.die("SVG Creation did not start (see above)")
+    E.run_py([sp, "fact", run, f"HOLDER run: when this run says ALL STEPS DONE, go on with the sanitizer holder: python -I \"{me}\" init \"{final}\" --design {design}"], [])
+    print(f"IMAGE given, the holder needs SVGs first: SVG Creation started for it (product = sanitizer holder).\n"
+          f"Until it says ALL STEPS DONE, the command is: python -I \"{sp}\" <next|run|done|set|approve> \"{run}\"\n"
+          f"Do not read SVG_Creation_Workflow.md: the cards have all you need.\n")
+    print(E.run_py([sp, "next", run], [])[0])
+    return True
+
+
 def auto_list_svgs(E, st):
     svg = st["vars"]["svg"]
     print("SVG FILES (auto):")

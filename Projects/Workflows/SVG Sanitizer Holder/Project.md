@@ -1,6 +1,6 @@
 # SVG Sanitizer Holder Workflow (SVG set → 2-piece PocketBac sanitizer holder)
 
-**For Qwen and other agents:** the user gives you a **folder of SVGs** (one per color). You turn it into a printable **Bath & Body Works PocketBac holder** in **two pieces**: a multi-color **Face** (the art) and the **Casing** (the clip that holds the bottle, from a fixed template). The two are glued, lined up by short pieces of **1.75 mm filament** in small holes. Output is a Bambu 3MF (2 objects, filaments already set), STLs, previews and a .blend.
+**For Qwen and other agents:** the user gives you a **folder of SVGs** (one per color), or an **image** (png/jpg): then create the SVGs first, never ask for them (see Input). You turn it into a printable **Bath & Body Works PocketBac holder** in **two pieces**: a multi-color **Face** (the art) and the **Casing** (the clip that holds the bottle, from a fixed template). The two are glued, lined up by short pieces of **1.75 mm filament** in small holes. Output is a Bambu 3MF (2 objects, filaments already set), STLs, previews and a .blend.
 
 **Agents: run this workflow ONLY through `step.py`** (one step at a time, it runs the tools and checks each gate): `python -I step.py init "<svg folder>" --design <Name>`, then repeat `python -I step.py next "<out>"` and do only that card. Handoff: `<out>\Work\process-handoff.md`. Step order + gates: `steps.json` (card text comes from this file).
 
@@ -45,7 +45,8 @@ python -I sanitizer_holder.py "<svg folder>" [options]
 ## Input
 
 - A folder with `<Name>_<Color>.svg` files, e.g. `G:\gimp-mcp\Projects\SVG\SVGs Drafts\Grinch_v1` (`Grinch_Black.svg`, `Grinch_Green.svg` ...). A `layers.json` is used if present but not needed. Files with `preview`, `AllColors` or `_check` in the name are skipped. The color hex comes from the first `fill="#..."` in each file.
-- No `<Name>_<Color>.svg` files → **ASK** the user for the right folder.
+- **User gave an IMAGE (png/jpg) or an `Images\` folder, no SVGs:** don't ask, don't search for SVGs: create them. Run `python -I step.py init "<image or folder>" --design <Name>`. It starts SVG Creation (target holder) and its cards lead back here. Product = **sanitizer holder** (user chose this workflow): never ask what it is for. Don't read `SVG_Creation_Workflow.md`; its cards have all you need.
+- No `<Name>_<Color>.svg` files and no image → **ASK** the user for the right folder.
 
 ## Output
 
