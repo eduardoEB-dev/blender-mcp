@@ -271,3 +271,18 @@ Projects/Workflows/**/plans/*.png
 /scratch/seat_patch_rebuild_report.json
 /scratch/st_log.txt
 /scratch/under_nose_fix_report.json
+
+# Generated geometry/job dumps (large, regenerable)
+/Projects/**/*_mesh.json
+/Projects/**/*_tris.json
+/Projects/**/*_job.json
+/Projects/**/Backup_*/
+/Projects/NPMixUp/Work/*.json
+/Projects/NPMixUp/Work/*.wkt
+/Projects/SanitizerHolder/MouthTest/v8/Work/cutters8.json
+/Projects/Keychain/MTOrnament/v1/Work/paint_test/conv2
+/Projects/Workflows/3MF_Print_Optimize/conv
+/Projects/Workflows/3MF_Print_Optimize/backups/
+*.pkl
+*.bak*
+Thumbs.db
