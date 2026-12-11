@@ -14,7 +14,8 @@ Everything is in `G:\Blender\blender-mcp\Projects\Workflows\SVG Can Opener\`. Ru
 
 | File | What it is |
 |---|---|
-| `can_opener.py` | **The only command you run.** Reads the SVGs, sizes the art, ranks slot sides, calls Blender, writes the 3MF, then validates it |
+| `step.py` | **Qwen: step runner, the only command you type.** `python -I step.py init "<layer set>" --design <Name>`, then follow each card (check → dry run → images → ASK slot → build → report → Bambu → validate → log). Output `Projects\Can Opener\<Name>\vN`. Config `steps.json`, hooks `flow_hooks.py`, engine `..\_runner\engine.py` |
+| `can_opener.py` | **The build tool** (step.py runs it; by hand only without step.py). Reads the SVGs, sizes the art, ranks slot sides, calls Blender, writes the 3MF, then validates it |
 | `opener_blender.py` | Blender half (called by `can_opener.py`; never run it yourself): extrudes, cuts the slot, exports STLs, renders previews, saves the .blend |
 | `validate_3mf.py` | Mesh checker for the 3MF (open edges, bad edges, flipped shells). Run it again on any file the user re-saves in Bambu |
 | `..\3MF_Print_Optimize\convert_printer.py` | Used by `can_opener.py` to fill in the full Bambu printer/filament settings (default X2D 0.4) |

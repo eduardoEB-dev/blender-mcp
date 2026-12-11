@@ -22,6 +22,7 @@ Everything is in `G:\Blender\blender-mcp\Projects\Workflows\Reduce Num Of Vertic
 
 | File | Use |
 |---|---|
+| `step.py` | **Qwen: step runner, the only command you type.** `python -I step.py init "<file.blend\|file.stl>" --design <Name>`, then `step.py var "<out>" objects "A,B"` and follow each card (analyze → ASK only if needed → reduce once → FLAG stop → report → log). State `<project>\StepRuns\Reduce_<stem>_vN`. Config `steps.json`, hooks `flow_hooks.py`, engine `..\_runner\engine.py` |
 | `reduce_verts.py` | The CLI. `analyze` and `reduce` below. Picks live or headless by itself. |
 | `bl_reduce.py` | Runs inside Blender (headless or through the socket). Never call it directly. |
 
@@ -82,3 +83,5 @@ python -I reduce_verts.py reduce "<file.stl>" [--ratio 0.1 | --target-tris N] [-
 | 2026-11-07 | NewCupProject\Redesign\CupKoozie.blend | water bottle 3d model | 1,934,357 → 193,435 | 0.0001 (mesh 0.98 mm tall, pre-scale) | Live. 42 → 5 MB. Full res = `Redesign\water bottle 3d model.stl`. Mesh was in Edit Mode. Socket was first held by a 2nd Blender window (BLU file): check `bpy.data.filepath` reply when "unreachable" |
 
 | 2026-11-15 | SnoopyCandle V4 current 24 printable parts | all current print parts | export tris 5,357,476 -> 768,342 (-85.66%) | max checked joint 0.02370 mm | Live; saved + checked from disk. Initial ratio .1 opened some complex raw-ngon meshes; refined from triangulated protected sources, Collapse with zero-weight locks on sensitive vertices. Most smooth parts ~10%, sensitive parts retain more, 8 simple connectors unchanged. All reduced exports closed after exact weld. 483 -> 376.67 MB. Full res: pre_all_parts_reduce.blend, Current_Parts exports and STL/FullRes/2026-11-15_Olaf. Detailed report: Olaf/Reduced_Parts/REDUCTION_REPORT.md. |
+| 2026-12-07 | Keychain\MTOrnament1\MTOrnament Keychain.blend | MT Ornament | 2,476,146 -> 247,614 | 0.0153 mm | Qwen via step.py, live; saved + checked from disk. Verts 1,237,995 -> 123,729. Mean/max 0.0042/0.0634; open/non-manifold 0/0. 56 -> 6 MB. Full res `Keychain/FullRes/MT_Ornament_fullres.stl` (no STL\FullRes folder used). Qwen said it updated Project.md but didn't: check logs after Qwen runs. |
+| 2026-12-08 | NPMixUp\Blender\MixupTrophy.blend | MixUpTrophy1 - Ind, MixUpTrophy2 - Ind | 2,398,620 → 239,862; 2,496,400 → 249,640 | 0.0197 / 0.0153 mm | Live, no unsaved changes; saved + checked from disk. Open/NM 0/0 both. 226 → 23 MB. Full res = NPMixUp/STL/*.stl |

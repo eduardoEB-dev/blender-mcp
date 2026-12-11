@@ -31,6 +31,7 @@ All in `G:\Blender\blender-mcp\Projects\Workflows\Seam Cut\`. Start with `python
 
 | File | Use |
 |---|---|
+| `step.py` | **Qwen: step runner, the only command you type.** `python -I step.py init "<file.blend>" --design <Name> --object <mesh> --piece <NewName> --picks "<picks.md>"`, then follow each card (check picks → preview → ASK only if seam/side doubtful → look → ASK apply → apply + read back → log). State `<project>\StepRuns\SeamCut_<piece>_vN`, renders copied to its `Images\`. Config `steps.json`, hooks `flow_hooks.py`, engine `..\_runner\engine.py` |
 | `seam_cut.py` | The CLI. Picks live (socket) or headless by itself |
 | `sc_core.py` | Picks order, seam trace, harmonic field, cutter |
 | `bl_cut.py` | Runs inside Blender. Never call it directly |

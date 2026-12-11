@@ -1,0 +1,79 @@
+{
+ "name": "Seam Cut",
+ "doc": "Project.md",
+ "sections": {"rules": ""},
+ "input": {"var": "src", "label": "Source .blend", "file": true},
+ "init_opts": ["object", "piece", "picks"],
+ "out_tpl": "{proj}\\StepRuns\\SeamCut_{stem}_v{n}",
+ "name_tpl": "{stem}",
+ "settable_vars": ["side", "drop", "ask_why"],
+ "vital_vars": [],
+ "facts": [
+  "step.py runs seam_cut.py itself (live in the open Blender or headless: the tool decides). The source stays untouched until apply.",
+  "Defaults: side smaller, level 0.3, voxel 0.3, move 0,0,70. Change only from the user's words (step.py set --args / var side)."
+ ],
+ "steps": [
+  {
+   "id": "check",
+   "title": "Check the picks (ring closed?)",
+   "kind": "check",
+   "doc": ["steps:1"],
+   "do": "Strays the user named -> python -I step.py var \"{out}\" drop \"34,66\" BEFORE run. NOT CLOSED -> tell the user the open stretch, STOP, wait for more picks, run again.",
+   "must": ["^CHECK OK closed"],
+   "forbid": ["Traceback", "^ERROR"],
+   "keep": ["^PICKS ", "^CHECK OK"]
+  },
+  {
+   "id": "preview",
+   "title": "Preview the cut (4-5 min)",
+   "kind": "preview",
+   "doc": ["steps:2"],
+   "do": "Takes minutes: wait for it. 'picks up to X mm off the mesh' -> ASK (mesh changed or wrong object; --force only with the user's OK). 'does not split the mesh in 2' -> the loop has a hole: ASK for picks there, then step.py back \"{out}\" check.",
+   "must": ["^PREVIEW OK"],
+   "forbid": ["Traceback", "BLENDER", "unreachable", "^ERROR", "bl_cut.py failed", "off the mesh", "does not split", "do not close"],
+   "keep": ["^(LIVE|HEADLESS)", "^SEAM ", "^PIECE ", "^REST ", "^VOL_CHECK", "^RENDERS ", "^FLAG", "^ASK:"]
+  },
+  {
+   "id": "doubt",
+   "title": "ASK: seam / side doubtful",
+   "kind": "ask",
+   "when": "ask_why",
+   "doc": [],
+   "show": ["preview"],
+   "do": "Ask the user about every 'ASK:' line above (show the renders in {img}). STOP and wait.\nOther side -> python -I step.py var \"{out}\" side larger (or x,y,z on the piece) then python -I step.py back \"{out}\" preview\nMore picks -> python -I step.py back \"{out}\" check\nFine as is -> python -I step.py approve \"{out}\" --said \"<user's exact words>\""
+  },
+  {
+   "id": "look",
+   "title": "Look at the renders",
+   "kind": "note",
+   "doc": ["steps:3"],
+   "show": ["preview"],
+   "do": "Open every PNG in {img} (flat shading). Hidden cut faces must be smooth: no steps, spikes, slivers. Describe only what is really there.\nThen: python -I step.py done \"{out}\" --note \"<one line per view>\""
+  },
+  {
+   "id": "good",
+   "title": "Report + ASK: good, apply?",
+   "kind": "ask",
+   "doc": ["steps:5"],
+   "show": ["preview"],
+   "do": "Write the step-5 report from the lines above. G4 / G5d (exterior deviation, visible seam close-up) = UNVERIFIED (Claude's QA scripts) unless the user checked. Say where the piece sits. ASK: good, apply? STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChange (side / level / move) -> step.py var side / step.py set --args \"--level 0.4\" --user-ok \"<their words>\", then python -I step.py back \"{out}\" preview"
+  },
+  {
+   "id": "apply",
+   "title": "Apply + read the saved file back",
+   "kind": "apply",
+   "doc": ["steps:6"],
+   "must": ["^APPLIED ", "^READBACK OK .*"],
+   "forbid": ["Traceback", "BLENDER", "unreachable", "^ERROR", "bl_cut.py failed"],
+   "keep": ["^(LIVE|HEADLESS)", "^APPLIED ", "^READBACK", "^ERROR"]
+  },
+  {
+   "id": "log",
+   "title": "Log + assembly note",
+   "kind": "note",
+   "doc": ["steps:7", "steps:8"],
+   "show": ["preview", "apply"],
+   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Object -> piece | Seam | Piece / rest | Notes) in your report. Add one line to {proj}\\Project.md (if it exists). Assembly split -> say the connector is chosen with Concealed Assembly Joints (Claude). Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+  }
+ ]
+}

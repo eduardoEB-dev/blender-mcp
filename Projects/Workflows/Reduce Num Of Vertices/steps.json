@@ -1,0 +1,71 @@
+{
+ "name": "Reduce Num Of Vertices",
+ "doc": "Project.md",
+ "sections": {"rules": ""},
+ "input": {"var": "src", "label": "Source .blend or .stl", "file": true},
+ "out_tpl": "{proj}\\StepRuns\\Reduce_{stem}_v{n}",
+ "name_tpl": "{stem}",
+ "settable_vars": ["objects", "ask_why"],
+ "vital_vars": ["objects"],
+ "facts": [
+  "step.py runs reduce_verts.py itself (live in the open Blender or headless: the tool decides). Default ratio 0.1. Objects = step.py var objects \"A,B\".",
+  "Reduce runs ONCE per step run: never stack passes. Full res is kept by the tool (source STL match or STL\\FullRes export)."
+ ],
+ "steps": [
+  {
+   "id": "analyze",
+   "title": "Analyze (read-only)",
+   "kind": "analyze",
+   "doc": ["steps:1", "steps:2"],
+   "do": "The user named the mesh(es) -> python -I step.py var \"{out}\" objects \"A,B\" BEFORE run (garbled name: closest name in the list, say how you read it). The user named a ratio / target -> python -I step.py set \"{out}\" --args \"--ratio 0.2\" --user-ok \"<their words>\".",
+   "must": ["^ANALYZE OK"],
+   "forbid": ["Traceback", "BLENDER ERROR", "unreachable", "^no such file", "^not a binary STL"],
+   "keep": ["read from:", " MB, project", " tris", "^FLAG", "^source STL", "^ASK:", "smaller meshes"]
+  },
+  {
+   "id": "confirm",
+   "title": "ASK the user (analyze found reasons)",
+   "kind": "ask",
+   "when": "ask_why",
+   "doc": [],
+   "show": ["analyze"],
+   "do": "Ask the user about EVERY 'ASK:' line above in one message, with the mesh list. STOP and wait.\nThey name objects -> python -I step.py var \"{out}\" objects \"A,B\" then python -I step.py back \"{out}\" analyze\nThey say go -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nThey say don't -> stop here and report."
+  },
+  {
+   "id": "reduce",
+   "title": "Reduce (saves + checks from disk)",
+   "kind": "reduce",
+   "doc": ["steps:3", "steps:4"],
+   "show": ["analyze"],
+   "do": "Exact-fit part (keys, sockets, sliced print part) the analyze lines did not catch -> don't run: python -I step.py var \"{out}\" ask_why \"<why>\" then python -I step.py back \"{out}\" confirm.",
+   "must": ["^(saved \\+ checked from disk|output .*checked|nothing reduced)"],
+   "forbid": ["Traceback", "BLENDER ERROR", "unreachable", "check failed", "^leftover", "^exists:", "^refusing", "^ERROR"],
+   "keep": ["^(LIVE|HEADLESS)", ": verts ", ": skipped", "^moved mm", "^open/non-manifold", "^full res", "^FLAG", "^saved \\+ checked", "^output ", "nothing reduced"]
+  },
+  {
+   "id": "flags",
+   "title": "STOP: surface moved (FLAG)",
+   "kind": "ask",
+   "when": "flagged",
+   "doc": ["steps:4"],
+   "show": ["reduce"],
+   "do": "Tell the user the FLAG moved p99 line(s) and ask them to look at the detail (face, lettering, thin edges) in Blender. STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nDamaged -> they restore from the full-res file; a higher ratio = a NEW init (never a 2nd pass on the reduced mesh)."
+  },
+  {
+   "id": "report",
+   "title": "Report back",
+   "kind": "note",
+   "doc": ["steps:5"],
+   "show": ["analyze", "reduce"],
+   "do": "Write the step-5 report from the lines above (verts/tris before -> after table, moved, MB before -> after, full res path, live/headless, FLAG open edges = repair before booleans/print). Then: python -I step.py done \"{out}\" --note \"report sent\""
+  },
+  {
+   "id": "log",
+   "title": "Log",
+   "kind": "note",
+   "doc": ["steps:6"],
+   "show": ["reduce"],
+   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Object | Tris | Moved p99 | Notes) in your report. Add one line to {proj}\\Project.md: mesh reduced + where full res is (if that file exists). Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+  }
+ ]
+}

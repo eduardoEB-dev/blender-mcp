@@ -1,0 +1,86 @@
+{
+ "name": "Smooth Surface",
+ "doc": "Project.md",
+ "sections": {"rules": ""},
+ "input": {"var": "src", "label": "Source .blend", "file": true},
+ "init_opts": ["object"],
+ "out_tpl": "{proj}\\StepRuns\\Smooth_{stem}_v{n}",
+ "name_tpl": "{stem}",
+ "settable_vars": ["object", "fit", "delete"],
+ "vital_vars": ["fit"],
+ "facts": [
+  "step.py runs smooth_surface.py itself (live in the open Blender or headless: the tool decides). The original stays untouched until apply.",
+  "Strength default 30 (8 = light). Bumps left after smooth -> step.py set --args \"--strength 45\" + back smooth (no user OK needed). --fit-cut only after the user agrees."
+ ],
+ "steps": [
+  {
+   "id": "analyze",
+   "title": "Analyze (read-only)",
+   "kind": "analyze",
+   "doc": ["steps:1"],
+   "do": "The user named the neighbour it glues to -> python -I step.py var \"{out}\" fit <name> BEFORE run. \"smoother\" / \"less\" -> python -I step.py set \"{out}\" --args \"--strength 45\" (or 8).",
+   "must": ["^ANALYZE OK"],
+   "forbid": ["Traceback", "BLENDER ERROR", "unreachable", "^ERROR", "bl_smooth.py failed"],
+   "keep": ["^(LIVE|HEADLESS)", "^OBJECT ", "^KEYS ", "^NOTE ", "^FIT ", "^FLAG"]
+  },
+  {
+   "id": "confirm",
+   "title": "ASK: neighbour + crisp details",
+   "kind": "ask",
+   "doc": ["steps:3"],
+   "show": ["analyze"],
+   "do": "Ask in ONE message (skip what the user already said): 1) does it glue to a neighbour (head/body)? which object? 2) crisp details to keep (piping, bands, seams, hard edges)? 3) strength (default 30). Say the NOTE lines. STOP and wait.\nNeighbour -> python -I step.py var \"{out}\" fit <name> then python -I step.py back \"{out}\" analyze\nCrisp details to keep -> the tool smooths the WHOLE part: don't approve; report it as a blocker (needs a custom compose, see the Run log).\nGo -> python -I step.py approve \"{out}\" --said \"<user's exact words>\""
+  },
+  {
+   "id": "smooth",
+   "title": "Smooth (preview beside the original)",
+   "kind": "smooth",
+   "doc": ["steps:2"],
+   "must": ["^SMOOTH OK"],
+   "forbid": ["Traceback", "BLENDER ERROR", "unreachable", "^ERROR", "bl_smooth.py failed", "unpinch failed"],
+   "keep": ["^(LIVE|HEADLESS)", "^TRIS ", "^SHIFT ", "^POCKETS ", "^PREVIEW ", "^RENDERS ", "^FIT ", "^FLAG", "pockets cut", "^cut against", "dropped .* loose"]
+  },
+  {
+   "id": "look",
+   "title": "Look at the 6 renders",
+   "kind": "note",
+   "doc": ["steps:3"],
+   "show": ["smooth"],
+   "do": "Open every PNG in {img} (flat shading shows every bump). Describe only what is really there. Bumps left -> python -I step.py set \"{out}\" --args \"--strength 45\" then python -I step.py back \"{out}\" smooth. Pockets ragged -> keys don't match the pockets: ASK.\nThen: python -I step.py done \"{out}\" --note \"<one line per view>\""
+  },
+  {
+   "id": "fitcut",
+   "title": "ASK: part clashes with the neighbour",
+   "kind": "ask",
+   "when": "fit_inside",
+   "doc": ["steps:5"],
+   "show": ["smooth"],
+   "do": "The smoothed part pushes into {fit} ({fit_inside}): it will clash when glued. Offer --fit-cut (exact glue face again). STOP and wait.\nYes -> python -I step.py set \"{out}\" --args \"<current args> --fit-cut\" --user-ok \"<their words>\" then python -I step.py back \"{out}\" smooth\nNo -> python -I step.py approve \"{out}\" --said \"<user's exact words>\""
+  },
+  {
+   "id": "preview",
+   "title": "Report + ASK: apply?",
+   "kind": "ask",
+   "doc": ["steps:4", "steps:6"],
+   "show": ["smooth"],
+   "do": "Write the step-4 report (tris, SHIFT p95/max, volume, pockets, fit, G5d surface gate = UNVERIFIED unless the user checked it) + where the preview sits. ASK: good, apply it? Old versions to delete? STOP and wait.\nDeletes they NAMED -> python -I step.py var \"{out}\" delete \"Old1,Old2\" first.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nSmoother/less -> python -I step.py set \"{out}\" --args \"--strength N\" then python -I step.py back \"{out}\" smooth"
+  },
+  {
+   "id": "apply",
+   "title": "Apply (swap in + save)",
+   "kind": "apply",
+   "doc": ["steps:6"],
+   "must": ["^APPLIED "],
+   "forbid": ["Traceback", "BLENDER ERROR", "unreachable", "^ERROR", "bl_smooth.py failed", "FLAG vert count"],
+   "keep": ["^(LIVE|HEADLESS)", "^APPLIED ", "pre-smooth saved", "^deleted", "^FLAG"]
+  },
+  {
+   "id": "log",
+   "title": "Log",
+   "kind": "note",
+   "doc": ["steps:7"],
+   "show": ["smooth", "apply"],
+   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Object | Tris | Strength | Shift p95 / max | Notes) in your report. Add one line to {proj}\\Project.md (if it exists). Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+  }
+ ]
+}

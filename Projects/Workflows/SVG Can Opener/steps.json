@@ -1,0 +1,94 @@
+{
+ "name": "SVG Can Opener",
+ "doc": "Project.md",
+ "sections": {"rules": ""},
+ "root": "G:\\Blender\\blender-mcp\\Projects\\Can Opener",
+ "input": {"var": "layers", "label": "Layer set", "glob": "layers.json"},
+ "name_tpl": "{design}",
+ "settable_vars": ["slot", "resaved"],
+ "vital_vars": ["base"],
+ "facts": [
+  "step.py runs can_opener.py itself (--out-dir = this vN folder). A rebuild after the build = a NEW version (new init). Never --force.",
+  "Slot goes on a SHORT END of the long axis (lever rule); never recommend a SIDE candidate."
+ ],
+ "steps": [
+  {
+   "id": "check",
+   "title": "Check the input",
+   "kind": "note",
+   "doc": ["steps:1", "section:Input from the user"],
+   "auto": "info",
+   "do": "Look at the _check.png above. Body/outline color = the default unless the logo has a clear keyline in another color (Spurs_v4: White) -> python -I step.py set \"{out}\" --args \"--outline <Color>\". Unclear -> ASK.\nThen: python -I step.py done \"{out}\" --note \"<colors, outline>\""
+  },
+  {
+   "id": "dryrun",
+   "title": "Dry run",
+   "kind": "run",
+   "doc": ["steps:2", "section:Picking the slot side (important)"],
+   "cmds": [["{wf}\\can_opener.py", "{layers}", "--out-dir", "{out}", "--dry-run", "{args}"]],
+   "must": ["^art: ", "opener slot candidates", "^slot: ", "^@@ slot probe", "^dry run done"],
+   "forbid": ["^@@ slot probe .*FAIL", "nonmanifold [1-9]", "^ERROR", "Traceback"],
+   "keep": ["^art: ", "long axis", "^[ABC]: angle", "^slot: ", "^body", "^keychain", "^WARNING"]
+  },
+  {
+   "id": "images",
+   "title": "Look at the images",
+   "kind": "note",
+   "doc": ["steps:3"],
+   "show": ["dryrun"],
+   "do": "Open {img}\\candidates.png, preview_top.png, preview_angle.png, preview_slot.png, preview_bottom.png. Describe only what is really in each. Missing colour pieces -> step.py set --args \"<args> --clean-px 0.5 --min-area-px 10\" + back dryrun (Fixing problems).\nThen: python -I step.py done \"{out}\" --note \"<one line per image>\""
+  },
+  {
+   "id": "ask_slot",
+   "title": "ASK the user: slot side + size",
+   "kind": "ask",
+   "needs_var": "slot",
+   "doc": ["steps:4"],
+   "show": ["dryrun"],
+   "do": "Ask: \"Slot on A (recommended, <side>, <added> mm2), B (<side>) or C (<side>)? Body <W x H> mm OK?\" with {img}\\candidates.png + preview_angle.png. A is a SIDE candidate, or a 'slot is .. off the long axis' WARNING -> say so. STOP and wait.\nAnswer -> python -I step.py var \"{out}\" slot <A|B|C> then python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nOther side / size -> python -I step.py set \"{out}\" --args \"..\" --user-ok \"<their words>\" then python -I step.py back \"{out}\" dryrun"
+  },
+  {
+   "id": "build",
+   "title": "Build the 3MF",
+   "kind": "run",
+   "doc": ["steps:6"],
+   "cmds": [["{wf}\\can_opener.py", "{layers}", "--out-dir", "{out}", "--opener", "{slot}", "{args}"]],
+   "must": ["^@@ part .*nonmanifold 0", "^@@ slot probe", "3MF validation PASS", "^wrote .*Can Opener\\.3mf", "^filaments:"],
+   "forbid": ["^@@ slot probe .*FAIL", "nonmanifold [1-9]", "^ERROR", "Traceback", "3MF validation (FAIL|ERROR)"],
+   "keep": ["^art: ", "^slot: ", "^body", "^keychain", "^WARNING", "3MF validation", "^filaments:", "^wrote "]
+  },
+  {
+   "id": "report",
+   "title": "Report back",
+   "kind": "note",
+   "doc": ["steps:7"],
+   "show": ["build"],
+   "do": "Write the step-7 report with the numbers above + the preview images. Bambu check and test print still pending.\nThen: python -I step.py done \"{out}\" --note \"report sent\""
+  },
+  {
+   "id": "bambu",
+   "title": "STOP: user Bambu check",
+   "kind": "ask",
+   "doc": ["steps:8"],
+   "do": "Ask the user to do the step-8 Bambu check on {out}\\{base}.3mf. STOP and wait.\nOK -> if they re-saved: python -I step.py var \"{out}\" resaved \"<full path>\" first. Then python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nProblems -> ASK what to change; a change = a new version (new init)."
+  },
+  {
+   "id": "validate",
+   "title": "Validate the re-saved 3MF",
+   "kind": "validate",
+   "when": "resaved",
+   "doc": [],
+   "must": ["3MF validation PASS"],
+   "forbid": ["3MF validation (FAIL|ERROR)", "Traceback"],
+   "keep": ["3MF validation"]
+  },
+  {
+   "id": "log",
+   "title": "Log row",
+   "kind": "note",
+   "doc": ["steps:9"],
+   "show": ["build"],
+   "do": "You may NOT write in Workflows\\. Put the Log row (Date | Layer set | Output | Result) in your report. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+  }
+ ]
+}

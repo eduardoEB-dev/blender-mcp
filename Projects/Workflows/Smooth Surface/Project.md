@@ -20,6 +20,7 @@ Everything is in `G:\Blender\blender-mcp\Projects\Workflows\Smooth Surface\`. Ru
 
 | File | Use |
 |---|---|
+| `step.py` | **Qwen: step runner, the only command you type.** `python -I step.py init "<file.blend>" --design <Name> --object <mesh>`, then follow each card (analyze → ASK neighbour/details → smooth → look → fit-cut offer → ASK apply → apply → log). State `<project>\StepRuns\Smooth_<object>_vN`, renders copied to its `Images\`. Config `steps.json`, hooks `flow_hooks.py`, engine `..\_runner\engine.py` |
 | `smooth_surface.py` | The CLI. Picks live (socket) or headless by itself. |
 | `bl_smooth.py` | Runs inside Blender. Never call it directly. |
 | `bl_render.py` | Headless 6-view flat-shaded renders of the result (flat shading shows every bump). |

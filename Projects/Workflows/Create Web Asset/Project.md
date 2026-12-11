@@ -27,6 +27,7 @@ Everything is in `G:\Blender\blender-mcp\Projects\Workflows\Create Web Asset\`. 
 
 | File | Use |
 |---|---|
+| `step.py` | **Qwen: step runner, the only command you type.** `python -I step.py init "<file.blend>" --design <name>`, then follow each card (analyze → review/edit the plan → ASK only if unsure → build (plan checked first) → verify → look → deliver → report → log). Plan + builds live in `<project>\StepRuns\WebAsset_<name>_vN` (not `plans\`); deliver copies to `<project>\GLB\Hero\`, never overwriting without the user's OK. Config `steps.json`, hooks `flow_hooks.py`, engine `..\_runner\engine.py` |
 | `web_asset.py` | The CLI. `analyze`, `build` and `verify` below. |
 | `bl_analyze.py` | **Read-only.** Lists objects, tris, collections and materials; proposes a plan JSON and writes a 4-view contact sheet in the planned colors. |
 | `bl_build.py` | Builds all deliverables from a reviewed plan. Never saves a `.blend`. |
