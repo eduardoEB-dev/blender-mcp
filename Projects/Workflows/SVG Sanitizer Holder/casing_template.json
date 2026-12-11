@@ -1,0 +1,29 @@
+{
+ "source": "Minnie_PocketBac_Holder.3mf",
+ "bbox_min": [
+  -23.0,
+  -25.5,
+  -13.0
+ ],
+ "bbox_max": [
+  23.0,
+  25.5,
+  13.0
+ ],
+ "top_z": 13.0,
+ "open_end": "-Y",
+ "thumb_hole": {
+  "center": [
+   0.551,
+   19.707,
+   -0.399
+  ],
+  "axis": [
+   -0.0008,
+   0.7527,
+   0.0076
+  ]
+ },
+ "nonmanifold_edges": 0,
+ "faces": 10698
+}
