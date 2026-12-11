@@ -29,6 +29,7 @@ VALIDATE = os.path.join(PROJECTS, "Workflows", "SVG Can Opener", "validate_3mf.p
 PLATE_T, RELIEF = 3.0, 1.0            # user 2026-12-02: 3.0 + 1.0 = 4.0 mm (holder face is 5.8 only because a casing is glued on)
 BORDER, CLOSE = 0.0, 1.0              # face edge outside the art (0 = none, user rule 2026-12-03: ask) / fill tiny notches in the outline
 HOLE_R, TAB_R, HOLE_GAP = 2.0, 4.0, 1.0   # 4 mm hole in an r4 tab (same as holder / can opener)
+SEP = 0.3                             # --thicken: min base gap kept between separate shapes, mm
 LINE04 = 0.42                         # 0.4 nozzle line width: art narrower than this breaks up (SisterHood P, 2026-12-02)
 # face-up print settings (same as the shipped holder faces, SisterHood v4): iron the tops, seam at the back
 IRON = {"ironing_type": "top", "seam_position": "back", "seam_slope_type": "external",
@@ -203,6 +204,13 @@ for kv in filter(None, a.thicken.split(",")):    # 0.4 nozzle can't print lines 
     thin = g.difference(g.buffer(-LINE04 / 2, 16).buffer(LINE04 / 2, 16))
     side = thin.intersection(gaps.buffer(0.05, 16))                 # lines beside a kept gap: can't grow into it -> grow d outward
     grown = g.union(thin.buffer(d / 2, 16)).union(side.buffer(d, 16)).intersection(core).difference(others).difference(gaps).buffer(0)
+    # separate shapes never grow into each other (RolledOrBowledGrid 2026-12-11: brown bridges between near icons)
+    comps = polys(g); zone = [p.union(thin.intersection(p).buffer(d, 16)).buffer(SEP / 2, 16) for p in comps]
+    tree = shapely.STRtree(zone); meet = []
+    for i, j in zip(*tree.query(zone, predicate="intersects")):
+        if i < j: meet.append(zone[i].intersection(zone[j]))
+    meet = unary_union(meet).difference(g).buffer(0) if meet else Polygon()
+    grown = grown.difference(meet).buffer(0); gaps = gaps.union(meet)
     o = art_mm[OUTLINE].difference(grown).buffer(0)
     o2 = o.buffer(-0.12, 16).buffer(0.12, 16).intersection(o)          # drop base slivers/pinches the growth left (not kept gaps)
     grown = grown.union(o.difference(o2).difference(gaps).intersection(grown.buffer(0.2, 16))).difference(others).buffer(0)
