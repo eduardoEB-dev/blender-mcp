@@ -1,0 +1,22 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\Images\\TrophyDesign.png",
+  "design": "TrophyDesign",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\scratch\\Background Removal Runs\\TrophyDesign_v1",
+  "name": "TrophyDesign_v1"
+ },
+ "i": 4,
+ "tries": 0,
+ "prev": {
+  "n": 4,
+  "id": "review",
+  "title": "Review edges and hand off",
+  "result": "DONE",
+  "lines": [
+   "Reviewed the exported silhouette and base on white and dark backgrounds."
+  ]
+ },
+ "facts": [],
+ "approvals": []
+}
