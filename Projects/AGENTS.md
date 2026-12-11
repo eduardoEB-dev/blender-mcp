@@ -24,6 +24,8 @@ Available workflows:
 - Seam Cut
 - Smooth Surface
 - SVG Can Opener (SVG layer set -> multi-color can-tab opener keychain 3MF)
+- SVG Sanitizer Holder (SVG set -> 2-piece PocketBac holder: multi-color face + casing template, filament pins, 3MF)
+- SVG Keychain (SVG set -> one-piece multi-color keychain, 4.0 mm, real hole, ironed X2D/A1 mini 3MFs, auto 0.2 nozzle copies)
 
 Read the relevant workflow's Project.md before applying its procedures.
 
@@ -33,10 +35,12 @@ Read the relevant workflow's Project.md before applying its procedures.
 - Request confirmation before making changes to project files or Blender geometry.
 - Do not overwrite existing workflow documentation without explicit permission.
 - Do not change CLAUDE.md or existing Codex configuration.
+- `G:\Blender\NeverOpen` and `*.locked` = off-limits. Never list, read, open, load, rename, move or unlock, with any tool (Blender MCP included). Only user unlocks. Before opening any .blend check size; > 1 GB → STOP, ask user.
 
 ## Project tracking
-- When explicitly switching projects, update Active.md.
+- When explicitly switching projects, update Active.md. Running or working on a workflow (Projects/Workflows) never changes Active.md.
 - After completing an authorized work step, update the project's Current part and Next fields.
 - Store renders in Projects/<Name>/Renders/<YYYY-MM-DD>_<topic>/.
 - Reuse the same render folder throughout a chat.
 - Do not modify older renders.
+- Never create, edit, move or delete anything in `G:\Blender\blender-mcp\Projects\Workflows\` or `G:\gimp-mcp\Projects\Workflow\`, not even to apply a tested fix: put the proposed change in your report. Writes there are blocked by an NTFS deny for the Codex sandbox (2026-11-30).
