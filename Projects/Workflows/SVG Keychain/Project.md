@@ -97,7 +97,7 @@ Each 3MF: **1 object** `<Name> Keychain`, one **part per color** (Body = outline
 | `--clean-px 0.5 --min-area-px 10` | Keep finer details when small pieces vanish |
 | `--tab-angle 90` / `--tab-shift -4` | Tab direction (90 top, 180 left ...) / slide sideways, mm |
 | `--printers X2D,A1mini` | Which 3MFs (also A1, P1S, P2S). A1mini auto-skipped above 4 filaments |
-| `--thicken Brown=0.3` | Widen a color's thin lines (< 0.42 mm) by this many mm, into the base color only. Only when the user picks it |
+| `--thicken Brown=0.3` | Widen a color's thin lines (< 0.42 mm) by this many mm, into the base color only. Only when the user picks it Narrow base gaps between lines stay open (`--thicken-gap 0.15` default; 0 = old behaviour that filled RolledOrBowled v3 chopsticks solid) |
 | `--nozzle02 auto\|yes\|no` / `--thin-limit 10` | 0.2 nozzle copies (auto = thin % over the limit) |
 
 ## Fixing problems

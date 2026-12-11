@@ -58,6 +58,7 @@ ap.add_argument("--printers", default="X2D,A1mini", help="3MFs to write (A1mini 
 ap.add_argument("--nozzle02", default="auto", choices=["auto", "yes", "no"], help="0.2 nozzle copies: auto = only when thin lines are found")
 ap.add_argument("--thin-limit", type=float, default=10.0, help="auto 0.2: a color with more than this %% of its area under a 0.42 mm line")
 ap.add_argument("--thicken", default="", help='mm added to the width of a color\'s THIN lines (< 0.42 mm) only, e.g. "Brown=0.3". Grows into the base color, never into other art colors')
+ap.add_argument("--thicken-gap", type=float, default=0.15, help="mm: keep base gaps between lines that thickening would shrink below this (chopstick pairs; 0 = may close). 0.15 best on RolledOrBowled v4")
 ap.add_argument("--blender", help="blender.exe (default: newest under Program Files\\Blender Foundation)")
 ap.add_argument("--dry-run", action="store_true", help="layout + previews + STLs + thin-line report only, no 3MF / .blend")
 ap.add_argument("--force", action="store_true", help="overwrite existing 3MFs / use a folder that has other files")
@@ -192,14 +193,22 @@ art_mm = {c: affine_transform(g, TF) for c, g in art.items()}
 for kv in filter(None, a.thicken.split(",")):    # 0.4 nozzle can't print lines < 0.42 mm (RolledOrBowled v2, 2026-12-11)
     c, d = [t.strip() for t in kv.split("=")]; d = float(d)
     if c not in art_mm or c == OUTLINE: die(f"--thicken {kv}: art colors are {[k for k in art_mm if k != OUTLINE]}")
-    g = art_mm[c]; thin = g.difference(g.buffer(-LINE04 / 2, 16).buffer(LINE04 / 2, 16))
-    grown = g.union(thin.buffer(d / 2, 16)).intersection(core)
-    others = unary_union([art_mm[o] for o in art_mm if o not in (c, OUTLINE)])
-    grown = grown.difference(others).buffer(0)
+    g = art_mm[c]; others = unary_union([art_mm[o] for o in art_mm if o not in (c, OUTLINE)])
+    # keep narrow base gaps between close lines (chopstick pairs, RolledOrBowled v3 2026-12-11): lines grow AWAY from them
+    ob = art_mm[OUTLINE]
+    W = d + a.thicken_gap                      # base gaps narrower than this would close (or end < thicken_gap) when lines grow
+    edge = core.exterior.buffer(0.1)
+    gaps = unary_union([p for p in polys(ob.difference(ob.buffer(-W / 2, 16).buffer(W / 2, 16)))
+                        if p.area > 0.3 and not p.intersects(edge)]) if a.thicken_gap > 0 else Polygon()  # between lines only
+    thin = g.difference(g.buffer(-LINE04 / 2, 16).buffer(LINE04 / 2, 16))
+    side = thin.intersection(gaps.buffer(0.05, 16))                 # lines beside a kept gap: can't grow into it -> grow d outward
+    grown = g.union(thin.buffer(d / 2, 16)).union(side.buffer(d, 16)).intersection(core).difference(others).difference(gaps).buffer(0)
     o = art_mm[OUTLINE].difference(grown).buffer(0)
-    o2 = o.buffer(-0.12, 16).buffer(0.12, 16).intersection(o)          # drop base slivers/pinches the growth left
-    grown = grown.union(o.difference(o2).intersection(grown.buffer(0.2, 16))).difference(others).buffer(0)
-    art_mm[OUTLINE] = art_mm[OUTLINE].difference(grown).buffer(0)
+    o2 = o.buffer(-0.12, 16).buffer(0.12, 16).intersection(o)          # drop base slivers/pinches the growth left (not kept gaps)
+    grown = grown.union(o.difference(o2).difference(gaps).intersection(grown.buffer(0.2, 16))).difference(others).buffer(0)
+    grown = grown.buffer(0.01, 16).buffer(-0.01, 16).difference(others).buffer(-0.02, 16).buffer(0.02, 16)  # point contacts + specks
+    grown = unary_union([p for p in polys(grown) if p.area > 0.05])     # dust the gap cut left (non-manifold in Blender)
+    art_mm[OUTLINE] = art_mm[OUTLINE].difference(grown).buffer(-0.01, 16).buffer(0.01, 16)
     print(f"thicken: {c} thin lines +{d:g} mm ({g.area:.1f} -> {grown.area:.1f} mm2)")
     art_mm[c] = grown
 
