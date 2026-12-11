@@ -1,0 +1,42 @@
+{
+ "source": "\\\\OFFICE-D\\blender\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\v3\\Snowman_v3 Sanitizer Holder - Colors.3mf",
+ "use": "keychain/plaque",
+ "global": {
+  "first_x_layer_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "first_x_layer_optional_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "additional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "optional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "objects": {
+  "8": {
+   "name": "Snowman_v3 Sanitizer Holder - Face",
+   "set": {
+    "ironing_type": "top"
+   },
+   "why": {
+    "ironing_type": "holder face prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

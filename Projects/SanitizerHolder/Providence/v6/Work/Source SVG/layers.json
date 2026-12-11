@@ -1,0 +1,21 @@
+{
+  "name": "Providence_v6",
+  "source": "G:\\gimp-mcp\\Projects\\SVG\\SisterHood\\Final\\SisterHood",
+  "layers": [
+    {
+      "file": "Providence_Pink.svg",
+      "color": "Pink",
+      "hex": "#E266A6"
+    },
+    {
+      "file": "Providence_Navy.svg",
+      "color": "Navy",
+      "hex": "#0A2989"
+    },
+    {
+      "file": "Providence_White.svg",
+      "color": "White",
+      "hex": "#FFFFFF"
+    }
+  ]
+}

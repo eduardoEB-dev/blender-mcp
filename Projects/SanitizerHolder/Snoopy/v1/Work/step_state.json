@@ -1,0 +1,116 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Snoopy\\Snoopy_v1",
+  "design": "Snoopy",
+  "args": "--outline Black --cap down --casing-color Black --border 0 --width-mm 70",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Snoopy\\v1",
+  "name": "Snoopy_v1",
+  "theme": "christmas",
+  "title": "Christmas Beagle Sanitizer Holder"
+ },
+ "i": 14,
+ "tries": 2,
+ "prev": {
+  "n": 14,
+  "id": "title",
+  "title": "ASK the user: release title (generic)",
+  "result": "APPROVED by user: \"Christmas Beagle Sanitizer Holder\"",
+  "lines": []
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "looks great, have to step away"
+  },
+  {
+   "step": "renders_theme",
+   "said": "theme=christmas already confirmed in prior checkpoint"
+  },
+  {
+   "step": "renders_ok",
+   "said": "ok to proceed"
+  },
+  {
+   "step": "title",
+   "said": "Christmas Beagle Sanitizer Holder"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 70.00 x 109.68 mm (scale 0.01674 mm/px)",
+   "casing: cap down (270 deg), shows 269.8 mm2 from the front: 85.5 at the mouth (chin edge), 184.3 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 70.00 x 116.93 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (22.25, 112.93), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 269.8)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 269.8 mm2 from the front: 85.5 at the mouth (chin edge), 184.3 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 70.00 x 116.93 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 4032->3300, bad edges 0, dup 0, vol 21080->20996 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15246 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 70x117 mm, 1 part(s) multi-colour -> x 66..136 y 70..186 | tower (150.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 8 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Snoopy\\v1\\Snoopy_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 7: ironing_type top",
+   "CASING object 10: untouched",
+   "FILAMENTS 5: X2D only (A1mini AMS lite holds 4)",
+   "FACE object 7: ironing_type top",
+   "CASING object 10: untouched",
+   "FILAMENTS 5: X2D only (A1mini AMS lite holds 4)",
+   "IRONING OK Snoopy_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 8 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Snoopy\\v1\\Snoopy_v1 Sanitizer Holder - Optimized.3mf",
+   "A1MINI SKIP 5 filaments > 4"
+  ],
+  "renders_prep": [
+   "SOURCE Snoopy_v1 Sanitizer Holder.blend + Snoopy_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=7, Bottle=6, Body=1, Black art=1, Green=2, Red=3, White=4, Yellow=5, Casing=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE Snoopy_v1 Sanitizer Holder.blend + Snoopy_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=7, Bottle=6, Body=1, Black art=1, Green=2, Red=3, White=4, Yellow=5, Casing=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 140.4 mm, width 70.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 10 | height 140 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 20 | height 140 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ]
+ }
+}

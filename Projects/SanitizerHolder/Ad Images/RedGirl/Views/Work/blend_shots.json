@@ -1,0 +1,84 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\render_views.blend",
+ "filaments": [
+  "#201E1D",
+  "#F42211",
+  "#FB5E08",
+  "#F8C7AD",
+  "#EDEAEC",
+  "#ED47A7",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 1,
+  "Bottle": 7,
+  "Bottle anchor": 7,
+  "Bottle cap": 8,
+  "Casing assembly": 2,
+  "Orange": 3,
+  "Pink": 6,
+  "Red": 2,
+  "Skin": 4,
+  "White": 5
+ },
+ "offset": [
+  -0.03499963809910696,
+  -0.010100001811981202,
+  0.019500001907348633
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.3464104496770435,
+   "tz": 0.05868600559234619
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.33809659888479443,
+   "tz": 0.05868600559234619
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.33809659888479443,
+   "tz": 0.05868600559234619
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.33809659888479443,
+   "tz": 0.05868600559234619
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.3464104496770435,
+   "tz": 0.05868600559234619
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.3381111111111111,
+   "tz": 0.0587
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.052817405033111574,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

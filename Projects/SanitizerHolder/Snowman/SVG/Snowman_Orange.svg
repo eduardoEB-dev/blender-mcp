@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="415" viewBox="0 0 300 415">
+  <title>Snowman</title>
+  <path fill="#EF781D" fill-rule="evenodd" d="M 75 108 C 79 103 100 101 111 100 C 121 98 127 103 126 112 C 125 120 119 125 108 124 C 94 123 71 116 75 108 Z"/>
+  <path fill="#EF781D" fill-rule="evenodd" d="M 92 235 C 92 243 86 249 77 248 C 69 248 62 242 62 234 C 62 226 69 222 77 222 C 86 222 92 228 92 235 Z"/>
+  <path fill="#EF781D" fill-rule="evenodd" d="M 81 276 C 81 284 74 289 66 288 C 57 288 51 282 51 275 C 51 268 57 263 65 263 C 74 263 81 268 81 276 Z"/>
+</svg>

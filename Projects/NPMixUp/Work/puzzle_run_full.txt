@@ -1,0 +1,47 @@
+## Faces Skin+Black 2 X2D: RESULT: PASS (0 FAIL, 0 WARN)
+    SLICED 2h32  31 g  code 0 Success. []
+## Machine Body Gold+Green 1 X2D: RESULT: PASS (0 FAIL, 6 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 10h31  135 g  code 0 Success. []
+## Machine Body Gold+Green 2 X2D: RESULT: PASS (0 FAIL, 6 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 10h31  135 g  code 0 Success. []
+## Machine Body Gold+Green 3 X2D: RESULT: PASS (0 FAIL, 4 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 8h33  110 g  code 0 Success. []
+## Faces Skin+Black 1 X2D: RESULT: PASS (0 FAIL, 0 WARN)
+    SLICED 8h08  102 g  code 0 Success. []
+## Elf Green+Red 1 X2D: RESULT: PASS (0 FAIL, 16 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 10h32  100 g  code 0 Success. []
+## Chimneys Red+Gold X2D: RESULT: PASS (0 FAIL, 0 WARN)
+    SLICED 5h46  70 g  code 0 Success. []
+## Globes Purple+White X2D: RESULT: PASS (0 FAIL, 0 WARN)
+    SLICED 6h05  60 g  code 0 Success. []
+## Elf Green+Red 2 X2D: RESULT: PASS (0 FAIL, 28 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 9h22  92 g  code 0 Success. []
+## Small Red+Black X2D: RESULT: PASS (0 FAIL, 2 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 1h57  16 g  code 0 Success. []
+## Hair Brown 1 A1mini: RESULT: PASS (0 FAIL, 0 WARN)
+    SLICED 4h52  50 g  code 0 Success. []
+## Hair Brown 2 A1mini: RESULT: PASS (0 FAIL, 0 WARN)
+    SLICED 4h57  48 g  code 0 Success. []
+## Smoke+Swoosh White+Gold 1 A1mini: RESULT: PASS (0 FAIL, 24 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 3h47  45 g  code 0 Success. []
+## Smoke+Swoosh White+Gold 2 A1mini: RESULT: PASS (0 FAIL, 46 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 2h35  28 g  code 0 Success. []
+## Small Gold+Black X2D: RESULT: PASS (0 FAIL, 178 WARN)
+    WARN plate 1 objs apart (rule 10-15 mm)
+    SLICED 3h48  40 g  code 0 Success. []
+## Eyes+Gauges+Cuffs Black+White X2D: RESULT: FAIL (15 FAIL, 0 WARN)
+    FAIL obj 1017 art faces 320 deg, not the front (270): back seam lands on the art side. Run seam_orient.py report, ASK, then apply
+    FAIL obj 1020 art faces 320 deg, not the front (270): back seam lands on the art side. Run seam_orient.py report, ASK, then apply
+    FAIL obj 1055 art faces 157 deg, not the front (270): back seam lands on the art side. Run seam_orient.py report, ASK, then apply
+    FAIL obj 1056 art faces 65 deg, not the front (270): back seam lands on the art side. Run seam_orient.py report, ASK, then apply
+    FAIL obj 1057 art faces 65 deg, not the front (270): back seam lands on the art side. Run seam_orient.py report, ASK, then apply
+    SLICED 5h53  53 g  code 0 Success. []
+TOTAL {'X2D': '83h43', 'A1mini': '16h12'}

@@ -1,0 +1,39 @@
+{
+ "name": "TriumphSpitfire",
+ "svgs": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\CarKeychain\\Final\\TriumphSpitfire",
+ "art_mm": [
+  151.6393431477688,
+  69.3060430482839
+ ],
+ "keychain_mm": [
+  151.6388323085369,
+  76.30596775012302,
+  4.0
+ ],
+ "tab_angle": 90.0,
+ "thin_pct": {
+  "Charcoal": 33.89479140042469,
+  "Silver": 2.341873010114235,
+  "Red": 0.19239341471177576,
+  "Black": 0.007803333557998804
+ },
+ "nozzle02": true,
+ "filaments": [
+  "Black",
+  "Red",
+  "Silver",
+  "Charcoal"
+ ],
+ "outputs": [
+  "G:/Blender/blender-mcp/Projects/Keychain/TriumphSpitfire/v1\\TriumphSpitfire Keychain P1S.3mf"
+ ],
+ "args": [
+  "G:/Blender/blender-mcp/Projects/Keychain/CarKeychain/Final/TriumphSpitfire",
+  "--out-dir",
+  "G:/Blender/blender-mcp/Projects/Keychain/TriumphSpitfire/v1",
+  "--name",
+  "TriumphSpitfire",
+  "--printers",
+  "P1S"
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "unit_scale": 1.0,
+ "parts": [
+  {
+   "name": "Biscuit",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": true,
+   "polys": 96,
+   "min": [
+    66.58479309082031,
+    -18.89999771118164,
+    0.0
+   ],
+   "max": [
+    76.58479309082031,
+    -16.44999885559082,
+    2.0
+   ]
+  },
+  {
+   "name": "Body",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 1332,
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    38.58479309082031,
+    60.24858856201172,
+    4.300000190734863
+   ]
+  },
+  {
+   "name": "Bottle",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": true,
+   "polys": 6,
+   "min": [
+    0.5246734619140625,
+    1.4993114471435547,
+    -24.0
+   ],
+   "max": [
+    38.52467346191406,
+    46.49931335449219,
+    -4.0
+   ]
+  },
+  {
+   "name": "Bottle cap",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": true,
+   "polys": 6,
+   "min": [
+    1.5246734619140625,
+    -12.500688552856445,
+    -23.5
+   ],
+   "max": [
+    37.52467346191406,
+    1.4993114471435547,
+    -4.5
+   ]
+  },
+  {
+   "name": "Casing",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": true,
+   "polys": 14062,
+   "min": [
+    -23.0,
+    -25.499998092651367,
+    -13.000001907348633
+   ],
+   "max": [
+    23.0,
+    25.499996185302734,
+    13.000001907348633
+   ]
+  },
+  {
+   "name": "Casing assembly",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 14062,
+   "min": [
+    -3.4753265380859375,
+    -0.0006866455078125,
+    -26.000001907348633
+   ],
+   "max": [
+    42.52467346191406,
+    50.99930953979492,
+    2.293541001563426e-06
+   ]
+  },
+  {
+   "name": "Casing print",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 14062,
+   "min": [
+    48.58479309082031,
+    1.9073486328125e-06,
+    -1.9073486328125e-06
+   ],
+   "max": [
+    94.58479309082031,
+    51.0,
+    26.000001907348633
+   ]
+  },
+  {
+   "name": "Navy",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 4168,
+   "min": [
+    2.368590831756592,
+    2.264061450958252,
+    4.300000190734863
+   ],
+   "max": [
+    36.284088134765625,
+    50.70078659057617,
+    4.900000095367432
+   ]
+  },
+  {
+   "name": "Scoop+1",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": true,
+   "polys": 3840,
+   "min": [
+    -2.0,
+    -31.5,
+    -27.5
+   ],
+   "max": [
+    27.0,
+    -12.0,
+    1.5
+   ]
+  },
+  {
+   "name": "Scoop-1",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": true,
+   "polys": 3840,
+   "min": [
+    -27.00225067138672,
+    -31.5,
+    -27.5
+   ],
+   "max": [
+    1.9977493286132812,
+    -12.0,
+    1.5
+   ]
+  },
+  {
+   "name": "White",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 5544,
+   "min": [
+    1.7286893129348755,
+    1.6359543800354004,
+    4.300000190734863
+   ],
+   "max": [
+    36.86062240600586,
+    51.36265563964844,
+    5.800000190734863
+   ]
+  }
+ ]
+}

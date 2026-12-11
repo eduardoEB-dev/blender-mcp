@@ -1,0 +1,82 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\render_views.blend",
+ "filaments": [
+  "#111111",
+  "#9FC52A",
+  "#D2232A",
+  "#FFFFFF",
+  "#F5E11E",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 1,
+  "Bottle": 6,
+  "Bottle anchor": 6,
+  "Bottle cap": 7,
+  "Casing assembly": 4,
+  "Green": 2,
+  "Red": 3,
+  "White": 4,
+  "Yellow": 5
+ },
+ "offset": [
+  -0.03499995631786624,
+  -0.010100001811981202,
+  0.02350002861022949
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.41446306407451633,
+   "tz": 0.070214919090271
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.40451595053672795,
+   "tz": 0.070214919090271
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.40451595053672795,
+   "tz": 0.070214919090271
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.40451595053672795,
+   "tz": 0.070214919090271
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.41446306407451633,
+   "tz": 0.070214919090271
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.40445833333333336,
+   "tz": 0.0702
+  }
+ ],
+ "theme": "christmas",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.0631934271812439,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

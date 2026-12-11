@@ -1,0 +1,95 @@
+{
+ "unit_scale": 1.0,
+ "parts": [
+  {
+   "name": "Black art",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 27124,
+   "min": [
+    -0.00036721734795719385,
+    0.002789809601381421,
+    3.0
+   ],
+   "max": [
+    151.638427734375,
+    69.3040542602539,
+    4.0
+   ]
+  },
+  {
+   "name": "Body",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 3096,
+   "min": [
+    9.336057701148093e-05,
+    0.0026216504629701376,
+    0.0
+   ],
+   "max": [
+    151.6368408203125,
+    76.30596923828125,
+    3.0
+   ]
+  },
+  {
+   "name": "Charcoal",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 2680,
+   "min": [
+    1.8821231126785278,
+    12.694819450378418,
+    3.0
+   ],
+   "max": [
+    123.19975280761719,
+    60.691917419433594,
+    4.0
+   ]
+  },
+  {
+   "name": "Red",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 9364,
+   "min": [
+    3.8187766075134277,
+    10.056034088134766,
+    3.0
+   ],
+   "max": [
+    149.63626098632812,
+    68.22918701171875,
+    4.0
+   ]
+  },
+  {
+   "name": "Silver",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 10296,
+   "min": [
+    1.07415771484375,
+    4.839913845062256,
+    3.0
+   ],
+   "max": [
+    150.539794921875,
+    67.41423034667969,
+    4.0
+   ]
+  }
+ ]
+}

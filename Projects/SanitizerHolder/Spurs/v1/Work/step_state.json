@@ -1,0 +1,107 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\Teams\\Spurs\\Drafts\\Spurs_BW_v1",
+  "design": "Spurs",
+  "args": "--outline Black --cap 198 --tab-angle 18 --width-mm 80",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Spurs\\v1",
+  "name": "Spurs_v1",
+  "theme": "tabletop"
+ },
+ "i": 11,
+ "tries": 0,
+ "prev": {
+  "n": 11,
+  "id": "renders_test",
+  "title": "Test renders (contact sheets)",
+  "result": "PASS",
+  "lines": [
+   "parts: 7 | height 77 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 14 | height 77 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png.",
+  "User 2026-12-04: render background = christmas; casing black (casing = filament 1 Black already).",
+  "User 2026-12-04 (later): render background = tabletop (NOT christmas, changed mind).",
+  "Layout is cap 198 deg: the user views the holder rotated 72 deg CCW (left flat end of the banner at the bottom, banner curving up to the right). Test renders (tabletop) show the logo horizontal with a crooked casing; the user said they don't look good. prep_holder_render.py has no rotate option yet.",
+  "Open questions for the user: release title must be generic (user said 'kept name the same', unclear; FLAG that Spurs is a team name); 0.2 nozzle copy (white lines ~0.4 mm); Colors.3mf is a straight copy of the build (user: keep colors as is)."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "orientation is perfect.. lets go with that"
+  },
+  {
+   "step": "renders_theme",
+   "said": "actually make background table top"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 80.00 x 42.83 mm (scale 0.00830 mm/px)",
+   "casing: cap 198 (198 deg), shows 602.6 mm2 from the front: 71.6 at the mouth (chin edge), 531.1 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "WARNING: no room for a biscuit at casing x +17: dropped",
+   "pins: 2 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 87.08 x 42.83 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (83.08, 28.90), tab angle 18 deg",
+   "probes OK: 20",
+   "FLAG FACE WIDER THAN 80 mm: step 4 MUST offer options a/b/c (flat base / big face / normal + casing showing). Never pick for the user. (value 87.08)",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 602.6)"
+  ],
+  "build": [
+   "casing: cap 198 (198 deg), shows 602.6 mm2 from the front: 71.6 at the mouth (chin edge), 531.1 elsewhere",
+   "pins: 2 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 87.08 x 42.83 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 2, slots 1 (10.4 mm), tris 2012->1632, bad edges 0, dup 0, vol 10430->10388 mm3",
+   "biscuits: Casing print: pins filled 2, slots 1 (10.4 mm), tris 14422->14062, bad edges 0, dup 0, vol 15390->15333 mm3",
+   "biscuits: 1 x (10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 87x43 mm, 1 part(s) multi-colour -> x 57..144 y 107..149 | tower (159.29,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 5 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Spurs\\v1\\Spurs_v1 Sanitizer Holder.3mf",
+   "probes OK: 20"
+  ],
+  "optimize": [
+   "FACE object 6: ironing_type top",
+   "CASING object 7: untouched",
+   "FILAMENTS 2: X2D + A1mini",
+   "FACE object 6: ironing_type top",
+   "CASING object 7: untouched",
+   "FILAMENTS 2: X2D + A1mini",
+   "IRONING OK Spurs_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 5 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Spurs\\v1\\Spurs_v1 Sanitizer Holder - Optimized.3mf",
+   "IRONING OK Spurs_v1 Sanitizer Holder - Optimized A1mini.3mf",
+   "3MF validation PASS: 5 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Spurs\\v1\\Spurs_v1 Sanitizer Holder - Optimized A1mini.3mf"
+  ],
+  "renders_prep": [
+   "SOURCE Spurs_v1 Sanitizer Holder.blend + Spurs_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=4, Bottle=3, Body=1, Black art=1, White=2, Casing=1",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE Spurs_v1 Sanitizer Holder.blend + Spurs_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=4, Bottle=3, Body=1, Black art=1, White=2, Casing=1",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 77.1 mm, width 88.7 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 7 | height 77 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 14 | height 77 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ]
+ }
+}

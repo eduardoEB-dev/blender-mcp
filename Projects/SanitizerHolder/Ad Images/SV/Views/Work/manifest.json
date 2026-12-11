@@ -1,0 +1,71 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\SV\\v1\\SV_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#FFFFFF",
+  "#0D0F3C"
+ ],
+ "plates": [
+  {
+   "name": "SV_v1 Face",
+   "objects": [
+    "4"
+   ]
+  },
+  {
+   "name": "SV_v1 Casing",
+   "objects": [
+    "7"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "4",
+   "name": "SV_v1 Sanitizer Holder - Face",
+   "plate": "SV_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     63.0,
+     74.43,
+     5.8
+    ]
+   ],
+   "tris": 7724,
+   "count": 1,
+   "hash": "57a498e010",
+   "label": "sv_v1_sanitizer_holder_face"
+  },
+  {
+   "id": "7",
+   "name": "SV_v1 Sanitizer Holder - Casing",
+   "plate": "SV_v1 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     73.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     119.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14282,
+   "count": 1,
+   "hash": "dad24d8263",
+   "label": "sv_v1_sanitizer_holder_casing"
+  }
+ ]
+}

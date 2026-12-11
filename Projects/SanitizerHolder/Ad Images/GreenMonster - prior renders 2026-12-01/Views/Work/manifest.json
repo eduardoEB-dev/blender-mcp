@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v3\\GreenMonster_v3 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#111111",
+  "#9FB836",
+  "#D2232A",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "GreenMonster_v3 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "GreenMonster_v3 Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "GreenMonster_v3 Sanitizer Holder - Face",
+   "plate": "GreenMonster_v3 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     88.0,
+     95.23,
+     5.8
+    ]
+   ],
+   "tris": 25568,
+   "count": 1,
+   "hash": "672d9aa422",
+   "label": "greenmonster_v3_sanitizer_holder_face"
+  },
+  {
+   "id": "8",
+   "name": "GreenMonster_v3 Sanitizer Holder - Casing",
+   "plate": "GreenMonster_v3 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -23.0,
+     -25.5,
+     -13.0
+    ],
+    [
+     23.0,
+     25.5,
+     13.0
+    ]
+   ],
+   "tris": 14810,
+   "count": 1,
+   "hash": "42412f8155",
+   "label": "greenmonster_v3_sanitizer_holder_casing"
+  }
+ ]
+}

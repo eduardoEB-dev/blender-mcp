@@ -1,0 +1,46 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\MTOrnament\\v1\\MTOrnament Keychain.blend",
+  "design": "MTOrnament",
+  "args": "",
+  "proj": "G:\\Blender\\blender-mcp\\Projects\\Keychain",
+  "stem": "MTOrnament_Keychain",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\StepRuns\\Reduce_MTOrnament_Keychain_v1",
+  "name": "MTOrnament_Keychain",
+  "analyzed_objects": "",
+  "ask_why": "",
+  "reduced": "yes",
+  "flagged": ""
+ },
+ "i": 6,
+ "tries": 0,
+ "prev": {
+  "n": 6,
+  "id": "log",
+  "title": "Log",
+  "result": "DONE",
+  "lines": [
+   "log + Project.md updated"
+  ]
+ },
+ "facts": [
+  "step.py runs reduce_verts.py itself (live in the open Blender or headless: the tool decides). Default ratio 0.1. Objects = step.py var objects \"A,B\".",
+  "Reduce runs ONCE per step run: never stack passes. Full res is kept by the tool (source STL match or STL\\FullRes export)."
+ ],
+ "approvals": [],
+ "results": {
+  "analyze": [
+   "read from: LIVE Blender, unsaved changes: False",
+   "56 MB, project G:\\Blender\\blender-mcp\\Projects\\Keychain",
+   "MT Ornament: 1,237,995 v, 2,476,146 tris, ['Scene Collection'] mode=EDIT"
+  ],
+  "reduce": [
+   "LIVE: running in the open Blender, saves there (unsaved changes in that session get saved too)",
+   "MT Ornament: verts 1,237,995 -> 123,729, tris 2,476,146 -> 247,614 (ratio 0.1), 21.8 s",
+   "moved mm: mean 0.0042, p99 0.0153, max 0.0634; size [139.766, 29.188, 150.0] -> [139.767, 29.19, 150.014]",
+   "open/non-manifold edges: [0, 0] -> [0, 0]",
+   "full res: exported: G:\\Blender\\blender-mcp\\Projects\\Keychain\\FullRes\\MT_Ornament_fullres.stl",
+   "saved + checked from disk: G:\\Blender\\blender-mcp\\Projects\\Keychain\\MTOrnament\\v1\\MTOrnament Keychain.blend, 56 -> 6 MB; previous version in MTOrnament Keychain.blend1 until the next save"
+  ]
+ }
+}

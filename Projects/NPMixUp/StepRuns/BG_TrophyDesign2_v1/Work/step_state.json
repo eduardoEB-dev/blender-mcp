@@ -1,0 +1,44 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\Images\\TrophyDesign2.png",
+  "design": "TrophyDesign2",
+  "args": "",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\Images",
+  "proj": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp",
+  "stem": "TrophyDesign2",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\StepRuns\\BG_TrophyDesign2_v1",
+  "name": "TrophyDesign2"
+ },
+ "i": 4,
+ "tries": 0,
+ "prev": {
+  "n": 4,
+  "id": "review",
+  "title": "ASK the user to look",
+  "result": "APPROVED by user: \"looks good\"",
+  "lines": []
+ },
+ "facts": [
+  "The source image is never edited or overwritten. Output = {png} (same canvas size, PNG with alpha).",
+  "GIMP work goes through GIMP MCP only. step.py runs every check itself: never call bg_check.py yourself and never judge an image by eye in place of a gate."
+ ],
+ "approvals": [
+  {
+   "step": "review",
+   "said": "looks good"
+  }
+ ],
+ "results": {
+  "inspect": [
+   "SOURCE TrophyDesign2.png: 1254 x 1254, mode RGB, format PNG",
+   "CORNER COLOR mean (253, 253, 253), spread 0.6 -> background FLAT (contiguous select works)"
+  ],
+  "check": [
+   "ALPHA transparent 28.1%, opaque 71.8%, partial 0.1%",
+   "PIECES main 1, stray specks 0",
+   "HALO 0.0% of edge pixels still background colour (253, 253, 253)",
+   "REVIEW G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\StepRuns\\BG_TrophyDesign2_v1\\Review\\review_light.png",
+   "REVIEW G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\StepRuns\\BG_TrophyDesign2_v1\\Review\\review_dark.png"
+  ]
+ }
+}

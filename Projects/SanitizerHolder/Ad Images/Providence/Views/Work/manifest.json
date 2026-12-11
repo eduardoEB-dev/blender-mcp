@@ -1,0 +1,72 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v3\\Providence_v3 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#E266A6",
+  "#FFFFFF",
+  "#0A2989"
+ ],
+ "plates": [
+  {
+   "name": "Providence_v3 Face",
+   "objects": [
+    "5"
+   ]
+  },
+  {
+   "name": "Providence_v3 Casing",
+   "objects": [
+    "7"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "5",
+   "name": "Providence_v3 Sanitizer Holder - Face",
+   "plate": "Providence_v3 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     63.0,
+     96.54,
+     5.8
+    ]
+   ],
+   "tris": 18724,
+   "count": 1,
+   "hash": "1a735e4a7e",
+   "label": "providence_v3_sanitizer_holder_face"
+  },
+  {
+   "id": "7",
+   "name": "Providence_v3 Sanitizer Holder - Casing",
+   "plate": "Providence_v3 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -23.0,
+     -25.5,
+     -13.0
+    ],
+    [
+     23.0,
+     25.5,
+     13.0
+    ]
+   ],
+   "tris": 14810,
+   "count": 1,
+   "hash": "e68de3ac52",
+   "label": "providence_v3_sanitizer_holder_casing"
+  }
+ ]
+}

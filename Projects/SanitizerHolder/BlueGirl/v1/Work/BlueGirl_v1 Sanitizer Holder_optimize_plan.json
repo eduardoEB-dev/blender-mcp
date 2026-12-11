@@ -1,0 +1,46 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\BlueGirl\\v1\\BlueGirl_v1 Sanitizer Holder - Colors.3mf",
+ "use": "keychain/plaque",
+ "global": {
+  "first_x_layer_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "first_x_layer_optional_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "additional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "optional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "objects": {
+  "7": {
+   "name": "BlueGirl_v1 Sanitizer Holder - Face",
+   "set": {
+    "ironing_type": "top"
+   },
+   "why": {
+    "ironing_type": "holder face prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

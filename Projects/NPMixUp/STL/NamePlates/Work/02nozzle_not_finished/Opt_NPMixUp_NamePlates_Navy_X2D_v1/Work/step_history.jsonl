@@ -1,0 +1,4 @@
+{"event": "init", "at": "plan", "time": "2026-12-09T22:31:30", "step": "plan"}
+{"event": "var", "use": "decorative", "time": "2026-12-09T22:31:57", "step": "plan"}
+{"event": "advance", "step": "plan", "result": "PASS", "lines": ["source  : Bambu Lab X2D 0.2 nozzle | nozzle 0.2 | 3 filaments", "target  : Bambu Lab X2D 0.2 nozzle | 0.12mm Balanced Quality @BBL X2D 0.2 nozzle | bed Supertack Plate (template Mario_Kart_World_Crown_v2_[NO_AMS]_[2.0.2].3mf)", "PLAN OK (no questions left)"], "time": "2026-12-09T22:32:11"}
+{"event": "advance", "step": "ask", "result": "SKIPPED (questions not set)", "lines": [], "time": "2026-12-09T22:32:11"}

@@ -1,0 +1,22 @@
+{
+  "image": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\MTOrnament\\v1\\Images\\Ornament.jpg",
+  "beige_box": [
+    130,
+    360,
+    260,
+    470
+  ],
+  "min_area": 30,
+  "mode": "3x3",
+  "counts": {
+    "bg": 258678,
+    "Gold": 226578,
+    "Blue": 169713,
+    "Red": 43624,
+    "Black": 93271,
+    "White": 190719,
+    "Beige": 5577
+  },
+  "fg_px": 729482,
+  "beige_pct": 0.007645150942723741
+}

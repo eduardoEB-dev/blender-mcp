@@ -1,0 +1,5 @@
+{"event": "init", "at": "plan", "time": "2026-12-04T01:40:18", "step": "plan"}
+{"event": "var", "use": "functional", "time": "2026-12-04T01:40:18", "step": "plan"}
+{"event": "advance", "step": "plan", "result": "PASS", "lines": ["source  : Bambu Lab X2D 0.4 nozzle | nozzle 0.4 | 4 filaments", "target  : Bambu Lab X2D 0.2 nozzle | 0.12mm Balanced Quality @BBL X2D 0.2 nozzle | bed Supertack Plate (template Mario_Kart_World_Crown_v2_[NO_AMS]_[2.0.2].3mf)", "WARN nozzle 0.4 -> 0.2: not copying layer_height=0.16 (template value kept)", "PLAN OK (no questions left)"], "time": "2026-12-04T01:40:21"}
+{"event": "advance", "step": "ask", "result": "SKIPPED (questions not set)", "lines": [], "time": "2026-12-04T01:40:21"}
+{"event": "fail", "try": 1, "bad": ["missing: /^ALL PRINTERS PASS/", "forbidden: STOPPED: analyze_3mf.py failed (exit 1)", "a command exited with [1]"], "time": "2026-12-04T01:40:26", "step": "run"}

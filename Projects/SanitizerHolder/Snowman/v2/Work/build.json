@@ -1,0 +1,44 @@
+{
+ "name": "Snowman_v2",
+ "svgs": "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\SVG\\NoArms",
+ "art_mm": [
+  72.0,
+  93.33306146040054
+ ],
+ "face_mm": [
+  71.99718995019623,
+  100.58195638641719,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 15.683557405238098,
+ "casing_visible_side_mm2": 15.683557405238098,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "White",
+  "Red",
+  "Orange"
+ ],
+ "args": [
+  "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\SVG\\NoArms",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--casing-color",
+  "Red",
+  "--width-mm",
+  "72",
+  "--cap-inset",
+  "13",
+  "--out-dir",
+  "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\v2",
+  "--name",
+  "Snowman_v2",
+  "--force"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates A1 mini.3mf",
+  "design": "NPMixUp NamePlates A1 mini",
+  "args": "--nozzle 0.2",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates",
+  "stem": "NPMixUp_NamePlates_A1_mini",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\StepRuns\\Opt_NPMixUp_NamePlates_A1_mini_v1",
+  "name": "NPMixUp_NamePlates_A1_mini",
+  "use": "decorative",
+  "questions": ""
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-08 | NPMixUp NamePlates A1 mini.3mf | A1mini 0.2 | decorative, 3 filaments kept, 10mm gaps accepted (user override) | PASS (0 FAIL, 4 WARN)"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [
+    "1",
+    "2"
+   ],
+   "over": [],
+   "auto": [
+    "--space 1,2 (standing yes: parts under 10-15 mm apart)"
+   ],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab A1 mini 0.4 nozzle | nozzle 0.4 | 3 filaments",
+   "target  : Bambu Lab A1 mini 0.2 nozzle | 0.12mm Draft @BBL A1M 0.2 nozzle | bed Supertack Plate (template 13Chime_Clock.3mf)",
+   "WARN nozzle 0.4 -> 0.2: not copying layer_height=0.16 (template value kept)",
+   "WARN plate 1 objs 1000 & 1001 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 1 objs 1004 & 1005 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1006 & 1007 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1010 & 1011 10.0 mm apart (rule 10-15 mm)",
+   "AUTO A1mini: --space 1,2 (standing yes: parts under 10-15 mm apart)",
+   "PLAN OK (no questions left)"
+  ]
+ }
+}

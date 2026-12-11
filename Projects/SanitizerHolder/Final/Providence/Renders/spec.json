@@ -1,0 +1,17 @@
+{
+ "theme": "tabletop",
+ "fstop": 22,
+ "frame_scale": 0.5,
+ "assign": {
+  "Body": 1,
+  "Casing assembly": 1,
+  "Navy": 2,
+  "White": 3,
+  "Casing print": 2
+ },
+ "extra_shots": [
+  {"name": "top_full", "az": 0, "el": 85, "frame_mm": 90, "tz_mm": 3, "fstop": 22},
+  {"name": "top_three_q", "az": 45, "el": 60, "frame_mm": 90, "tz_mm": 3, "fstop": 22},
+  {"name": "high_front", "az": 0, "el": 45, "frame_mm": 90, "tz_mm": 3, "fstop": 22}
+ ]
+}

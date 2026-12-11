@@ -1,0 +1,88 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowled",
+  "design": "RolledOrBowled",
+  "args": "--outline Orange",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v2",
+  "name": "RolledOrBowled",
+  "printers": "P1S",
+  "title": "RolledOrBowled Keychain"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "| 2026-12-10 | RolledOrBowled v2 | P1S | 40.00x47.25x4.0, 3 fil (Orange/White/Brown), ironed, 1 picture | PASS |"
+  ]
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "P1S, no border"
+  },
+  {
+   "step": "bambu",
+   "said": "approved"
+  },
+  {
+   "step": "renders_ok",
+   "said": "approved"
+  },
+  {
+   "step": "title",
+   "said": "RolledOrBowled Keychain"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "set: RolledOrBowled, colors White #FDF7E1, Brown #361103, Orange #FF5C00, outline/base Orange",
+   "art: 40.00 x 40.00 mm (scale 0.01111 mm/px, SVG size)",
+   "keychain: 40.00 x 47.25 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (20.00, 43.25), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Brown 43.4%, White 0.5%, Orange 1.3%",
+   "0.2 nozzle: YES (Brown 43.4% > 10%)",
+   "probes OK: 5"
+  ],
+  "build": [
+   "keychain: 40.00 x 47.25 mm, plate 3 + relief 1 = 4.0 mm",
+   "0.2 nozzle: YES (Brown 43.4% > 10%)",
+   "SKIP P1S 0.2: no template",
+   "RolledOrBowled Keychain P1S.3mf: IRONING OK, 3MF validation PASS: 4 mesh(es)",
+   "RolledOrBowled Keychain P1S.3mf: check_3mf RESULT: PASS (0 FAIL, 0 WARN)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v2\\RolledOrBowled Keychain P1S.3mf",
+   "filaments: 1=Orange #FF5C00, 2=White #FDF7E1, 3=Brown #361103",
+   "probes OK: 5"
+  ],
+  "validate": [
+   "VALIDATED RolledOrBowled Keychain P1S.3mf: PASS"
+  ],
+  "renders_spec": [
+   "SPEC OK G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Ad Images\\spec.json (written): {\"theme\": \"tabletop\", \"assign\": {\"Body\": 1, \"Orange art\": 1, \"White\": 2, \"Brown\": 3}, \"extra_shots\": [{\"name\": \"thumb\", \"az\": -15, \"el\": 55, \"frame_mm\": 61, \"tz_mm\": 2, \"exposure\": -0.3}]}"
+  ],
+  "renders_test": [
+   "parts: 4 | height 4 mm | shots: ['thumb']",
+   "SHEET G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Ad Images\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "renders_final": [
+   "RENDERED thumb",
+   "SHEET G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Ad Images\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v2\\Release\\RolledOrBowled Keychain P1S.3mf  (1 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v2\\Release\\RolledOrBowled Keychain P1S.3mf"
+  ]
+ }
+}

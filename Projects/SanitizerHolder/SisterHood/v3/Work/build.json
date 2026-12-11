@@ -1,0 +1,42 @@
+{
+ "name": "SisterHood_v3",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\SisterHood\\Final\\SisterHood",
+ "art_mm": [
+  60.0,
+  77.50338374656104
+ ],
+ "face_mm": [
+  62.99963784143708,
+  87.7533080542773,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 20.587454827339272,
+ "casing_visible_side_mm2": 20.58745482733927,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "filaments": [
+  "HotPink",
+  "Navy",
+  "Ivory",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\SisterHood\\Final\\SisterHood",
+  "--name",
+  "SisterHood_v3",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\SisterHood\\v3",
+  "--outline",
+  "HotPink",
+  "--merge",
+  "Blue=Navy",
+  "--heights",
+  "HotPink=1.5,Ivory=1.5,White=1.5,Navy=0.6",
+  "--width-mm",
+  "60",
+  "--cap-inset",
+  "10"
+ ]
+}

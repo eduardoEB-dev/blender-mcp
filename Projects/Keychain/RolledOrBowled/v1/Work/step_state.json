@@ -1,0 +1,44 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowled",
+  "design": "RolledOrBowled",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v1",
+  "name": "RolledOrBowled"
+ },
+ "i": 2,
+ "tries": 0,
+ "prev": {
+  "n": 2,
+  "id": "dryrun",
+  "title": "Dry run",
+  "result": "PASS",
+  "lines": [
+   "set: RolledOrBowled, colors White #FDF7E1, Brown #361103, Orange #BBAC9C, outline/base White",
+   "art: 39.57 x 39.73 mm (scale 0.01124 mm/px, SVG size)",
+   "WARNING: plate has 18 holes (expected 1 = keychain hole)",
+   "keychain: 39.57 x 46.73 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (19.12, 42.73), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Orange 13.1%, Brown 48.3%, White 0.6%",
+   "0.2 nozzle: YES (Brown 48.3% > 10%)",
+   "probes OK: 5"
+  ]
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [],
+ "results": {
+  "dryrun": [
+   "set: RolledOrBowled, colors White #FDF7E1, Brown #361103, Orange #BBAC9C, outline/base White",
+   "art: 39.57 x 39.73 mm (scale 0.01124 mm/px, SVG size)",
+   "WARNING: plate has 18 holes (expected 1 = keychain hole)",
+   "keychain: 39.57 x 46.73 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (19.12, 42.73), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Orange 13.1%, Brown 48.3%, White 0.6%",
+   "0.2 nozzle: YES (Brown 48.3% > 10%)",
+   "probes OK: 5"
+  ]
+ }
+}

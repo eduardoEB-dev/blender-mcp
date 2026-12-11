@@ -1,0 +1,78 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\SisterHood\\render_views.blend",
+ "filaments": [
+  "#F91C85",
+  "#051538",
+  "#FFFFFF",
+  "#B9C3C7",
+  "#C9A45C"
+ ],
+ "parts": {
+  "Body": 1,
+  "Bottle": 4,
+  "Bottle cap": 5,
+  "Casing assembly": 1,
+  "HotPink art": 1,
+  "Ivory": 3,
+  "Navy": 2,
+  "White": 3
+ },
+ "offset": [
+  -0.03149851466972905,
+  -0.010100001811981202,
+  0.0025000016689300537
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.26636861657930744,
+   "tz": 0.04512597739696503
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.2599757697814041,
+   "tz": 0.04512597739696503
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.2599757697814041,
+   "tz": 0.04512597739696503
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.2599757697814041,
+   "tz": 0.04512597739696503
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.26636861657930744,
+   "tz": 0.04512597739696503
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.26019444444444445,
+   "tz": 0.0451
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04061337965726853,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

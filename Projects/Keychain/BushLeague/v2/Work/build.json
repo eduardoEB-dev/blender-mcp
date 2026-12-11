@@ -1,0 +1,39 @@
+{
+ "name": "BushLeague",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\BushLeague\\Final\\BushLeague",
+ "art_mm": [
+  84.77200979319352,
+  69.42898535807993
+ ],
+ "keychain_mm": [
+  84.77192338620353,
+  76.42781125125336,
+  4.0
+ ],
+ "tab_angle": 90.0,
+ "thin_pct": {
+  "White": 0.03893799218983663,
+  "Gold": 0.07286353001807679,
+  "Purple": 0.16582157777916973,
+  "Black": 0.07017644984224237
+ },
+ "nozzle02": false,
+ "filaments": [
+  "Black",
+  "Purple",
+  "Gold",
+  "White"
+ ],
+ "outputs": [
+  "G:\\Blender\\blender-mcp\\Projects\\Keychain\\BushLeague\\v2\\BushLeague Keychain P1S.3mf"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\BushLeague\\Final\\BushLeague",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\Keychain\\BushLeague\\v2",
+  "--name",
+  "BushLeague",
+  "--printers",
+  "P1S"
+ ]
+}

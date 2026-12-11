@@ -1,0 +1,36 @@
+{
+ "theme": "christmas",
+ "assign": {
+  "Bottle cap": 6,
+  "Bottle": 5,
+  "Body": 4,
+  "Black art": 1,
+  "Green": 2,
+  "Red": 3,
+  "White": 4,
+  "Casing": 1
+ },
+ "extra_filaments": [
+  "#C9D6DE",
+  "#151515"
+ ],
+ "layer_lines": 0,
+ "res": 2000,
+ "samples": 128,
+ "skip": [
+  "hero",
+  "front",
+  "left",
+  "right",
+  "back_three_q"
+ ],
+ "extra_shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "frame_mm": 212.8,
+   "tz_mm": 57.4
+  }
+ ]
+}

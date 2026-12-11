@@ -1,0 +1,56 @@
+{
+ "vars": {
+  "svg": "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\SVG",
+  "design": "Snowman",
+  "args": "--outline Black --cap down --casing-color Red --width-mm 72 --cap-inset 13",
+  "out": "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\v1",
+  "name": "Snowman_v1",
+  "theme": "christmas"
+ },
+ "i": 6,
+ "tries": 0,
+ "prev": {
+  "n": 6,
+  "id": "report",
+  "title": "Report back",
+  "result": "DONE",
+  "lines": [
+   "Build validated, seven meshes. Reported red casing, assembly preview, and Bambu checkpoint. Christmas render theme recorded."
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "approved, proceed with making hand sanitizer holder.. make casing red"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 72.00 x 93.33 mm (scale 0.24570 mm/px)",
+   "casing: cap down (270 deg), shows 12.3 mm2 from the front: 0.0 at the mouth (chin edge), 12.3 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 72.00 x 100.58 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (38.12, 96.58), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 12.3)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 12.3 mm2 from the front: 0.0 at the mouth (chin edge), 12.3 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 72.00 x 100.58 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 2736->1968, bad edges 0, dup 0, vol 20680->20596 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 32616->31896, bad edges 0, dup 0, vol 15317->15204 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 72x101 mm, 1 part(s) multi-colour -> x 65..137 y 78..178 | tower (151.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 7 mesh(es)",
+   "wrote Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\v1\\Snowman_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ]
+ }
+}

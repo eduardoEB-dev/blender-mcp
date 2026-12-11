@@ -1,0 +1,57 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\NPMixUp Bases X2D.3mf",
+  "design": "NPMixUp Bases A1 mini 2 nozzle",
+  "args": "--nozzle 0.2",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base",
+  "stem": "NPMixUp_Bases_X2D",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\StepRuns\\Opt_NPMixUp_Bases_X2D_v3",
+  "name": "NPMixUp_Bases_X2D",
+  "use": "decorative",
+  "questions": "yes"
+ },
+ "i": 2,
+ "tries": 1,
+ "prev": {
+  "n": 2,
+  "id": "ask",
+  "title": "ASK the user the plan questions",
+  "result": "APPROVED by user: \"a - keep layout as-is, no repack\"",
+  "lines": []
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [
+  {
+   "step": "ask",
+   "said": "a - keep layout as-is, no repack"
+  }
+ ],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [
+    "1. Plate(s) 2, 3, 4 are too big for the A1mini bed. Pack their parts onto more plates (10 mm apart)?  -> --repack"
+   ],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "FAIL plate 2: parts 151x249 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "FAIL plate 3: parts 151x249 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "FAIL plate 4: parts 151x249 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "source  : Bambu Lab X2D 0.4 nozzle | nozzle 0.4 | 1 filaments",
+   "target  : Bambu Lab A1 mini 0.4 nozzle | 0.16mm High Quality @BBL A1M | bed Supertack Plate (template WingsA1Mini.3mf)",
+   "QUESTION A1mini: 1. Plate(s) 2, 3, 4 are too big for the A1mini bed. Pack their parts onto more plates (10 mm apart)?  -> --repack",
+   "PLAN OK (questions for the user)"
+  ]
+ }
+}

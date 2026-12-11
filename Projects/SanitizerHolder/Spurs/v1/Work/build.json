@@ -1,0 +1,40 @@
+{
+ "name": "Spurs_v1",
+ "svgs": "G:\\gimp-mcp\\Projects\\Teams\\Spurs\\Drafts\\Spurs_BW_v1",
+ "art_mm": [
+  80.0,
+  42.833571905410054
+ ],
+ "face_mm": [
+  87.07852420300736,
+  42.83240658511065,
+  5.8
+ ],
+ "cap": "198",
+ "casing_visible_mm2": 602.6446453271557,
+ "casing_visible_side_mm2": 531.0809611438652,
+ "tab_angle": 18.0,
+ "pins": 2,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\Teams\\Spurs\\Drafts\\Spurs_BW_v1",
+  "--outline",
+  "Black",
+  "--cap",
+  "198",
+  "--tab-angle",
+  "18",
+  "--width-mm",
+  "80",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Spurs\\v1",
+  "--name",
+  "Spurs_v1",
+  "--force"
+ ]
+}

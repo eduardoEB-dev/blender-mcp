@@ -1,0 +1,66 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\render_pair.blend",
+ "filaments": [
+  "#080C14",
+  "#72DB52",
+  "#2563C0",
+  "#4FA8E6",
+  "#F28EC3",
+  "#E0100C",
+  "#F6F4F2",
+  "#FBF3A0",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Blue": 3,
+  "Blue back": 3,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 9,
+  "Bottle anchor": 9,
+  "Bottle anchor back": 9,
+  "Bottle back": 9,
+  "Bottle cap": 10,
+  "Bottle cap back": 10,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Green": 2,
+  "Green back": 2,
+  "LightBlue": 4,
+  "LightBlue back": 4,
+  "Pink": 5,
+  "Pink back": 5,
+  "Red": 6,
+  "Red back": 6,
+  "White": 7,
+  "White back": 7,
+  "Yellow": 8,
+  "Yellow back": 8
+ },
+ "offset": [
+  -0.05499902197631309,
+  -0.010100004196166992,
+  0.023500045776367186
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.2908888888888889,
+   "tz": 0.045899999999999996
+  }
+ ],
+ "theme": "christmas",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04130153503417969,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

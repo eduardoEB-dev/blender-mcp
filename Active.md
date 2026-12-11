@@ -1,9 +1,9 @@
 # Active project
 
-Active: Olaf Candle
+Active: MTOrnament Keychain
 
-Blender: `Projects/SnoopyCandle/Blender/OlafCandle.blend`
+Blender: `Projects/Keychain/MTOrnament/v1/MTOrnament Keychain.blend`
 
-Project file: `Projects/SnoopyCandle/Project.md`
+Project file: `Projects/Keychain/Project.md`
 
-Current workflow: `Projects/Workflows/Rebuild Jagged Surfaces/Project.md`
+Handoff / Qwen prompts: `Projects/Keychain/HANDOFF.md`

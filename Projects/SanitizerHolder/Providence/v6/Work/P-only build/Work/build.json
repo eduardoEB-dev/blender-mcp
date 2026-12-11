@@ -1,0 +1,41 @@
+{
+ "name": "Providence_v6",
+ "svgs": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Work\\Source SVG",
+ "art_mm": [
+  38.584794323815174,
+  53.0
+ ],
+ "face_mm": [
+  38.584794323815174,
+  60.24858816542771,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 1118.889691639291,
+ "casing_visible_side_mm2": 1118.889691639291,
+ "tab_angle": 90.0,
+ "pins": 2,
+ "pin_cut_mm": 2.3,
+ "joint": "biscuits",
+ "filaments": [
+  "Pink",
+  "Navy",
+  "White"
+ ],
+ "args": [
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Work\\Source SVG",
+  "--name",
+  "Providence_v6",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Work\\P-only build",
+  "--outline",
+  "Pink",
+  "--cap",
+  "down",
+  "--nozzle",
+  "0.2",
+  "--heights",
+  "Pink=0.3,Navy=0.6,White=1.5",
+  "--force"
+ ]
+}

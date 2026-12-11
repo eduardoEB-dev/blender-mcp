@@ -1,0 +1,35 @@
+{
+  "objects": {},
+  "source": "G:/Blender/blender-mcp/Projects/Keychain/TriumphSpitfire/v1/TriumphSpitfire Keychain P1S 0.2 nozzle.3mf",
+  "global": {
+    "flush_volumes_matrix": [
+      "0",
+      "280",
+      "280",
+      "280",
+      "280",
+      "0",
+      "280",
+      "280",
+      "280",
+      "280",
+      "0",
+      "280",
+      "280",
+      "280",
+      "280",
+      "0"
+    ],
+    "flush_volumes_vector": [
+      "140",
+      "140",
+      "140",
+      "140",
+      "140",
+      "140",
+      "140",
+      "140"
+    ]
+  },
+  "use": "keychain/plaque"
+}

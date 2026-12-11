@@ -1,0 +1,40 @@
+{
+  "name": "TriumphSpitfire",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\CarKeychain\\Images\\Matte red Triumph Spitfire decal.png",
+  "viewBox": [
+    0,
+    0,
+    1719,
+    790
+  ],
+  "size_mm": [
+    152.32,
+    70.0
+  ],
+  "layers": [
+    {
+      "file": "TriumphSpitfire_Red.svg",
+      "color": "Red",
+      "hex": "#FA0201",
+      "paths": 14
+    },
+    {
+      "file": "TriumphSpitfire_Black.svg",
+      "color": "Black",
+      "hex": "#040303",
+      "paths": 11
+    },
+    {
+      "file": "TriumphSpitfire_Silver.svg",
+      "color": "Silver",
+      "hex": "#ACABAB",
+      "paths": 36
+    },
+    {
+      "file": "TriumphSpitfire_Charcoal.svg",
+      "color": "Charcoal",
+      "hex": "#3D3D3C",
+      "paths": 20
+    }
+  ]
+}

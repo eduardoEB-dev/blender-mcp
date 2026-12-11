@@ -1,0 +1,73 @@
+{
+ "source": "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Snowman\\v3\\Snowman_v3 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#000000",
+  "#F0F7FA",
+  "#D71621",
+  "#EF781D"
+ ],
+ "plates": [
+  {
+   "name": "Snowman_v3 Face",
+   "objects": [
+    "8"
+   ]
+  },
+  {
+   "name": "Snowman_v3 Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "8",
+   "name": "Snowman_v3 Sanitizer Holder - Face",
+   "plate": "Snowman_v3 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    [
+     72.0,
+     100.58,
+     5.8
+    ]
+   ],
+   "tris": 11932,
+   "count": 1,
+   "hash": "7b4b441032",
+   "label": "snowman_v3_sanitizer_holder_face"
+  },
+  {
+   "id": "9",
+   "name": "Snowman_v3 Sanitizer Holder - Casing",
+   "plate": "Snowman_v3 Casing",
+   "role": "other",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     82.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     128.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 32088,
+   "count": 1,
+   "hash": "1e225657e9",
+   "label": "snowman_v3_sanitizer_holder_casing"
+  }
+ ]
+}

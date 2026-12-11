@@ -1,0 +1,44 @@
+{
+ "name": "RedGirl_v1",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\RedGirl",
+ "art_mm": [
+  70.0,
+  90.62724851538168
+ ],
+ "face_mm": [
+  69.99992037252804,
+  97.87712759603005,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 16.070328933267934,
+ "casing_visible_side_mm2": 16.070328933267934,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Red",
+  "Orange",
+  "Skin",
+  "White",
+  "Pink"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\RedGirl",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--width-mm",
+  "70",
+  "--cap-inset",
+  "4",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\RedGirl\\v1",
+  "--name",
+  "RedGirl_v1",
+  "--force"
+ ]
+}

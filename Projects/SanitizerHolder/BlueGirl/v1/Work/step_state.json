@@ -1,0 +1,132 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\BlueGirl",
+  "design": "BlueGirl",
+  "args": "--outline Black --cap down --width-mm 100 --cap-inset 6",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\BlueGirl\\v1",
+  "name": "BlueGirl_v1",
+  "theme": "tabletop",
+  "title": "Blue Girl Sanitizer Holder"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "2026-12-04 BlueGirl v1 RELEASED: 'Blue Girl Sanitizer Holder' Final\\BlueGirl X2D.3mf (A1mini skip 5 colors), 8 meshes PASS, tabletop renders test OK"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "I approve the way they are too, a 3mf can be created for me to color it"
+  },
+  {
+   "step": "renders_theme",
+   "said": "background table top"
+  },
+  {
+   "step": "renders_ok",
+   "said": "OK"
+  },
+  {
+   "step": "title",
+   "said": "Blue Girl Sanitizer Holder"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 100.00 x 68.39 mm (scale 0.01690 mm/px)",
+   "casing: cap down (270 deg), shows 16.5 mm2 from the front: -0.0 at the mouth (chin edge), 16.5 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 100.00 x 75.64 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (80.22, 71.64), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG FACE WIDER THAN 80 mm: step 4 MUST offer options a/b/c (flat base / big face / normal + casing showing). Never pick for the user. (value 100.00)",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 16.5)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 16.5 mm2 from the front: -0.0 at the mouth (chin edge), 16.5 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 100.00 x 75.64 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 3020->2260, bad edges 0, dup 0, vol 18546->18462 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15246 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 100x76 mm, 1 part(s) multi-colour -> x 51..151 y 90..166 | tower (165.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 8 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\BlueGirl\\v1\\BlueGirl_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 7: ironing_type top",
+   "CASING object 10: untouched",
+   "FILAMENTS 5: X2D only (A1mini AMS lite holds 4)",
+   "FACE object 7: ironing_type top",
+   "CASING object 10: untouched",
+   "FILAMENTS 5: X2D only (A1mini AMS lite holds 4)",
+   "IRONING OK BlueGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 8 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\BlueGirl\\v1\\BlueGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "A1MINI SKIP 5 filaments > 4"
+  ],
+  "renders_prep": [
+   "SOURCE BlueGirl_v1 Sanitizer Holder.blend + BlueGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=7, Bottle=6, Body=1, Black art=1, Yellow=2, Skin=3, White=4, LightBlue=5, Casing=5",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE BlueGirl_v1 Sanitizer Holder.blend + BlueGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=7, Bottle=6, Body=1, Black art=1, Yellow=2, Skin=3, White=4, LightBlue=5, Casing=5",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 93.1 mm, width 100.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 10 | height 93 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 20 | height 93 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "A1MINI SKIP 5 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE BlueGirl_v1 Sanitizer Holder - Optimized.3mf (5 colors, joint biscuits)",
+   "TITLE Blue Girl Sanitizer Holder",
+   "A1MINI SKIP 5 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE BlueGirl_v1 Sanitizer Holder - Optimized.3mf (5 colors, joint biscuits)",
+   "TITLE Blue Girl Sanitizer Holder",
+   "DISCREPANCIES: none",
+   "NAMES 14 internal names stripped of 'BlueGirl_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 8 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\BlueGirl\\Blue Girl Sanitizer Holder X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\render_views.blend",
+ "filaments": [
+  "#191816",
+  "#FBC6A8",
+  "#EEEFED",
+  "#6DC932",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle cap": 6,
+  "Casing assembly": 4,
+  "Green": 4,
+  "Skin": 2,
+  "White": 3
+ },
+ "offset": [
+  -0.04750196676608175,
+  -0.010100001811981202,
+  0.017500017166137697
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.26015224092536504,
+   "tz": 0.04407285022735596
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.2539085871431563,
+   "tz": 0.04407285022735596
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.2539085871431563,
+   "tz": 0.04407285022735596
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.2539085871431563,
+   "tz": 0.04407285022735596
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.26015224092536504,
+   "tz": 0.04407285022735596
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.25381944444444443,
+   "tz": 0.044
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.03966556520462036,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

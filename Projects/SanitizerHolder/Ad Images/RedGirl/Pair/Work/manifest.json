@@ -1,0 +1,75 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\RedGirl\\v1\\RedGirl_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#201E1D",
+  "#F42211",
+  "#FB5E08",
+  "#F8C7AD",
+  "#EDEAEC",
+  "#ED47A7"
+ ],
+ "plates": [
+  {
+   "name": "RedGirl_v1 Face",
+   "objects": [
+    "8"
+   ]
+  },
+  {
+   "name": "RedGirl_v1 Casing",
+   "objects": [
+    "11"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "8",
+   "name": "RedGirl_v1 Sanitizer Holder - Face",
+   "plate": "RedGirl_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     97.87,
+     5.8
+    ]
+   ],
+   "tris": 19556,
+   "count": 1,
+   "hash": "00797a6d34",
+   "label": "redgirl_v1_sanitizer_holder_face"
+  },
+  {
+   "id": "11",
+   "name": "RedGirl_v1 Sanitizer Holder - Casing",
+   "plate": "RedGirl_v1 Casing",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     80.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     126.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14282,
+   "count": 1,
+   "hash": "c9d481a40f",
+   "label": "redgirl_v1_sanitizer_holder_casing"
+  }
+ ]
+}

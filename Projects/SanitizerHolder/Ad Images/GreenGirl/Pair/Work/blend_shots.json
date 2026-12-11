@@ -1,0 +1,54 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\render_pair.blend",
+ "filaments": [
+  "#191816",
+  "#FBC6A8",
+  "#EEEFED",
+  "#6DC932",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle anchor back": 5,
+  "Bottle back": 5,
+  "Bottle cap": 6,
+  "Bottle cap back": 6,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Green": 4,
+  "Green back": 4,
+  "Skin": 2,
+  "Skin back": 2,
+  "White": 3,
+  "White back": 3
+ },
+ "offset": [
+  -0.10199999838229269,
+  -0.0101000075340271,
+  0.017500017166137697
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.539513888888889,
+   "tz": 0.044
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.03966556520462036,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

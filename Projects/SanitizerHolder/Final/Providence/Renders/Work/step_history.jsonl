@@ -1,0 +1,10 @@
+{"event": "init", "at": "inputs", "time": "2026-12-07T10:35:38", "step": "inputs"}
+{"event": "advance", "step": "inputs", "result": "DONE", "lines": ["3MF variant: Big Letter P Hand Sanitizer Holder Keychain X2D.3mf (user-confirmed); 2 objects (Casing 46x70x26mm + Face 38.6x60.3x5.8mm flat front plate); filaments pink #E266A6 + blue #0A2989; mode: cup (run_renders.py); theme: tabletop (user-confirmed); flat keychain -> plan extra_shots close-up on bottom-right cross emblem per BushLeague precedent"], "time": "2026-12-07T10:35:43"}
+{"event": "var", "theme": "tabletop", "time": "2026-12-07T10:35:46", "step": "theme"}
+{"event": "advance", "step": "theme", "result": "APPROVED by user: \"tabletop\"", "lines": [], "time": "2026-12-07T10:35:46"}
+{"event": "advance", "step": "spec", "result": "PASS", "lines": ["SPEC OK G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders\\spec.json (written): {\"theme\": \"tabletop\"}"], "time": "2026-12-07T10:35:49"}
+{"event": "fail", "try": 1, "bad": ["missing: /^SHEET/", "missing: /^IMGCHECK PASS/", "a command exited with [1]"], "time": "2026-12-07T10:36:03", "step": "test"}
+{"event": "var", "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Work\\P-only build\\Providence_v6 Sanitizer Holder.blend", "time": "2026-12-07T10:43:03", "step": "test"}
+{"event": "advance", "step": "test", "result": "PASS", "lines": ["parts: 5 | height 52 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'top_check']", "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders\\Renders\\test\\contact_sheet.png", "IMGCHECK PASS: 7/7 ok"], "time": "2026-12-07T10:49:18"}
+{"event": "back", "to": "test", "time": "2026-12-07T10:55:48", "step": "test"}
+{"event": "advance", "step": "test", "result": "PASS", "lines": ["parts: 5 | height 52 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'top_full', 'top_three_q', 'high_front']", "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders\\Renders\\test\\contact_sheet.png", "IMGCHECK PASS: 10/10 ok"], "time": "2026-12-07T10:56:35"}

@@ -1,0 +1,71 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Spurs\\v1\\Spurs_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#111111",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "Spurs_v1 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Spurs_v1 Casing",
+   "objects": [
+    "7"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "Spurs_v1 Sanitizer Holder - Face",
+   "plate": "Spurs_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     87.07,
+     42.83,
+     5.8
+    ]
+   ],
+   "tris": 28492,
+   "count": 1,
+   "hash": "f0fe445274",
+   "label": "spurs_v1_sanitizer_holder_face"
+  },
+  {
+   "id": "7",
+   "name": "Spurs_v1 Sanitizer Holder - Casing",
+   "plate": "Spurs_v1 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     97.07,
+     -23.6,
+     -0.0
+    ],
+    [
+     143.07,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14158,
+   "count": 1,
+   "hash": "43d45fa307",
+   "label": "spurs_v1_sanitizer_holder_casing"
+  }
+ ]
+}

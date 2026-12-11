@@ -1,0 +1,127 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 272.94140625,
+    "plate_index": 1,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 171.006591796875,
+                "Bridge": 143.68919372558594,
+                "Custom": 361.2726745605469,
+                "Flush": 982.1920166015625,
+                "Gap infill": 104.53260803222656,
+                "Inner wall": 165.2374725341797,
+                "Internal solid infill": 346.0704345703125,
+                "Ironing": 1378.404052734375,
+                "Outer wall": 395.4274597167969,
+                "Prime tower": 316.09747314453125,
+                "Sparse infill": 277.02587890625,
+                "Top surface": 162.27232360839844,
+                "Travel": 609.4802856445313,
+                "Undefined": 594.2135620117188
+            },
+            "filament_change_times": 15,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 11.562909126281738,
+                    "total_used_g": 13.499007225036621
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 2,
+                    "main_used_g": 3.6792855262756348,
+                    "total_used_g": 4.534400939941406
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 3,
+                    "main_used_g": 1.0239957571029663,
+                    "total_used_g": 1.5370651483535767
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 4,
+                    "main_used_g": 0.08098796010017395,
+                    "total_used_g": 0.46199601888656616
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3724.181640625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 76.30335235595703,
+                        "height": 4.0,
+                        "width": 151.6387939453125,
+                        "x": 27.18060302734375,
+                        "y": 89.84832000732422,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "TriumphSpitfire Keychain",
+                    "triangle_count": 52560
+                }
+            ],
+            "times": {
+                "conflict_check_time": 53,
+                "detect_overhangs_time": 6,
+                "export_gcode_time": 430,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 47,
+                "infill_generate_time": 245,
+                "infill_time": 833,
+                "ironing_time": 109,
+                "make_perimeters_time": 706,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 3,
+                "prepare_infill_time": 588,
+                "region_split_time": 33,
+                "skirt_brim_time": 5,
+                "slice_layers_time": 202,
+                "sliced_time": 2282,
+                "sliced_time_with_cache": 435,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 70,
+                "wall_time": 471,
+                "wipe_tower_time": 20
+            },
+            "total_predication": 5397.4462890625,
+            "triangle_count": 52560,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 465,
+        "export_slicedata_time": 0,
+        "export_time": 841,
+        "import_time": 125,
+        "load_slicedata_time": 0,
+        "prepare_time": 134
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Ribbon",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\SVG\\Ribbon.svg",
+  "viewBox": [
+    0,
+    0,
+    115.7848,
+    59.8204
+  ],
+  "size_mm": [
+    115.78,
+    59.82
+  ],
+  "layers": [
+    {
+      "file": "Ribbon_Red.svg",
+      "color": "Red",
+      "hex": "#C91319",
+      "paths": 1
+    },
+    {
+      "file": "Ribbon_BackRed.svg",
+      "color": "BackRed",
+      "hex": "#A70D12",
+      "paths": 1
+    },
+    {
+      "file": "Ribbon_Gold.svg",
+      "color": "Gold",
+      "hex": "#FFCD12",
+      "paths": 1
+    },
+    {
+      "file": "Ribbon_Cream.svg",
+      "color": "Cream",
+      "hex": "#FFF1D6",
+      "paths": 1
+    },
+    {
+      "file": "Ribbon_Star.svg",
+      "color": "Star",
+      "hex": "#FFD42B",
+      "paths": 1
+    },
+    {
+      "file": "Ribbon_Swoosh.svg",
+      "color": "Swoosh",
+      "hex": "#F2BA12",
+      "paths": 1
+    }
+  ]
+}

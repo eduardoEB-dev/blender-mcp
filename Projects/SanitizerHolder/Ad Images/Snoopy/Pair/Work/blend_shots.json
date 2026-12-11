@@ -1,0 +1,57 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snoopy\\render_pair.blend",
+ "filaments": [
+  "#111111",
+  "#9FC52A",
+  "#D2232A",
+  "#FFFFFF",
+  "#F5E11E",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 6,
+  "Bottle anchor": 6,
+  "Bottle anchor back": 6,
+  "Bottle back": 6,
+  "Bottle cap": 7,
+  "Bottle cap back": 7,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Green": 2,
+  "Green back": 2,
+  "Red": 3,
+  "Red back": 3,
+  "White": 4,
+  "White back": 4,
+  "Yellow": 5,
+  "Yellow back": 5
+ },
+ "offset": [
+  -0.07699995631786624,
+  -0.010100005626678467,
+  0.02350002861022949
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.4309027777777778,
+   "tz": 0.0702
+  }
+ ],
+ "theme": "christmas",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.0631934271812439,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

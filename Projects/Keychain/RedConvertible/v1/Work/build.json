@@ -1,0 +1,37 @@
+{
+ "name": "RedConvertible",
+ "svgs": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\CarKeychain\\Final\\RedConvertible",
+ "art_mm": [
+  217.39026205321272,
+  69.19744794113042
+ ],
+ "keychain_mm": [
+  217.3896349460765,
+  76.19737264276733,
+  4.0
+ ],
+ "tab_angle": 90.0,
+ "thin_pct": {
+  "Silver": 0.5866603331662932,
+  "Red": 0.04349626813045058,
+  "Black": 0.001537093960571136
+ },
+ "nozzle02": false,
+ "filaments": [
+  "Black",
+  "Red",
+  "Silver"
+ ],
+ "outputs": [
+  "G:/Blender/blender-mcp/Projects/Keychain/RedConvertible/v1\\RedConvertible Keychain P1S.3mf"
+ ],
+ "args": [
+  "G:/Blender/blender-mcp/Projects/Keychain/CarKeychain/Final/RedConvertible",
+  "--out-dir",
+  "G:/Blender/blender-mcp/Projects/Keychain/RedConvertible/v1",
+  "--name",
+  "RedConvertible",
+  "--printers",
+  "P1S"
+ ]
+}

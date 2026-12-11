@@ -1,0 +1,40 @@
+{
+ "vars": {
+  "svg": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\CarKeychain\\Final\\RedConvertible",
+  "design": "RedConvertible",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RedConvertible\\v1",
+  "name": "RedConvertible",
+  "printers": "P1S"
+ },
+ "i": 4,
+ "tries": 1,
+ "prev": {
+  "n": 4,
+  "id": "ask_layout",
+  "title": "ASK the user: size, thin lines, printer",
+  "result": "APPROVED by user: \"approved\"",
+  "lines": []
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "approved"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "set: RedConvertible, colors Red #F90101, Black #030101, Silver #9C9B9B, outline/base Black",
+   "art: 217.39 x 69.20 mm (scale 0.03416 mm/px, SVG size)",
+   "keychain: 217.39 x 76.20 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (104.59, 72.20), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Silver 0.6%, Red 0.0%, Black 0.0%",
+   "0.2 nozzle: no (Silver 0.6% <= 10%)",
+   "probes OK: 5"
+  ]
+ }
+}

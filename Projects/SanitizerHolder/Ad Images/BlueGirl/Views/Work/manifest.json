@@ -1,0 +1,74 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\BlueGirl\\v1\\BlueGirl_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#1E1E1D",
+  "#FDD907",
+  "#FACEB3",
+  "#EAEBED",
+  "#4CB7EB"
+ ],
+ "plates": [
+  {
+   "name": "BlueGirl_v1 Face",
+   "objects": [
+    "7"
+   ]
+  },
+  {
+   "name": "BlueGirl_v1 Casing",
+   "objects": [
+    "10"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "7",
+   "name": "BlueGirl_v1 Sanitizer Holder - Face",
+   "plate": "BlueGirl_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    [
+     100.0,
+     75.64,
+     5.8
+    ]
+   ],
+   "tris": 19096,
+   "count": 1,
+   "hash": "3957f96daf",
+   "label": "bluegirl_v1_sanitizer_holder_face"
+  },
+  {
+   "id": "10",
+   "name": "BlueGirl_v1 Sanitizer Holder - Casing",
+   "plate": "BlueGirl_v1 Casing",
+   "role": "other",
+   "extruder": 5,
+   "painted": {},
+   "bbox": [
+    [
+     110.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     156.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14282,
+   "count": 1,
+   "hash": "122452bfcc",
+   "label": "bluegirl_v1_sanitizer_holder_casing"
+  }
+ ]
+}

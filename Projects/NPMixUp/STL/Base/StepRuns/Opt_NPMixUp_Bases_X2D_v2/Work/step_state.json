@@ -1,0 +1,35 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\NPMixUp Bases X2D.3mf",
+  "design": "NPMixUp Bases X2D",
+  "args": "",
+  "printers": "X2D",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base",
+  "stem": "NPMixUp_Bases_X2D",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\StepRuns\\Opt_NPMixUp_Bases_X2D_v2",
+  "name": "NPMixUp_Bases_X2D",
+  "use": "decorative",
+  "questions": ""
+ },
+ "i": 0,
+ "tries": 1,
+ "prev": null,
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "X2D": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [],
+   "stop": [
+    "NPMixUp Bases X2D_x2d_optimized.3mf already exists: ASK the user (move it to old\\vN; never overwrite)"
+   ],
+   "skip": ""
+  }
+ }
+}

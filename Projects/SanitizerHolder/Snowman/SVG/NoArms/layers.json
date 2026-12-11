@@ -1,0 +1,25 @@
+{
+  "name": "Snowman",
+  "layers": [
+    {
+      "color": "White",
+      "hex": "#F0F7FA",
+      "file": "Snowman_White.svg"
+    },
+    {
+      "color": "Red",
+      "hex": "#D71621",
+      "file": "Snowman_Red.svg"
+    },
+    {
+      "color": "Orange",
+      "hex": "#EF781D",
+      "file": "Snowman_Orange.svg"
+    },
+    {
+      "color": "Black",
+      "hex": "#000000",
+      "file": "Snowman_Black.svg"
+    }
+  ]
+}

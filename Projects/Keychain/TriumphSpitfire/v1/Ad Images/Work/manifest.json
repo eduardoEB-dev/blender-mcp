@@ -1,0 +1,43 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\TriumphSpitfire\\v1\\TriumphSpitfire Keychain P1S.3mf",
+ "filaments": [
+  "#040303",
+  "#FA0201",
+  "#ACABAB",
+  "#3D3D3C"
+ ],
+ "plates": [
+  {
+   "name": "TriumphSpitfire Keychain",
+   "objects": [
+    "6"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "TriumphSpitfire Keychain",
+   "plate": "TriumphSpitfire Keychain",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     0.0,
+     0.0
+    ],
+    [
+     151.64,
+     76.31,
+     4.0
+    ]
+   ],
+   "tris": 52560,
+   "count": 1,
+   "hash": "45a81f419e",
+   "label": "triumphspitfire_keychain"
+  }
+ ]
+}

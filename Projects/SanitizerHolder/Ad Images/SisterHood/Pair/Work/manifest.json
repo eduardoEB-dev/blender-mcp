@@ -1,0 +1,72 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\SisterHood\\v3\\SisterHood_v3 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#F91C85",
+  "#051538",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "SisterHood_v3 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "SisterHood_v3 Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "SisterHood_v3 Sanitizer Holder - Face",
+   "plate": "SisterHood_v3 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.01,
+     0.0
+    ],
+    [
+     63.0,
+     87.75,
+     5.8
+    ]
+   ],
+   "tris": 42568,
+   "count": 1,
+   "hash": "bc7fece517",
+   "label": "sisterhood_v3_sanitizer_holder_face"
+  },
+  {
+   "id": "8",
+   "name": "SisterHood_v3 Sanitizer Holder - Casing",
+   "plate": "SisterHood_v3 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -23.0,
+     -25.5,
+     -13.0
+    ],
+    [
+     23.0,
+     25.5,
+     13.0
+    ]
+   ],
+   "tris": 14810,
+   "count": 1,
+   "hash": "e68de3ac52",
+   "label": "sisterhood_v3_sanitizer_holder_casing"
+  }
+ ]
+}

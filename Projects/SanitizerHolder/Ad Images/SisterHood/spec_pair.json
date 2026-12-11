@@ -1,0 +1,36 @@
+{
+ "theme": "tabletop",
+ "assign": {
+  "Bottle cap": 5,
+  "Bottle": 4,
+  "Body": 1,
+  "HotPink art": 1,
+  "Navy": 2,
+  "Ivory": 3,
+  "White": 3,
+  "Casing": 1
+ },
+ "extra_filaments": [
+  "#B9C3C7",
+  "#C9A45C"
+ ],
+ "layer_lines": 0,
+ "res": 2000,
+ "samples": 128,
+ "skip": [
+  "hero",
+  "front",
+  "left",
+  "right",
+  "back_three_q"
+ ],
+ "extra_shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "frame_mm": 156.8,
+   "tz_mm": 45.1
+  }
+ ]
+}

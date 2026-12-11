@@ -1,0 +1,72 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Big Letter P Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#E266A6",
+  "#0A2989",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "4"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "4",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     38.58,
+     60.25,
+     5.8
+    ]
+   ],
+   "tris": 11044,
+   "count": 1,
+   "hash": "94e8918222",
+   "label": "face"
+  },
+  {
+   "id": "8",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     48.58,
+     -18.9,
+     -0.1
+    ],
+    [
+     94.58,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 35414,
+   "count": 1,
+   "hash": "63aedb2bbf",
+   "label": "casing"
+  }
+ ]
+}

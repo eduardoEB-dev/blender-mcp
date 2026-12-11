@@ -1,0 +1,21 @@
+{
+ "source": "G:/Blender/blender-mcp/Projects/Keychain/RedConvertible/v1\\Work\\RedConvertible Keychain_P1S_0.4_conv.3mf",
+ "use": "keychain/plaque",
+ "global": {},
+ "objects": {
+  "5": {
+   "name": "RedConvertible Keychain",
+   "set": {
+    "ironing_type": "top",
+    "seam_position": "back",
+    "seam_slope_type": "external",
+    "wall_sequence": "inner-outer-inner wall",
+    "sparse_infill_pattern": "gyroid"
+   },
+   "why": {
+    "ironing_type": "keychain prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

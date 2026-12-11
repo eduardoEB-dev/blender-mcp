@@ -1,0 +1,3 @@
+{"event": "init", "at": "plan", "time": "2026-12-09T23:02:19", "step": "plan"}
+{"event": "var", "use": "decorative", "time": "2026-12-09T23:02:28", "step": "plan"}
+{"event": "fail", "try": 1, "bad": ["missing: /^PLAN OK/", "forbidden: ERROR a plan needs the user (STOP lines above): ASK them, show the lines. Fix -> step.py set/var + back plan.", "a command exited with [0, 1]"], "time": "2026-12-09T23:02:35", "step": "plan"}

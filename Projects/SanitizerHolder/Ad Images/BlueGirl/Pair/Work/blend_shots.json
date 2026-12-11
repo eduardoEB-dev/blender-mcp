@@ -1,0 +1,57 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\BlueGirl\\render_pair.blend",
+ "filaments": [
+  "#1E1E1D",
+  "#FDD907",
+  "#FACEB3",
+  "#EAEBED",
+  "#4CB7EB",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 6,
+  "Bottle anchor": 6,
+  "Bottle anchor back": 6,
+  "Bottle back": 6,
+  "Bottle cap": 7,
+  "Bottle cap back": 7,
+  "Casing assembly": 5,
+  "Casing assembly back": 5,
+  "LightBlue": 5,
+  "LightBlue back": 5,
+  "Skin": 3,
+  "Skin back": 3,
+  "White": 4,
+  "White back": 4,
+  "Yellow": 2,
+  "Yellow back": 2
+ },
+ "offset": [
+  -0.10699999945326573,
+  -0.0101000075340271,
+  0.0175
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.5659583333333333,
+   "tz": 0.0465
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04191295852661133,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

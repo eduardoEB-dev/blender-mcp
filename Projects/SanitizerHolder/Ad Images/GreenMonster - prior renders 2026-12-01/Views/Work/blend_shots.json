@@ -1,0 +1,80 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\render_views.blend",
+ "filaments": [
+  "#111111",
+  "#9FB836",
+  "#D2232A",
+  "#FFFFFF",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 4,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle cap": 6,
+  "Casing assembly": 1,
+  "Green": 2,
+  "Red": 3,
+  "White": 4
+ },
+ "offset": [
+  -0.04399852161058516,
+  -0.010100001811981202,
+  0.019491580963134764
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.33860003352165224,
+   "tz": 0.057362829208374023
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.3304736327171326,
+   "tz": 0.057362829208374023
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.3304736327171326,
+   "tz": 0.057362829208374023
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.3304736327171326,
+   "tz": 0.057362829208374023
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.33860003352165224,
+   "tz": 0.057362829208374023
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.33031944444444444,
+   "tz": 0.0574
+  }
+ ],
+ "theme": "christmas",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.05162654628753662,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

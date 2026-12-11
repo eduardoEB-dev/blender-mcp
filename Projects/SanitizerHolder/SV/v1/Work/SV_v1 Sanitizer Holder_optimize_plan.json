@@ -1,0 +1,17 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\SV\\v1\\SV_v1 Sanitizer Holder - Colors.3mf",
+ "use": "keychain/plaque",
+ "global": {},
+ "objects": {
+  "4": {
+   "name": "SV_v1 Sanitizer Holder - Face",
+   "set": {
+    "ironing_type": "top"
+   },
+   "why": {
+    "ironing_type": "holder face prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

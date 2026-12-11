@@ -1,0 +1,322 @@
+{
+  "name": "Elf Girl v2",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\Images\\Wide-Eyed Elf Girl Sticker.png",
+  "viewBox": [
+    0,
+    0,
+    1128,
+    1181
+  ],
+  "size_mm": [
+    66.88,
+    70
+  ],
+  "layers": [
+    {
+      "file": "outline.svg",
+      "color": "Outline",
+      "hex": "#18120F",
+      "paths": 1
+    },
+    {
+      "file": "hat-crown.svg",
+      "color": "Hat crown",
+      "hex": "#4F8213",
+      "paths": 1
+    },
+    {
+      "file": "hat-fold.svg",
+      "color": "Hat fold",
+      "hex": "#4F8213",
+      "paths": 1
+    },
+    {
+      "file": "hat-trim.svg",
+      "color": "Hat trim",
+      "hex": "#ED171B",
+      "paths": 1
+    },
+    {
+      "file": "hair-01-temple-behind-bow.svg",
+      "color": "Hair 01 - temple behind bow",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-02-fringe-under-lock.svg",
+      "color": "Hair 02 - fringe under lock",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-03-swept-fringe.svg",
+      "color": "Hair 03 - swept fringe",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-04-center-ringlet.svg",
+      "color": "Hair 04 - center ringlet",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-05-outer-ringlet.svg",
+      "color": "Hair 05 - outer ringlet",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-06-viewer-right-temple.svg",
+      "color": "Hair 06 - viewer-right temple",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-07-lock-behind-ear.svg",
+      "color": "Hair 07 - lock behind ear",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-08-cheek-tendril.svg",
+      "color": "Hair 08 - cheek tendril",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-16-recessed-back-lock.svg",
+      "color": "Hair 16 - recessed back lock",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-09-outer-back-wave.svg",
+      "color": "Hair 09 - outer back wave",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-10-inner-back-wave.svg",
+      "color": "Hair 10 - inner back wave",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-11-center-back-lock.svg",
+      "color": "Hair 11 - center back lock",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-12-front-spiral.svg",
+      "color": "Hair 12 - front spiral",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-17-lower-spiral-return.svg",
+      "color": "Hair 17 - lower spiral return",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-13-curl-behind-spiral.svg",
+      "color": "Hair 13 - curl behind spiral",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-14-lower-wave.svg",
+      "color": "Hair 14 - lower wave",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "hair-15-bottom-tip.svg",
+      "color": "Hair 15 - bottom tip",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "face.svg",
+      "color": "Face",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "left-ear-rim.svg",
+      "color": "Left ear rim",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "left-ear-bowl.svg",
+      "color": "Left ear bowl",
+      "hex": "#E5915C",
+      "paths": 1
+    },
+    {
+      "file": "right-ear-rim.svg",
+      "color": "Right ear rim",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "right-ear-bowl.svg",
+      "color": "Right ear bowl",
+      "hex": "#E5915C",
+      "paths": 1
+    },
+    {
+      "file": "neck.svg",
+      "color": "Neck",
+      "hex": "#E5915C",
+      "paths": 1
+    },
+    {
+      "file": "jacket.svg",
+      "color": "Jacket",
+      "hex": "#4F8213",
+      "paths": 1
+    },
+    {
+      "file": "left-sleeve.svg",
+      "color": "Left sleeve",
+      "hex": "#4F8213",
+      "paths": 1
+    },
+    {
+      "file": "right-sleeve.svg",
+      "color": "Right sleeve",
+      "hex": "#4F8213",
+      "paths": 1
+    },
+    {
+      "file": "collar.svg",
+      "color": "Collar",
+      "hex": "#ED171B",
+      "paths": 1
+    },
+    {
+      "file": "left-cuff.svg",
+      "color": "Left cuff",
+      "hex": "#F9F4EF",
+      "paths": 1
+    },
+    {
+      "file": "right-cuff.svg",
+      "color": "Right cuff",
+      "hex": "#F9F4EF",
+      "paths": 1
+    },
+    {
+      "file": "left-hand.svg",
+      "color": "Left hand",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "right-hand.svg",
+      "color": "Right hand",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "bow-upper-loop.svg",
+      "color": "Bow upper loop",
+      "hex": "#ED171B",
+      "paths": 1
+    },
+    {
+      "file": "bow-lower-loop.svg",
+      "color": "Bow lower loop",
+      "hex": "#ED171B",
+      "paths": 1
+    },
+    {
+      "file": "bow-knot.svg",
+      "color": "Bow knot",
+      "hex": "#ED171B",
+      "paths": 1
+    },
+    {
+      "file": "hat-bell.svg",
+      "color": "Hat bell",
+      "hex": "#FFCA19",
+      "paths": 1
+    },
+    {
+      "file": "jacket-button.svg",
+      "color": "Jacket button",
+      "hex": "#FFCA19",
+      "paths": 1
+    },
+    {
+      "file": "left-eye-white.svg",
+      "color": "Left eye white",
+      "hex": "#F9F4EF",
+      "paths": 1
+    },
+    {
+      "file": "right-eye-white.svg",
+      "color": "Right eye white",
+      "hex": "#F9F4EF",
+      "paths": 1
+    },
+    {
+      "file": "left-eye-and-lashes.svg",
+      "color": "Left eye and lashes",
+      "hex": "#18120F",
+      "paths": 1
+    },
+    {
+      "file": "right-eye-and-lashes.svg",
+      "color": "Right eye and lashes",
+      "hex": "#18120F",
+      "paths": 1
+    },
+    {
+      "file": "eye-catchlights.svg",
+      "color": "Eye catchlights",
+      "hex": "#F9F4EF",
+      "paths": 1
+    },
+    {
+      "file": "eyebrows.svg",
+      "color": "Eyebrows",
+      "hex": "#18120F",
+      "paths": 1
+    },
+    {
+      "file": "nose.svg",
+      "color": "Nose",
+      "hex": "#E5915C",
+      "paths": 1
+    },
+    {
+      "file": "mouth.svg",
+      "color": "Mouth",
+      "hex": "#18120F",
+      "paths": 1
+    },
+    {
+      "file": "tongue.svg",
+      "color": "Tongue",
+      "hex": "#ED171B",
+      "paths": 1
+    },
+    {
+      "file": "finger-creases.svg",
+      "color": "Finger creases",
+      "hex": "#E5915C",
+      "paths": 1
+    },
+    {
+      "file": "bell-cutouts.svg",
+      "color": "Bell cutouts",
+      "hex": "#18120F",
+      "paths": 1
+    }
+  ]
+}

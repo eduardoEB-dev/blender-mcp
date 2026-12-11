@@ -1,0 +1,131 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\RedGirl",
+  "design": "RedGirl",
+  "args": "--outline Black --cap down --width-mm 70 --cap-inset 4",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\RedGirl\\v1",
+  "name": "RedGirl_v1",
+  "theme": "tabletop",
+  "title": "Red Girl Sanitizer Holder"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "Step 16: log + project status done. RedGirl v1 RELEASED: Red Girl Sanitizer Holder X2D.3mf (A1mini skip, 6 colors > 4). All 16 steps complete."
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "please see it beginning to finish no stops.. finish all the way through.. we can make adjustments at the end if needed"
+  },
+  {
+   "step": "renders_theme",
+   "said": "background table top"
+  },
+  {
+   "step": "renders_ok",
+   "said": "approved"
+  },
+  {
+   "step": "title",
+   "said": "Red Girl Sanitizer Holder"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 70.00 x 90.63 mm (scale 0.01705 mm/px)",
+   "casing: cap down (270 deg), shows 16.1 mm2 from the front: 0.0 at the mouth (chin edge), 16.1 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 70.00 x 97.88 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (27.74, 93.88), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 16.1)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 16.1 mm2 from the front: 0.0 at the mouth (chin edge), 16.1 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 70.00 x 97.88 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 2928->2164, bad edges 0, dup 0, vol 19813->19729 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15246 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 70x98 mm, 1 part(s) multi-colour -> x 66..136 y 79..177 | tower (150.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 9 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\RedGirl\\v1\\RedGirl_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 8: ironing_type top",
+   "CASING object 11: untouched",
+   "FILAMENTS 6: X2D only (A1mini AMS lite holds 4)",
+   "FACE object 8: ironing_type top",
+   "CASING object 11: untouched",
+   "FILAMENTS 6: X2D only (A1mini AMS lite holds 4)",
+   "IRONING OK RedGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 9 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\RedGirl\\v1\\RedGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "A1MINI SKIP 6 filaments > 4"
+  ],
+  "renders_prep": [
+   "SOURCE RedGirl_v1 Sanitizer Holder.blend + RedGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=8, Bottle=7, Body=1, Black art=1, Red=2, Orange=3, Skin=4, White=5, Pink=6, Casing=2",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE RedGirl_v1 Sanitizer Holder.blend + RedGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=8, Bottle=7, Body=1, Black art=1, Red=2, Orange=3, Skin=4, White=5, Pink=6, Casing=2",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 117.4 mm, width 70.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 11 | height 117 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 22 | height 117 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "A1MINI SKIP 6 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE RedGirl_v1 Sanitizer Holder - Optimized.3mf (6 colors, joint biscuits)",
+   "TITLE Red Girl Sanitizer Holder",
+   "A1MINI SKIP 6 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE RedGirl_v1 Sanitizer Holder - Optimized.3mf (6 colors, joint biscuits)",
+   "TITLE Red Girl Sanitizer Holder",
+   "DISCREPANCIES: none",
+   "NAMES 15 internal names stripped of 'RedGirl_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 9 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\RedGirl\\Red Girl Sanitizer Holder X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ]
+ }
+}

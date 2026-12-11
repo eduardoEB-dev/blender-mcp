@@ -1,0 +1,53 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\NPMixUp Bases X2D.3mf",
+  "design": "NPMixUp Bases X2D",
+  "args": "",
+  "printers": "X2D",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base",
+  "stem": "NPMixUp_Bases_X2D",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\StepRuns\\Opt_NPMixUp_Bases_X2D_v1",
+  "name": "NPMixUp_Bases_X2D",
+  "use": "decorative",
+  "questions": ""
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-09 | NPMixUp Bases X2D.3mf | X2D 0.4 | decorative / supports OFF / no re-space (kept 5 plates) | PASS (0 FAIL, 0 WARN)"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "X2D": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab X2D 0.4 nozzle | nozzle 0.4 | 1 filaments",
+   "target  : Bambu Lab X2D 0.4 nozzle | 0.16mm High Quality @BBL X2D | bed Supertack Plate (template BlueGirl_v1 Sanitizer Holder - Colors.3mf)",
+   "PLAN OK (no questions left)"
+  ],
+  "run": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED X2D G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\NPMixUp Bases X2D_x2d_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}

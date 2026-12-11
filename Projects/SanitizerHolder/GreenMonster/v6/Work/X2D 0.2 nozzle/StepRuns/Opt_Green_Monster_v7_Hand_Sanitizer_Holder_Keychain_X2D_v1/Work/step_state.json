@@ -1,0 +1,47 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6\\Work\\X2D 0.2 nozzle\\Green Monster v7 Hand Sanitizer Holder Keychain X2D.3mf",
+  "design": "GreenMonster",
+  "args": "--nozzle 0.2",
+  "printers": "X2D",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6\\Work\\X2D 0.2 nozzle",
+  "stem": "Green_Monster_v7_Hand_Sanitizer_Holder_Keychain_X2D",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6\\Work\\X2D 0.2 nozzle\\StepRuns\\Opt_Green_Monster_v7_Hand_Sanitizer_Holder_Keychain_X2D_v1",
+  "name": "Green_Monster_v7_Hand_Sanitizer_Holder_Keychain_X2D",
+  "use": "functional",
+  "questions": ""
+ },
+ "i": 2,
+ "tries": 1,
+ "prev": {
+  "n": 2,
+  "id": "ask",
+  "title": "ASK the user the plan questions",
+  "result": "SKIPPED (questions not set)",
+  "lines": []
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "X2D": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab X2D 0.4 nozzle | nozzle 0.4 | 4 filaments",
+   "target  : Bambu Lab X2D 0.2 nozzle | 0.12mm Balanced Quality @BBL X2D 0.2 nozzle | bed Supertack Plate (template Mario_Kart_World_Crown_v2_[NO_AMS]_[2.0.2].3mf)",
+   "WARN nozzle 0.4 -> 0.2: not copying layer_height=0.16 (template value kept)",
+   "PLAN OK (no questions left)"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RedConvertible\\v1\\RedConvertible Keychain P1S.3mf",
+ "filaments": [
+  "#030101",
+  "#F90101",
+  "#9C9B9B"
+ ],
+ "plates": [
+  {
+   "name": "RedConvertible Keychain",
+   "objects": [
+    "5"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "5",
+   "name": "RedConvertible Keychain",
+   "plate": "RedConvertible Keychain",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     217.39,
+     76.2,
+     4.0
+    ]
+   ],
+   "tris": 45556,
+   "count": 1,
+   "hash": "297969c9fc",
+   "label": "redconvertible_keychain"
+  }
+ ]
+}

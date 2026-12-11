@@ -1,0 +1,131 @@
+{
+ "unit_scale": 1.0,
+ "parts": [
+  {
+   "name": "Body",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 2176,
+   "min": [
+    0.002790591446682811,
+    -4.300000190734863,
+    0.0
+   ],
+   "max": [
+    62.99995422363281,
+    5.619402145384811e-06,
+    74.43123626708984
+   ]
+  },
+  {
+   "name": "Bottle",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 6,
+   "min": [
+    12.5,
+    4.0,
+    1.4999973773956299
+   ],
+   "max": [
+    50.5,
+    24.000003814697266,
+    46.5
+   ]
+  },
+  {
+   "name": "Bottle anchor",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 6,
+   "min": [
+    31.350000381469727,
+    13.84999942779541,
+    -23.500001907348633
+   ],
+   "max": [
+    31.649999618530273,
+    14.149998664855957,
+    -23.200002670288086
+   ]
+  },
+  {
+   "name": "Bottle cap",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 1729,
+   "min": [
+    15.0,
+    3.2499985694885254,
+    -18.500001907348633
+   ],
+   "max": [
+    48.0,
+    24.75,
+    1.499999761581421
+   ]
+  },
+  {
+   "name": "Casing assembly",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 13959,
+   "min": [
+    8.5,
+    2.880016375123723e-13,
+    1.8517519038141472e-06
+   ],
+   "max": [
+    54.5,
+    26.000003814697266,
+    50.999996185302734
+   ]
+  },
+  {
+   "name": "Navy",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 2212,
+   "min": [
+    2.930962085723877,
+    -5.300000190734863,
+    2.905268669128418
+   ],
+   "max": [
+    60.102508544921875,
+    -4.299995422363281,
+    64.2810287475586
+   ]
+  },
+  {
+   "name": "White art",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 4100,
+   "min": [
+    1.4999996423721313,
+    -5.800000190734863,
+    1.5002539157867432
+   ],
+   "max": [
+    61.5,
+    -4.299995422363281,
+    65.68130493164062
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Snoopy\\v1\\Snoopy_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#111111",
+  "#9FC52A",
+  "#D2232A",
+  "#FFFFFF",
+  "#F5E11E"
+ ],
+ "plates": [
+  {
+   "name": "Snoopy_v1 Face",
+   "objects": [
+    "7"
+   ]
+  },
+  {
+   "name": "Snoopy_v1 Casing",
+   "objects": [
+    "10"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "7",
+   "name": "Snoopy_v1 Sanitizer Holder - Face",
+   "plate": "Snoopy_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     70.0,
+     116.93,
+     5.8
+    ]
+   ],
+   "tris": 68592,
+   "count": 1,
+   "hash": "e07c168cc5",
+   "label": "snoopy_v1_sanitizer_holder_face"
+  },
+  {
+   "id": "10",
+   "name": "Snoopy_v1 Sanitizer Holder - Casing",
+   "plate": "Snoopy_v1 Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     80.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     126.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14282,
+   "count": 1,
+   "hash": "cae7522678",
+   "label": "snoopy_v1_sanitizer_holder_casing"
+  }
+ ]
+}

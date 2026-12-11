@@ -1,0 +1,17 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\RedGirl\\v1\\RedGirl_v1 Sanitizer Holder - Colors.3mf",
+ "use": "keychain/plaque",
+ "global": {},
+ "objects": {
+  "8": {
+   "name": "RedGirl_v1 Sanitizer Holder - Face",
+   "set": {
+    "ironing_type": "top"
+   },
+   "why": {
+    "ironing_type": "holder face prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

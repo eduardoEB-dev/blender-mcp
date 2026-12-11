@@ -1,0 +1,197 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.1599999964237213,
+    "peak_rss_mb": 219.64453125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 94.07514953613281,
+                "Bridge": 205.92999267578125,
+                "Custom": 287.3360900878906,
+                "Flush": 1009.2607421875,
+                "Gap infill": 270.9443054199219,
+                "Inner wall": 363.8062438964844,
+                "Internal solid infill": 513.6985473632813,
+                "Ironing": 678.0025634765625,
+                "Outer wall": 498.8902282714844,
+                "Prime tower": 389.96185302734375,
+                "Sparse infill": 310.16802978515625,
+                "Top surface": 70.88733673095703,
+                "Travel": 539.6858520507813,
+                "Undefined": 532.0098876953125
+            },
+            "filament_change_times": 12,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 1.5443382263183594,
+                    "total_used_g": 1.7763503789901733
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 2,
+                    "main_used_g": 1.1566736698150635,
+                    "total_used_g": 3.5286130905151367
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 3,
+                    "main_used_g": 0.5869983434677124,
+                    "total_used_g": 1.9641788005828857
+                },
+                {
+                    "filament_id": "GFA00",
+                    "id": 4,
+                    "main_used_g": 7.313052177429199,
+                    "total_used_g": 9.955723762512207
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3517.09130859375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 75.06218719482422,
+                        "height": 5.800000190734863,
+                        "width": 67.8299789428711,
+                        "x": 66.83500671386719,
+                        "y": 90.46891021728516,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "GreenMonster_v6 Sanitizer Holder - Face",
+                    "triangle_count": 22108
+                }
+            ],
+            "times": {
+                "conflict_check_time": 52,
+                "detect_overhangs_time": 5,
+                "export_gcode_time": 1510,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 48,
+                "infill_generate_time": 74,
+                "infill_time": 426,
+                "ironing_time": 21,
+                "make_perimeters_time": 314,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 0,
+                "prepare_infill_time": 352,
+                "region_split_time": 8,
+                "skirt_brim_time": 4,
+                "slice_layers_time": 79,
+                "sliced_time": 2456,
+                "sliced_time_with_cache": 1514,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 49,
+                "wall_time": 227,
+                "wipe_tower_time": 26
+            },
+            "total_predication": 5224.97412109375,
+            "triangle_count": 22108,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 71.70594787597656,
+                "Bridge": 76.72964477539063,
+                "Custom": 286.25,
+                "Flush": 29.0,
+                "Gap infill": 49.27261734008789,
+                "Inner wall": 341.79815673828125,
+                "Internal solid infill": 664.831787109375,
+                "Outer wall": 774.3291015625,
+                "Overhang wall": 21.08426856994629,
+                "Sparse infill": 352.7233581542969,
+                "Top surface": 50.523197174072266,
+                "Travel": 344.7712097167969,
+                "Undefined": 338.10321044921875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 14.118583679199219,
+                    "total_used_g": 14.118583679199219
+                }
+            ],
+            "id": 2,
+            "layer_filament_change": 0,
+            "main_predication": 2718.77001953125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 74.5999984741211,
+                        "height": 26.000003814697266,
+                        "width": 45.9999885559082,
+                        "x": 422.45001220703125,
+                        "y": 90.69999694824219,
+                        "z": -1.953674200194655e-06
+                    },
+                    "id": 9,
+                    "name": "GreenMonster_v6 Sanitizer Holder - Casing",
+                    "triangle_count": 14282
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 2,
+                "export_gcode_time": 730,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 29,
+                "infill_generate_time": 50,
+                "infill_time": 94,
+                "ironing_time": 0,
+                "make_perimeters_time": 74,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 1,
+                "prepare_infill_time": 44,
+                "region_split_time": 2,
+                "skirt_brim_time": 1,
+                "slice_layers_time": 28,
+                "sliced_time": 955,
+                "sliced_time_with_cache": 731,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 18,
+                "wall_time": 44,
+                "wipe_tower_time": 6
+            },
+            "total_predication": 3056.35205078125,
+            "triangle_count": 14282,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 380,
+        "export_slicedata_time": 0,
+        "export_time": 712,
+        "import_time": 77,
+        "load_slicedata_time": 0,
+        "prepare_time": 83
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}

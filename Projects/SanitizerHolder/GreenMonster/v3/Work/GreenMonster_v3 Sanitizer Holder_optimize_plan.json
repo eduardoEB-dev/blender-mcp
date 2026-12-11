@@ -1,0 +1,17 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v3\\GreenMonster_v3 Sanitizer Holder - Colors.3mf",
+ "use": "keychain/plaque",
+ "global": {},
+ "objects": {
+  "6": {
+   "name": "GreenMonster_v3 Sanitizer Holder - Face",
+   "set": {
+    "ironing_type": "top"
+   },
+   "why": {
+    "ironing_type": "holder face prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

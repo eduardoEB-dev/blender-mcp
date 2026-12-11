@@ -1,0 +1,74 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy A1 mini 0.2.3mf",
+  "design": "NPMixUp NamePlates Navy A1 mini 0.2",
+  "args": "--nozzle 0.2",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates",
+  "stem": "NPMixUp_NamePlates_Navy_A1_mini_0_2",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\StepRuns\\Opt_NPMixUp_NamePlates_Navy_A1_mini_0_2_v1",
+  "name": "NPMixUp_NamePlates_Navy_A1_mini_0_2",
+  "use": "decorative",
+  "override": "1000:ironing_type=top;1001:ironing_type=top;1002:ironing_type=top;1003:ironing_type=top;1004:ironing_type=top;1005:ironing_type=top;1006:ironing_type=top;1007:ironing_type=top;1008:ironing_type=top;1009:ironing_type=top;1010:ironing_type=top;1011:ironing_type=top;1012:ironing_type=top;1013:ironing_type=top;1014:ironing_type=top",
+  "questions": ""
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-09 | NPMixUp NamePlates Navy A1 mini 0.2.3mf | A1mini | use decorative, ironing top 1000-1014 | PASS 5 WARN (6x 10.0mm apart, 1x nozzle layer-height kept)"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words.",
+  "Block 1 done: PLAN OK target BBL A1M 0.2 nozzle, 3 plates, 6 expected 10.0mm WARNs"
+ ],
+ "approvals": [],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [
+    "plate 1: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+    "plate 2: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+    "plate 3: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)"
+   ],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab A1 mini 0.4 nozzle | nozzle 0.4 | 3 filaments",
+   "target  : Bambu Lab A1 mini 0.2 nozzle | 0.12mm Draft @BBL A1M 0.2 nozzle | bed Supertack Plate (template 13Chime_Clock.3mf)",
+   "WARN nozzle 0.4 -> 0.2: not copying layer_height=0.16 (template value kept)",
+   "WARN plate 1 objs 1000 & 1001 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 1 objs 1004 & 1005 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1006 & 1007 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1010 & 1011 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 3 objs 1012 & 1013 10.0 mm apart (rule 10-15 mm)",
+   "AUTO A1mini: plate 1: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+   "AUTO A1mini: plate 2: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+   "AUTO A1mini: plate 3: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+   "PLAN OK (no questions left)"
+  ],
+  "run": [
+   "WARN nozzle 0.4 -> 0.2: not copying layer_height=0.16 (template value kept)",
+   "WARN plate 1 objs 1000 & 1001 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 1 objs 1004 & 1005 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1006 & 1007 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1010 & 1011 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 3 objs 1012 & 1013 10.0 mm apart (rule 10-15 mm)",
+   "RESULT: PASS (0 FAIL, 5 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy A1 mini 0.2_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy X2D 0.4.3mf",
+  "design": "NPMixUp NamePlates Navy X2D 0.4",
+  "args": "",
+  "printers": "X2D",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates",
+  "stem": "NPMixUp_NamePlates_Navy_X2D_0_4",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\StepRuns\\Opt_NPMixUp_NamePlates_Navy_X2D_0_4_v1",
+  "name": "NPMixUp_NamePlates_Navy_X2D_0_4",
+  "use": "decorative",
+  "questions": ""
+ },
+ "i": 3,
+ "tries": 0,
+ "prev": {
+  "n": 3,
+  "id": "run",
+  "title": "Run every printer + check gate",
+  "result": "PASS",
+  "lines": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED X2D G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy X2D 0.4_x2d_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "X2D": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab X2D 0.4 nozzle | nozzle 0.4 | 3 filaments",
+   "target  : Bambu Lab X2D 0.4 nozzle | 0.16mm High Quality @BBL X2D | bed Supertack Plate (template BlueGirl_v1 Sanitizer Holder - Colors.3mf)",
+   "PLAN OK (no questions left)"
+  ],
+  "run": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED X2D G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy X2D 0.4_x2d_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}

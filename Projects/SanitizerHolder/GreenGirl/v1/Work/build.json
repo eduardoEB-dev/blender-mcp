@@ -1,0 +1,42 @@
+{
+ "name": "GreenGirl_v1",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\GreenGirl",
+ "art_mm": [
+  95.0,
+  63.39688217194127
+ ],
+ "face_mm": [
+  94.99999980208729,
+  70.64673387986113,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 0.0,
+ "casing_visible_side_mm2": 0.0,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Skin",
+  "White",
+  "Green"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\GreenGirl",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--width-mm",
+  "95",
+  "--cap-inset",
+  "6",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenGirl\\v1",
+  "--name",
+  "GreenGirl_v1",
+  "--force"
+ ]
+}

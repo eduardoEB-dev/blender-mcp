@@ -1,0 +1,43 @@
+{
+ "name": "Stitch_v3",
+ "svgs": "G:\\gimp-mcp\\Projects\\Cup\\Stitch\\SVGs\\Drafts\\Stitch_v2",
+ "art_mm": [
+  59.99999999999999,
+  59.644902497553026
+ ],
+ "face_mm": [
+  59.999922045361316,
+  66.6432811953822,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 453.7131410106212,
+ "casing_visible_side_mm2": 395.4572408418836,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Blue",
+  "LightBlue",
+  "Pink",
+  "Red",
+  "White",
+  "DarkBlue"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\Cup\\Stitch\\SVGs\\Drafts\\Stitch_v2",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--width-mm",
+  "60",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Stitch\\v3",
+  "--name",
+  "Stitch_v3",
+  "--force"
+ ]
+}

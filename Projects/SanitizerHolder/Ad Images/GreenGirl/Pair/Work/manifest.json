@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenGirl\\v1\\GreenGirl_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#191816",
+  "#FBC6A8",
+  "#EEEFED",
+  "#6DC932"
+ ],
+ "plates": [
+  {
+   "name": "GreenGirl_v1 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "GreenGirl_v1 Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "GreenGirl_v1 Sanitizer Holder - Casing",
+   "plate": "GreenGirl_v1 Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     105.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     151.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14282,
+   "count": 1,
+   "hash": "697d523841",
+   "label": "greengirl_v1_sanitizer_holder_casing"
+  },
+  {
+   "id": "6",
+   "name": "GreenGirl_v1 Sanitizer Holder - Face",
+   "plate": "GreenGirl_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     95.0,
+     70.65,
+     5.8
+    ]
+   ],
+   "tris": 16304,
+   "count": 1,
+   "hash": "092fa28ed6",
+   "label": "greengirl_v1_sanitizer_holder_face"
+  }
+ ]
+}

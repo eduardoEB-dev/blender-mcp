@@ -1,0 +1,77 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Stitch\\v1\\Stitch_v1 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#080C14",
+  "#72DB52",
+  "#2563C0",
+  "#4FA8E6",
+  "#F28EC3",
+  "#E0100C",
+  "#F6F4F2",
+  "#FBF3A0"
+ ],
+ "plates": [
+  {
+   "name": "Stitch_v1 Face",
+   "objects": [
+    "12"
+   ]
+  },
+  {
+   "name": "Stitch_v1 Casing",
+   "objects": [
+    "13"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "12",
+   "name": "Stitch_v1 Sanitizer Holder - Face",
+   "plate": "Stitch_v1 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     48.0,
+     68.28,
+     5.8
+    ]
+   ],
+   "tris": 47648,
+   "count": 1,
+   "hash": "72b4834ac8",
+   "label": "stitch_v1_sanitizer_holder_face"
+  },
+  {
+   "id": "13",
+   "name": "Stitch_v1 Sanitizer Holder - Casing",
+   "plate": "Stitch_v1 Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     58.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     104.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 14282,
+   "count": 1,
+   "hash": "696e5dcbeb",
+   "label": "stitch_v1_sanitizer_holder_casing"
+  }
+ ]
+}

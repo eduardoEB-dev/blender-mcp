@@ -1,0 +1,74 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\TriumphSpitfire\\v1\\TriumphSpitfire Keychain.blend",
+ "filaments": [
+  "#040303",
+  "#FA0201",
+  "#ACABAB",
+  "#3D3D3C"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 1,
+  "Charcoal": 4,
+  "Red": 2,
+  "Silver": 3
+ },
+ "offset": [
+  -0.07581903025851353,
+  -0.03815429544437211,
+  -0.0
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.011805555555555555,
+   "tz": 0.002
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.011522222222222222,
+   "tz": 0.002
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.011522222222222222,
+   "tz": 0.002
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.011522222222222222,
+   "tz": 0.002
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.011805555555555555,
+   "tz": 0.002
+  },
+  {
+   "name": "thumb",
+   "az": -15,
+   "el": 55,
+   "dist": 0.46513888888888894,
+   "tz": 0.002
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 1.0,
+ "popcorn": 16,
+ "light_tz": 0.0018000000000000002,
+ "exposure": -0.3,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

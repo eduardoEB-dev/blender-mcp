@@ -1,0 +1,136 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\Power Puff\\Final\\GreenGirl",
+  "design": "GreenGirl",
+  "args": "--outline Black --cap down --width-mm 95 --cap-inset 6",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenGirl\\v1",
+  "name": "GreenGirl_v1",
+  "theme": "tabletop",
+  "title": "Green Girl Sanitizer Holder"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "GreenGirl v1 RELEASED 2026-12-05: 'Green Girl Sanitizer Holder' -> Final/GreenGirl/ (X2D + A1 mini, 4 colors, 7 meshes, PASS 0F0W, TryCatch Designs, 3 thumbnails). Project.md updated; Power Puff set (Blue/Red/Green) all v1 released."
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "I approve the way they are too, a 3mf can be created for me to color it"
+  },
+  {
+   "step": "renders_theme",
+   "said": "tabletop"
+  },
+  {
+   "step": "renders_ok",
+   "said": "OK, proceed"
+  },
+  {
+   "step": "title",
+   "said": "Green Girl Sanitizer Holder"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 95.00 x 63.40 mm (scale 0.01718 mm/px)",
+   "casing: cap down (270 deg), shows 0.0 mm2 from the front: 0.0 at the mouth (chin edge), 0.0 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 95.00 x 70.65 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (51.61, 66.65), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG FACE WIDER THAN 80 mm: step 4 MUST offer options a/b/c (flat base / big face / normal + casing showing). Never pick for the user. (value 95.00)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 0.0 mm2 from the front: 0.0 at the mouth (chin edge), 0.0 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 95.00 x 70.65 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 2724->1948, bad edges 0, dup 0, vol 19467->19383 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15246 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 95x71 mm, 1 part(s) multi-colour -> x 53..148 y 93..163 | tower (163.25,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 7 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenGirl\\v1\\GreenGirl_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 6: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "FACE object 6: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "IRONING OK GreenGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenGirl\\v1\\GreenGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "IRONING OK GreenGirl_v1 Sanitizer Holder - Optimized A1mini.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenGirl\\v1\\GreenGirl_v1 Sanitizer Holder - Optimized A1mini.3mf"
+  ],
+  "renders_prep": [
+   "SOURCE GreenGirl_v1 Sanitizer Holder.blend + GreenGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Casing=4, Body=1, Black art=1, Skin=2, White=3, Green=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE GreenGirl_v1 Sanitizer Holder.blend + GreenGirl_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Casing=4, Body=1, Black art=1, Skin=2, White=3, Green=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 88.1 mm, width 95.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 9 | height 88 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 18 | height 88 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenGirl\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "SOURCE GreenGirl_v1 Sanitizer Holder - Optimized.3mf + GreenGirl_v1 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Green Girl Sanitizer Holder",
+   "SOURCE GreenGirl_v1 Sanitizer Holder - Optimized.3mf + GreenGirl_v1 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Green Girl Sanitizer Holder",
+   "DISCREPANCIES: none",
+   "NAMES 13 internal names stripped of 'GreenGirl_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GreenGirl\\Green Girl Sanitizer Holder X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 13 internal names stripped of 'GreenGirl_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GreenGirl\\Green Girl Sanitizer Holder A1 mini.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ]
+ }
+}

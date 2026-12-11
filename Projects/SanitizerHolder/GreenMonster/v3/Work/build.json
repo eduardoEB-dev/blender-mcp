@@ -1,0 +1,38 @@
+{
+ "name": "GreenMonster_v3",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Grinch_v1",
+ "art_mm": [
+  85.0,
+  84.98499025142486
+ ],
+ "face_mm": [
+  87.99911874833518,
+  95.23407607132572,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 0.0,
+ "casing_visible_side_mm2": 0.0,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "filaments": [
+  "Black",
+  "Green",
+  "Red",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Grinch_v1",
+  "--keep-main",
+  "25",
+  "--name",
+  "GreenMonster_v3",
+  "--width-mm",
+  "85",
+  "--cap-inset",
+  "4",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v3"
+ ]
+}

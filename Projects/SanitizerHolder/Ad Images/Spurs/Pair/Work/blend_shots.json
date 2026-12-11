@@ -1,0 +1,48 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Spurs\\render_pair.blend",
+ "filaments": [
+  "#111111",
+  "#FFFFFF",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 3,
+  "Bottle anchor": 3,
+  "Bottle anchor back": 3,
+  "Bottle back": 3,
+  "Bottle cap": 4,
+  "Bottle cap back": 4,
+  "Casing assembly": 1,
+  "Casing assembly back": 1,
+  "White": 2,
+  "White back": 2
+ },
+ "offset": [
+  -0.09407491302490234,
+  -0.010100005149841308,
+  0.030023286819458008
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.5062222222222222,
+   "tz": 0.0385
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.03470318498611451,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

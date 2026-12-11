@@ -1,0 +1,161 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\Cup\\Stitch\\SVGs\\Drafts\\Stitch_v1",
+  "design": "Stitch",
+  "args": "--outline Black --cap down --width-mm 48 --merge DarkBlue=Blue --border 0 --casing-color LightBlue",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Stitch\\v1",
+  "name": "Stitch_v1",
+  "theme": "christmas",
+  "title": "Monster Sanitizer Holder"
+ },
+ "i": 15,
+ "tries": 0,
+ "prev": {
+  "n": 15,
+  "id": "release",
+  "title": "Release 3MFs (designer, links, front+back thumbnail)",
+  "result": "PASS",
+  "lines": [
+   "A1MINI SKIP 8 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE Stitch_v1 Sanitizer Holder - Optimized.3mf + Stitch_v1 Sanitizer Holder X2D 0.2 nozzle.3mf (8 colors, joint biscuits)",
+   "TITLE Monster Sanitizer Holder",
+   "A1MINI SKIP 8 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE Stitch_v1 Sanitizer Holder - Optimized.3mf + Stitch_v1 Sanitizer Holder X2D 0.2 nozzle.3mf (8 colors, joint biscuits)",
+   "TITLE Monster Sanitizer Holder",
+   "DISCREPANCIES: none",
+   "NAMES 4 internal names stripped of 'Stitch_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 11 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Stitch\\Monster Sanitizer Holder X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 4 internal names stripped of 'Stitch_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 11 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Stitch\\Monster Sanitizer Holder X2D 0.2 nozzle.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "option a"
+  },
+  {
+   "step": "ask_layout",
+   "said": "go ahead and move to make the 3mf so that I can update the colors"
+  },
+  {
+   "step": "ask_layout",
+   "said": "c, keep as v1 is now, 48 mm, light blue casing showing is fine, no border"
+  },
+  {
+   "step": "renders_theme",
+   "said": "yes, christmas"
+  },
+  {
+   "step": "renders_ok",
+   "said": "400px test soft is normal, keep christmas bokeh, framing colors OK, run final pass and verify sharp product edges in finals"
+  },
+  {
+   "step": "title",
+   "said": "Monster Sanitizer Holder"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 48.00 x 61.04 mm (scale 0.01015 mm/px)",
+   "casing: cap down (270 deg), shows 429.2 mm2 from the front: 64.0 at the mouth (chin edge), 365.2 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 48.00 x 68.29 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (17.70, 64.29), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 429.2)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 429.2 mm2 from the front: 64.0 at the mouth (chin edge), 365.2 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 48.00 x 68.29 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (8.4, 7.9 mm), tris 3004->2272, bad edges 0, dup 0, vol 9563->9508 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (8.4, 7.9 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15284 mm3",
+   "biscuits: 2 x (8 + 7.5) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 48x68 mm, 1 part(s) multi-colour -> x 77..125 y 94..162 | tower (139.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 11 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Stitch\\v1\\Stitch_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 12: ironing_type top",
+   "CASING object 13: untouched",
+   "FILAMENTS 8: X2D only (A1mini AMS lite holds 4)",
+   "FACE object 12: ironing_type top",
+   "CASING object 13: untouched",
+   "FILAMENTS 8: X2D only (A1mini AMS lite holds 4)",
+   "IRONING OK Stitch_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 11 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Stitch\\v1\\Stitch_v1 Sanitizer Holder - Optimized.3mf",
+   "A1MINI SKIP 8 filaments > 4"
+  ],
+  "renders_prep": [
+   "SOURCE Stitch_v1 Sanitizer Holder.blend + Stitch_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=10, Bottle=9, Body=1, Black art=1, Green=2, Blue=3, LightBlue=4, Pink=5, Red=6, White=7, Yellow=8, Casing=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE Stitch_v1 Sanitizer Holder.blend + Stitch_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=10, Bottle=9, Body=1, Black art=1, Green=2, Blue=3, LightBlue=4, Pink=5, Red=6, White=7, Yellow=8, Casing=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 91.8 mm, width 48.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 13 | height 92 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 26 | height 92 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Stitch\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "A1MINI SKIP 8 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE Stitch_v1 Sanitizer Holder - Optimized.3mf + Stitch_v1 Sanitizer Holder X2D 0.2 nozzle.3mf (8 colors, joint biscuits)",
+   "TITLE Monster Sanitizer Holder",
+   "A1MINI SKIP 8 colors > 4 (A1 mini holds 4): X2D only",
+   "SOURCE Stitch_v1 Sanitizer Holder - Optimized.3mf + Stitch_v1 Sanitizer Holder X2D 0.2 nozzle.3mf (8 colors, joint biscuits)",
+   "TITLE Monster Sanitizer Holder",
+   "DISCREPANCIES: none",
+   "NAMES 4 internal names stripped of 'Stitch_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 11 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Stitch\\Monster Sanitizer Holder X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 4 internal names stripped of 'Stitch_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 11 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Stitch\\Monster Sanitizer Holder X2D 0.2 nozzle.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ]
+ }
+}

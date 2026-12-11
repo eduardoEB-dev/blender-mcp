@@ -1,0 +1,141 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Grinch_v1",
+  "design": "GreenMonster",
+  "args": "--outline Black --keep-main 25 --width-mm 67.83 --cap-inset 3.81 --close 2.394 --border 0 --casing-shift -4.57",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6",
+  "name": "GreenMonster_v6",
+  "theme": "christmas",
+  "title": "Green Monster v7 Hand Sanitizer Holder Keychain"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "| 2026-12-04 | Green Monster v7 from GreenMonster/v6 | Borderless, black casing, Christmas pair hero | X2D + A1 mini released with TryCatch Designs, links and 3 thumbnails | Final renders PASS; release PASS 0 FAIL 0 WARN; mesh validation PASS | Physical fit pending |"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "that looks way better, keep going with the workflow and make this one put in final and get rid of the current one there please"
+  },
+  {
+   "step": "ask_layout",
+   "said": "forgot one thing.. remove the bold border.. similar to how we did for the stitch model; overwrite v6, don't create another version"
+  },
+  {
+   "step": "renders_theme",
+   "said": "christmas background"
+  },
+  {
+   "step": "renders_ok",
+   "said": "OK, approved. Test renders are 400 px previews, blur is expected. Run the final renders now, then continue with the cards."
+  },
+  {
+   "step": "title",
+   "said": "no name change needed on this one.. Green monster name is fine"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 67.83 x 67.82 mm (scale 0.04517 mm/px)",
+   "casing: cap down (270 deg), shows 161.6 mm2 from the front: 0.0 at the mouth (chin edge), 161.6 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 67.83 x 75.07 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (40.67, 71.07), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 161.6)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 161.6 mm2 from the front: 0.0 at the mouth (chin edge), 161.6 elsewhere",
+   "pins: 4 x \u00d82.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \u00d81.75 filament 5.0 mm long",
+   "face: 67.83 x 75.07 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (8.4, 10.4 mm), tris 3028->2240, bad edges 0, dup 0, vol 12678->12607 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (8.4, 10.4 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15263 mm3",
+   "biscuits: 2 x (8 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 68x75 mm, 1 part(s) multi-colour -> x 67..135 y 90..166 | tower (149.66,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 7 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6\\GreenMonster_v6 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 8: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "FACE object 8: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "IRONING OK GreenMonster_v6 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6\\GreenMonster_v6 Sanitizer Holder - Optimized.3mf",
+   "IRONING OK GreenMonster_v6 Sanitizer Holder - Optimized A1mini.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GreenMonster\\v6\\GreenMonster_v6 Sanitizer Holder - Optimized A1mini.3mf"
+  ],
+  "renders_prep": [
+   "SOURCE GreenMonster_v6 Sanitizer Holder.blend + GreenMonster_v6 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Body=4, Black art=1, Green=2, Red=3, White=4, Casing=1",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE GreenMonster_v6 Sanitizer Holder.blend + GreenMonster_v6 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Body=4, Black art=1, Green=2, Red=3, White=4, Casing=1",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 94.8 mm, width 67.8 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 9 | height 95 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 18 | height 95 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 3/3 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GreenMonster\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 5/5 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "SOURCE GreenMonster_v6 Sanitizer Holder - Optimized.3mf + GreenMonster_v6 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Green Monster v7 Hand Sanitizer Holder Keychain",
+   "SOURCE GreenMonster_v6 Sanitizer Holder - Optimized.3mf + GreenMonster_v6 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Green Monster v7 Hand Sanitizer Holder Keychain",
+   "DISCREPANCIES: none",
+   "NAMES 4 internal names stripped of 'GreenMonster_v6'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GreenMonster\\Green Monster v7 Hand Sanitizer Holder Keychain X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 4 internal names stripped of 'GreenMonster_v6'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GreenMonster\\Green Monster v7 Hand Sanitizer Holder Keychain A1 mini.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ]
+ }
+}

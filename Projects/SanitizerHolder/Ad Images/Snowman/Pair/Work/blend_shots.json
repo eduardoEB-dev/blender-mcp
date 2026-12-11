@@ -1,0 +1,54 @@
+{
+ "blend": "Z:\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Snowman\\render_pair.blend",
+ "filaments": [
+  "#000000",
+  "#F0F7FA",
+  "#D71621",
+  "#EF781D",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle anchor back": 5,
+  "Bottle back": 5,
+  "Bottle cap": 6,
+  "Bottle cap back": 6,
+  "Casing assembly": 3,
+  "Casing assembly back": 3,
+  "Orange": 4,
+  "Orange back": 4,
+  "Red": 3,
+  "Red back": 3,
+  "White": 2,
+  "White back": 2
+ },
+ "offset": [
+  -0.07899719237186582,
+  -0.010100005626678467,
+  0.010500028610229492
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.41791666666666666,
+   "tz": 0.0555
+  }
+ ],
+ "theme": "christmas",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04998628492355347,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

@@ -1,0 +1,47 @@
+{
+ "vars": {
+  "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Big Letter P Hand Sanitizer Holder Keychain X2D.3mf",
+  "design": "Big Letter P Hand Sanitizer Holder Keychain",
+  "args": "",
+  "output": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders",
+  "name": "Big Letter P Hand Sanitizer Holder Keychain",
+  "theme": "tabletop",
+  "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Work\\P-only build\\Providence_v6 Sanitizer Holder.blend"
+ },
+ "i": 4,
+ "tries": 0,
+ "prev": {
+  "n": 4,
+  "id": "test",
+  "title": "Test pass (contact sheet)",
+  "result": "PASS",
+  "lines": [
+   "parts: 5 | height 52 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'top_full', 'top_three_q', 'high_front']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 10/10 ok"
+  ]
+ },
+ "facts": [
+  "Cups: render the '- Painted.3mf' (not _optimized) unless the user names another file.",
+  "Spec files live in the output folder, never in the workflow folder. Never overwrite an old spec made for another 3MF: write spec_<x>.json + step.py var ... spec_file.",
+  "The test contact sheet is a STOP: wait for the user's OK before the final pass.",
+  "Multi-part product without an assembled .blend -> ASK before improvising."
+ ],
+ "approvals": [
+  {
+   "step": "theme",
+   "said": "tabletop"
+  }
+ ],
+ "results": {
+  "spec": [
+   "SPEC OK G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders\\spec.json (written): {\"theme\": \"tabletop\"}"
+  ],
+  "test": [
+   "parts: 5 | height 52 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'top_full', 'top_three_q', 'high_front']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Providence\\Renders\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 10/10 ok"
+  ]
+ }
+}

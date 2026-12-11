@@ -1,0 +1,34 @@
+{
+  "name": "RedConvertible",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\CarKeychain\\Images\\Matte red convertible with black seam lines.png",
+  "viewBox": [
+    0,
+    0,
+    4258,
+    1366
+  ],
+  "size_mm": [
+    218.2,
+    70.0
+  ],
+  "layers": [
+    {
+      "file": "RedConvertible_Red.svg",
+      "color": "Red",
+      "hex": "#F90101",
+      "paths": 8
+    },
+    {
+      "file": "RedConvertible_Black.svg",
+      "color": "Black",
+      "hex": "#030101",
+      "paths": 22
+    },
+    {
+      "file": "RedConvertible_Silver.svg",
+      "color": "Silver",
+      "hex": "#9C9B9B",
+      "paths": 22
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\SisterHood\\render_pair.blend",
+ "filaments": [
+  "#F91C85",
+  "#051538",
+  "#FFFFFF",
+  "#B9C3C7",
+  "#C9A45C"
+ ],
+ "parts": {
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 4,
+  "Bottle back": 4,
+  "Bottle cap": 5,
+  "Bottle cap back": 5,
+  "Casing assembly": 1,
+  "Casing assembly back": 1,
+  "HotPink art": 1,
+  "HotPink art back": 1,
+  "Ivory": 3,
+  "Ivory back": 3,
+  "Navy": 2,
+  "Navy back": 2,
+  "White": 3,
+  "White back": 3
+ },
+ "offset": [
+  -0.06999690486748296,
+  -0.010100005388259888,
+  0.0025000016689300537
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.3702222222222223,
+   "tz": 0.0451
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04061337965726853,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

@@ -1,0 +1,82 @@
+{
+  "name": "ElfBoy",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\SVG\\Elf Boy\\Images\\Elf Boy Flat GIMP.png",
+  "viewBox": [
+    0,
+    0,
+    3441,
+    3672
+  ],
+  "size_mm": [
+    65.6,
+    70.0
+  ],
+  "layers": [
+    {
+      "file": "ElfBoy_Green.svg",
+      "color": "Green",
+      "hex": "#4F8213",
+      "paths": 4
+    },
+    {
+      "file": "ElfBoy_Red.svg",
+      "color": "Red",
+      "hex": "#ED171B",
+      "paths": 4
+    },
+    {
+      "file": "ElfBoy_HairBrown.svg",
+      "color": "HairBrown",
+      "hex": "#A4511A",
+      "paths": 1
+    },
+    {
+      "file": "ElfBoy_HairRight.svg",
+      "color": "HairRight",
+      "hex": "#863E13",
+      "paths": 1
+    },
+    {
+      "file": "ElfBoy_Skin.svg",
+      "color": "Skin",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "ElfBoy_EarRight.svg",
+      "color": "EarRight",
+      "hex": "#F0B487",
+      "paths": 1
+    },
+    {
+      "file": "ElfBoy_Hands.svg",
+      "color": "Hands",
+      "hex": "#FFDAB3",
+      "paths": 2
+    },
+    {
+      "file": "ElfBoy_White.svg",
+      "color": "White",
+      "hex": "#F9F4EF",
+      "paths": 4
+    },
+    {
+      "file": "ElfBoy_Black.svg",
+      "color": "Black",
+      "hex": "#18120F",
+      "paths": 7
+    },
+    {
+      "file": "ElfBoy_Gold.svg",
+      "color": "Gold",
+      "hex": "#FFCA19",
+      "paths": 2
+    },
+    {
+      "file": "ElfBoy_Peach.svg",
+      "color": "Peach",
+      "hex": "#E5915C",
+      "paths": 3
+    }
+  ]
+}

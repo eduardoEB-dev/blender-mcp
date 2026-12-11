@@ -1,0 +1,77 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy A1 mini 0.4.3mf",
+  "design": "NPMixUp NamePlates Navy A1 mini 0.4",
+  "args": "",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates",
+  "stem": "NPMixUp_NamePlates_Navy_A1_mini_0_4",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\StepRuns\\Opt_NPMixUp_NamePlates_Navy_A1_mini_0_4_v1",
+  "name": "NPMixUp_NamePlates_Navy_A1_mini_0_4",
+  "use": "decorative",
+  "questions": ""
+ },
+ "i": 3,
+ "tries": 0,
+ "prev": {
+  "n": 3,
+  "id": "run",
+  "title": "Run every printer + check gate",
+  "result": "PASS",
+  "lines": [
+   "WARN plate 1 objs 1000 & 1001 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 1 objs 1004 & 1005 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1006 & 1007 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1010 & 1011 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 3 objs 1012 & 1013 10.0 mm apart (rule 10-15 mm)",
+   "RESULT: PASS (0 FAIL, 5 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy A1 mini 0.4_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [
+    "plate 1: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+    "plate 2: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+    "plate 3: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)"
+   ],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab A1 mini 0.4 nozzle | nozzle 0.4 | 3 filaments",
+   "target  : Bambu Lab A1 mini 0.4 nozzle | 0.16mm High Quality @BBL A1M | bed Supertack Plate (template WingsA1Mini.3mf)",
+   "WARN plate 1 objs 1000 & 1001 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 1 objs 1004 & 1005 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1006 & 1007 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1010 & 1011 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 3 objs 1012 & 1013 10.0 mm apart (rule 10-15 mm)",
+   "AUTO A1mini: plate 1: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+   "AUTO A1mini: plate 2: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+   "AUTO A1mini: plate 3: gaps >= 10 mm on A1mini, layout kept, no --space (user rule 2026-12-08)",
+   "PLAN OK (no questions left)"
+  ],
+  "run": [
+   "WARN plate 1 objs 1000 & 1001 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 1 objs 1004 & 1005 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1006 & 1007 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 2 objs 1010 & 1011 10.0 mm apart (rule 10-15 mm)",
+   "WARN plate 3 objs 1012 & 1013 10.0 mm apart (rule 10-15 mm)",
+   "RESULT: PASS (0 FAIL, 5 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy A1 mini 0.4_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}

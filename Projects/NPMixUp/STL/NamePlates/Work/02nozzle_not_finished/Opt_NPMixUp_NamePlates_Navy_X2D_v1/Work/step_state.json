@@ -1,0 +1,46 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\NPMixUp NamePlates Navy X2D.3mf",
+  "design": "NPMixUp NamePlates Navy X2D",
+  "args": "",
+  "printers": "X2D",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates",
+  "stem": "NPMixUp_NamePlates_Navy_X2D",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\NamePlates\\StepRuns\\Opt_NPMixUp_NamePlates_Navy_X2D_v1",
+  "name": "NPMixUp_NamePlates_Navy_X2D",
+  "use": "decorative",
+  "questions": ""
+ },
+ "i": 2,
+ "tries": 0,
+ "prev": {
+  "n": 2,
+  "id": "ask",
+  "title": "ASK the user the plan questions",
+  "result": "SKIPPED (questions not set)",
+  "lines": []
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --manual-swap / --repack, from the user's words."
+ ],
+ "approvals": [],
+ "opt": {
+  "X2D": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : Bambu Lab X2D 0.2 nozzle | nozzle 0.2 | 3 filaments",
+   "target  : Bambu Lab X2D 0.2 nozzle | 0.12mm Balanced Quality @BBL X2D 0.2 nozzle | bed Supertack Plate (template Mario_Kart_World_Crown_v2_[NO_AMS]_[2.0.2].3mf)",
+   "PLAN OK (no questions left)"
+  ]
+ }
+}

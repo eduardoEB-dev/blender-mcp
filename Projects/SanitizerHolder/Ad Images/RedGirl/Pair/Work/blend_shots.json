@@ -1,0 +1,60 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\RedGirl\\render_pair.blend",
+ "filaments": [
+  "#201E1D",
+  "#F42211",
+  "#FB5E08",
+  "#F8C7AD",
+  "#EDEAEC",
+  "#ED47A7",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 7,
+  "Bottle anchor": 7,
+  "Bottle anchor back": 7,
+  "Bottle back": 7,
+  "Bottle cap": 8,
+  "Bottle cap back": 8,
+  "Casing assembly": 2,
+  "Casing assembly back": 2,
+  "Orange": 3,
+  "Orange back": 3,
+  "Pink": 6,
+  "Pink back": 6,
+  "Red": 2,
+  "Red back": 2,
+  "Skin": 4,
+  "Skin back": 4,
+  "White": 5,
+  "White back": 5
+ },
+ "offset": [
+  -0.07699876071873586,
+  -0.01010000491142273,
+  0.019500001907348633
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.40729166666666666,
+   "tz": 0.0587
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.052817405033111574,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

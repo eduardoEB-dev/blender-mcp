@@ -1,0 +1,45 @@
+{
+ "name": "Snoopy_v1",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Snoopy\\Snoopy_v1",
+ "art_mm": [
+  70.0,
+  109.68139803749722
+ ],
+ "face_mm": [
+  69.99995778769949,
+  116.93116194195603,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 269.77439081948984,
+ "casing_visible_side_mm2": 184.27575872121906,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Green",
+  "Red",
+  "White",
+  "Yellow"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Snoopy\\Snoopy_v1",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--casing-color",
+  "Black",
+  "--border",
+  "0",
+  "--width-mm",
+  "70",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Snoopy\\v1",
+  "--name",
+  "Snoopy_v1",
+  "--force"
+ ]
+}

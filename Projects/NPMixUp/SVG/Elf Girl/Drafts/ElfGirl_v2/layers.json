@@ -1,0 +1,58 @@
+{
+  "name": "ElfGirl",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\SVG\\Elf Girl\\Images\\Elf Girl Flat v2.png",
+  "viewBox": [
+    0,
+    0,
+    3285,
+    3513
+  ],
+  "size_mm": [
+    65.46,
+    70.0
+  ],
+  "layers": [
+    {
+      "file": "ElfGirl_Green.svg",
+      "color": "Green",
+      "hex": "#4F8213",
+      "paths": 5
+    },
+    {
+      "file": "ElfGirl_Red.svg",
+      "color": "Red",
+      "hex": "#ED171B",
+      "paths": 4
+    },
+    {
+      "file": "ElfGirl_HairBrown.svg",
+      "color": "HairBrown",
+      "hex": "#A4511A",
+      "paths": 2
+    },
+    {
+      "file": "ElfGirl_Skin.svg",
+      "color": "Skin",
+      "hex": "#F9C69D",
+      "paths": 1
+    },
+    {
+      "file": "ElfGirl_White.svg",
+      "color": "White",
+      "hex": "#F9F4EF",
+      "paths": 4
+    },
+    {
+      "file": "ElfGirl_Black.svg",
+      "color": "Black",
+      "hex": "#18120F",
+      "paths": 21
+    },
+    {
+      "file": "ElfGirl_Gold.svg",
+      "color": "Gold",
+      "hex": "#FFCA19",
+      "paths": 2
+    }
+  ]
+}

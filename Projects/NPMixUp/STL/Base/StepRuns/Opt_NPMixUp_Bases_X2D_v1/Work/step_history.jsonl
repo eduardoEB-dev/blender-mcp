@@ -1,0 +1,7 @@
+{"event": "init", "at": "plan", "time": "2026-12-09T22:46:48", "step": "plan"}
+{"event": "var", "use": "decorative", "time": "2026-12-09T22:46:55", "step": "plan"}
+{"event": "advance", "step": "plan", "result": "PASS", "lines": ["source  : Bambu Lab X2D 0.4 nozzle | nozzle 0.4 | 1 filaments", "target  : Bambu Lab X2D 0.4 nozzle | 0.16mm High Quality @BBL X2D | bed Supertack Plate (template BlueGirl_v1 Sanitizer Holder - Colors.3mf)", "PLAN OK (no questions left)"], "time": "2026-12-09T22:47:08"}
+{"event": "advance", "step": "ask", "result": "SKIPPED (questions not set)", "lines": [], "time": "2026-12-09T22:47:08"}
+{"event": "advance", "step": "run", "result": "PASS", "lines": ["RESULT: PASS (0 FAIL, 0 WARN)", "OPTIMIZED X2D G:\\Blender\\blender-mcp\\Projects\\NPMixUp\\STL\\Base\\NPMixUp Bases X2D_x2d_optimized.3mf: PASS", "ALL PRINTERS PASS"], "time": "2026-12-09T22:47:28"}
+{"event": "advance", "step": "report", "result": "DONE", "lines": ["report sent"], "time": "2026-12-09T22:48:28"}
+{"event": "advance", "step": "log", "result": "DONE", "lines": ["2026-12-09 | NPMixUp Bases X2D.3mf | X2D 0.4 | decorative / supports OFF / no re-space (kept 5 plates) | PASS (0 FAIL, 0 WARN)"], "time": "2026-12-09T22:48:40"}

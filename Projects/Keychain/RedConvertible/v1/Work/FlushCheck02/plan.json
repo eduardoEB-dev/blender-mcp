@@ -1,0 +1,26 @@
+{
+  "objects": {},
+  "global": {
+    "flush_volumes_vector": [
+      "140",
+      "140",
+      "140",
+      "140",
+      "140",
+      "140"
+    ],
+    "flush_volumes_matrix": [
+      "0",
+      "280",
+      "280",
+      "280",
+      "0",
+      "280",
+      "280",
+      "280",
+      "0"
+    ]
+  },
+  "use": "keychain/plaque",
+  "source": "G:/Blender/blender-mcp/Projects/Keychain/RedConvertible/v1/RedConvertible Keychain P1S 0.2 nozzle.3mf"
+}

@@ -1,0 +1,40 @@
+{
+ "vars": {
+  "svg": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\CarKeychain\\Final\\TriumphSpitfire",
+  "design": "TriumphSpitfire",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\TriumphSpitfire\\v1",
+  "name": "TriumphSpitfire",
+  "printers": "P1S"
+ },
+ "i": 4,
+ "tries": 1,
+ "prev": {
+  "n": 4,
+  "id": "ask_layout",
+  "title": "ASK the user: size, thin lines, printer",
+  "result": "APPROVED by user: \"approved\"",
+  "lines": []
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "approved"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "set: TriumphSpitfire, colors Red #FA0201, Black #040303, Silver #ACABAB, Charcoal #3D3D3C, outline/base Black",
+   "art: 151.64 x 69.31 mm (scale 0.04430 mm/px, SVG size)",
+   "keychain: 151.64 x 76.31 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (63.25, 72.31), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Charcoal 33.9%, Silver 2.3%, Red 0.2%, Black 0.0%",
+   "0.2 nozzle: YES (Charcoal 33.9% > 10%)",
+   "probes OK: 6"
+  ]
+ }
+}

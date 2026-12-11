@@ -1,0 +1,54 @@
+{
+ "vars": {
+  "svg": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Work\\Source SVG",
+  "design": "Providence",
+  "args": "--outline Pink --cap down --width-mm 48 --close 0 --heights Pink=0.3,Navy=0.6,White=1.5 --nozzle 0.2",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6",
+  "name": "Providence_v6"
+ },
+ "i": 6,
+ "tries": 0,
+ "prev": {
+  "n": 6,
+  "id": "report",
+  "title": "Report back",
+  "result": "DONE",
+  "lines": [
+   "Build validated, six meshes across two plates. Preview checked. Pending Bambu review and bottle fit test."
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "take the P from sisterhood in the middle and make it slightly bigger to reduce the size of the current P in the providence build...  make it v6"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 48.00 x 52.47 mm (scale 0.03409 mm/px)",
+   "casing: cap down (270 deg), shows 0.0 mm2 from the front: 0.0 at the mouth (chin edge), 0.0 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 48.00 x 59.72 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (24.00, 55.72), tab angle 90 deg",
+   "probes OK: 28"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 0.0 mm2 from the front: 0.0 at the mouth (chin edge), 0.0 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 48.00 x 59.72 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 1584->852, bad edges 0, dup 0, vol 10863->10779 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 14810->14090, bad edges 0, dup 0, vol 15359->15246 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 48x60 mm, 1 part(s) multi-colour -> x 77..125 y 98..158 | tower (139.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 6 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Providence\\v6\\Providence_v6 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ]
+ }
+}
