@@ -1,0 +1,146 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_n34eyymc\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "1000": {
+      "name": "ElfGirl Face 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1001": {
+      "name": "ElfGirl Bangs 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1002": {
+      "name": "ElfGirl EyeL 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "30% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1003": {
+      "name": "ElfGirl EyeR 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1004": {
+      "name": "ElfGirl Mouth 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ],
+  "ask": []
+}

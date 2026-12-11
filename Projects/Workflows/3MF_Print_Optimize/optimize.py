@@ -22,6 +22,7 @@ ap.add_argument("--printer", required=True); ap.add_argument("--nozzle", default
 ap.add_argument("--use", default="", choices=["", "functional", "decorative"])
 ap.add_argument("--rotate", default=""); ap.add_argument("--space", default="")
 ap.add_argument("--override", default=""); ap.add_argument("--global", dest="glob", default="")
+ap.add_argument("--manual-swap", action="store_true", help="user said: 1 colour over the AMS is paused + swapped by hand (Snoopy A1 mini)")
 ap.add_argument("--repack", action="store_true", help="plates too big for the new bed: pack parts onto more plates (ASK first)")
 a = ap.parse_args()
 if not os.path.exists(a.src): sys.exit("FAIL source not found: %s" % a.src)
@@ -40,7 +41,7 @@ def run(*args, show=True, ok_codes=(0,)):
 work = tempfile.mkdtemp(prefix="opt3mf_")
 conv = os.path.join(work, "1_converted.3mf")
 print("== 1. printer switch ==")
-cargs = [a.src, conv, "--printer", a.printer] + (["--nozzle", a.nozzle] if a.nozzle else [])
+cargs = [a.src, conv, "--printer", a.printer] + (["--nozzle", a.nozzle] if a.nozzle else []) + (["--manual-swap"] if a.manual_swap else [])
 pre_q = []
 if a.mode == "plan":
     out, code = run("convert_printer.py", *cargs, ok_codes=(0, 1))
@@ -69,7 +70,7 @@ if a.mode == "plan":
     print("\n".join(lay) or "placement OK")
     print("\n== 4. settings the analyzer will apply ==")
     pl = os.path.join(work, "plan.json")
-    an, _ = run("analyze_3mf.py", conv, "--use", a.use or "functional", "--plan", pl, show=False)
+    an, _ = run("analyze_3mf.py", conv, "--use", a.use or "functional", "--plan", pl, "--name", a.src, show=False)
     plan = json.load(open(pl, encoding="utf-8"))
     for oid, o in plan["objects"].items():
         print("obj %s '%s' plate %s: %s" % (oid, o["name"], o["plate"], ", ".join("%s=%s" % kv for kv in o["set"].items()) or "no change"))
@@ -91,7 +92,8 @@ if a.mode == "plan":
     print("\noutput will be: %s" % default_dst)
     print('NEXT (only after the user answers): python -I "%s" run "%s" --printer %s%s --use <answer>%s%s%s' % (
         os.path.abspath(__file__), a.src, a.printer, " --nozzle " + a.nozzle if a.nozzle else "",
-        " --repack" if pre_q else "", ' --rotate "%s"' % spec if spec else "", ' --space "%s"' % ",".join(sp) if sp else ""))
+        (" --repack" if pre_q else "") + (" --manual-swap" if a.manual_swap else ""),
+        ' --rotate "%s"' % spec if spec else "", ' --space "%s"' % ",".join(sp) if sp else ""))
     if q:
         print("\n>>> STOP HERE. Send the QUESTIONS above to the user in one plain chat message and END YOUR TURN.")
         print(">>> Do not run 'run' and do not guess answers. Wait for the user's reply.")
@@ -109,7 +111,7 @@ for pn in [p for p in a.space.split(",") if p.strip()]:
     nxt = os.path.join(work, "3_space_%s.3mf" % pn); run("space_objects.py", cur, nxt, "--plate", pn); cur = nxt
 print("\n== 4. settings ==")
 pl = os.path.join(HERE, "plans", os.path.splitext(os.path.basename(a.dst))[0] + "_plan.json")
-run("analyze_3mf.py", cur, "--use", a.use, "--plan", pl, show=False)
+run("analyze_3mf.py", cur, "--use", a.use, "--plan", pl, "--name", a.src, show=False)
 plan = json.load(open(pl, encoding="utf-8"))
 for e in [e for e in a.override.split(";") if e.strip()]:
     oid, kv = e.split(":", 1); k, v = kv.split("=", 1)

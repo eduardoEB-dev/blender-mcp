@@ -1,0 +1,47 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_0wbclsmw\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "reduce_crossing_wall": "1",
+    "nozzle_temperature": [
+      "210",
+      "210",
+      "210"
+    ]
+  },
+  "objects": {
+    "1000": {
+      "name": "55 Globe 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "ironing_type": "top",
+        "top_surface_pattern": "concentric"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "ironing_type": "keychain/plaque: iron the art tops flat (Spurs v4 tops came out rough)",
+        "top_surface_pattern": "round tops: concentric follows the outline"
+      },
+      "flags": [
+        "keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    }
+  },
+  "notes": [
+    "reduce_crossing_wall=1: keychain/plaque, travel around raised art instead of over it",
+    "nozzle_temperature capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing"
+  ],
+  "ask": []
+}

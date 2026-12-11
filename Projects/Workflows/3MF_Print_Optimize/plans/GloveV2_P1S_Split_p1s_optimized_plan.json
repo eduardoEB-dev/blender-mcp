@@ -1,0 +1,91 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_944vc9x0\\1_converted.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab P1S",
+  "global": {},
+  "objects": {
+    "6": {
+      "name": "GloveV2_HalfA.stl",
+      "plate": 1,
+      "set": {
+        "layer_height": "0.16",
+        "sparse_infill_density": "8%",
+        "sparse_infill_pattern": "lightning",
+        "top_shell_layers": "4",
+        "support_on_build_plate_only": "0",
+        "support_critical_regions_only": "1"
+      },
+      "why": {
+        "layer_height": "user answer",
+        "sparse_infill_density": "user answer",
+        "sparse_infill_pattern": "user answer",
+        "top_shell_layers": "user answer",
+        "support_on_build_plate_only": "user answer",
+        "support_critical_regions_only": "user answer"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "8": {
+      "name": "GloveV2_HalfB.stl",
+      "plate": 1,
+      "set": {
+        "enable_support": "1",
+        "layer_height": "0.16",
+        "sparse_infill_density": "8%",
+        "sparse_infill_pattern": "lightning",
+        "top_shell_layers": "4",
+        "support_on_build_plate_only": "0",
+        "support_critical_regions_only": "1"
+      },
+      "why": {
+        "enable_support": "265 mm2 overhang under 30deg",
+        "layer_height": "user answer",
+        "sparse_infill_density": "user answer",
+        "sparse_infill_pattern": "user answer",
+        "top_shell_layers": "user answer",
+        "support_on_build_plate_only": "user answer",
+        "support_critical_regions_only": "user answer"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "10": {
+      "name": "GloveV2_Biscuits.stl",
+      "plate": 1,
+      "set": {
+        "layer_height": "0.16",
+        "sparse_infill_density": "8%",
+        "sparse_infill_pattern": "lightning",
+        "top_shell_layers": "4"
+      },
+      "why": {
+        "layer_height": "user answer",
+        "sparse_infill_density": "user answer",
+        "sparse_infill_pattern": "user answer",
+        "top_shell_layers": "user answer"
+      },
+      "flags": []
+    },
+    "5": {
+      "name": "Emblem",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": []
+    }
+  },
+  "notes": [],
+  "ask": [
+    "obj 6 'GloveV2_HalfA.stl': 670 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 8 'GloveV2_HalfB.stl': 265 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

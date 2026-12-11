@@ -1,0 +1,85 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_o_2y3api\\1_converted.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "reduce_crossing_wall": "1",
+    "nozzle_temperature": [
+      "210",
+      "210",
+      "210"
+    ]
+  },
+  "objects": {
+    "5": {
+      "name": "Providence_v3 Sanitizer Holder - Face",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "4"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": [
+        "keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings"
+      ]
+    },
+    "8": {
+      "name": "Providence_v3 Casing.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "4",
+        "enable_support": "0"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "functional part: stronger/more even walls",
+        "enable_support": "user answer",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "10": {
+      "name": "Providence_v3 Biscuits.stl",
+      "plate": 2,
+      "set": {
+        "wall_loops": "4"
+      },
+      "why": {
+        "wall_loops": "functional part: stronger/more even walls"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "reduce_crossing_wall=1: keychain/plaque, travel around raised art instead of over it",
+    "nozzle_temperature capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing",
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 8 'Providence_v3 Casing.stl': 230 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

@@ -1,5 +1,5 @@
 # Shared Bambu Studio 3mf reading: settings, plates, objects/parts, world-space meshes.
-import zipfile, json, re
+import zipfile, json, re, os
 import numpy as np
 
 def load(path):
@@ -14,6 +14,21 @@ def model_settings(z):
 
 def _meta(block):
     return dict(re.findall(r'<metadata key="([^"]+)" value="([^"]*)"/>', block))
+
+def cooler_cup_body(path, name):
+    """Cooler Cup body (user rule 2026-12-01): file name has 'Cooler Cup', object name has 'cup', not a '* Insert' logo.
+    It keeps the profile's layer/walls/infill (0.16 HQ, 3 walls, 10%): 0.12 + 4 walls + 15% took 10h vs 6h."""
+    return "cooler cup" in os.path.basename(path).lower() and "cup" in name.lower() and not name.endswith("Insert")
+
+X2D_AUX_FAN = ("first_x_layer_fan_speed", "first_x_layer_optional_fan_speed",
+               "additional_cooling_fan_speed", "optional_cooling_fan_speed")
+
+def x2d_fan_off(cfg):
+    """X2D aux/side fans OFF (user rule 2026-12-04: aux cooling causes too many issues; on only if really needed, user says).
+    Returns plan-global per-filament lists of '0' for the keys not already 0. Part (toolhead) fan untouched. {} if not X2D."""
+    if "X2D" not in str(cfg.get("printer_model", "")): return {}
+    return {k: ["0"] * len(cfg[k]) for k in X2D_AUX_FAN
+            if isinstance(cfg.get(k), list) and any(str(v) != "0" for v in cfg[k])}
 
 def snapin_skip(objs):
     """Object ids the art/lid direction rules skip in a Snap-In Logo cup (cup_insert.py): the flat '* Insert' logos
@@ -188,3 +203,57 @@ def lid_hole(parts, step=0.5):
     off = np.hypot(hx, hy) / R
     if off < 0.15: return None                                   # centred hole: no direction
     return float(np.degrees(np.arctan2(hy, hx)) % 360), float(off), float(hole.sum() * step * step)
+
+# ---------- thin lines vs nozzle (RolledOrBowled keychain 2026-12-11: 0.2-wide brown lines broke up on a 0.4 nozzle) ----------
+def thin_features(z, objs, nozzle, min_area=2.0):
+    """Per object + filament: % of colour area narrower than one extrusion line (nozzle * 1.05).
+    Flat art: up-facing tris grouped by (filament, height), seen from above. Painted objects (cups):
+    also side tris unwrapped around the object axis. Paint tris split between colours are skipped.
+    Returns [(oid, filament, pct_thin, area_mm2, where)]; only multi-filament objects."""
+    from shapely import polygons, unary_union
+    main = z.read("3D/3dmodel.model").decode("utf-8")
+    items = {m.group(1): _mat(m.group(2)) for m in re.finditer(r'<item objectid="(\d+)"[^>]*?transform="([^"]+)"', main)}
+    lw = nozzle * 1.05; cache = {}; out = []
+    for m in re.finditer(r'<object id="(\d+)"[^>]*>\s*<components>(.*?)</components>', main, re.S):
+        oid = m.group(1); T = items.get(oid, np.eye(4)); o = objs.get(oid, {"meta": {}, "parts": []})
+        pfil = {p["id"]: p["meta"].get("extruder") for p in o["parts"]}
+        ofil = o["meta"].get("extruder", "1"); groups = {}; painted = False; pieces = []
+        for c in re.finditer(r'<component([^>]*)/>', m.group(2)):
+            a = dict(re.findall(r'([\w:]+)="([^"]*)"', c.group(1)))
+            path = a.get("p:path", "").lstrip("/")
+            xml = main if not path else cache.setdefault(path, z.read(path).decode("utf-8"))
+            mm = re.search(r'<object id="%s"[^>]*>(.*?)</object>' % a["objectid"], xml, re.S); body = mm.group(1) if mm else ""
+            v = np.array(re.findall(r'<vertex x="([^"]+)" y="([^"]+)" z="([^"]+)"', body), float).reshape(-1, 3)
+            tr = re.findall(r'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"([^>]*)>', body)
+            if not tr: continue
+            t = np.array([x[:3] for x in tr], int)
+            M = T @ (_mat(a["transform"]) if "transform" in a else np.eye(4)); v = v @ M[:3, :3].T + M[:3, 3]
+            base = pfil.get(a["objectid"]) or ofil
+            fil = []
+            for x in tr:
+                cd = (re.search(r'paint_color="([^"]*)"', x[3]) or [None, ""])[1]
+                if not cd: fil.append(base); continue
+                painted = True; s = paint_states(cd)
+                fil.append(None if len(s) != 1 else (base if 0 in s else str(next(iter(s)))))
+            pieces.append((v[t], np.array(fil, dtype=object)))
+        if len({f for _, F in pieces for f in F if f}) < 2: continue
+        allv = np.concatenate([p[0].reshape(-1, 3) for p in pieces]); ctr = (allv.min(0) + allv.max(0)) / 2
+        for tri, F in pieces:
+            n = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0]); ln = np.linalg.norm(n, axis=1); ok = ln > 1e-9
+            nz = np.where(ok, n[:, 2] / np.where(ok, ln, 1), 0)
+            for i in np.where(ok & (nz > 0.9))[0]:
+                if F[i]: groups.setdefault((F[i], "top z%.1f" % tri[i, :, 2].mean()), []).append(tri[i, :, :2])
+            if painted:
+                rr = np.hypot(tri[:, :, 0] - ctr[0], tri[:, :, 1] - ctr[1]); R = rr.max() if rr.size else 1
+                th = np.unwrap(np.arctan2(tri[:, :, 1] - ctr[1], tri[:, :, 0] - ctr[0]), axis=1)
+                for i in np.where(ok & (np.abs(nz) < 0.5) & (rr.mean(1) > 0.6 * R))[0]:
+                    if F[i]: groups.setdefault((F[i], "side"), []).append(np.c_[th[i] * rr[i].mean(), tri[i, :, 2]])
+        res = {}
+        for (f, where), tl in groups.items():
+            g = unary_union(polygons(np.array(tl))).buffer(0.01).buffer(-0.01)
+            if g.area < min_area: continue
+            kept = g.buffer(-lw / 2, 8).buffer(lw / 2, 8).intersection(g)
+            r = res.setdefault(f, [0.0, 0.0, set()]); r[0] += g.area - kept.area; r[1] += g.area; r[2].add(where.split()[0])
+        for f, (thin, area, wh) in res.items():
+            out.append((oid, f, 100.0 * thin / area, area, "+".join(sorted(wh))))
+    return out

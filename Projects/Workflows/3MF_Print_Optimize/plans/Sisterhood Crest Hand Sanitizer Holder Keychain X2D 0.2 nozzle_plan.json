@@ -1,0 +1,53 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_egc0t78j\\1_converted.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {},
+  "objects": {
+    "6": {
+      "name": "SisterHood_v3 Sanitizer Holder - Face",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": [
+        "keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings"
+      ]
+    },
+    "9": {
+      "name": "SisterHood_v3 Casing.stl",
+      "plate": 2,
+      "set": {
+        "enable_support": "0"
+      },
+      "why": {
+        "enable_support": "user answer"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "11": {
+      "name": "SisterHood_v3 Biscuits.stl",
+      "plate": 2,
+      "set": {
+        "seam_position": "aligned",
+        "seam_slope_type": "none"
+      },
+      "why": {
+        "seam_position": "corners hide an aligned seam",
+        "seam_slope_type": "seam sits in corners; scarf not needed"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 9 'SisterHood_v3 Casing.stl': 230 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

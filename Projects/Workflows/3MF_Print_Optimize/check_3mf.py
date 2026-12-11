@@ -47,6 +47,8 @@ else:
     if foreign: R("FAIL", "filament profiles of another printer: %s (expected @%s)" % (foreign, tag))
     if any(not f for f in c.get("filament_settings_id", [])): R("FAIL", "blank filament_settings_id entries")
     ltn = float(t["max_layer_height"][0]); ltm = float(t["min_layer_height"][0])
+_fan = tc.x2d_fan_off(c)
+if _fan: R("WARN", "X2D aux fan ON %s: user rule is OFF unless really needed (user asked?)" % {k: sorted(set(c[k])) for k in _fan})
 if any(re.search(r"\.gcode$", n) for n in z.namelist()): R("FAIL", "stale sliced gcode inside the 3mf")
 
 # ---------- 2. geometry / placement per plate ----------
@@ -135,6 +137,12 @@ if any(m for m, _, _ in plate_multi.values()) and str(c.get("precise_z_height"))
     R("FAIL", "precise_z_height=1 on a multi-colour file: prime tower bloats")
 if a.use:
     for _, oid, nm in rows:
+        if tc.cooler_cup_body(a.src or a.out, nm):    # cup body keeps profile walls/infill/layer (user rule 2026-12-01)
+            for k in ("layer_height", "wall_loops", "sparse_infill_density"):
+                g = c.get(k); g = g[0] if isinstance(g, list) and g else g
+                if k in objs[oid]["meta"] and str(objs[oid]["meta"][k]) != str(g):
+                    R("FAIL", "obj %s '%s' Cooler Cup body overrides %s=%s (must use profile value)" % (oid, nm, k, objs[oid]["meta"][k]))
+            continue
         wl = int(E("wall_loops", oid) or 2)
         need = 4 if a.use == "functional" else 3
         if wl < need: R("FAIL", "obj %s '%s' wall_loops %d < %d for %s" % (oid, nm, wl, need, a.use))
@@ -160,6 +168,16 @@ for oid, parts in pp.items():
                   "Run seam_orient.py report, ASK, then apply" % (oid, r[0]))
     elif str(E("seam_position", oid)) == "back":
         R("PASS", "obj %s art faces front, seam on back" % oid)
+
+# thin lines vs nozzle: never silently print lines the nozzle can't lay down. USER decides the fix.
+NOZ = float(c["nozzle_diameter"][0])
+for oid, f, pct, ar, wh in tc.thin_features(z, objs, NOZ):
+    msg = "obj %s filament %s: %.0f%% of its %s area (%.0f mm2) narrower than one %.2f mm line (%g nozzle)" % (oid, f, pct, wh, ar, NOZ * 1.05, NOZ)
+    if pct > 10:
+        R("WARN", msg + ": lines will break up / vanish. ASK the user (they decide): thicken those lines in the art "
+                        "(keychain: --thicken <Color>=0.3) or print with a %s nozzle." % ("0.2" if NOZ > 0.2 else "finer"))
+    elif pct > 3: R("WARN", msg + ": some fine detail may drop out. Tell the user (thicken or 0.2 nozzle), they decide.")
+    else: R("PASS", msg)
 
 # ---------- 4. source comparison ----------
 if a.src:

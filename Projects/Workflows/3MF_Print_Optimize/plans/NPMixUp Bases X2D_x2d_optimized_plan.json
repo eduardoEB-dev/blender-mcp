@@ -1,0 +1,199 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_xg6y85pa\\1_converted.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "1",
+    "first_x_layer_fan_speed": [
+      "0"
+    ],
+    "first_x_layer_optional_fan_speed": [
+      "0"
+    ],
+    "additional_cooling_fan_speed": [
+      "0"
+    ],
+    "optional_cooling_fan_speed": [
+      "0"
+    ]
+  },
+  "objects": {
+    "1000": {
+      "name": "Base 1",
+      "plate": 1,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1001": {
+      "name": "Base 2",
+      "plate": 2,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1002": {
+      "name": "Base 3",
+      "plate": 2,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1003": {
+      "name": "Base 4",
+      "plate": 2,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1004": {
+      "name": "Base 5",
+      "plate": 2,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1005": {
+      "name": "Base 6",
+      "plate": 3,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1006": {
+      "name": "Base 7",
+      "plate": 3,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1007": {
+      "name": "Base 8",
+      "plate": 3,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1008": {
+      "name": "Base 9",
+      "plate": 3,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1009": {
+      "name": "Base 10",
+      "plate": 4,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1010": {
+      "name": "Base 11",
+      "plate": 4,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1011": {
+      "name": "Base 12",
+      "plate": 4,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1012": {
+      "name": "Base 13",
+      "plate": 4,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1013": {
+      "name": "Base 14",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    },
+    "1014": {
+      "name": "Base 15",
+      "plate": 5,
+      "set": {
+        "wall_loops": "3"
+      },
+      "why": {
+        "wall_loops": "decorative part: stronger/more even walls"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing",
+    "X2D aux fan OFF (first_x_layer_fan_speed, first_x_layer_optional_fan_speed, additional_cooling_fan_speed, optional_cooling_fan_speed=0): user rule, aux cooling causes issues"
+  ],
+  "ask": []
+}

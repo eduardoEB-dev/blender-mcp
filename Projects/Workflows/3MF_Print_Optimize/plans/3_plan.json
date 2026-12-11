@@ -1,0 +1,107 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_2v3auw4z\\1_converted.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab A1 mini",
+  "global": {
+    "precise_z_height": "0",
+    "layer_height": "0.16"
+  },
+  "objects": {
+    "8": {
+      "name": "Grinch Cup.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "12": {
+      "name": "cap.stl",
+      "plate": 2,
+      "set": {},
+      "why": {},
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option"
+      ]
+    },
+    "14": {
+      "name": "cap.stl",
+      "plate": 3,
+      "set": {},
+      "why": {},
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option"
+      ]
+    },
+    "2": {
+      "name": "handle.stl",
+      "plate": 4,
+      "set": {
+        "enable_support": "0"
+      },
+      "why": {
+        "enable_support": "user answer",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "10": {
+      "name": "spigot.stl",
+      "plate": 4,
+      "set": {
+        "enable_support": "0"
+      },
+      "why": {
+        "enable_support": "user answer",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "4": {
+      "name": "handlePin.stl",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "6": {
+      "name": "handlePin.stl",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "16": {
+      "name": "Logo Insert",
+      "plate": 6,
+      "set": {},
+      "why": {},
+      "flags": [
+        "keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings"
+      ]
+    }
+  },
+  "notes": [
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 2 'handle.stl': 102 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 10 'spigot.stl': 53 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

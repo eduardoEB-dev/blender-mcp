@@ -1,0 +1,127 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_fqchj53p\\1_converted.3mf",
+  "plates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "precise_z_height": "0"
+  },
+  "objects": {
+    "10": {
+      "name": "Snoopy Cup.stl",
+      "plate": 1,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "2": {
+      "name": "handlePin.stl",
+      "plate": 2,
+      "set": {
+        "layer_height": "0.16"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "4": {
+      "name": "handlePin.stl",
+      "plate": 2,
+      "set": {
+        "layer_height": "0.16"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "8": {
+      "name": "spigot.stl",
+      "plate": 2,
+      "set": {
+        "layer_height": "0.16",
+        "enable_support": "0"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "enable_support": "user answer",
+        "support_threshold_angle": "support only real overhangs",
+        "support_filament": "multi-colour plate: supports in the body colour, not the purge colour",
+        "support_interface_filament": "same",
+        "flush_into_support": "purge colour in supports smudges the part"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "14": {
+      "name": "cap.stl",
+      "plate": 2,
+      "set": {
+        "layer_height": "0.16"
+      },
+      "why": {
+        "layer_height": "multi-filament plate: prime tower needs one layer height"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option"
+      ]
+    },
+    "6": {
+      "name": "handle.stl",
+      "plate": 3,
+      "set": {
+        "enable_support": "0"
+      },
+      "why": {
+        "enable_support": "user answer",
+        "support_threshold_angle": "support only real overhangs"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "12": {
+      "name": "Snoopy Cup.stl",
+      "plate": 4,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "16": {
+      "name": "Snoopy Cup X-Mas.stl",
+      "plate": 5,
+      "set": {},
+      "why": {},
+      "flags": []
+    },
+    "18": {
+      "name": "Snoopy Cup X-Mas.stl",
+      "plate": 6,
+      "set": {},
+      "why": {},
+      "flags": []
+    }
+  },
+  "notes": [
+    "precise_z_height=0: multi-filament plate, precise Z bloats prime tower",
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 8 'spigot.stl': 53 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 6 'handle.stl': 102 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

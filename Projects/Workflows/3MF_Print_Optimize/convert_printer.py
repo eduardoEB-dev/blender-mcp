@@ -16,6 +16,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("src"); ap.add_argument("dst")
 ap.add_argument("--printer", required=True, help="X2D | A1mini | A1 | P1S | P2S")
 ap.add_argument("--nozzle", default="", help="default: same as the source file")
+ap.add_argument("--manual-swap", action="store_true", help="1 colour over the AMS = pause + manual swap (user said so)")
 ap.add_argument("--repack", action="store_true", help="plates too big for the new bed: pack their parts onto more plates (ASK first)")
 a = ap.parse_args()
 if os.path.abspath(a.src) == os.path.abspath(a.dst): sys.exit("FAIL refusing to overwrite the source 3mf")
@@ -197,6 +198,9 @@ if amax:
         if len(used) > amax: over.append((pn, sorted(used)))
     col = lambda i: "%d %s" % (i, b["filament_colour"][i - 1] if i <= nf else "?")
     for pn, u in over:
+        if a.manual_swap and len(u) == amax + 1:
+            warn.append("plate %d uses %d filaments (%s), %s AMS holds %d: manual swap (user rule): pause at the layer where the extra colour starts and swap the spool by hand"
+                        % (pn, len(u), ", ".join(col(i) for i in u), a.printer, amax)); continue
         fail.append("plate %d uses %d filaments (%s) but the %s AMS holds %d: ASK the user which colours to merge "
                     "(merge in Bambu Studio, save a new 3mf, plan that file) or print on X2D. Do not drop or remap colours."
                     % (pn, len(u), ", ".join(col(i) for i in u), a.printer, amax))

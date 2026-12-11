@@ -1,0 +1,2122 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_2jafbl5b\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "first_x_layer_fan_speed": [
+      "0",
+      "0"
+    ],
+    "first_x_layer_optional_fan_speed": [
+      "0",
+      "0"
+    ],
+    "additional_cooling_fan_speed": [
+      "0",
+      "0"
+    ],
+    "optional_cooling_fan_speed": [
+      "0",
+      "0"
+    ]
+  },
+  "objects": {
+    "1000": {
+      "name": "Machine BoltBig 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1001": {
+      "name": "Machine BoltBig 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1002": {
+      "name": "Machine BoltBig 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1003": {
+      "name": "Machine BoltBig 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1004": {
+      "name": "Machine BoltBig 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1005": {
+      "name": "Machine BoltBig 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1006": {
+      "name": "Machine BoltBig 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1007": {
+      "name": "Machine BoltBig 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1008": {
+      "name": "Machine BoltBig 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1009": {
+      "name": "Machine BoltBig 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1010": {
+      "name": "Machine BoltBig 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1011": {
+      "name": "Machine BoltBig 12",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1012": {
+      "name": "Machine BoltBig 13",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1013": {
+      "name": "Machine BoltBig 14",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": []
+    },
+    "1014": {
+      "name": "ElfBoy Bell 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1015": {
+      "name": "Machine BoltSmall 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1016": {
+      "name": "Machine BoltSmall 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1017": {
+      "name": "Machine BoltSmall 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1018": {
+      "name": "Machine BoltSmall 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1019": {
+      "name": "Machine BoltSmall 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1020": {
+      "name": "Machine BoltSmall 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1021": {
+      "name": "Machine BoltSmall 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1022": {
+      "name": "Machine BoltSmall 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1023": {
+      "name": "Machine BoltSmall 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1024": {
+      "name": "Machine BoltSmall 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1025": {
+      "name": "Machine BoltSmall 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1026": {
+      "name": "Machine BoltSmall 12",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1027": {
+      "name": "Machine BoltSmall 13",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1028": {
+      "name": "Machine BoltSmall 14",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1029": {
+      "name": "ElfGirl Bell 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1030": {
+      "name": "ElfGirl Bell 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1031": {
+      "name": "ElfGirl Bell 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1032": {
+      "name": "ElfGirl Bell 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1033": {
+      "name": "ElfGirl Bell 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1034": {
+      "name": "ElfGirl Bell 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1035": {
+      "name": "ElfGirl Bell 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1036": {
+      "name": "ElfGirl Bell 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1037": {
+      "name": "ElfGirl Bell 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1038": {
+      "name": "ElfGirl Bell 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1039": {
+      "name": "ElfGirl Bell 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1040": {
+      "name": "ElfGirl Bell 12",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1041": {
+      "name": "ElfGirl Bell 13",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "painted: 0.12 skipped (more colour swaps); offer it to the user as an option",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1042": {
+      "name": "Machine StarBig 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1043": {
+      "name": "Machine StarBig 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1044": {
+      "name": "Machine StarBig 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1045": {
+      "name": "Machine StarBig 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1046": {
+      "name": "Machine StarBig 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1047": {
+      "name": "Machine StarBig 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1048": {
+      "name": "Machine StarBig 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1049": {
+      "name": "Machine StarBig 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1050": {
+      "name": "Machine StarBig 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1051": {
+      "name": "Machine StarBig 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1052": {
+      "name": "Machine StarBig 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1053": {
+      "name": "Machine StarBig 12",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1054": {
+      "name": "Machine StarBig 13",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1055": {
+      "name": "Machine StarBig 14",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.16",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1056": {
+      "name": "Machine StarSmall 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1057": {
+      "name": "Machine StarSmall 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1058": {
+      "name": "Machine StarSmall 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1059": {
+      "name": "Machine StarSmall 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1060": {
+      "name": "Machine StarSmall 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1061": {
+      "name": "Machine StarSmall 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1062": {
+      "name": "Machine StarSmall 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1063": {
+      "name": "Machine StarSmall 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1064": {
+      "name": "Machine StarSmall 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1065": {
+      "name": "Machine StarSmall 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1066": {
+      "name": "Machine StarSmall 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1067": {
+      "name": "Machine StarSmall 12",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1068": {
+      "name": "Machine StarSmall 13",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1069": {
+      "name": "Machine StarSmall 14",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.16",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (25 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1070": {
+      "name": "ElfGirl Button 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1071": {
+      "name": "ElfGirl Button 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1072": {
+      "name": "ElfGirl Button 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1073": {
+      "name": "ElfGirl Button 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 2.5",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1074": {
+      "name": "ElfGirl Button 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1075": {
+      "name": "ElfGirl Button 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1076": {
+      "name": "ElfGirl Button 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 2.9",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1077": {
+      "name": "ElfGirl Button 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 2.9",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1078": {
+      "name": "ElfGirl Button 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 2.9",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1079": {
+      "name": "ElfGirl Button 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1080": {
+      "name": "ElfGirl Button 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 3.6",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1081": {
+      "name": "ElfGirl Button 12",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 2.9",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1082": {
+      "name": "ElfGirl Button 13",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "layer_height": "0.16",
+        "sparse_infill_density": "10%"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (14 mm2) / tall ratio 2.9",
+        "brim_width": "tip/peel risk",
+        "layer_height": "multi-filament plate: prime tower needs one layer height",
+        "sparse_infill_density": "user answer"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "X2D aux fan OFF (first_x_layer_fan_speed, first_x_layer_optional_fan_speed, additional_cooling_fan_speed, optional_cooling_fan_speed=0): user rule, aux cooling causes issues"
+  ],
+  "ask": []
+}

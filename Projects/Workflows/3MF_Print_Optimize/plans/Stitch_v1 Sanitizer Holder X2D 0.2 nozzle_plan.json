@@ -1,0 +1,106 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_u43x3qe6\\1_converted.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "functional",
+  "printer": "Bambu Lab X2D",
+  "global": {
+    "reduce_crossing_wall": "1",
+    "nozzle_temperature": [
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210"
+    ],
+    "filament_tower_interface_print_temp": [
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210",
+      "210"
+    ]
+  },
+  "objects": {
+    "12": {
+      "name": "Stitch_v1 Sanitizer Holder - Face",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "ironing_type": "top",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "ironing_type": "keychain/plaque: iron the art tops flat (Spurs v4 tops came out rough)",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": [
+        "keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings"
+      ]
+    },
+    "13": {
+      "name": "Stitch_v1 Sanitizer Holder - Casing",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "sparse_infill_pattern": "gyroid: isotropic, quiet"
+      },
+      "flags": []
+    }
+  },
+  "notes": [
+    "reduce_crossing_wall=1: keychain/plaque, travel around raised art instead of over it",
+    "nozzle_temperature capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing",
+    "filament_tower_interface_print_temp capped PLA 210 / PETG 240: keychain/plaque, less ooze and stringing"
+  ],
+  "ask": []
+}

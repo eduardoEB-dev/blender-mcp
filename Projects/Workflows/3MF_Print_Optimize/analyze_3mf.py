@@ -4,12 +4,13 @@
 import sys, os, json, argparse, math
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tmf_common import load, project_settings, model_settings, objects_cfg, plates, world_parts, non_manifold, eff
+from tmf_common import load, project_settings, model_settings, objects_cfg, plates, world_parts, non_manifold, eff, cooler_cup_body, x2d_fan_off
 
 ap = argparse.ArgumentParser()
 ap.add_argument("src"); ap.add_argument("--plate", default="")
 ap.add_argument("--use", default="decorative", choices=["decorative", "functional"])
 ap.add_argument("--plan", default="")
+ap.add_argument("--name", default="", help="original file path (cup rules) when src is a temp copy")
 a = ap.parse_args()
 
 z, _ = load(a.src)
@@ -172,8 +173,12 @@ for pn, pname, ids in pls_sel:
             print("     keychain/plaque: flat body, %s on top" % ("%d colour part(s)" % r["art"] if r["art"] else "painted art"))
             want("ironing_type", "top", "keychain/plaque: iron the art tops flat (Spurs v4 tops came out rough)")
             flag.append("keychain/plaque: nozzle temp capped (PLA 210 / PETG 240), avoid crossing walls on; dry filament if it strings")
+        cupbody = cooler_cup_body(a.name or a.src, name)
+        G = lambda k: eff(k, {}, cfg)                                 # profile value (no object override)
         if cur > lh_max:
             want("layer_height", "%g" % min(0.12, lh_max), "%g is above the %s nozzle max %g" % (cur, nozzle, lh_max))
+        elif cupbody:
+            want("layer_height", G("layer_height"), "Cooler Cup body: keep profile layer (0.12 = 10h vs 6h at 0.16 HQ)")
         elif r["plaque"]:
             if float(nozzle) >= 0.4 and cur < 0.16:
                 want("layer_height", "0.16", "keychain/plaque: thin art = few layers; 0.12 only adds colour swaps and ooze")
@@ -190,9 +195,12 @@ for pn, pname, ids in pls_sel:
             want("top_surface_pattern", "concentric", "round tops: concentric follows the outline")
         # walls / infill by use
         wl = 4 if a.use == "functional" else 3
-        if int(E("wall_loops") or 2) < wl:
+        if cupbody:
+            want("wall_loops", G("wall_loops"), "Cooler Cup body: profile walls (4 walls + 15% = slow, not needed)")
+            want("sparse_infill_density", G("sparse_infill_density"), "Cooler Cup body: profile infill")
+        elif int(E("wall_loops") or 2) < wl:
             want("wall_loops", wl, "%s part: stronger/more even walls" % a.use)
-        if a.use == "functional":
+        if a.use == "functional" and not cupbody:
             if float(str(E("sparse_infill_density") or "15").rstrip("%")) < 15:
                 want("sparse_infill_density", "15%", "functional: keep >=15%")
             want("sparse_infill_pattern", "gyroid", "gyroid: isotropic, quiet")
@@ -292,6 +300,10 @@ if any_plaque:
 if any_support and str(eff("support_top_z_distance", {}, cfg)) != "0.275":
     plan["global"]["support_top_z_distance"] = "0.275"
     plan["notes"].append("support_top_z_distance=0.275: user preference, easier support removal")
+fan = x2d_fan_off(cfg)    # file-wide printer rule, any scope; user may re-enable with --global "<key>=<pct>"
+if fan:
+    plan["global"].update(fan)
+    plan["notes"].append("X2D aux fan OFF (%s=0): user rule, aux cooling causes issues" % ", ".join(fan))
 plan["ask"] = ask
 out = a.plan or os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans",
                              os.path.splitext(os.path.basename(a.src))[0] + "_plan.json")
