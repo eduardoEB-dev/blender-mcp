@@ -36,6 +36,70 @@ A watertight, manifold repair is **not** finished if the surface looks jagged, c
 - **Gate:** report surface quality as PASS / FAIL / UNVERIFIED next to the topology result. FAIL → move the boundary, widen the patch or change spacing, within the retry limits. Never smooth over intentional details, texture or hard edges to get a pass.
 - Stop at the preview before saving or expanding to the rest of the model. Once the representative area is approved, carry the same method across related surfaces using the original fit references. For multipart prints, recheck the assembled fit before exporting.
 
+## Runbook: run the tool (any agent, including a local model)
+
+The tool `G:\Blender\blender-mcp\Reusable\resurface\rs_build.py` (with `rs_core.py` beside it) does the rebuild above without writing new scripts. It runs headless with one file load. It selects the patch, lays an evenly spaced mesh at `--spacing`, fairs it with the surrounding rings held so the slope stays continuous at the seam, then prints the gates. Tested on the V5 Olaf (2026-11-29): the nose dome (closed part, `coarse`), and the body around the left arm (seal + recut + sphere touch-up).
+
+Run it from the blend's folder. The short Blender path avoids quoting. Keep the `| findstr` part. Close the blend in Blender before a real run.
+
+```
+C:\PROGRA~1\BLENDE~1\BLENDE~1.1\blender.exe -b <blend> --python G:\Blender\blender-mcp\Reusable\resurface\rs_build.py -- --object <name> --patch <spec> --spacing <mm> --fidelity <f> [--mates <A,B>] --expect-faces <faces now> [options] [--renders <folder>] [--dry] 2>&1 | findstr "PATCH PARAM BUILD SHAPE SURF WHERE TOPO FIT STAGE1 RECUT GATES DRY WROTE PASS FAIL Traceback Error"
+```
+
+Patch specs (`--patch`):
+
+| Spec | Selects | Use for |
+|---|---|---|
+| `group:RS_patch` | Faces of the vertex group `RS_patch` (the user saves an Edit Mode selection). | Any defect the user marks. Most reliable. |
+| `coarse:<mm>` | Everything outside the largest region of fine triangles (fine = longest edge below `<mm>`). | A coarse area inside finer mesh. Nose: `coarse:0.8`. |
+| `near:<part>:<seat_mm>:<width_mm>` | Faces up to `width` mm from a mating part, except its contact seat (closer than `seat` mm), which is protected. | A rough strip beside a part whose seat is clean. |
+| `seal:<part>:<width_mm>` | Everything up to `width` mm from a part, seat included. Use with `--fidelity 0`: the area is filled as if the part were not there. | A rough seat or socket: seal, then `--recut <part>`. |
+| `sphere:<x>,<y>,<z>,<r>` | Faces within `r` mm of a world point. | Small touch-ups at a `WHERE` location. |
+
+Options:
+
+| Option | Meaning |
+|---|---|
+| `--spacing` | Triangle size in mm. Match the finest neighbouring mesh and the smallest feature to keep (nose 0.45, body 0.6). |
+| `--fidelity` | How hard the fit holds the old surface (spikes are ignored automatically). 0.3 is the default for repairs; 0 = pure fill (seal). |
+| `--grow` | Rings added around the patch so the seam lands in clean mesh (default 1; seal 2). |
+| `--max-tilt <deg>` | `near`/`seal`: leave out faces that turn away from the patch, such as the underside of a head above an arm (arm: 60). |
+| `--protect <part>:<mm>` | Keep faces closer than `mm` to a part out of the patch (touch-ups next to a seat: 0.3). |
+| `--recut <part>` | After building, Boolean-difference the part from the object (Manifold solver; `--recut-solver EXACT` as a fallback) and gate the result: cut line, seat contact, the part inside the body, visible surface. The part never moves. |
+| `--mates` | Neighbouring parts for the fit gate. Without them, fit is UNVERIFIED. |
+| `--expect-faces` | Current face count. The tool refuses to run on an object that was already changed. |
+| `--dry` | Builds in memory, prints the gates, writes flat-shaded before/after renders to `--renders`, and saves nothing. This is the preview. `--hide <A,B>` hides parts in the renders; `--look x,y,z,size` adds two close-ups. |
+
+Without `--dry`, the tool saves only if no gate FAILs: it moves `<blend>` to `<blend>1`, then saves over `<blend>`. The object keeps its name, transform and collections; its mesh is replaced. The output is deterministic, so dry and real runs print the same numbers.
+
+Output lines:
+- `PATCH`: faces, boundary loops (`smooth`, or `crease` when the loop borders a protected seat) and protected faces. Check that the patch covers the defect and none of the protected features.
+- `PARAM`: how the patch was laid out: `tutte` (clean disk or ring), `loft` (ring with tunnels in the old mesh), `plane` or `circle` (disk with tunnels; `circle` only for fills). `euler` is the patch topology (1 = disk, 0 = ring).
+- `SHAPE`: distance from the original surface (p95, max, mean signed), bbox and volume change. In seal mode it is information only.
+- `SURF`: angle between neighbouring faces and bump, patch against the reference band (6 rings outside the patch). `seam` = edges along the patch boundary.
+- `WHERE`: world positions of folds or bumps. Use them for a `sphere:` touch-up.
+- `TOPO`: non-manifold edges, degenerate faces, smallest angle, winding errors, self-intersections.
+- `FIT`: per mate, overlaps and smallest gap before -> after. With `--recut`: seat contact area, cutter vertices inside the body, and whether the part moved.
+- `STAGE1`: gates of the fill before the recut. FAIL here is normal; the final `GATES` line decides.
+- `RECUT`: face count after the Boolean, and the cut line zigzag (length / smoothed length, 1.0 = clean) with the seat edge angle.
+- `GATES`: PASS / FAIL / UNVERIFIED for shape (p95 change and bbox within `--tol`, default 0.3), surface (within 1.25x the band, seam 1.5x; after a recut also zigzag at most 1.15), topology (nothing new, smallest angle above 5 degrees; after a recut no more self-intersections than before) and fit.
+
+Steps:
+1. Get the object, the defect area (screenshot or `RS_patch` group), the protected features and the mating parts from the user. Ask about anything unclear, including small features inside the area (a key or tab) that a seal would remove.
+2. Run with `--dry --renders Projects\<Name>\Renders\<date>_<topic>`. Report the output lines and the render folder, then stop. The user approves the look.
+3. Run the same command without `--dry` and `--renders`. Expect the same `GATES` line, then `WROTE <blend> (previous -> <blend>1) faces <before>-><after>` and `PASS`.
+
+Rough seat around a glued part (arm, ear, tongue): seal, recut, touch up.
+1. `--patch seal:<part>:8 --grow 2 --max-tilt 60 --spacing 0.6 --fidelity 0 --recut <part>`. Expect a clean cut line (zigzag near 1.1) and 0 cutter vertices inside the body.
+2. Check the dry run with `--hide <part>` too, and look for bumps at the edge of the fill. For each one, `--patch sphere:<x>,<y>,<z>,5 --grow 2 --protect <part>:0.3 --spacing 0.6 --fidelity 0.3 --mates <part>`.
+
+When something fails:
+- `FAIL patch: boundary not simple` or `has N loops`: the patch touches a hole or wraps around the part. Use an `RS_patch` group with one clean boundary, or change the width.
+- `FAIL patch has tunnels ... folds over when projected`: use seal mode (fidelity 0) or a smaller patch.
+- `FAIL faces X != expected Y`: already changed, or the wrong file. Stop and report.
+- Surface FAIL: read `WHERE`, then try `--grow 2`, a different width, or a `sphere:` touch-up. Shape FAIL: raise `--fidelity`. Topology FAIL: change `--spacing` by about 10%. Fit FAIL: stop and ask the user.
+- Textured areas (fur, stitching): the tool smooths them flat, so keep them out of the patch.
+
 ## Copy and paste prompt
 
 > Use the **Rebuild Jagged Surfaces** workflow in `Projects/Workflows/Rebuild Jagged Surfaces/Project.md`. Work on **[mesh name]** in the current Blender file. The attached screenshot marks **[the jagged area]**. Preserve **[silhouette or intentional details]** and the current fit with **[mating parts]**.
@@ -45,3 +109,7 @@ A watertight, manifold repair is **not** finished if the surface looks jagged, c
 ## Worked example
 
 The [V5 EyeL scripts](../../SnoopyCandle/Scripts/eyeL_smooth_work/) illustrate the method. `field.py` samples the face in an eye-aligned frame, masks the fittings, and fits a constrained height field. `rebuild_s.py` uses the fitted field to replace the jagged triangles and feather the patch into the original cheek. `fitw.py` illustrates how to include object transforms when checking assembled fit. These scripts use the Olaf scene, named parts, and temporary intermediate files. Use them as a reference for adapting the workflow to a new mesh.
+
+The V5 nose (2026-11-29) was resurfaced with the runbook tool: `--object _TMP_V5_PlushNose_BackSmooth --patch coarse:0.8 --spacing 0.45 --fidelity 0.3 --mates _TMP_Head_V5_EarLSealed,V5_GlueKey12,V5_GlueKey13`. The faceted dome (2,341 faces, 1.3 mm) became about 13k faces at 0.5 mm; the rebuilt band, flat back and key pockets were kept. All gates passed: maximum change 0.05 mm, head and key fit unchanged, angle p95 3.7 degrees against 6.0 in the band. Renders: `SnoopyCandle/Renders/2026-11-29_nose-resurface/`.
+
+The V5 left arm seat (2026-11-29) was rebuilt with seal, recut and one touch-up on `_TMP_Head_V5_EarLSealed`: `--patch seal:V5_PlushArmL:8 --grow 2 --max-tilt 60 --spacing 0.6 --fidelity 0 --recut V5_PlushArmL`, then `--patch sphere:374,4.5,97.5,5 --grow 2 --protect V5_PlushArmL:0.3 --fidelity 0.3`. The cut line went from zigzag 1.54 to 1.10, the seat edge from a ragged 8 degrees to a clean 71, the arm no longer reaches inside the body, and rough vertices near the arm fell from 1,097 to 40. An old arm guide tab inside the seat was removed with the user's approval. Renders: `SnoopyCandle/Renders/2026-11-29_armL-seal-recut/`.
