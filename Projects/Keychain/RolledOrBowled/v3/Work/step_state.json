@@ -1,0 +1,53 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowled",
+  "design": "RolledOrBowled",
+  "args": "--outline Orange --thicken Brown=0.3",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v3",
+  "name": "RolledOrBowled",
+  "printers": "P1S"
+ },
+ "i": 6,
+ "tries": 0,
+ "prev": {
+  "n": 6,
+  "id": "report",
+  "title": "Report back",
+  "result": "DONE",
+  "lines": [
+   "report sent"
+  ]
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "yes, build pelase (to: build v3 for P1S with --thicken Brown=0.3, same size, no border as v2)"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "set: RolledOrBowled, colors White #FDF7E1, Brown #361103, Orange #FF5C00, outline/base Orange",
+   "art: 40.00 x 40.00 mm (scale 0.01111 mm/px, SVG size)",
+   "thicken: Brown thin lines +0.3 mm (304.3 -> 535.4 mm2)",
+   "keychain: 40.00 x 47.25 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (20.00, 43.25), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Brown 2.4%, White 0.5%, Orange 2.9%",
+   "0.2 nozzle: no (Orange 2.9% <= 10%)",
+   "probes OK: 5"
+  ],
+  "build": [
+   "thicken: Brown thin lines +0.3 mm (304.3 -> 535.4 mm2)",
+   "keychain: 40.00 x 47.25 mm, plate 3 + relief 1 = 4.0 mm",
+   "0.2 nozzle: no (Orange 2.9% <= 10%)",
+   "RolledOrBowled Keychain P1S.3mf: IRONING OK, 3MF validation PASS: 4 mesh(es)",
+   "RolledOrBowled Keychain P1S.3mf: check_3mf RESULT: PASS (0 FAIL, 0 WARN)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v3\\RolledOrBowled Keychain P1S.3mf",
+   "filaments: 1=Orange #FF5C00, 2=White #FDF7E1, 3=Brown #361103",
+   "probes OK: 5"
+  ]
+ }
+}
