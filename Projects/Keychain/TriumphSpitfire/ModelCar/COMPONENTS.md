@@ -15,22 +15,22 @@ Source bounds (MASTER frame, mm, FRONT=−Y, +X=car left) filled by Qwen Q6 — 
 | B1 | Body shell (hood, fenders, doors, quarters, trunk, arches) | 1 | – | red | whole car minus wheels/interior/glass/bumpers | keys to CH1, IN1; windshield seat | Q-series, decisions | Codex C2 | Pending |
 | CH1 | Chassis / bottom plate | 1 | – | black | z 0…~10 underside | axle sockets, keys to B1 | B1, W2 | Codex | Pending |
 | IN1 | Interior tub / floor | 1 | – | black | cockpit | keys to B1/CH1, seat/dash seats | B1 | Codex | Pending |
-| IN2 | Seats L / R | 2 | – | black | Q6 | pins into IN1 | IN1 | Codex/Qwen | Pending |
-| IN3 | Dashboard | 1 | – | black | Q6 | glue ledge in B1/IN1 | B1 | Codex | Pending |
+| IN2 | Seats L / R | 2 | – | black | y −25..−12 / z 44..56 (EST) | pins into IN1 | IN1 | Codex/Qwen | Pending |
+| IN3 | Dashboard | 1 | – | black | y −16..0 / z 48..56 (EST) | glue ledge in B1/IN1 | B1 | Codex | Pending |
 | IN4 | Steering wheel (+column) | 1 | – | black | x 10–30, y −5..0, z 40–55 (symmetry hotspot) | pin into IN3 | IN3 | Codex | Pending |
-| IN5 | Centre console | 1 | – | black | Q6 | merge into IN1 if small | IN1 | – | Pending |
-| IN6 | Folded roof bundle | 1 | – | black | Q6 | glue on rear deck, 2 pins | B1 | Codex | Pending |
+| IN5 | Centre console | 1 | – | black | x −5..5, y −20..−8, z 46..56 (EST) | merge into IN1 if small | IN1 | – | Pending |
+| IN6 | Folded roof bundle | 1 | – | black | y 10..40, z 58..70 (EST) | glue on rear deck, 2 pins | B1 | Codex | Pending |
 | G1 | Windshield frame | 1 | – | red | top z 77.6, y≈−26..0 (EST) | ledge + PET insert, pins to B1 | B1, sheet thickness | Codex | Pending (0.5 PET provisional) |
 | G2 | Windshield insert template | 1 | – | – (PET) | – | – | G1 | Codex | Pending |
-| T1 | Front bumper | 1 | – | silver | y −120… (Q6) | 2 pins | B1 | Codex/Qwen | Pending |
-| T2 | Rear bumper | 1 | – | silver | …+120 (Q6) | 2 pins | B1 | Codex/Qwen | Pending |
-| T3 | Bumper guards | 2–4 | – | black | Q6 | glue on T1/T2 | T1, T2 | – | Pending |
-| T4 | Grille | 1 | – | silver/black | Q6 | recess in B1 | B1 | – | Pending |
-| T5 | Mirror(s) | 1–2 | – | silver | Q6 | pin | B1 | – | Pending |
-| T6 | Door handles (remove extra front one) | 2 | – | silver | Q6 | recess / paint | B1 | – | Pending |
-| L1 | Headlights | 2 | – | headlight white | Q6 | recessed insert | B1 | – | Pending |
-| L2 | Front indicators / side markers | 2–4 | – | amber | Q6 | recessed insert (or combine) | B1 | – | Pending |
-| L3 | Tail lights | 2 | – | red/amber | Q6 | recessed insert | B1 | – | Pending |
+| T1 | Front bumper | 1 | – | silver | y −120…−105 (EST) | 2 pins | B1 | Codex/Qwen | Pending |
+| T2 | Rear bumper | 1 | – | silver | …+120 (EST) | 2 pins | B1 | Codex/Qwen | Pending |
+| T3 | Bumper guards | 2–4 | – | black | not found (present:false, Q6) | glue on T1/T2 | T1, T2 | – | Pending |
+| T4 | Grille | 1 | – | silver/black | y −118..−108, z 25..42 (EST) | recess in B1 | B1 | – | Pending |
+| T5 | Mirror(s) | 1–2 | – | silver | x ±(18..26), y −5..10, z 50..58 (EST) | pin | B1 | – | Pending |
+| T6 | Door handles (remove extra front one) | 2 | – | silver | x ±(10..30), y −10..−2, z 40..50 (EST; bilateral, L-dominant D1) | recess / paint | B1 | – | Pending |
+| L1 | Headlights | 2 | – | headlight white | x ±(15..25), y −115..−108, z 38..48 (EST) | recessed insert | B1 | – | Pending |
+| L2 | Front indicators / side markers | 2–4 | – | amber | not found (present:false, Q6) | recessed insert (or combine) | B1 | – | Pending |
+| L3 | Tail lights | 2 | – | red/amber | x ±(15..25), y 108..120, z 40..50 (EST) | recessed insert | B1 | – | Pending |
 
 ## Print queue (one P1S)
 | # | Job | Parts | Est. h | Earliest | Export | Status |

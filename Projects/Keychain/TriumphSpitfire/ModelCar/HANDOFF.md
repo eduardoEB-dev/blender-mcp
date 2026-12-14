@@ -25,6 +25,7 @@ No one writes `Blender/Spitfire_Source.blend`. Nobody opens `Spitfire_Work_v001.
 ## Log (append: `YYYY-MM-DD HH:MM <who> <task> — result — files`)
 - 2026-12-14 Claude INIT — GLB SHA ca763dc1… verified unchanged; STL = same mesh (Assimp ×150) → unused; Source/Work_v001 blends built (front=−Y, 240.000×95.168×77.581); s01/s02 scripts tested; wheels EST (see Project.md) — `Data/`, `Renders/2026-12-14_init/`
 - 2026-12-14 Claude GIT — svg-can-opener fast-forwarded into main (525bde9), pushed, branch deleted local+remote; uncommitted local work untouched (safety copy `stash@{0}`).
+- 2026-12-14 Qwen Q-series — Q0–Q8 baseline inspection ALL PASS (Q0 SHA OK; Q1 dims 240.000×95.168×77.581, FL Ø43.732/RR Ø41.839; Q2 QA 0 errors 1 warning, 1 island; Q3 self-x 0 (windshield+doorL); Q4 16 shots, extra handle BILATERAL; Q5 24 sections, hotspot L/+X x10–30 y−10..0 z40–50; Q6 21 components, 3 absent (EST); Q7 5 defects D1–D5, D6/D7 clean; Q8 docs+commit) — `Validation/`, `Data/`, `Renders/2026-12-14_qwen-baseline/`
 
 ---
 
