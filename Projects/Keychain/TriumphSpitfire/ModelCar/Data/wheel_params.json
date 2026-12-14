@@ -3,5 +3,5 @@
  "hubcap_d":11.6,"vents":12,"socket_d":4.4,"depth":5,"pin_d":4,"pin_length":9.4,
  "half_track":38.2305,"axle_y":[-68.96,60.96],
  "source":"baseline tracks (75.492+77.430)/4. FL radial maxima transition at 5.5-6 and dish trough at 9.5, lip through ~13. Seat inset to leave 1.3 stop. Vent count stylized. OD per C1_arch. Width per brief.",
- "interface":"mm; z=OD/2. Wheel back plane |X|=half_track-width/2-stop_z. Chassis sockets coaxial at that plane opening outward, mirror wheel bore and depth, 0.4 x45 mouth. Center pin, leave 0.3 at each floor. K0 middle gaps provisional."
+ "interface":"mm; z=OD/2. Wheel back plane |X|=half_track-width/2-stop_z. D13 body pad diameter 27 from |X| 26 to 30.0305. Vertical U-slot open at Z15, depth 5 inward, width 4+2c, arch radius 2+c centered Z20-c. Pin seats Z20, 4.7 engagement each side, 0.3 end gaps. Chassis retaining tab Z15 to 17.9, width 3.7+2c, depth 4.7. Provisional c=0.20 pending K1."
 }

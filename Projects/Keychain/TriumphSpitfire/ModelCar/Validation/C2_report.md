@@ -15,3 +15,20 @@ Import five binary mm STLs separately and arrange as supplied upright, labels on
 |G8 documentation|PASS|
 
 Scripts/c2_slot.py and c2_check_slot.py use headless Blender 5.1 factory startup. Validation/C2_K1.json and C2_K1_QA.json record checks. B1 and dependent parts pending.
+
+## B1 blocked before cutting | K1 release d47babf
+
+D13 updated in Data/wheel_params.json (interface only). Source SHA verified. Read-only check via python -I Scripts/c2_preflight.py. Validation/C2_preflight.json lists first-hit side rays sampled every 0.05 mm at the old axle Y. Each hit is [outward X, Y, Z, distance inside axial cutter limit, distance inside old radial limit] in mm. No outboard cap can protect points already inside the inboard cutter.
+
+|Wheel|Visible outward X|Z|Inboard end X|Old cutter top Z|
+|---|---:|---:|---:|---:|
+|FL|44.8952|44.30|45.559|44.977|
+|FR|44.5583|44.20|45.126|44.759|
+|RL|45.9285|41.50|46.447|42.154|
+|RR|45.6623|41.55|45.955|42.140|
+
+G4 visible lip preservation FAIL for specified tool envelope. Proposed change is to limit the old tire sweep throughout the well against the actual arch skin. Preserve D13, D14 and the 40 mm tire, then retest insertion.
+
+G5c FAIL as dimensioned. Floor Z18 minus bottom Z15 leaves 3.0. Downward 3.1 pockets end at 14.9. At least 1.3 extra material is required for 1.2 residual wall. Proposed hidden 1.5 mm local bosses seated in matching recesses with key split plane shifted accordingly. Keep chassis center key outside cockpit footprint.
+
+B1, CH1 and IN1 blocked pending decision. IN6 and trim pending. Remaining assembly, plate, QA and physical gates UNVERIFIED. No B1 binary release.
