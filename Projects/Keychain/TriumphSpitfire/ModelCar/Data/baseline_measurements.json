@@ -1,0 +1,934 @@
+{
+ "source": {
+  "glb": "GLB/Spitfire v1.glb",
+  "sha256": "ca763dc1206122f34847bfe12dbe92621346cd7df96e586c7001c94acd089725",
+  "verts": 1235580,
+  "tris": 2471392
+ },
+ "frame": "mm; Z up; ground z=0 = mesh min z; x=0 centerline; FRONT=-Y; +X = car left (LHD driver side)",
+ "bounds_min": [
+  -47.584,
+  -120.0,
+  0.0
+ ],
+ "bounds_max": [
+  47.584,
+  120.0,
+  77.581
+ ],
+ "dims_LxWxH": [
+  240.0,
+  95.168,
+  77.581
+ ],
+ "extreme_points": {
+  "front_most(-Y)": [
+   -18.947,
+   -120.0,
+   24.93
+  ],
+  "rear_most(+Y)": [
+   0.823,
+   120.0,
+   31.798
+  ],
+  "left_most(+X)": [
+   47.584,
+   -6.566,
+   56.347
+  ],
+  "right_most(-X)": [
+   -47.584,
+   -8.597,
+   54.316
+  ],
+  "top(+Z)": [
+   -0.491,
+   -7.582,
+   77.581
+  ]
+ },
+ "symmetry_mirrorX_vertex_dist": {
+  "p50": 0.234,
+  "p95": 0.658,
+  "p99": 8.345,
+  "max": 12.744,
+  "method": "every 20th vertex mirrored in X, NN distance to mesh vertices"
+ },
+ "wheels": {
+  "front_left": {
+   "center_xyz": [
+    38.046,
+    -68.971,
+    22.811
+   ],
+   "tire_radius": 21.866,
+   "tire_bottom_z": 0.944,
+   "tire_diameter": 43.732,
+   "chord_fit_R_spread": [
+    20.664,
+    32.688
+   ],
+   "tread_x_span": [
+    30.733,
+    45.359
+   ],
+   "tire_width": 14.626,
+   "contact_patch": {
+    "n": 442,
+    "y_span": [
+     -73.792,
+     -64.676
+    ],
+    "x_span": [
+     34.69,
+     43.41
+    ]
+   },
+   "arch": {
+    "tire_outer_r_above_axle": 33.126,
+    "arch_inner_r": 33.136,
+    "radial_air_gap": 0.01,
+    "method": "largest gap in sorted YZ radii of verts above axle within tire x span"
+   },
+   "arch_lip": {
+    "outer_arch_lip_min_r": 18.817,
+    "lip_gap_to_tire_R": -3.049,
+    "method": "verts above axle, outboard of tire outer face +0.2 mm (body arch lip), min YZ radius from axle"
+   },
+   "outer_face_profile_r_vs_maxOutwardX": [
+    [
+     0.0,
+     44.56
+    ],
+    [
+     0.5,
+     45.075
+    ],
+    [
+     1.0,
+     45.086
+    ],
+    [
+     1.5,
+     45.105
+    ],
+    [
+     2.0,
+     45.116
+    ],
+    [
+     2.5,
+     45.243
+    ],
+    [
+     3.0,
+     45.318
+    ],
+    [
+     3.5,
+     45.28
+    ],
+    [
+     4.0,
+     45.232
+    ],
+    [
+     4.5,
+     45.295
+    ],
+    [
+     5.0,
+     45.385
+    ],
+    [
+     5.5,
+     45.355
+    ],
+    [
+     6.0,
+     44.978
+    ],
+    [
+     6.5,
+     44.362
+    ],
+    [
+     7.0,
+     44.351
+    ],
+    [
+     7.5,
+     43.914
+    ],
+    [
+     8.0,
+     43.955
+    ],
+    [
+     8.5,
+     43.966
+    ],
+    [
+     9.0,
+     43.869
+    ],
+    [
+     9.5,
+     43.56
+    ],
+    [
+     10.0,
+     44.709
+    ],
+    [
+     10.5,
+     44.788
+    ],
+    [
+     11.0,
+     44.776
+    ],
+    [
+     11.5,
+     45.008
+    ],
+    [
+     12.0,
+     45.101
+    ],
+    [
+     12.5,
+     45.098
+    ],
+    [
+     13.0,
+     45.064
+    ],
+    [
+     13.5,
+     45.266
+    ],
+    [
+     14.0,
+     45.404
+    ],
+    [
+     14.5,
+     45.475
+    ],
+    [
+     15.0,
+     45.516
+    ],
+    [
+     15.5,
+     45.531
+    ],
+    [
+     16.0,
+     45.549
+    ],
+    [
+     16.5,
+     45.553
+    ],
+    [
+     17.0,
+     45.549
+    ],
+    [
+     17.5,
+     45.523
+    ],
+    [
+     18.0,
+     45.475
+    ],
+    [
+     18.5,
+     45.363
+    ],
+    [
+     19.0,
+     45.228
+    ],
+    [
+     19.5,
+     45.071
+    ],
+    [
+     20.0,
+     44.84
+    ],
+    [
+     20.5,
+     44.549
+    ],
+    [
+     21.0,
+     44.209
+    ],
+    [
+     21.5,
+     43.795
+    ]
+   ],
+   "method": "R from low-slice chord fit (z 0.6-7 mm, assumes round tire, contact=ground); center z = R; width = x span of lower-half tread band; arch gap = nearest vertex above axle beyond R+0.3 within tire x span (ESTIMATE, single mesh: may hit inner tire/fender geometry)"
+  },
+  "front_right": {
+   "center_xyz": [
+    -37.446,
+    -68.948,
+    22.685
+   ],
+   "tire_radius": 21.774,
+   "tire_bottom_z": 0.911,
+   "tire_diameter": 43.547,
+   "chord_fit_R_spread": [
+    20.532,
+    31.459
+   ],
+   "tread_x_span": [
+    -44.926,
+    -29.965
+   ],
+   "tire_width": 14.96,
+   "contact_patch": {
+    "n": 477,
+    "y_span": [
+     -73.366,
+     -64.601
+    ],
+    "x_span": [
+     -42.753,
+     -33.965
+    ]
+   },
+   "arch": {
+    "tire_outer_r_above_axle": 28.104,
+    "arch_inner_r": 28.114,
+    "radial_air_gap": 0.011,
+    "method": "largest gap in sorted YZ radii of verts above axle within tire x span"
+   },
+   "arch_lip": {
+    "outer_arch_lip_min_r": 18.963,
+    "lip_gap_to_tire_R": -2.811,
+    "method": "verts above axle, outboard of tire outer face +0.2 mm (body arch lip), min YZ radius from axle"
+   },
+   "outer_face_profile_r_vs_maxOutwardX": [
+    [
+     0.0,
+     44.347
+    ],
+    [
+     0.5,
+     44.653
+    ],
+    [
+     1.0,
+     44.664
+    ],
+    [
+     1.5,
+     44.668
+    ],
+    [
+     2.0,
+     44.676
+    ],
+    [
+     2.5,
+     44.72
+    ],
+    [
+     3.0,
+     44.847
+    ],
+    [
+     3.5,
+     44.825
+    ],
+    [
+     4.0,
+     44.788
+    ],
+    [
+     4.5,
+     44.847
+    ],
+    [
+     5.0,
+     44.915
+    ],
+    [
+     5.5,
+     44.866
+    ],
+    [
+     6.0,
+     44.452
+    ],
+    [
+     6.5,
+     43.899
+    ],
+    [
+     7.0,
+     43.858
+    ],
+    [
+     7.5,
+     43.466
+    ],
+    [
+     8.0,
+     43.515
+    ],
+    [
+     8.5,
+     43.511
+    ],
+    [
+     9.0,
+     43.335
+    ],
+    [
+     9.5,
+     43.104
+    ],
+    [
+     10.0,
+     44.231
+    ],
+    [
+     10.5,
+     44.362
+    ],
+    [
+     11.0,
+     44.362
+    ],
+    [
+     11.5,
+     44.575
+    ],
+    [
+     12.0,
+     44.683
+    ],
+    [
+     12.5,
+     44.668
+    ],
+    [
+     13.0,
+     44.612
+    ],
+    [
+     13.5,
+     44.806
+    ],
+    [
+     14.0,
+     44.952
+    ],
+    [
+     14.5,
+     45.027
+    ],
+    [
+     15.0,
+     45.064
+    ],
+    [
+     15.5,
+     45.086
+    ],
+    [
+     16.0,
+     45.09
+    ],
+    [
+     16.5,
+     45.101
+    ],
+    [
+     17.0,
+     45.098
+    ],
+    [
+     17.5,
+     45.053
+    ],
+    [
+     18.0,
+     45.004
+    ],
+    [
+     18.5,
+     44.926
+    ],
+    [
+     19.0,
+     44.769
+    ],
+    [
+     19.5,
+     44.59
+    ],
+    [
+     20.0,
+     44.351
+    ],
+    [
+     20.5,
+     44.045
+    ],
+    [
+     21.0,
+     43.735
+    ],
+    [
+     21.5,
+     43.16
+    ]
+   ],
+   "method": "R from low-slice chord fit (z 0.6-7 mm, assumes round tire, contact=ground); center z = R; width = x span of lower-half tread band; arch gap = nearest vertex above axle beyond R+0.3 within tire x span (ESTIMATE, single mesh: may hit inner tire/fender geometry)"
+  },
+  "rear_left": {
+   "center_xyz": [
+    38.955,
+    60.976,
+    20.94
+   ],
+   "tire_radius": 20.914,
+   "tire_bottom_z": 0.026,
+   "tire_diameter": 41.828,
+   "chord_fit_R_spread": [
+    20.119,
+    29.365
+   ],
+   "tread_x_span": [
+    31.662,
+    46.247
+   ],
+   "tire_width": 14.585,
+   "contact_patch": {
+    "n": 415,
+    "y_span": [
+     56.086,
+     64.623
+    ],
+    "x_span": [
+     35.66,
+     44.358
+    ]
+   },
+   "arch": {
+    "tire_outer_r_above_axle": 31.637,
+    "arch_inner_r": 31.647,
+    "radial_air_gap": 0.011,
+    "method": "largest gap in sorted YZ radii of verts above axle within tire x span"
+   },
+   "arch_lip": {
+    "outer_arch_lip_min_r": 21.307,
+    "lip_gap_to_tire_R": 0.393,
+    "method": "verts above axle, outboard of tire outer face +0.2 mm (body arch lip), min YZ radius from axle"
+   },
+   "outer_face_profile_r_vs_maxOutwardX": [
+    [
+     0.0,
+     45.833
+    ],
+    [
+     0.5,
+     45.863
+    ],
+    [
+     1.0,
+     45.878
+    ],
+    [
+     1.5,
+     45.904
+    ],
+    [
+     2.0,
+     45.904
+    ],
+    [
+     2.5,
+     45.71
+    ],
+    [
+     3.0,
+     46.061
+    ],
+    [
+     3.5,
+     46.251
+    ],
+    [
+     4.0,
+     46.247
+    ],
+    [
+     4.5,
+     46.102
+    ],
+    [
+     5.0,
+     45.643
+    ],
+    [
+     5.5,
+     45.15
+    ],
+    [
+     6.0,
+     45.09
+    ],
+    [
+     6.5,
+     44.758
+    ],
+    [
+     7.0,
+     44.814
+    ],
+    [
+     7.5,
+     44.821
+    ],
+    [
+     8.0,
+     44.706
+    ],
+    [
+     8.5,
+     44.448
+    ],
+    [
+     9.0,
+     44.138
+    ],
+    [
+     9.5,
+     43.839
+    ],
+    [
+     10.0,
+     44.205
+    ],
+    [
+     10.5,
+     45.441
+    ],
+    [
+     11.0,
+     45.624
+    ],
+    [
+     11.5,
+     45.624
+    ],
+    [
+     12.0,
+     45.874
+    ],
+    [
+     12.5,
+     45.952
+    ],
+    [
+     13.0,
+     45.96
+    ],
+    [
+     13.5,
+     45.844
+    ],
+    [
+     14.0,
+     46.057
+    ],
+    [
+     14.5,
+     46.21
+    ],
+    [
+     15.0,
+     46.333
+    ],
+    [
+     15.5,
+     46.415
+    ],
+    [
+     16.0,
+     46.434
+    ],
+    [
+     16.5,
+     46.434
+    ],
+    [
+     17.0,
+     46.4
+    ],
+    [
+     17.5,
+     46.307
+    ],
+    [
+     18.0,
+     46.184
+    ],
+    [
+     18.5,
+     46.031
+    ],
+    [
+     19.0,
+     45.792
+    ],
+    [
+     19.5,
+     45.497
+    ],
+    [
+     20.0,
+     45.15
+    ],
+    [
+     20.5,
+     44.758
+    ]
+   ],
+   "method": "R from low-slice chord fit (z 0.6-7 mm, assumes round tire, contact=ground); center z = R; width = x span of lower-half tread band; arch gap = nearest vertex above axle beyond R+0.3 within tire x span (ESTIMATE, single mesh: may hit inner tire/fender geometry)"
+  },
+  "rear_right": {
+   "center_xyz": [
+    -38.475,
+    60.952,
+    20.92
+   ],
+   "tire_radius": 20.92,
+   "tire_bottom_z": 0.0,
+   "tire_diameter": 41.839,
+   "chord_fit_R_spread": [
+    20.196,
+    30.515
+   ],
+   "tread_x_span": [
+    -45.755,
+    -31.196
+   ],
+   "tire_width": 14.559,
+   "contact_patch": {
+    "n": 421,
+    "y_span": [
+     56.164,
+     65.019
+    ],
+    "x_span": [
+     -43.795,
+     -35.194
+    ]
+   },
+   "arch": {
+    "tire_outer_r_above_axle": 27.574,
+    "arch_inner_r": 27.586,
+    "radial_air_gap": 0.012,
+    "method": "largest gap in sorted YZ radii of verts above axle within tire x span"
+   },
+   "arch_lip": {
+    "outer_arch_lip_min_r": 21.076,
+    "lip_gap_to_tire_R": 0.157,
+    "method": "verts above axle, outboard of tire outer face +0.2 mm (body arch lip), min YZ radius from axle"
+   },
+   "outer_face_profile_r_vs_maxOutwardX": [
+    [
+     0.0,
+     45.348
+    ],
+    [
+     0.5,
+     45.374
+    ],
+    [
+     1.0,
+     45.392
+    ],
+    [
+     1.5,
+     45.434
+    ],
+    [
+     2.0,
+     45.441
+    ],
+    [
+     2.5,
+     45.236
+    ],
+    [
+     3.0,
+     45.669
+    ],
+    [
+     3.5,
+     45.777
+    ],
+    [
+     4.0,
+     45.769
+    ],
+    [
+     4.5,
+     45.628
+    ],
+    [
+     5.0,
+     45.213
+    ],
+    [
+     5.5,
+     44.694
+    ],
+    [
+     6.0,
+     44.623
+    ],
+    [
+     6.5,
+     44.269
+    ],
+    [
+     7.0,
+     44.343
+    ],
+    [
+     7.5,
+     44.343
+    ],
+    [
+     8.0,
+     44.235
+    ],
+    [
+     8.5,
+     43.966
+    ],
+    [
+     9.0,
+     43.653
+    ],
+    [
+     9.5,
+     43.369
+    ],
+    [
+     10.0,
+     43.795
+    ],
+    [
+     10.5,
+     45.086
+    ],
+    [
+     11.0,
+     45.127
+    ],
+    [
+     11.5,
+     45.116
+    ],
+    [
+     12.0,
+     45.359
+    ],
+    [
+     12.5,
+     45.456
+    ],
+    [
+     13.0,
+     45.437
+    ],
+    [
+     13.5,
+     45.351
+    ],
+    [
+     14.0,
+     45.575
+    ],
+    [
+     14.5,
+     45.702
+    ],
+    [
+     15.0,
+     45.859
+    ],
+    [
+     15.5,
+     45.934
+    ],
+    [
+     16.0,
+     45.952
+    ],
+    [
+     16.5,
+     45.949
+    ],
+    [
+     17.0,
+     45.904
+    ],
+    [
+     17.5,
+     45.818
+    ],
+    [
+     18.0,
+     45.676
+    ],
+    [
+     18.5,
+     45.493
+    ],
+    [
+     19.0,
+     45.303
+    ],
+    [
+     19.5,
+     44.997
+    ],
+    [
+     20.0,
+     44.687
+    ],
+    [
+     20.5,
+     44.258
+    ]
+   ],
+   "method": "R from low-slice chord fit (z 0.6-7 mm, assumes round tire, contact=ground); center z = R; width = x span of lower-half tread band; arch gap = nearest vertex above axle beyond R+0.3 within tire x span (ESTIMATE, single mesh: may hit inner tire/fender geometry)"
+  }
+ },
+ "wheelbase_left": 129.947,
+ "wheelbase_right": 129.9,
+ "track_front_tire_centers": 75.492,
+ "track_rear_tire_centers": 77.43,
+ "body_lowest_outside_wheels": [
+  -3.231,
+  -43.27,
+  9.734
+ ],
+ "sill_lowest_z_at_mid_length(|y|<10)": 9.971
+}

@@ -1,0 +1,207 @@
+# Spitfire ModelCar — handoff (ownership, prompts, log)
+
+Branch: **main** (only branch; all assistants). Commit only your own files; `git fetch` then `git pull --rebase --autostash` before push; never force; conflict → stop, report.
+
+## Active ownership
+| Task | Owner | Files it may write | Status |
+|---|---|---|---|
+| INIT | Claude | docs, `Scripts/s00–s02`, `Data/*`, `Blender/Spitfire_{Source,Work_v001}.blend` | done 2026-12-14 |
+| Q-series baseline inspection | Qwen | `Validation/*`, `Renders/2026-12-14_qwen-baseline/`, `Data/profiles.json`, `Data/baseline_measurements.json`, doc rows named in cards | ready to start |
+| C1 fit coupon + master wheel | Codex | `Scripts/c1_*.py`, `Blender/Spitfire_{Coupon,Wheel}_v*.blend`, `Exports/K0_coupon/`, `Exports/W_wheels/`, `Data/wheel_params.json`, `Validation/C1_*`, `Renders/2026-12-14_codex-wheel/`, COMPONENTS rows K0/W1–W3 | ready to start |
+| C2 body shell | Codex | (after Claude review of Q + C1) | pending |
+No one writes `Blender/Spitfire_Source.blend`. Nobody opens `Spitfire_Work_v001.blend` for writing until C2 is assigned.
+
+## Log (append: `YYYY-MM-DD HH:MM <who> <task> — result — files`)
+- 2026-12-14 Claude INIT — GLB SHA ca763dc1… verified unchanged; STL = same mesh (Assimp ×150) → unused; Source/Work_v001 blends built (front=−Y, 240.000×95.168×77.581); s01/s02 scripts tested; wheels EST (see Project.md) — `Data/`, `Renders/2026-12-14_init/`
+- 2026-12-14 Claude GIT — svg-can-opener fast-forwarded into main (525bde9), pushed, branch deleted local+remote; uncommitted local work untouched (safety copy `stash@{0}`).
+
+---
+
+## PROMPT Q — Qwen baseline inspection (paste everything inside the block)
+
+````text
+ROLE: You are the inspection assistant (local Qwen) for the 1973 Triumph Spitfire printable model.
+Non-destructive work only. Work in CARDS: do one card, write its LOG line, then move on. Keep only
+the previous card's result in mind. This full prompt is also saved in
+<P>/HANDOFF.md section "PROMPT Q" - re-read it there if you lose track.
+
+SETUP FACTS
+- R = repo root: run `git rev-parse --show-toplevel` in the Blender repo (do not assume a drive letter).
+- P = R/Projects/Keychain/TriumphSpitfire/ModelCar   (all paths below are under P unless they start with R)
+- Branch: main. Python: `python -I`. Blender 5.1 is found by the runner script.
+- QA = R/.claude/skills/blender-asset-qa/scripts if that folder exists, else R/.claude/skills-off/blender-asset-qa/scripts
+- RUN = same rule: R/.claude/skills(-off)/blender-core/scripts/run_in_blender.py
+- Frame (MASTER, all numbers): mm, Z up, ground z=0, x=0 centerline, car FRONT = -Y, +X = car LEFT (driver side, LHD).
+- Work blend: P/Blender/Spitfire_Work_v001.blend, object WORK_Spitfire_240 (2.47 M tris).
+- LOG file: P/Validation/QWEN_LOG.md (create if missing). One line per card:
+  `<card> <PASS|FAIL|UNVERIFIED> — <key numbers> — <files written>`
+
+HARD RULES
+- Do NOT use Blender MCP. Headless/standalone commands only (given below).
+- Never save, overwrite or modify any .blend, the GLB or the STL. Never touch Spitfire_Source.blend.
+- Never list/open/read anything in G:\Blender\NeverOpen or any *.locked file.
+- Write only: P/Validation/*, P/Renders/2026-12-14_qwen-baseline/*, P/Data/profiles.json,
+  P/Data/baseline_measurements.json, and the doc rows named in card Q8.
+- Never report PASS for something you did not run successfully. If a command fails twice: log FAIL with
+  the error's last line, continue with the next card.
+- If a command runs longer than 20 minutes: stop it, log UNVERIFIED (timeout), continue.
+- Values you compute are EST unless the card says the method is MESH. Always give units (mm) and frame.
+
+CARD Q0 - setup check
+  DO: create P/Validation and P/Renders/2026-12-14_qwen-baseline if missing. Compute SHA256 of
+      P/GLB/Spitfire v1.glb (python hashlib). Check size of the two .blend files in P/Blender (must be < 1 GB).
+  CHECK: SHA == ca763dc1206122f34847bfe12dbe92621346cd7df96e586c7001c94acd089725
+  LOG: Q0 PASS/FAIL — sha ok, blend sizes MB
+
+CARD Q1 - reproduce baseline measurements
+  DO: python -I P/Scripts/s01_measure.py P        (prints a JSON summary, rewrites P/Data/baseline_measurements.json)
+  CHECK vs expected (tolerance 0.01 mm): dims_LxWxH = [240.0, 95.168, 77.581];
+      front_left center_xyz = [38.046, -68.971, 22.811]; rear_right tire_diameter = 41.839;
+      wheelbase_left = 129.947; track_rear_tire_centers = 77.43
+  LOG: Q1 PASS (all match) / FAIL (list differences)
+
+CARD Q2 - mesh QA baseline (gate G1)
+  DO: python -I RUN --blend P/Blender/Spitfire_Work_v001.blend QA/qa_check.py -- --profile print
+          --objects WORK_Spitfire_240 --max-tris 3000000 --no-uv  > P/Validation/G1_source_qa.json
+      (one command line). Note: the script's --eps/--tol are in scene units = mm here; keep defaults.
+  CHECK: file is valid JSON with "ok": true.
+  LOG: Q2 <status> — pass flag, number of errors/warnings, first 5 error strings (short), counts of
+       non-manifold / boundary / degenerate / duplicate if present
+
+CARD Q3 - local self-intersection checks (windshield + extra door handle)
+  DO (two commands, same pattern):
+      python -I RUN --blend P/Blender/Spitfire_Work_v001.blend QA/self_intersect.py -- --objects WORK_Spitfire_240
+          --center 0,-14,66 --radius 30  > P/Validation/G5a_selfx_windshield.json
+      ... same with --center 46,-28,45 --radius 10  > P/Validation/G5a_selfx_doorL.json
+  LOG: Q3 <status> — per file: status, number of crossing/overlap pairs
+
+CARD Q4 - orthographic/inspection renders
+  DO: python -I RUN --blend P/Blender/Spitfire_Work_v001.blend QA/review_shots.py -- --objects WORK_Spitfire_240
+          --views front back left right top bottom three_quarter --mode solid --res 1400
+          --out <absolute P>/Renders/2026-12-14_qwen-baseline/views_solid.png
+      Repeat with --mode random --out .../views_random.png  (colour per loose part = detached pieces).
+  LOG: Q4 <status> — sheet paths
+
+CARD Q5 - sections and profiles
+  DO: python -I P/Scripts/s02_sections.py P 2026-12-14_qwen-baseline
+      Writes P/Data/profiles.json (max/min z vs y on strips x=0, +-12, +-22, +-40; 1 mm bins from y=-120)
+      and PNGs: heightmap_top.png, profiles_side.png, section_y-115 ... section_y+115 in the render folder.
+  LOG: Q5 <status> — top 5 symmetry hotspots from the printed JSON
+
+CARD Q6 - component boundaries (EST)
+  DO: Using P/Data/profiles.json (numbers) and, if you can view images, the Q4/Q5 PNGs, estimate for each
+      component: y range, z range, x range (mm, MASTER frame). Method hints:
+      - strip x0 zmax vs y: front bumper/nose y -120..; windshield = steep rise to z 77.6 near y -26..0;
+        rear bumper ..+120; trunk/deck plateau.
+      - strips xL22 / xR22: seat backs = local peaks behind the windshield; strip x0 between seats: console.
+      - folded roof bundle = bump behind the seats near the centerline (x0, xL12, xR12).
+      - headlights / tail lights / indicators: ends of strips xL40 / xR40 and sections y-115, y+115.
+      - door handles: sections y-35, y-25 and y+5..+15 near |x| 46-48; source shows an EXTRA handle near the
+        FRONT of the door (left side, y≈-28, z≈45) — say if the right side has it too.
+      Components: front bumper, rear bumper, bumper guards, grille, headlights L/R, front indicators,
+      side markers, tail lights, windshield frame + glass, dashboard, steering wheel, seats L/R, console,
+      folded roof, mirror(s), door handles (all), wheel arches (4).
+  WRITE: P/Validation/components_bounds.json  {name: {y:[a,b], z:[a,b], x:[a,b], method:"...", status:"EST"}}
+  LOG: Q6 <status> — count of components located, which ones failed
+
+CARD Q7 - defect list
+  DO: From Q2/Q3 JSON + Q6: list source defects with location (mm) and evidence file. Include at least:
+      windshield malformation, extra door handle(s), front tires 0.9 mm above ground (baseline JSON
+      tire_bottom_z), front vs rear tire diameter mismatch, tires fused into wheel wells, any
+      open edges / non-manifold / islands / self-intersections found.
+  WRITE: P/Validation/source_defects.md (table: id, defect, location, evidence, severity low/med/high)
+  LOG: Q7 <status> — defect count
+
+CARD Q8 - docs + git
+  DO: 1) P/Project.md, table "Measurements": for rows marked UNVERIFIED, append the new value and
+         "(Qwen Q-series, EST)". Do not change other sections. Section "Known defects": add one line
+         pointing to Validation/source_defects.md.
+      2) P/COMPONENTS.md: fill the "Source bounds" column from components_bounds.json (y / z, short).
+      3) P/HANDOFF.md "Log": append one line summarising Q0-Q7 (status per card).
+      4) git: `git add` ONLY: P/Validation/*.json P/Validation/*.md P/Data/*.json P/Project.md
+         P/COMPONENTS.md P/HANDOFF.md ; commit "Spitfire: Qwen baseline inspection (Q0-Q8)";
+         `git fetch` ; `git pull --rebase --autostash` ; `git push origin main`. Never force.
+  LOG: Q8 <status> — commit hash, push ok
+
+FINAL REPORT (short): table card -> status; key numbers (QA errors, self-x counts, components located,
+defects); anything UNVERIFIED and why; commit hash. Do not claim anything you did not run.
+````
+
+---
+
+## PROMPT C1 — Codex: fit coupon + parametric master wheel (paste everything inside the block)
+
+````text
+ROLE: Geometry engineer (Codex) for the 1973 Triumph Spitfire multipart printable display model.
+Deadline: production printing starts Tue 2026-12-15 AM; this task feeds the first prints.
+
+READ FIRST (short): R = `git rev-parse --show-toplevel`; P = R/Projects/Keychain/TriumphSpitfire/ModelCar.
+  P/Project.md (spec, frame, decisions D3/D4/D8, measurements), P/COMPONENTS.md (rows K0, W1-W3),
+  R/Projects/Workflows/Concealed Assembly Joints/Project.md sections "Seating, relief and glue" and
+  "Physical fit coupon" + "Validation rubric". R/Projects/AGENTS.md (safety). Do not read other projects.
+FRAME: mm (1 BU = 1 mm, scene scale_length 0.001), Z up, ground z=0, x=0 centerline, FRONT=-Y, +X = car left.
+SOURCE: P/GLB/Spitfire v1.glb (immutable). Master mapping GLB(x,y,z) -> (240x, -240z, 240y).
+  P/Data/baseline_measurements.json has wheel numbers (EST, round-tire chord fit):
+  centres FL (38.05,-68.97,22.81) FR (-37.45,-68.95,22.69) RL (38.96,60.98,20.94) RR (-38.48,60.95,20.92);
+  tire Ø front 43.7 / rear 41.8; front tires float 0.9 mm; section width ≈14.6; wheelbase 129.9;
+  "outer_face_profile_r_vs_maxOutwardX" per wheel (rim/dish/hubcap radial profile).
+  Reference renders: P/Renders/2026-12-14_init/raw_side_fromPlusX.png; photos P/Images/*.png.
+TOOLS: headless Blender 5.1 (`blender -b --factory-startup --python <script> -- args`) and python -I.
+  QA scripts: R/.claude/skills(-off)/blender-asset-qa/scripts/{qa_check,self_intersect}.py via
+  R/.claude/skills(-off)/blender-core/scripts/run_in_blender.py.
+
+YOU MAY WRITE ONLY: P/Scripts/c1_*.py, P/Blender/Spitfire_Coupon_v001.blend, P/Blender/Spitfire_Wheel_v001.blend
+  (new versions _v002.. instead of overwriting), P/Exports/K0_coupon/, P/Exports/W_wheels/, P/Data/wheel_params.json,
+  P/Validation/C1_*.json|md, P/Renders/2026-12-14_codex-wheel/, COMPONENTS.md rows K0/W1/W2/W3, HANDOFF.md Log.
+NEVER: write Spitfire_Source.blend or Spitfire_Work_v001.blend (Qwen is inspecting it), modify the GLB/STL,
+  touch R/Projects/Workflows/ (blocked for Codex anyway), G:\Blender\NeverOpen or *.locked, force-push.
+
+TASK A — fit coupon K0 (deliver FIRST, < 1 h print, no supports)
+  One small plate set testing, each with variants 0.15 / 0.20 / 0.25 mm per side (+ = gap):
+  1. Loose round axle pin Ø4.0 in blind sockets 5.0 deep (socket Ø 4.30/4.40/4.50), 0.30 axial floor gap,
+     0.4 chamfer at socket mouth; pins printed separately (vertical, 2 spares).
+  2. Loose square key 4.0×4.0×6.0 in pockets (two halves of a block) with the same per-side variants,
+     0.1 mm per end.
+  3. Tire-on-wheel fit: 3 mm-tall ring sections of the real tire bore over the real rim seat (from Task B
+     params) with radial clearance 0.10 / 0.15 / 0.20 (glued, positive axial stop shoulder on the wheel).
+  4. Clear-sheet slot gauge: slots 0.4 / 0.6 / 0.8 / 1.0 / 1.2 mm wide, 3 mm deep (for PET insert; sheet
+     thickness not known yet).
+  Engraved labels (0.4 deep, ≥ 3 mm text) on non-mating faces. Binary STL mm in P/Exports/K0_coupon/,
+  print orientation baked in. Validate (manifold, 0 open edges, dims) → set K0 "Ready for slicing" in
+  COMPONENTS.md and say so in your report immediately.
+
+TASK B — parametric master wheel (W1 tire, W2 wheel, W3 axle pin)
+  - Script P/Scripts/c1_wheel.py reads P/Data/wheel_params.json (write it with your chosen values + their
+    source/derivation) and builds: TIRE (black), WHEEL (silver: rim lip + dished steel-wheel face with the
+    ring of ventilation holes as shallow recesses, small domed hubcap, 4 lug bumps — match source look),
+    optional WHEEL_CENTER (dark) as a separate body so an AMS multicolour print is possible.
+  - Start values: tire OD 42.0, section width 14.0, rim/bead Ø and hubcap Ø from the source profile;
+    no tread below printable size (optional 2-3 circumferential grooves ≥0.6 wide, ≥0.4 deep);
+    sidewall bulge rounded ≥1.0 mm radius; all features ≥0.42 mm.
+  - Mount: back face = flat annular glue land + blind Ø4.4 (or coupon winner) socket 5 deep for the loose
+    Ø4.0 axle pin; chassis side will get the matching socket later (record interface in wheel_params.json).
+  - One master, 4 instances: place at y = -68.96 (front) / +60.96 (rear), x = ±(mean measured track/2),
+    centre z = OD/2 (ALL FOUR on ground z=0 → front axle ~1 mm lower than source; report the effect).
+  - Arch clearance study (key result): load master mesh read-only from the GLB (mapping above) into
+    your Wheel blend; for OD 40/41/42/43 report min radial clearance between new tire and body
+    (outer arch lip + inner well) at each wheel; recommend ONE OD for all four that clears ≥0.5 mm
+    at the visible lip, or explain the conflict (source wells are fused to tires; inner-well geometry
+    will be removed in C2, so separate "lip" from "inner well").
+  - Print orientation: tire flat on side; wheel back-down or face-down, whichever needs no supports
+    on visible faces; pins vertical. Supports: none expected — confirm.
+  - Validate per part: qa_check --profile print (0 open / non-manifold / inverted), self_intersect,
+    roundness (radial deviation of tire tread < 0.05 mm), concentricity tire/wheel < 0.05 mm,
+    dims vs params, fit at the K0 middle clearance. Save P/Validation/C1_wheel_validation.json.
+  - Renders P/Renders/2026-12-14_codex-wheel/: wheel 3/4 + side, assembled 4 wheels in place over the
+    source body (side + front), arch clearance section per wheel.
+  - Export binary STL (mm): P/Exports/W_wheels/{W1_tire,W2_wheel,W2b_wheel_center(optional),W3_axle_pin}.stl
+    one master each (print qty 4 in slicer) + a 4-up layout note.
+
+GATES: use rubric status PASS / FAIL / UNVERIFIED / N/A; UNVERIFIED is never PASS. "Geometry validated"
+  ≠ slicer validated ≠ printed. Do not set any Printing/Printed status.
+GIT: commit only your files (list them), message "Spitfire C1: fit coupon + master wheel"; `git fetch`;
+  `git pull --rebase --autostash`; `git push origin main`; never force; conflict → stop and report.
+REPORT (short): K0 ready? (paths), wheel params table, arch clearance table + recommended OD,
+  gate table, open questions, files + commit hash. Work through both tasks without asking for routine
+  approvals; ask only if the arch study shows no OD works without changing visible body surfaces.
+````
