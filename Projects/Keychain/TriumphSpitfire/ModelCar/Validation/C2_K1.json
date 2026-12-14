@@ -1,0 +1,59 @@
+{
+  "K1_tab_15": {
+    "mm": [
+      4.0,
+      4.7,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "slot_width": 4.3,
+    "depth": 5,
+    "apex": 10,
+    "tab_clearance": 0.1
+  },
+  "K1_tab_20": {
+    "mm": [
+      4.1,
+      4.7,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "slot_width": 4.4,
+    "depth": 5,
+    "apex": 10,
+    "tab_clearance": 0.1
+  },
+  "K1_tab_25": {
+    "mm": [
+      4.2,
+      4.7,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "slot_width": 4.5,
+    "depth": 5,
+    "apex": 10,
+    "tab_clearance": 0.1
+  },
+  "spacer": {
+    "mm": [
+      3.8,
+      4.7,
+      3.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12
+  },
+  "block": {
+    "mm": [
+      36.0,
+      8.0,
+      13.0
+    ],
+    "bad_edges": 0,
+    "triangles": 1328
+  }
+}
