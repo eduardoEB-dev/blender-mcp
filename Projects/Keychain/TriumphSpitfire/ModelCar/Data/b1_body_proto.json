@@ -1,0 +1,80 @@
+{
+ "Z_CUT": 15.0,
+ "wheels": {
+  "FL": [
+   37.75,
+   -68.96
+  ],
+  "FR": [
+   -37.75,
+   -68.96
+  ],
+  "RL": [
+   38.7,
+   60.96
+  ],
+  "RR": [
+   -38.7,
+   60.96
+  ]
+ },
+ "R_tire": 21.0,
+ "well_clearance": 1.0,
+ "times_s": {
+  "chassis": 2.6,
+  "interior": 2.7,
+  "CUT_slab": 3.8,
+  "CUT_cockpit": 3.2,
+  "CUT_windshield": 3.1,
+  "CUT_roof": 2.6,
+  "CUT_well_FL": 2.6,
+  "CUT_wellbox_FL": 2.7,
+  "CUT_well_FR": 2.1,
+  "CUT_wellbox_FR": 2.1,
+  "CUT_well_RL": 2.0,
+  "CUT_wellbox_RL": 1.8,
+  "CUT_well_RR": 1.8,
+  "CUT_wellbox_RR": 1.6,
+  "chassis_CUT_well_FL": 0.6,
+  "chassis_CUT_wellbox_FL": 0.5,
+  "chassis_CUT_well_FR": 0.4,
+  "chassis_CUT_wellbox_FR": 0.5,
+  "chassis_CUT_well_RL": 0.4,
+  "chassis_CUT_wellbox_RL": 0.3,
+  "chassis_CUT_well_RR": 0.3,
+  "chassis_CUT_wellbox_RR": 0.3
+ },
+ "PROTO_body_red": {
+  "tris": 1162396,
+  "open": 0,
+  "nonmanifold": 0,
+  "volume_mm3": 484984.7,
+  "dims": [
+   95.17,
+   240.0,
+   57.0
+  ]
+ },
+ "PROTO_chassis_black": {
+  "tris": 209782,
+  "open": 0,
+  "nonmanifold": 0,
+  "volume_mm3": 33285.6,
+  "dims": [
+   92.39,
+   158.08,
+   13.26
+  ]
+ },
+ "PROTO_interior_black": {
+  "tris": 369548,
+  "open": 0,
+  "nonmanifold": 0,
+  "volume_mm3": 64913.8,
+  "dims": [
+   67.0,
+   52.0,
+   59.58
+  ]
+ }
+}

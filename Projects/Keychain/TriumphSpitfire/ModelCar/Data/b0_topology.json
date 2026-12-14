@@ -1,0 +1,28 @@
+{
+ "welded_verts": 1235580,
+ "split_verts_in_glb": 1235580,
+ "tris": 2471392,
+ "degenerate_tris": 0,
+ "edges": 3707088,
+ "open_edges(1 face)": 0,
+ "manifold_edges(2)": 3707088,
+ "nonmanifold_edges(>2)": 0,
+ "shells": 1,
+ "total_signed_volume_mm3": 651874.4,
+ "largest_shells": [
+  {
+   "tris": 2471392,
+   "volume_mm3": 651874.4,
+   "bbox_min": [
+    -47.58,
+    -120.0,
+    0.0
+   ],
+   "bbox_max": [
+    47.58,
+    120.0,
+    77.58
+   ]
+  }
+ ]
+}
