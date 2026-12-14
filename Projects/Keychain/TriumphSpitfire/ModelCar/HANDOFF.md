@@ -352,3 +352,32 @@ PROMPT C2 in P/HANDOFF.md was corrected (re-read it). Changes, all AUTHORITATIVE
    no bosses needed. Chassis keys at y ≈ -90, -35, +88 (outside the cockpit, solid body above).
 Unblocked: proceed with B1 -> CH1 -> IN1. Same write limits; never git add -f; never edit shared docs.
 ````
+
+---
+
+## C2 AMENDMENT 2 (Claude review of C2 checkpoint 4dfc775) — paste to Codex
+
+````text
+Review of your C2 checkpoint. Decisions, AUTHORITATIVE:
+1. Well cutter shape (your G4 hold on the new R20.5 disc): replace the CYLINDER with the TIRE ENVELOPE:
+   revolve the actual W1 outer profile (your c1_wheel/wheel_params geometry, rounded shoulders included)
+   offset +0.5 mm radially and +0.3 mm axially, about the NEW centre (±38.2305, y, 20.0); the insertion path =
+   that same per-x profile swept straight down to z < 15 (per x slice: half-width in y = envelope radius(x)).
+   Your "local axial stop before the lip" is acceptable only if it is equivalent (cutter never reaches the
+   lip, ≥ 0.5 mm radial / 0.3 axial to the tire everywhere). Old-tire sweep stays capped at arch skin - 0.3
+   (Amendment 1 item 7). Then apply wells, pads/U-slots, z15 split, key pockets and re-run G4 + arch gaps.
+2. Do not wait for Qwen bounds (critical path). Measure them yourself from the source (sections/heightmap,
+   P/Data/profiles.json helps) and record them in P/Validation/C2_bounds.json:
+   a. Bumpers T1/T2 (silver): separate per C2 step 8, flat body pockets + 2 Ø2.1 pin holes each.
+   b. Light recesses in B1 (1.0 deep, flat floor, insert outline -0.15/side): headlights L/R (white), front
+      indicators/side markers (amber), tail lights L/R (red/amber). Export the matching inserts (1.0 thick + the
+      visible original front surface) to P/Exports/T_trim/. Combine tiny lamps per side if < 2 mm.
+   c. EXTRA door handle = the one near the FRONT of each door (keep the rear handle; check both sides):
+      remove by a LOCAL flush patch matched to the surrounding door skin (Rebuild Jagged Surfaces method,
+      no global smoothing); before/after grazing-light renders + G5d numbers. User approves before release.
+3. Priority/time: B1 "Ready for slicing" by Tue 2026-12-15 15:00. If a sub-item threatens that, ship B1 with
+   it listed under NOT IN B1 and tell me which ones - except the well cutter (1) and the split/slots, which
+   must be in.
+4. D16 (new): the CUSTOMER prints production on a P1S; we never test-print the car. Keep every glue joint
+   forgiving (clearances from coupons + one step). Same write limits; never git add -f; never edit shared docs.
+````
