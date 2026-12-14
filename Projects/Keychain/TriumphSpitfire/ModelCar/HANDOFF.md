@@ -333,8 +333,8 @@ REPORT: P/Validation/C2_report.md (status per part, gate table, key numbers, pat
 
 ````text
 PROMPT C2 in P/HANDOFF.md was corrected (re-read it). Changes, all AUTHORITATIVE:
-1. K1: pin centre 5.0 above the block bottom (= production z20 - z15), loose FILLER block w-0.3 × 4.7 × 2.9
-   leaves 0.1 under the pin. If K1 is already exported with 8.0 / tabs: rebuild as v002, re-export, note it.
+1. K1 AS RELEASED (d47babf, pin centre 8.0 + 3 mm spacer under the tab) is ACCEPTED - equivalent 0.1 gap,
+   same slot/apex test. Do NOT rebuild. Production uses filler blocks (= your tab) 2.9 tall, 0.1 under the pin.
 2. No keys or holes in the 3.0 mm cockpit floor; the tub self-aligns in the prism (0.25/side). Chassis keys at
    y ≈ -90, -35, +88 on the centreline, outside the cockpit footprint.
 3. No chassis tabs; retention = 4 loose filler blocks (+2 spares) glued under the pins. Chassis top flat,
@@ -344,5 +344,11 @@ PROMPT C2 in P/HANDOFF.md was corrected (re-read it). Changes, all AUTHORITATIVE
 6. B1 must already contain every body-side interface: windshield cowl land + 2 Ø2.1 pin holes, 1.5 mm dash
    recess, roof pins, bumper pockets; light recesses + extra-handle fix if Qwen bounds exist; anything missing →
    "NOT IN B1" list in C2_report.md.
-Same write limits; never git add -f; never edit shared docs.
+7. Your preflight G4 FAIL is resolved your way (APPROVED): limit the old-tire sweep everywhere (inboard and
+   outboard) to the actual arch skin, per angle: cutter radius = min(old R + 0.3, arch-skin radius - 0.3) about
+   the old centre; the new-wheel disc r 20.5 and box y ±20.5 stay. Then re-run G4 (visible lip unchanged) and
+   the wheel insertion + arch-gap checks (OD 40, centres per D12).
+8. Your G5c FAIL (3.1 pockets in the 3.0 floor) is resolved by item 2: no keys/holes in the cockpit floor;
+   no bosses needed. Chassis keys at y ≈ -90, -35, +88 (outside the cockpit, solid body above).
+Unblocked: proceed with B1 -> CH1 -> IN1. Same write limits; never git add -f; never edit shared docs.
 ````
