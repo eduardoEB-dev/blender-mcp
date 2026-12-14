@@ -8,7 +8,7 @@ Source bounds (MASTER frame, mm, FRONT=−Y, +X=car left) filled by Qwen Q6 — 
 | ID | Component | Qty | Rev | Colour | Source bounds (y / z) | Interface | Depends on | Owner | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | K0 | Fit coupon (pin/key clearance 0.15/0.20/0.25, tire-on-wheel, PET slot) | 1 set | 1 | any | – | tests D4/D8 | – | Codex C1 | Ready to print (geometry validated; user printing 2026-12-14) |
-| K1 | U-slot coupon (slot c 0.15/0.20/0.25 + tabs, uses K0 pins) | 1 set | – | any | – | tests D13 | – | Codex C2 | Pending |
+| K1 | U-slot coupon (slot c 0.15/0.20/0.25 + tabs + 3 mm spacer, uses K0 pins) | 1 set | v002 | any | – | tests D13 | – | Codex C2 | Ready for slicing (`Exports/K1_slot/`, see `Validation/C2_report.md`) |
 | W1 | Tire | 4 | 1 | tire black | OD 40 × 14, bore 23.30 | glue on wheel, rear stop | K0 | Codex C1 | Geometry validated — HOLD (K0) |
 | W2 | Wheel (rim + dish + hubcap + lugs; optional dark centre body) | 4 | 1 | silver (+dark) | seat Ø23, stop Ø25.6 | Ø4.4×5 pin socket, back land |x| 30.03 | K0 | Codex C1 | Geometry validated — HOLD (K0) |
 | W3 | Axle pin | 4 (+spares) | 1 | any | Ø4.0 × 9.4 | wheel socket + body U-slot (D13) | K0, K1 | Codex C1 | Geometry validated — HOLD (K0/K1) |
