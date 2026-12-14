@@ -1,7 +1,7 @@
 # Spitfire ModelCar — components + print queue
 
 Statuses: Pending · In progress · Ready for validation · Geometry validated · Ready for slicing · Ready to print · Printing · Printed · Fit verified · Assembled · Blocked · Rework required.
-Never set Printing/Printed/Fit verified/Assembled without user confirmation. Times = estimates until a Bambu Studio number is recorded (mark `BS`).
+Never set Printing/Printed/Fit verified/Assembled without user confirmation. D16: car parts are printed by the CUSTOMER (P1S) — our final status for them is "Released (3MF)"; only K0/K1 get printed/fit-tested by us (X2D). Times = estimates until a Bambu Studio number is recorded (mark `BS`).
 Source bounds (MASTER frame, mm, FRONT=−Y, +X=car left) filled by Qwen Q6 — all EST until checked.
 
 ## Inventory
