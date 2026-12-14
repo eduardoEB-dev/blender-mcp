@@ -1,0 +1,64 @@
+{
+  "qa": {
+    "ok": true,
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "IN4: unused material slot(s) ['1'] (extra draw calls in some exporters)",
+      "asset lowest point z=41.3292 (not resting on ground plane z=0)"
+    ],
+    "ground_z": 41.3292,
+    "zfighting": [],
+    "floating": [],
+    "back_to_back": [],
+    "enclosed": [],
+    "objects": {
+      "IN4": {
+        "verts": 20287,
+        "faces": 39739,
+        "tris": 40582,
+        "ngons": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "wire_edges": 0,
+        "loose_verts": 0,
+        "degenerate_faces": 0,
+        "zero_length_edges": 0,
+        "inconsistent_normals_edges": 0,
+        "duplicate_verts": 0,
+        "islands": 1,
+        "inside_out_islands": 0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "materials": 2
+      }
+    }
+  },
+  "check": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "IN4": {
+        "candidate_pairs": 342941,
+        "classified_pairs": 271438,
+        "crossing": 0,
+        "overlap": 0,
+        "contact": 0,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [],
+        "triangles": 40582,
+        "tol": 1e-06,
+        "weld": 1e-06,
+        "status": "PASS",
+        "pass": true
+      }
+    },
+    "pass": true
+  }
+}

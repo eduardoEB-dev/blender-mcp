@@ -1,0 +1,138 @@
+{
+  "qa": {
+    "ok": true,
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "hidden back-to-back faces: T1_front_bumper (1 pairs) - delete to save tris",
+      "asset lowest point z=18.5644 (not resting on ground plane z=0)"
+    ],
+    "ground_z": 18.5644,
+    "zfighting": [],
+    "floating": [],
+    "back_to_back": [
+      {
+        "where": "T1_front_bumper",
+        "tri_pairs": 1
+      }
+    ],
+    "enclosed": [],
+    "objects": {
+      "T1_front_bumper": {
+        "verts": 24647,
+        "faces": 45470,
+        "tris": 49302,
+        "ngons": 15,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "wire_edges": 0,
+        "loose_verts": 0,
+        "degenerate_faces": 0,
+        "zero_length_edges": 0,
+        "inconsistent_normals_edges": 0,
+        "duplicate_verts": 0,
+        "islands": 1,
+        "inside_out_islands": 0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "materials": 1
+      }
+    }
+  },
+  "check": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "T1_front_bumper": {
+        "candidate_pairs": 1103430,
+        "classified_pairs": 347763,
+        "crossing": 0,
+        "overlap": 12,
+        "contact": 1,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [
+          {
+            "class": "overlap",
+            "tri": [
+              44971,
+              44976
+            ],
+            "poly": [
+              43842,
+              43847
+            ],
+            "shared_verts": 2,
+            "at": [
+              26.742,
+              -110.9734,
+              31.4691
+            ]
+          },
+          {
+            "class": "overlap",
+            "tri": [
+              44971,
+              44973
+            ],
+            "poly": [
+              43842,
+              43844
+            ],
+            "shared_verts": 2,
+            "at": [
+              26.742,
+              -110.9734,
+              31.4691
+            ]
+          },
+          {
+            "class": "overlap",
+            "tri": [
+              44971,
+              44977
+            ],
+            "poly": [
+              43842,
+              43848
+            ],
+            "shared_verts": 1,
+            "at": [
+              26.742,
+              -110.9734,
+              31.4691
+            ]
+          },
+          {
+            "class": "overlap",
+            "tri": [
+              44972,
+              44973
+            ],
+            "poly": [
+              43843,
+              43844
+            ],
+            "shared_verts": 2,
+            "at": [
+              26.7507,
+              -110.9734,
+              31.4144
+            ]
+          }
+        ],
+        "triangles": 49302,
+        "tol": 1e-06,
+        "weld": 1e-06,
+        "status": "FAIL",
+        "pass": false
+      }
+    },
+    "pass": false
+  }
+}

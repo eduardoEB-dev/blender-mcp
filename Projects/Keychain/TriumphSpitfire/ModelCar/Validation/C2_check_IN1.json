@@ -1,0 +1,70 @@
+{
+  "qa": {
+    "ok": true,
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "IN1: unused material slot(s) ['1'] (extra draw calls in some exporters)",
+      "hidden back-to-back faces: IN1 (4 pairs) - delete to save tris",
+      "asset lowest point z=18.0 (not resting on ground plane z=0)"
+    ],
+    "ground_z": 18.0,
+    "zfighting": [],
+    "floating": [],
+    "back_to_back": [
+      {
+        "where": "IN1",
+        "tri_pairs": 4
+      }
+    ],
+    "enclosed": [],
+    "objects": {
+      "IN1": {
+        "verts": 123154,
+        "faces": 243768,
+        "tris": 246372,
+        "ngons": 13,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "wire_edges": 0,
+        "loose_verts": 0,
+        "degenerate_faces": 0,
+        "zero_length_edges": 0,
+        "inconsistent_normals_edges": 0,
+        "duplicate_verts": 0,
+        "islands": 1,
+        "inside_out_islands": 0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "materials": 2
+      }
+    }
+  },
+  "check": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "IN1": {
+        "candidate_pairs": 2221648,
+        "classified_pairs": 1616555,
+        "crossing": 0,
+        "overlap": 0,
+        "contact": 7,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [],
+        "triangles": 246372,
+        "tol": 1e-06,
+        "weld": 1e-06,
+        "status": "PASS",
+        "pass": true
+      }
+    },
+    "pass": true
+  }
+}

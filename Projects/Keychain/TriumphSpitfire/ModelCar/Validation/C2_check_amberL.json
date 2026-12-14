@@ -1,0 +1,63 @@
+{
+  "qa": {
+    "ok": true,
+    "pass": true,
+    "errors": [],
+    "warnings": [
+      "asset lowest point z=25.45 (not resting on ground plane z=0)"
+    ],
+    "ground_z": 25.45,
+    "zfighting": [],
+    "floating": [],
+    "back_to_back": [],
+    "enclosed": [],
+    "objects": {
+      "amberL": {
+        "verts": 376,
+        "faces": 457,
+        "tris": 748,
+        "ngons": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "wire_edges": 0,
+        "loose_verts": 0,
+        "degenerate_faces": 0,
+        "zero_length_edges": 0,
+        "inconsistent_normals_edges": 0,
+        "duplicate_verts": 0,
+        "islands": 1,
+        "inside_out_islands": 0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "materials": 1
+      }
+    }
+  },
+  "check": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "amberL": {
+        "candidate_pairs": 11933,
+        "classified_pairs": 8291,
+        "crossing": 0,
+        "overlap": 0,
+        "contact": 0,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [],
+        "triangles": 748,
+        "tol": 1e-06,
+        "weld": 1e-06,
+        "status": "PASS",
+        "pass": true
+      }
+    },
+    "pass": true
+  }
+}

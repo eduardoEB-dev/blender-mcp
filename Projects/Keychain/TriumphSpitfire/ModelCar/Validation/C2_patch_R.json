@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "tool": "self_intersect",
+  "blender": "5.1.2",
+  "results": {
+    "Door.003": {
+      "candidate_pairs": 48840,
+      "classified_pairs": 42454,
+      "crossing": 0,
+      "overlap": 0,
+      "contact": 0,
+      "ambiguous": 0,
+      "degenerate_triangles": 0,
+      "weld_collapsed_triangles": 0,
+      "pairs": [],
+      "triangles": 6922,
+      "tol": 1e-06,
+      "weld": 1e-06,
+      "status": "PASS",
+      "pass": true
+    }
+  },
+  "pass": true
+}
