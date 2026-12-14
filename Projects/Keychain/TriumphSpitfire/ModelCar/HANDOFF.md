@@ -247,40 +247,58 @@ NEVER: edit P/Project.md, P/COMPONENTS.md, P/HANDOFF.md, P/BODY_PLAN.md (shared;
 PHASE 0 - K1 U-slot coupon (FIRST; release before body work)
   Upright block printed in body orientation (slot vertical, open at the block bottom face, arched top bridged):
   3 slots per D13 with c = 0.15 / 0.20 / 0.25 (width 4.0+2c, depth 5.0, top semicircle r = w/2 centred
-  c below the design pin-centre height), each with its own flat land face and a matching separate tab piece
-  (w-0.3 wide, 2.9 tall, 0.1 below the pin). Uses K0 pins (Ø4.0). Design pin-centre height 8.0 above the
-  block bottom; engrave c labels on non-mating faces. Binary STL mm -> P/Exports/K1_slot/. Validate
+  c below the design pin-centre height), each with its own flat land face. Pin-centre height = 5.0 above the
+  block bottom (= production: z 20 - z 15), so the loose FILLER block (w-0.3 wide, 4.7 deep, 2.9 tall) leaves
+  exactly 0.1 under the pin. Print 3 fillers (one per c). Uses K0 pins (Ø4.0). Engrave c labels on non-mating
+  faces. Binary STL mm -> P/Exports/K1_slot/. Validate
   (manifold, dims). Write "K1 Ready for slicing" + test instructions (measure pin-centre height with calipers:
-  expected 8.0 ± 0.1; seats without forcing; tab closes) in P/Validation/C2_report.md, commit+push at once.
+  expected 5.0 ± 0.1; seats without forcing; filler slides in under the pin) in P/Validation/C2_report.md, commit+push at once.
 
 PHASE 1 - body B1 (red), script P/Scripts/c2_body.py, ordered cuts on a copy of MASTER:
   1. Windshield: remove the source glass + frame above the cowl (start y -33…-3, z > 56.5, |x| < 40; refine
      from sections so wipers/mirror base are either kept intact or cleanly removed). Leave a flat cowl land for
-     the future frame G1 (C3). Cut this BEFORE the cockpit prism so no glass goes into the tub.
+     the future frame G1 (C3) WITH its interface already in B1 (body prints once): 2 pin holes Ø2.1 × 3.0 deep
+     (1.75 filament pins), ≥ 6 mm from the land ends, walls ≥ 1.2; record land plane, outline and hole
+     positions in C2_report.md so G1 is designed to it. Cut this BEFORE the cockpit prism so no glass goes
+     into the tub.
+  1b. Dash recess (interface for IN3, in B1 now): the dash face under the cowl recessed 1.5 mm, flat, with
+     0.15 mm/side clearance outline for a 1.35 mm black panel; record outline + plane.
   2. Roof bundle: flat cut at deck level (start y 44…66, z > 53.5) -> IN6 black part (keep it, export), 2 pin
      holes Ø2.1 × 3.0 deep in both faces for 1.75 filament pins.
   3. Cockpit prism (start x ±33.5, y -3…+44, z ≥ 18; follow the door inner walls from sections; body walls
-     ≥ 1.6 mm everywhere). Interior = source ∩ prism (after step 1). Dash region under the cowl stays in the body.
+     ≥ 1.6 mm everywhere; cockpit floor = z 15…18 = 3.0 mm, NO pockets or holes in it). Interior = source ∩ prism
+     (after step 1). Dash region under the cowl stays in the body. The tub is located by the prism walls
+     (0.25 mm/side) = self-aligning flat glue joint, no keys.
   4. Wheel wells (each wheel): remove the OLD source tire+hub entirely and make room for the new wheel:
+     (AUTHORITATIVE cutter radius = R + 0.5 = 20.5; R + 1.0 would shave the tight arch edges at r ≈ 20.6)
      inboard part = plane |x| = 30.0305 → tread outer face + 0.2: union(disc r 20.5 about the NEW centre
      (±38.2305, y, 20.0), disc r = old R + 0.3 about the OLD centre from P/Data/baseline_measurements.json);
      outboard part (tread outer + 0.2 → |x| 49): per-angle radius = min(old R - 0.2, arch-lip radius - 0.3)
      about the old centre, so the visible arch lip is NEVER cut; plus a box from the axle down to z < 15,
-     y ±21 about the new centre (vertical insertion path). Recheck the C1 arch gaps against the cut body
+     y ±20.5 about the new centre (vertical insertion path; tire half-width 20 → 0.5). Recheck the C1 arch gaps against the cut body
      (OD 40, new centres) and report per wheel.
   5. Hub pads then U-slots exactly per BODY_PLAN "Wheel mount spec" (c = 0.20 default; parameterise c so the
-     K1 winner can be applied by re-running).
+     K1 winner can be applied by re-running). Retention = loose FILLER block per slot (w-0.3 × 4.7 × 2.9,
+     glued under the pin, 0.1 gap), NOT a chassis tab; export 4 + 2 spares.
   6. Flat bottom: remove z < 15.0 → chassis = source ∩ (z < 15) minus well cutters (step 4 boxes).
   7. Loose square keys (K0 default 0.20/side until K0 result; keys 4×4×6, pockets 3.1 deep each side):
-     3 between body bottom and chassis (front, middle, rear, on the centreline, ≥ 2 mm from any edge/slot),
-     2 between the cockpit floor (z 18) and the tub.
+     3 between body bottom and chassis on the centreline at y ≈ -90, -35, +88 (all OUTSIDE the cockpit
+     footprint, under solid body; move ≤ 5 mm if needed; ≥ 2 mm from any edge/slot/well; material ≥ 1.6 above
+     each pocket). No keys under the cockpit.
   8. Bumpers (only if bounds available, else skip and say so): front/rear bumper = source ∩ local box →
      T1/T2 silver; body keeps a flat pocket + 2 pin holes Ø2.1; bumper gets matching holes.
-PHASE 2 - chassis CH1 (black): flat top at z 15.0; slot tabs per D13 (z 15.0→17.9, w-0.3, x depth 4.7);
+  9. Body-release interfaces (B1 prints ONCE, so every body-side interface must exist before release):
+     windshield land + pins (1), dash recess (1b), roof pins (2), bumper pockets (8). If Qwen bounds exist:
+     light recesses (headlights, tail lights, indicators; 1.0 mm deep, flat floor, 0.15/side) and removal of the
+     EXTRA door handle(s) by a LOCAL flush patch (Rebuild Jagged Surfaces method, gate G5d before/after renders,
+     user approves). Anything not done → list it in C2_report.md under "NOT IN B1" so the user decides
+     before release.
+PHASE 2 - chassis CH1 (black): flat top at z 15.0 (NO tabs - retention is the loose filler blocks);
+  wheel cutouts = step-4 boxes, inner face at |x| ≤ 29.7 (≥ 0.3 mm to the wheel back plane 30.0305);
   matching key pockets; min thickness ≥ 1.6 mm - where the source underbody is thinner, union a 2.0 mm plate
   inset 1.0 mm from the body's z=15 outline (hidden from the side). Print top-face-down.
 PHASE 3 - interior tub IN1 (black): source ∩ prism, side walls trimmed 0.25 mm/side for drop-in glue clearance,
-  key pockets matching step 7. Steering wheel: if rim/spokes < 1.2 mm thick or unsupported, split it as IN4
+  no keys (self-aligning in the prism). Steering wheel: if rim/spokes < 1.2 mm thick or unsupported, split it as IN4
   with a pin; report. Print upright on its floor.
 
 VALIDATION (rubric PASS/FAIL/UNVERIFIED/N/A; UNVERIFIED never PASS; say sampled vs exact):
@@ -290,8 +308,9 @@ VALIDATION (rubric PASS/FAIL/UNVERIFIED/N/A; UNVERIFIED never PASS; say sampled 
   - G4 exterior: vertices of the body farther than 0.5 mm from every cutter are bit-identical to MASTER
     (KD-tree max deviation = 0); list cut regions.
   - G5b insertion (sampled, report spacing): tub straight down 0…30 mm, step 0.5; each wheel assembly
-    straight up from z-25 to seated, step 0.5 (body upside-down equivalent); chassis straight up; no
-    contact except designed seats.
+    straight up from z-25 to seated, step 0.5 (body upside-down equivalent); then the CHASSIS straight up
+    0…25 mm, step 0.5, WITH all four wheel assemblies + pins + filler blocks already installed; no contact
+    except designed seats.
   - G5c: walls ≥ 1.2 mm around slots / pockets / pin holes; door walls ≥ 1.6 mm.
   - Pin centre lands at z = 20.0 with the pin seated in the slot apex (geometric check); all 4 tires touch z=0.
   - Plate: body fits 255 × 255 (report footprint + height), flat-bottom contact area, overhang map;
@@ -306,4 +325,24 @@ REPORT: P/Validation/C2_report.md (status per part, gate table, key numbers, pat
   (list them; never shared docs; never -f), `git fetch`, `git pull --rebase --autostash`, `git push origin main`;
   conflict → stop and report. Work without routine approvals; STOP and ask only if a visible exterior surface
   would have to change or a gate cannot pass.
+````
+
+---
+
+## C2 AMENDMENT 1 (ChatGPT checkpoint, 2026-12-14) — paste to a Codex session that already started C2
+
+````text
+PROMPT C2 in P/HANDOFF.md was corrected (re-read it). Changes, all AUTHORITATIVE:
+1. K1: pin centre 5.0 above the block bottom (= production z20 - z15), loose FILLER block w-0.3 × 4.7 × 2.9
+   leaves 0.1 under the pin. If K1 is already exported with 8.0 / tabs: rebuild as v002, re-export, note it.
+2. No keys or holes in the 3.0 mm cockpit floor; the tub self-aligns in the prism (0.25/side). Chassis keys at
+   y ≈ -90, -35, +88 on the centreline, outside the cockpit footprint.
+3. No chassis tabs; retention = 4 loose filler blocks (+2 spares) glued under the pins. Chassis top flat,
+   prints top-face-down. Chassis wheel cutouts inner face |x| ≤ 29.7.
+4. Well cutter radius R+0.5 = 20.5 and insertion box y ±20.5 are authoritative (plus old-tire disc).
+5. Validate chassis insertion straight up WITH all four wheel assemblies, pins and fillers installed.
+6. B1 must already contain every body-side interface: windshield cowl land + 2 Ø2.1 pin holes, 1.5 mm dash
+   recess, roof pins, bumper pockets; light recesses + extra-handle fix if Qwen bounds exist; anything missing →
+   "NOT IN B1" list in C2_report.md.
+Same write limits; never git add -f; never edit shared docs.
 ````
