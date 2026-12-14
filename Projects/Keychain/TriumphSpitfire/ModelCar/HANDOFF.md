@@ -30,8 +30,10 @@ SETUP FACTS
 - R = repo root: run `git rev-parse --show-toplevel` in the Blender repo (do not assume a drive letter).
 - P = R/Projects/Keychain/TriumphSpitfire/ModelCar   (all paths below are under P unless they start with R)
 - Branch: main. Python: `python -I`. Blender 5.1 is found by the runner script.
-- QA = R/.claude/skills/blender-asset-qa/scripts if that folder exists, else R/.claude/skills-off/blender-asset-qa/scripts
-- RUN = same rule: R/.claude/skills(-off)/blender-core/scripts/run_in_blender.py
+- QA  = R/.claude/skills-off/blender-asset-qa/scripts   (exact path; exists)
+- RUN = R/.claude/skills-off/blender-core/scripts/run_in_blender.py   (exact path; exists)
+  If a path is missing: run `python -I -c "import glob;print(glob.glob('R/.claude/*/blender-*/scripts/*.py'))"` with R filled in, use what it finds, LOG the path used.
+  RUN usage: run_in_blender.py [--blend FILE] SCRIPT.py [-- script args]; prints only the script's JSON.
 - Frame (MASTER, all numbers): mm, Z up, ground z=0, x=0 centerline, car FRONT = -Y, +X = car LEFT (driver side, LHD).
 - Work blend: P/Blender/Spitfire_Work_v001.blend, object WORK_Spitfire_240 (2.47 M tris).
 - LOG file: P/Validation/QWEN_LOG.md (create if missing). One line per card:
@@ -148,8 +150,8 @@ SOURCE: P/GLB/Spitfire v1.glb (immutable). Master mapping GLB(x,y,z) -> (240x, -
   "outer_face_profile_r_vs_maxOutwardX" per wheel (rim/dish/hubcap radial profile).
   Reference renders: P/Renders/2026-12-14_init/raw_side_fromPlusX.png; photos P/Images/*.png.
 TOOLS: headless Blender 5.1 (`blender -b --factory-startup --python <script> -- args`) and python -I.
-  QA scripts: R/.claude/skills(-off)/blender-asset-qa/scripts/{qa_check,self_intersect}.py via
-  R/.claude/skills(-off)/blender-core/scripts/run_in_blender.py.
+  QA scripts: R/.claude/skills-off/blender-asset-qa/scripts/{qa_check,self_intersect}.py via
+  R/.claude/skills-off/blender-core/scripts/run_in_blender.py (exact paths).
 
 YOU MAY WRITE ONLY: P/Scripts/c1_*.py, P/Blender/Spitfire_Coupon_v001.blend, P/Blender/Spitfire_Wheel_v001.blend
   (new versions _v002.. instead of overwriting), P/Exports/K0_coupon/, P/Exports/W_wheels/, P/Data/wheel_params.json,
