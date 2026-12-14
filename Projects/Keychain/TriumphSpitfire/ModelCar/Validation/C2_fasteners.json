@@ -1,0 +1,1004 @@
+{
+  "filler_1": {
+    "mm": [
+      4.7,
+      4.1,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "filler_1": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "filler_1": {
+          "candidate_pairs": 54,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "filler_2": {
+    "mm": [
+      4.7,
+      4.1,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "filler_2": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "filler_2": {
+          "candidate_pairs": 54,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "filler_3": {
+    "mm": [
+      4.7,
+      4.1,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "filler_3": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "filler_3": {
+          "candidate_pairs": 54,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "filler_4": {
+    "mm": [
+      4.7,
+      4.1,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "filler_4": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "filler_4": {
+          "candidate_pairs": 54,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "filler_5": {
+    "mm": [
+      4.7,
+      4.1,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "filler_5": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "filler_5": {
+          "candidate_pairs": 54,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "filler_6": {
+    "mm": [
+      4.7,
+      4.1,
+      2.9
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "filler_6": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "filler_6": {
+          "candidate_pairs": 54,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "key_1": {
+    "mm": [
+      4.0,
+      4.0,
+      6.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "key_1": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "key_1": {
+          "candidate_pairs": 58,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "key_2": {
+    "mm": [
+      4.0,
+      4.0,
+      6.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "key_2": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "key_2": {
+          "candidate_pairs": 58,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "key_3": {
+    "mm": [
+      4.0,
+      4.0,
+      6.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "key_3": {
+          "verts": 8,
+          "faces": 6,
+          "tris": 12,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 1,
+          "uv_oob_pct": 0.0,
+          "uv_zero_area_faces": 0,
+          "uv_overlap_pct": 0.0,
+          "uv_coverage_pct": 37.5
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "key_3": {
+          "candidate_pairs": 58,
+          "classified_pairs": 50,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "steering_pin_1": {
+    "mm": [
+      1.75,
+      1.75,
+      5.6
+    ],
+    "bad_edges": 0,
+    "triangles": 192,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "steering_pin_1": {
+          "verts": 98,
+          "faces": 144,
+          "tris": 192,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "steering_pin_1": {
+          "candidate_pairs": 10416,
+          "classified_pairs": 3048,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 192,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "roof_pin_1": {
+    "mm": [
+      1.75,
+      1.75,
+      5.6
+    ],
+    "bad_edges": 0,
+    "triangles": 192,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "roof_pin_1": {
+          "verts": 98,
+          "faces": 144,
+          "tris": 192,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "roof_pin_1": {
+          "candidate_pairs": 10416,
+          "classified_pairs": 3048,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 192,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "roof_pin_2": {
+    "mm": [
+      1.75,
+      1.75,
+      5.6
+    ],
+    "bad_edges": 0,
+    "triangles": 192,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "roof_pin_2": {
+          "verts": 98,
+          "faces": 144,
+          "tris": 192,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "roof_pin_2": {
+          "candidate_pairs": 10416,
+          "classified_pairs": 3048,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 192,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "cowl_pin_1": {
+    "mm": [
+      1.75,
+      1.75,
+      5.6
+    ],
+    "bad_edges": 0,
+    "triangles": 192,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "cowl_pin_1": {
+          "verts": 98,
+          "faces": 144,
+          "tris": 192,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "cowl_pin_1": {
+          "candidate_pairs": 10416,
+          "classified_pairs": 3048,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 192,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "cowl_pin_2": {
+    "mm": [
+      1.75,
+      1.75,
+      5.6
+    ],
+    "bad_edges": 0,
+    "triangles": 192,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "cowl_pin_2": {
+          "verts": 98,
+          "faces": 144,
+          "tris": 192,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 0,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "cowl_pin_2": {
+          "candidate_pairs": 10416,
+          "classified_pairs": 3048,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 192,
+          "tol": 1e-06,
+          "weld": 1e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  }
+}
