@@ -1,0 +1,7 @@
+{
+ "od":40,"width":14,"seat_d":23,"stop_d":25.6,"stop_z":1.2,"radial_gap":0.15,
+ "hubcap_d":11.6,"vents":12,"socket_d":4.4,"depth":5,"pin_d":4,"pin_length":9.4,
+ "half_track":38.2305,"axle_y":[-68.96,60.96],
+ "source":"baseline tracks (75.492+77.430)/4. FL radial maxima transition at 5.5-6 and dish trough at 9.5, lip through ~13. Seat inset to leave 1.3 stop. Vent count stylized. OD per C1_arch. Width per brief.",
+ "interface":"mm; z=OD/2. Wheel back plane |X|=half_track-width/2-stop_z. Chassis sockets coaxial at that plane opening outward, mirror wheel bore and depth, 0.4 x45 mouth. Center pin, leave 0.3 at each floor. K0 middle gaps provisional."
+}

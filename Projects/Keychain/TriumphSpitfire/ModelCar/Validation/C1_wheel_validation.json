@@ -1,0 +1,313 @@
+{
+  "W1_tire": {
+    "mm": [
+      40.0,
+      40.0,
+      14.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12288,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "W1_tire": {
+          "verts": 6144,
+          "faces": 6144,
+          "tris": 12288,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "W1_tire": {
+          "candidate_pairs": 128448,
+          "classified_pairs": 84484,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 12288,
+          "tol": 5.827520913733386e-06,
+          "weld": 5.827520913733386e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "W2_wheel": {
+    "mm": [
+      25.6,
+      25.6,
+      15.8
+    ],
+    "bad_edges": 0,
+    "triangles": 13320,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "W2_wheel: unused material slot(s) ['W2_wheel'] (extra draw calls in some exporters)"
+      ],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "W2_wheel": {
+          "verts": 6662,
+          "faces": 6690,
+          "tris": 13320,
+          "ngons": 434,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 2,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "W2_wheel": {
+          "candidate_pairs": 997641,
+          "classified_pairs": 162874,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 13320,
+          "tol": 3.950139295125834e-06,
+          "weld": 3.950139295125834e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "W3_axle_pin": {
+    "mm": [
+      4.0,
+      4.0,
+      9.4
+    ],
+    "bad_edges": 0,
+    "triangles": 384,
+    "qa": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [],
+      "ground_z": 0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [],
+      "enclosed": [],
+      "objects": {
+        "W3_axle_pin": {
+          "verts": 194,
+          "faces": 288,
+          "tris": 384,
+          "ngons": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "wire_edges": 0,
+          "loose_verts": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "inconsistent_normals_edges": 0,
+          "duplicate_verts": 0,
+          "islands": 1,
+          "inside_out_islands": 0,
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "materials": 1,
+          "uv_maps": 0
+        }
+      }
+    },
+    "self": {
+      "ok": true,
+      "tool": "self_intersect",
+      "blender": "5.1.2",
+      "results": {
+        "W3_axle_pin": {
+          "candidate_pairs": 41184,
+          "classified_pairs": 10680,
+          "crossing": 0,
+          "overlap": 0,
+          "contact": 0,
+          "ambiguous": 0,
+          "degenerate_triangles": 0,
+          "weld_collapsed_triangles": 0,
+          "pairs": [],
+          "triangles": 384,
+          "tol": 1.0970870194673223e-06,
+          "weld": 1.0970870194673223e-06,
+          "status": "PASS",
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "fit": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "W1_tire vs W2_wheel": {
+        "candidate_pairs": 637200,
+        "classified_pairs": 11156,
+        "crossing": 0,
+        "overlap": 768,
+        "contact": 2304,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [
+          {
+            "class": "overlap",
+            "tri": [
+              0,
+              768
+            ],
+            "poly": [
+              0,
+              384
+            ],
+            "shared_verts": 0,
+            "at": [
+              13.3642,
+              0.3104,
+              1.2
+            ]
+          },
+          {
+            "class": "overlap",
+            "tri": [
+              0,
+              769
+            ],
+            "poly": [
+              0,
+              384
+            ],
+            "shared_verts": 0,
+            "at": [
+              13.3642,
+              0.3104,
+              1.2
+            ]
+          }
+        ],
+        "triangles": 12288,
+        "tol": 5.827520913733386e-06,
+        "weld": 5.827520913733386e-06,
+        "status": "FAIL",
+        "pass": false
+      },
+      "W3_axle_pin vs W2_wheel": {
+        "candidate_pairs": 254880,
+        "classified_pairs": 0,
+        "crossing": 0,
+        "overlap": 0,
+        "contact": 0,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [],
+        "triangles": 384,
+        "tol": 1.0970870194673223e-06,
+        "weld": 1.0970870194673223e-06,
+        "status": "PASS",
+        "pass": true
+      }
+    },
+    "pass": false
+  },
+  "before_stop_0.01": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "W1_tire vs W2_wheel": {
+        "candidate_pairs": 636799,
+        "classified_pairs": 832,
+        "crossing": 0,
+        "overlap": 0,
+        "contact": 0,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [],
+        "triangles": 12288,
+        "tol": 5.827520913733386e-06,
+        "weld": 5.827520913733386e-06,
+        "status": "PASS",
+        "pass": true
+      }
+    },
+    "pass": true
+  },
+  "roundness": 0.0026779358958677335,
+  "concentricity": 0.0,
+  "gap": 0.1499991029979828
+}
