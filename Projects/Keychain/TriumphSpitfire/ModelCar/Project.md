@@ -4,7 +4,7 @@
 - Blend (work): `Projects/Keychain/TriumphSpitfire/ModelCar/Blender/Spitfire_Work_v001.blend` — object `WORK_Spitfire_240`. Qwen inspection = read-only (headless, never saves).
 - Reference (read-only, never edit): `.../ModelCar/Blender/Spitfire_Source.blend` — `SRC_Spitfire_v1_raw` (hidden) + `MASTER_Spitfire_240`.
 - Current part: INIT done 2026-12-14 (Claude): blends, frame, baseline wheel/size numbers, docs, Qwen + Codex prompts.
-- Next: parallel → Qwen **Q-series** ‖ Codex **C1** ‖ Claude body separation strategy (`BODY_PLAN.md`, dims pending Q). Then Claude reviews → Codex **C2** body shell.
+- Next: Qwen finishes Q-series ‖ user prints K0 ‖ Codex **C2** (K1 slot coupon first, then body B1 + chassis CH1 + interior tub IN1). Body = critical path (release Tue ~18:00).
 
 All paths in this folder's docs are repo-relative (repo is portable; root = `git rev-parse --show-toplevel`). `P` = `Projects/Keychain/TriumphSpitfire/ModelCar`.
 
@@ -73,7 +73,10 @@ Rule: **one writer per .blend**. Codex builds in its own files (`Spitfire_Wheel_
 - D9 (user 2026-12-14) AMS: yes → multicolour only for small details (lights, wheel centre); major parts single colour, separate.
 - D10 Windshield sheet: 0.5 mm clear PET (provisional; measure real sheet with calipers before G1 final). Slot = sheet + 0.15/side.
 - D11 Filaments: red, black, silver, white, amber, transparent (if stocked). Glue: medium CA for all parts; windshield = clear-plastic-safe adhesive (no CA → fogging).
-- D12 Wheels: provisional Ø42; Codex evaluates 40 / 41 / 42 vs all 4 arches. All four identical Ø, all on ground z=0.
+- D12 Wheels: **OD 40 approved provisionally** (user 2026-12-14, from C1 arch study: only 40 clears ≥0.5 mm). All four identical, grounded at z=0, axle centres (±38.2305, −68.96 / +60.96, 20.0). Re-confirm after C2 well separation. Production wheels NOT released until K0 (+K1) physical results.
+- D13 Wheel mount = **vertical U-slot in the body** (hub pad + slot, apex = positive stop at axle z 20.0, chassis tab retains). Supersedes the chassis blind sockets in `Data/wheel_params.json` "interface". Spec: `BODY_PLAN.md` → *Wheel mount spec*. Supplementary coupon K1.
+- D14 Stance = **keep source body pitch** (config A); pitch correction rejected (front interference, uneven gaps, off-spec height). Evidence `Data/b2_stance.json`.
+- D15 Git: never `git add -f`; ignored assets (.blend/.stl/.3mf/.glb/.png…) never tracked. Every assistant prompt states this.
 
 ## Measurements (MASTER frame, mm) — baseline 2026-12-14
 Status: **MESH** = computed from the mesh by a saved script (reproducible: `Scripts/s01_measure.py`), **EST** = method has known assumptions, **UNVERIFIED** = not yet measured.

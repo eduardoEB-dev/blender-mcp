@@ -1,6 +1,6 @@
 # Spitfire ModelCar — handoff (ownership, prompts, log)
 
-Branch: **main** (only branch; all assistants). **Shared docs** (`Project.md`, `COMPONENTS.md`, `HANDOFF.md`): Qwen edits only the parts its card Q8 names; Codex never edits them (writes `Validation/C1_report.md`); Claude merges results in. Claude's body work → own file `BODY_PLAN.md`. Commit only your own files; `git fetch` then `git pull --rebase --autostash` before push; never force; conflict → stop, report.
+Branch: **main** (only branch; all assistants). **Shared docs** (`Project.md`, `COMPONENTS.md`, `HANDOFF.md`): Qwen edits only the parts its card Q8 names; Codex never edits them (writes `Validation/C1_report.md`); Claude merges results in. Claude's body work → own file `BODY_PLAN.md`. **Never `git add -f`; never track ignored binaries (.blend/.stl/.3mf/.glb/.png…) — they stay local (D15).** Commit only your own files; `git fetch` then `git pull --rebase --autostash` before push; never force; conflict → stop, report.
 
 ## Active ownership
 | Task | Owner | Files it may write | Status |
@@ -9,7 +9,7 @@ Branch: **main** (only branch; all assistants). **Shared docs** (`Project.md`, `
 | Q-series baseline inspection | Qwen | `Validation/*`, `Renders/2026-12-14_qwen-baseline/`, `Data/profiles.json`, `Data/baseline_measurements.json`, doc rows named in cards | ready to start |
 | C1 fit coupon + master wheel | Codex | `Scripts/c1_*.py`, `Blender/Spitfire_{Coupon,Wheel}_v*.blend`, `Exports/K0_coupon/`, `Exports/W_wheels/`, `Data/wheel_params.json`, `Validation/C1_*` (incl. `C1_report.md`), `Renders/2026-12-14_codex-wheel/` | ready to start |
 | Body separation strategy | Claude | `BODY_PLAN.md`, `Scripts/b0_*.py`, `Renders/2026-12-14_body-plan/` | in progress |
-| C2 body shell | Codex | (after Claude review of Q + C1) | pending |
+| C2 K1 coupon + body B1 + chassis CH1 + interior tub IN1 | Codex | see PROMPT C2 | ready to start |
 No one writes `Blender/Spitfire_Source.blend`. Nobody opens `Spitfire_Work_v001.blend` for writing until C2 is assigned.
 
 ## Log (append: `YYYY-MM-DD HH:MM <who> <task> — result — files`)
@@ -212,4 +212,98 @@ GIT: commit only your files (list them; never the shared docs), message "Spitfir
 REPORT (short): K0 ready? (paths), wheel params table, arch clearance table + recommended OD,
   gate table, open questions, files + commit hash. Work through both tasks without asking for routine
   approvals; ask only if the arch study shows no OD works without changing visible body surfaces.
+````
+
+---
+
+## PROMPT C2 — Codex: K1 slot coupon + production body split (paste everything inside the block)
+
+````text
+ROLE: Geometry engineer (Codex), 1973 Triumph Spitfire multipart display model. The BODY is the critical
+production path: B1 must be "Ready for slicing" by Tue 2026-12-15 15:00 (overnight print from ~18:00).
+
+READ FIRST: R = `git rev-parse --show-toplevel`; P = R/Projects/Keychain/TriumphSpitfire/ModelCar.
+  P/BODY_PLAN.md (strategy, stance D14, "Wheel mount spec" D13 - AUTHORITATIVE), P/Project.md (Decisions D1-D15,
+  frame), P/COMPONENTS.md, P/Validation/C1_report.md + P/Data/wheel_params.json (your C1 wheel: its
+  "interface" field is SUPERSEDED by D13 - update that field to describe the body U-slot),
+  R/Projects/Workflows/Concealed Assembly Joints/Project.md ("Seating, relief and glue", "Validation rubric").
+  If P/Validation/components_bounds.json exists (Qwen Q6) use it; otherwise measure what you need yourself.
+FRAME: mm (1 BU = 1 mm), Z up, ground z=0, x=0 centreline, FRONT=-Y, +X = car left. Body frame = MASTER frame
+  (stance A: body NOT rotated/moved). Source: P/Blender/Spitfire_Source.blend object MASTER_Spitfire_240
+  (append it read-only into your own file; never save Source.blend) or the GLB mapping (240x, -240z, 240y).
+PROTOTYPE to learn from (rough, not production): P/Scripts/b1_body_proto.py - Blender 5.1 Manifold boolean
+  on the full-res mesh takes 2-4 s per cut and stays watertight. Do NOT decimate/remesh/smooth the exterior.
+TOOLS: headless Blender 5.1 (`blender -b --factory-startup --python <script> -- args`), python -I.
+  QA: R/.claude/skills-off/blender-asset-qa/scripts/{qa_check,self_intersect,surface_review}.py via
+  R/.claude/skills-off/blender-core/scripts/run_in_blender.py [--blend FILE] SCRIPT.py [-- args] (prints JSON).
+
+YOU MAY WRITE ONLY: P/Scripts/c2_*.py, P/Blender/Spitfire_{K1,Body}_vNNN.blend (new version per significant
+  change, never overwrite), P/Exports/{K1_slot,B1_body,CH1_chassis,IN_interior,T_trim}/, P/Data/wheel_params.json
+  ("interface" field only), P/Validation/C2_*.json|md, P/Renders/2026-12-14_codex-body/ (reuse this folder).
+NEVER: edit P/Project.md, P/COMPONENTS.md, P/HANDOFF.md, P/BODY_PLAN.md (shared; Claude merges from your
+  report); write Source.blend / Work_v001.blend / the GLB / STL; touch R/Projects/Workflows/, G:\Blender\NeverOpen,
+  *.locked; `git add -f`; track ignored binaries (.blend .stl .3mf .glb .png etc. stay LOCAL); force-push.
+
+PHASE 0 - K1 U-slot coupon (FIRST; release before body work)
+  Upright block printed in body orientation (slot vertical, open at the block bottom face, arched top bridged):
+  3 slots per D13 with c = 0.15 / 0.20 / 0.25 (width 4.0+2c, depth 5.0, top semicircle r = w/2 centred
+  c below the design pin-centre height), each with its own flat land face and a matching separate tab piece
+  (w-0.3 wide, 2.9 tall, 0.1 below the pin). Uses K0 pins (Ø4.0). Design pin-centre height 8.0 above the
+  block bottom; engrave c labels on non-mating faces. Binary STL mm -> P/Exports/K1_slot/. Validate
+  (manifold, dims). Write "K1 Ready for slicing" + test instructions (measure pin-centre height with calipers:
+  expected 8.0 ± 0.1; seats without forcing; tab closes) in P/Validation/C2_report.md, commit+push at once.
+
+PHASE 1 - body B1 (red), script P/Scripts/c2_body.py, ordered cuts on a copy of MASTER:
+  1. Windshield: remove the source glass + frame above the cowl (start y -33…-3, z > 56.5, |x| < 40; refine
+     from sections so wipers/mirror base are either kept intact or cleanly removed). Leave a flat cowl land for
+     the future frame G1 (C3). Cut this BEFORE the cockpit prism so no glass goes into the tub.
+  2. Roof bundle: flat cut at deck level (start y 44…66, z > 53.5) -> IN6 black part (keep it, export), 2 pin
+     holes Ø2.1 × 3.0 deep in both faces for 1.75 filament pins.
+  3. Cockpit prism (start x ±33.5, y -3…+44, z ≥ 18; follow the door inner walls from sections; body walls
+     ≥ 1.6 mm everywhere). Interior = source ∩ prism (after step 1). Dash region under the cowl stays in the body.
+  4. Wheel wells (each wheel): remove the OLD source tire+hub entirely and make room for the new wheel:
+     inboard part = plane |x| = 30.0305 → tread outer face + 0.2: union(disc r 20.5 about the NEW centre
+     (±38.2305, y, 20.0), disc r = old R + 0.3 about the OLD centre from P/Data/baseline_measurements.json);
+     outboard part (tread outer + 0.2 → |x| 49): per-angle radius = min(old R - 0.2, arch-lip radius - 0.3)
+     about the old centre, so the visible arch lip is NEVER cut; plus a box from the axle down to z < 15,
+     y ±21 about the new centre (vertical insertion path). Recheck the C1 arch gaps against the cut body
+     (OD 40, new centres) and report per wheel.
+  5. Hub pads then U-slots exactly per BODY_PLAN "Wheel mount spec" (c = 0.20 default; parameterise c so the
+     K1 winner can be applied by re-running).
+  6. Flat bottom: remove z < 15.0 → chassis = source ∩ (z < 15) minus well cutters (step 4 boxes).
+  7. Loose square keys (K0 default 0.20/side until K0 result; keys 4×4×6, pockets 3.1 deep each side):
+     3 between body bottom and chassis (front, middle, rear, on the centreline, ≥ 2 mm from any edge/slot),
+     2 between the cockpit floor (z 18) and the tub.
+  8. Bumpers (only if bounds available, else skip and say so): front/rear bumper = source ∩ local box →
+     T1/T2 silver; body keeps a flat pocket + 2 pin holes Ø2.1; bumper gets matching holes.
+PHASE 2 - chassis CH1 (black): flat top at z 15.0; slot tabs per D13 (z 15.0→17.9, w-0.3, x depth 4.7);
+  matching key pockets; min thickness ≥ 1.6 mm - where the source underbody is thinner, union a 2.0 mm plate
+  inset 1.0 mm from the body's z=15 outline (hidden from the side). Print top-face-down.
+PHASE 3 - interior tub IN1 (black): source ∩ prism, side walls trimmed 0.25 mm/side for drop-in glue clearance,
+  key pockets matching step 7. Steering wheel: if rim/spokes < 1.2 mm thick or unsupported, split it as IN4
+  with a pin; report. Print upright on its floor.
+
+VALIDATION (rubric PASS/FAIL/UNVERIFIED/N/A; UNVERIFIED never PASS; say sampled vs exact):
+  - each part: qa_check --profile print (0 open / non-manifold / inverted), self_intersect.
+  - mating pairs at the seated pose, self_intersect --against: body↔chassis, body↔tub, body↔each C1 wheel
+    (P/Exports/W_wheels STLs placed at the 4 centres; z 20), body↔keys, body↔roof IN6, body↔bumpers.
+  - G4 exterior: vertices of the body farther than 0.5 mm from every cutter are bit-identical to MASTER
+    (KD-tree max deviation = 0); list cut regions.
+  - G5b insertion (sampled, report spacing): tub straight down 0…30 mm, step 0.5; each wheel assembly
+    straight up from z-25 to seated, step 0.5 (body upside-down equivalent); chassis straight up; no
+    contact except designed seats.
+  - G5c: walls ≥ 1.2 mm around slots / pockets / pin holes; door walls ≥ 1.6 mm.
+  - Pin centre lands at z = 20.0 with the pin seated in the slot apex (geometric check); all 4 tires touch z=0.
+  - Plate: body fits 255 × 255 (report footprint + height), flat-bottom contact area, overhang map;
+    support zones (expected: well ceilings, nose/tail undersides; none on exterior show faces).
+  - Renders (P/Renders/2026-12-14_codex-body/): source vs body side/front/3/4, exploded assembly, bottom view,
+    each well close-up with the new wheel, cockpit with tub.
+EXPORT binary STL (mm, print orientation baked): P/Exports/B1_body/B1_body.stl, P/Exports/CH1_chassis/CH1_chassis.stl,
+  P/Exports/IN_interior/{IN1_tub,IN6_roof[,IN4_steering]}.stl, P/Exports/T_trim/{T1_front_bumper,T2_rear_bumper}.stl
+  (if done), keys/pins in the part folder they belong to. Never mark Printing/Printed.
+REPORT: P/Validation/C2_report.md (status per part, gate table, key numbers, paths, open risks) - update it as
+  each part becomes ready and commit+push then (K1 first, B1 second). GIT: stage only the files you wrote
+  (list them; never shared docs; never -f), `git fetch`, `git pull --rebase --autostash`, `git push origin main`;
+  conflict → stop and report. Work without routine approvals; STOP and ask only if a visible exterior surface
+  would have to change or a gate cannot pass.
 ````

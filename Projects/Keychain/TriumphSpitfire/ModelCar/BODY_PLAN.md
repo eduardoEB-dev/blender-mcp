@@ -1,6 +1,6 @@
 # Spitfire ModelCar — body separation strategy (Claude, 2026-12-14)
 
-Status: **strategy + feasibility prototype done**; final numbers wait on Qwen Q-series (bounds, defects) and Codex C1 (wheel OD, stance). Production build = Codex **C2**.
+Status: **strategy + feasibility prototype done; stance + wheel mount DECIDED (2026-12-14, below)**; final numbers wait on Qwen Q-series (bounds, defects) and Codex C1 (wheel OD, stance). Production build = Codex **C2**.
 Frame: mm, Z up, ground 0, x=0 centreline, FRONT=−Y, +X = car left.
 
 ## Evidence
@@ -15,17 +15,29 @@ Frame: mm, Z up, ground 0, x=0 centreline, FRONT=−Y, +X = car left.
    - inboard part (|x| ≈ 29 → tire outer face): disc of r = R_new + 1.0, extruded, plus a box down to z < 15, so the well is open at the bottom.
    - outboard part (tire face → |x| 49): side-view profile = disc(R_new + 1.0) **minus the fender silhouette**, so hubcap/tire leftovers go but the visible arch lip is never cut. The prototype's plain cylinder left hubcap slivers outside x 45.6.
    - front fender lip overlaps the tire top by ~3 mm (tucked, from outboard) → keep it; it does not block the vertical wheel insertion below.
-4. **Wheel mount on the body (not the chassis):** the body is solid between the wells (engine bay, trunk), so each inner well wall gets a **vertical U-slot** (pin Ø + 0.4) open to the body bottom, slot top centred at axle z = R_new. Wheel + glued Ø4 pin goes **up from below**. Slot top = positive stop, so all 4 axles are at exactly the same height → common ground plane by geometry. The chassis tab then closes each slot. Glue: CA on pin + wheel back land.
+4. **Wheel mount = body U-slot (AUTHORITATIVE, D13; supersedes the chassis blind sockets in `wheel_params.json` "interface").** Numbers in the *Wheel mount spec* below.
 5. **Cockpit / interior:** interior = source ∩ cockpit prism (x ±33.5, y −3…+44, z 18 → top). This gives an interior tub with the **original seats, steering wheel, shifter, tunnel**, printed black, dropped in **from above** (open roadster cockpit, vertical path), glued on a z = 18 floor ledge with 2 keys. Steering wheel: split off as IN4 if it is too thin/fragile to print in the tub.
    - Dash (y ≈ −25…−8, under the cowl) stays in the body → recess its face 1.5 mm and glue on a black dash panel (IN3) from the cockpit side before the tub goes in.
 6. **Windshield:** cut the source windshield above the cowl (y −33…−3, z > 56.5, |x| < 40, minus mirror/wiper detail as needed) → flat glue land on the cowl with 2 pin holes; the new red frame G1 + 0.5 mm PET (slot = sheet + 0.15/side) sits there. The windshield box must be cut **before** the cockpit prism so no glass lands in the interior part.
 7. **Roof bundle:** cut flat at deck level (y 44…66, z > ~53.5) → IN6 black part, 2 pins.
 8. **Bumpers / lights / handles:** the next cut pass after Qwen Q6 bounds: bumper = source ∩ local box → silver part, body gets a flat pocket + 2 pin holes; lights as recessed inserts; the extra door handle is ground flush locally (small local exterior repair, gate G5d).
 
-## Stance (decide after C1)
-Source axle heights: front 22.8, rear 20.9 → the body is pitched **nose-up 0.84°** relative to equal wheels. Equal Ø42 wheels on one ground plane:
-- **A (recommended):** rotate the body nose-down 0.84° about the rear axle (documented correction). Front arch gap then matches the source look; the z = 15 cut is applied after the rotation.
-- **B:** keep the body as is; the front tire sits ~2.7 mm lower in its arch (bigger front gap, nose-high stance).
+## Stance — DECIDED: A (keep source body, axles at z = 20) (D14)
+Evidence `Scripts/b2_stance.py` → `Data/b2_stance.json` (OD 40, Codex's c1_arch metric):
+| OD 40 | A: body as source, axles z=20 | B: pitch −0.80° + lowered, concentric with source wheels |
+|---|---|---|
+| min radial gap (lip / well) | 0.81–1.28 / 0.64–0.89, all positive | front lip 0.0, **well −0.5 (interference)** |
+| arch gap above tire (median 45–135°) front / rear | 4.1–4.3 / 3.9–4.2 (even) | 1.6–2.0 / 3.1–3.3 (uneven) |
+| ground clearance / height | 9.73 / 77.58 (spec) | 7.34 / 75.69 (off spec) |
+The apparent 0.84° pitch is the AI's oversized front tires, not body pitch. Pitch correction rejected; my earlier recommendation withdrawn.
+
+## Wheel mount spec (D13) — body frame = MASTER frame
+Wheel (C1, fixed): OD 40, width 14, centre (±38.2305, −68.96 | +60.96, 20.0); wheel back plane |x| = 30.0305; W3 pin Ø4.0 × 9.4, wheel socket Ø4.4 × 5.0 (pin 4.7 in wheel, 4.7 protruding).
+- **Hub pad:** union a cylinder Ø27, axis X, from |x| 30.0305 inward to |x| 26.0 into the body at each axle centre BEFORE the slot cut → a guaranteed flat, vertical glue land (lateral positive stop). The well cutter's inboard face is the plane |x| = 30.0305.
+- **U-slot** in the pad + body: width w = 4.0 + 2c (c = K1 winner; default 0.20 → 4.40), depth in x 5.0 (|x| 25.03…30.03; 0.3 end gap), walls vertical from the body bottom z = 15.0 up to a semicircular top of radius w/2 centred at z = 20.0 − c. Under load the pin seats in the apex → **pin centre at exactly z = 20.0**, self-centring in y (± c play only below the apex). Load path: body weight → slot apex → pin → wheel → ground.
+- **Retention (no vertical shift):** a chassis tab rises into each slot from z = 15.0 to z = 17.9 (pin bottom 18.0 → 0.1 gap), width w − 0.3, x depth 4.7. Pin trapped apex↔tab; CA on pin + land makes it permanent.
+- **Insertion path:** body upside-down; wheel assembly (tire + wheel + pin glued) moves straight along Z into the open slot while the wheel back land slides on the flat pad. The well is open at the bottom (cutter box ±21 in y around the axle); the tire's widest point (y ±20 at axle height) passes the tightest arch-edge spots (r ≈ 20.6 at ~5° above horizontal) with ≈0.5 mm. C2 must verify with sampled poses (G5b).
+- **Coupon K1 (warranted, ~15 min print):** the slot prints as a vertical channel with a bridged arched top, unlike K0's round sockets, and its apex sets ride height → 3 slots c = 0.15 / 0.20 / 0.25 in one upright block (printed like the body) + 3 tabs, reusing K0 pins. Check: pin seats in the apex without forcing, tab closes, measured pin-centre height = design ± 0.1.
 
 ## Assembly sequence (each step has a straight, accessible path)
 1. W1 tire glued onto W2 wheel (axial stop), axle pin glued into the wheel back. ×4

@@ -1,0 +1,120 @@
+{
+ "OD": 40,
+ "metric": "c1_arch.py radial gap (mm), [gap, deg from +Y toward roof]; top = median lip gap 45-135 deg",
+ "A": {
+  "FL": {
+   "lip_min": [
+    0.94,
+    3.8
+   ],
+   "well_min": [
+    0.64,
+    17.0
+   ],
+   "lip_top_gap(45-135deg)": 4.1
+  },
+  "FR": {
+   "lip_min": [
+    0.81,
+    6.0
+   ],
+   "well_min": [
+    0.66,
+    8.1
+   ],
+   "lip_top_gap(45-135deg)": 4.3
+  },
+  "RL": {
+   "lip_min": [
+    1.28,
+    177.0
+   ],
+   "well_min": [
+    0.79,
+    165.2
+   ],
+   "lip_top_gap(45-135deg)": 3.93
+  },
+  "RR": {
+   "lip_min": [
+    1.19,
+    172.3
+   ],
+   "well_min": [
+    0.89,
+    165.9
+   ],
+   "lip_top_gap(45-135deg)": 4.16
+  },
+  "body": {
+   "pitch_deg_vs_source": 0.0,
+   "ground_clearance_min_z": 9.73,
+   "sill_edge_z_at_y0_x40": 15.49,
+   "dims_LxWxH": [
+    240.0,
+    95.17,
+    77.58
+   ],
+   "front_bumper_low_z": 16.03,
+   "rear_low_z(y>100)": 17.6
+  }
+ },
+ "B": {
+  "FL": {
+   "lip_min": [
+    0.0,
+    88.0
+   ],
+   "well_min": [
+    -0.5,
+    28.5
+   ],
+   "lip_top_gap(45-135deg)": 1.61
+  },
+  "FR": {
+   "lip_min": [
+    0.1,
+    89.8
+   ],
+   "well_min": [
+    -0.42,
+    30.2
+   ],
+   "lip_top_gap(45-135deg)": 1.96
+  },
+  "RL": {
+   "lip_min": [
+    1.2,
+    173.5
+   ],
+   "well_min": [
+    0.56,
+    166.0
+   ],
+   "lip_top_gap(45-135deg)": 3.08
+  },
+  "RR": {
+   "lip_min": [
+    1.1,
+    175.5
+   ],
+   "well_min": [
+    0.66,
+    166.5
+   ],
+   "lip_top_gap(45-135deg)": 3.31
+  },
+  "body": {
+   "pitch_deg_vs_source": 0.802,
+   "ground_clearance_min_z": 7.34,
+   "sill_edge_z_at_y0_x40": 13.72,
+   "dims_LxWxH": [
+    239.92,
+    95.17,
+    75.69
+   ],
+   "front_bumper_low_z": 12.84,
+   "rear_low_z(y>100)": 17.22
+  }
+ }
+}

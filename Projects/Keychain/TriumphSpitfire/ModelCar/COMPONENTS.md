@@ -7,10 +7,11 @@ Source bounds (MASTER frame, mm, FRONT=−Y, +X=car left) filled by Qwen Q6 — 
 ## Inventory
 | ID | Component | Qty | Rev | Colour | Source bounds (y / z) | Interface | Depends on | Owner | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| K0 | Fit coupon (pin/key clearance 0.15/0.20/0.25, tire-on-wheel, PET slot) | 1 set | – | any | – | tests D4/D8 | – | Codex C1 | Pending |
-| W1 | Tire | 4 | – | tire black | wheels: see Project.md | glue on wheel, radial stop | K0 | Codex C1 | Pending |
-| W2 | Wheel (rim + dish + hubcap + lugs; optional dark centre body) | 4 | – | silver (+dark) | – | axle pin socket | K0 | Codex C1 | Pending |
-| W3 | Axle pin | 4 (+spares) | – | any | – | Ø4.0 loose pin (prov.) | K0, CH1 | Codex C1 | Pending |
+| K0 | Fit coupon (pin/key clearance 0.15/0.20/0.25, tire-on-wheel, PET slot) | 1 set | 1 | any | – | tests D4/D8 | – | Codex C1 | Ready to print (geometry validated; user printing 2026-12-14) |
+| K1 | U-slot coupon (slot c 0.15/0.20/0.25 + tabs, uses K0 pins) | 1 set | – | any | – | tests D13 | – | Codex C2 | Pending |
+| W1 | Tire | 4 | 1 | tire black | OD 40 × 14, bore 23.30 | glue on wheel, rear stop | K0 | Codex C1 | Geometry validated — HOLD (K0) |
+| W2 | Wheel (rim + dish + hubcap + lugs; optional dark centre body) | 4 | 1 | silver (+dark) | seat Ø23, stop Ø25.6 | Ø4.4×5 pin socket, back land |x| 30.03 | K0 | Codex C1 | Geometry validated — HOLD (K0) |
+| W3 | Axle pin | 4 (+spares) | 1 | any | Ø4.0 × 9.4 | wheel socket + body U-slot (D13) | K0, K1 | Codex C1 | Geometry validated — HOLD (K0/K1) |
 | B1 | Body shell (hood, fenders, doors, quarters, trunk, arches) | 1 | – | red | whole car minus wheels/interior/glass/bumpers | keys to CH1, IN1; windshield seat | Q-series, decisions | Codex C2 | Pending |
 | CH1 | Chassis / bottom plate | 1 | – | black | z 0…~10 underside | axle sockets, keys to B1 | B1, W2 | Codex | Pending |
 | IN1 | Interior tub / floor | 1 | – | black | cockpit | keys to B1/CH1, seat/dash seats | B1 | Codex | Pending |
