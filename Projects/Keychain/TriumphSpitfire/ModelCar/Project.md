@@ -4,7 +4,7 @@
 - Blend (work): `Projects/Keychain/TriumphSpitfire/ModelCar/Blender/Spitfire_Work_v001.blend` — object `WORK_Spitfire_240`. Qwen inspection = read-only (headless, never saves).
 - Reference (read-only, never edit): `.../ModelCar/Blender/Spitfire_Source.blend` — `SRC_Spitfire_v1_raw` (hidden) + `MASTER_Spitfire_240`.
 - Current part: INIT done 2026-12-14 (Claude): blends, frame, baseline wheel/size numbers, docs, Qwen + Codex prompts.
-- Next: run in parallel → Qwen **Q-series** (baseline inspection, `HANDOFF.md`) ‖ Codex **C1** (fit coupon + parametric wheel, own blends). Then Claude reviews → Codex **C2** body shell.
+- Next: parallel → Qwen **Q-series** ‖ Codex **C1** ‖ Claude body separation strategy (`BODY_PLAN.md`, dims pending Q). Then Claude reviews → Codex **C2** body shell.
 
 All paths in this folder's docs are repo-relative (repo is portable; root = `git rev-parse --show-toplevel`). `P` = `Projects/Keychain/TriumphSpitfire/ModelCar`.
 
@@ -70,6 +70,10 @@ Rule: **one writer per .blend**. Codex builds in its own files (`Spitfire_Wheel_
 - D6 Windshield: delete source glass/frame on work copy; new red frame with ledge for clear PET/PETG sheet insert + cutting template. Needs sheet thickness.
 - D7 Bumpers silver separate; lights as recessed inserts (combine small ones).
 - D8 Clearances decided by coupon (0.15 / 0.20 / 0.25 mm per side variants), not assumed.
+- D9 (user 2026-12-14) AMS: yes → multicolour only for small details (lights, wheel centre); major parts single colour, separate.
+- D10 Windshield sheet: 0.5 mm clear PET (provisional; measure real sheet with calipers before G1 final). Slot = sheet + 0.15/side.
+- D11 Filaments: red, black, silver, white, amber, transparent (if stocked). Glue: medium CA for all parts; windshield = clear-plastic-safe adhesive (no CA → fogging).
+- D12 Wheels: provisional Ø42; Codex evaluates 40 / 41 / 42 vs all 4 arches. All four identical Ø, all on ground z=0.
 
 ## Measurements (MASTER frame, mm) — baseline 2026-12-14
 Status: **MESH** = computed from the mesh by a saved script (reproducible: `Scripts/s01_measure.py`), **EST** = method has known assumptions, **UNVERIFIED** = not yet measured.

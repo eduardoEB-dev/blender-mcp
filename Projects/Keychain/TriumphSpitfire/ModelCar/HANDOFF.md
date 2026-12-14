@@ -1,13 +1,14 @@
 # Spitfire ModelCar — handoff (ownership, prompts, log)
 
-Branch: **main** (only branch; all assistants). Commit only your own files; `git fetch` then `git pull --rebase --autostash` before push; never force; conflict → stop, report.
+Branch: **main** (only branch; all assistants). **Shared docs** (`Project.md`, `COMPONENTS.md`, `HANDOFF.md`): Qwen edits only the parts its card Q8 names; Codex never edits them (writes `Validation/C1_report.md`); Claude merges results in. Claude's body work → own file `BODY_PLAN.md`. Commit only your own files; `git fetch` then `git pull --rebase --autostash` before push; never force; conflict → stop, report.
 
 ## Active ownership
 | Task | Owner | Files it may write | Status |
 |---|---|---|---|
 | INIT | Claude | docs, `Scripts/s00–s02`, `Data/*`, `Blender/Spitfire_{Source,Work_v001}.blend` | done 2026-12-14 |
 | Q-series baseline inspection | Qwen | `Validation/*`, `Renders/2026-12-14_qwen-baseline/`, `Data/profiles.json`, `Data/baseline_measurements.json`, doc rows named in cards | ready to start |
-| C1 fit coupon + master wheel | Codex | `Scripts/c1_*.py`, `Blender/Spitfire_{Coupon,Wheel}_v*.blend`, `Exports/K0_coupon/`, `Exports/W_wheels/`, `Data/wheel_params.json`, `Validation/C1_*`, `Renders/2026-12-14_codex-wheel/`, COMPONENTS rows K0/W1–W3 | ready to start |
+| C1 fit coupon + master wheel | Codex | `Scripts/c1_*.py`, `Blender/Spitfire_{Coupon,Wheel}_v*.blend`, `Exports/K0_coupon/`, `Exports/W_wheels/`, `Data/wheel_params.json`, `Validation/C1_*` (incl. `C1_report.md`), `Renders/2026-12-14_codex-wheel/` | ready to start |
+| Body separation strategy | Claude | `BODY_PLAN.md`, `Scripts/b0_*.py`, `Renders/2026-12-14_body-plan/` | in progress |
 | C2 body shell | Codex | (after Claude review of Q + C1) | pending |
 No one writes `Blender/Spitfire_Source.blend`. Nobody opens `Spitfire_Work_v001.blend` for writing until C2 is assigned.
 
@@ -152,7 +153,9 @@ TOOLS: headless Blender 5.1 (`blender -b --factory-startup --python <script> -- 
 
 YOU MAY WRITE ONLY: P/Scripts/c1_*.py, P/Blender/Spitfire_Coupon_v001.blend, P/Blender/Spitfire_Wheel_v001.blend
   (new versions _v002.. instead of overwriting), P/Exports/K0_coupon/, P/Exports/W_wheels/, P/Data/wheel_params.json,
-  P/Validation/C1_*.json|md, P/Renders/2026-12-14_codex-wheel/, COMPONENTS.md rows K0/W1/W2/W3, HANDOFF.md Log.
+  P/Validation/C1_*.json|md, P/Renders/2026-12-14_codex-wheel/.
+  Do NOT edit P/Project.md, P/COMPONENTS.md or P/HANDOFF.md (shared; Claude merges). Your status goes in
+  P/Validation/C1_report.md (part, status, paths, gate table) - keep it current as parts become ready.
 NEVER: write Spitfire_Source.blend or Spitfire_Work_v001.blend (Qwen is inspecting it), modify the GLB/STL,
   touch R/Projects/Workflows/ (blocked for Codex anyway), G:\Blender\NeverOpen or *.locked, force-push.
 
@@ -164,17 +167,19 @@ TASK A — fit coupon K0 (deliver FIRST, < 1 h print, no supports)
      0.1 mm per end.
   3. Tire-on-wheel fit: 3 mm-tall ring sections of the real tire bore over the real rim seat (from Task B
      params) with radial clearance 0.10 / 0.15 / 0.20 (glued, positive axial stop shoulder on the wheel).
-  4. Clear-sheet slot gauge: slots 0.4 / 0.6 / 0.8 / 1.0 / 1.2 mm wide, 3 mm deep (for PET insert; sheet
-     thickness not known yet).
+  4. Clear-sheet slot gauge for the 0.5 mm PET windshield sheet (provisional, user will caliper it):
+     slots 0.6 / 0.7 / 0.8 / 0.9 / 1.0 / 1.2 mm wide, 3 mm deep.
   Engraved labels (0.4 deep, ≥ 3 mm text) on non-mating faces. Binary STL mm in P/Exports/K0_coupon/,
-  print orientation baked in. Validate (manifold, 0 open edges, dims) → set K0 "Ready for slicing" in
-  COMPONENTS.md and say so in your report immediately.
+  print orientation baked in. Validate (manifold, 0 open edges, dims) → write K0 "Ready for slicing" + paths
+  in P/Validation/C1_report.md, commit+push those files at once, and say so immediately (TOP PRIORITY:
+  release K0 before starting the wheel). AMS is available but K0 is single colour.
 
 TASK B — parametric master wheel (W1 tire, W2 wheel, W3 axle pin)
   - Script P/Scripts/c1_wheel.py reads P/Data/wheel_params.json (write it with your chosen values + their
     source/derivation) and builds: TIRE (black), WHEEL (silver: rim lip + dished steel-wheel face with the
     ring of ventilation holes as shallow recesses, small domed hubcap, 4 lug bumps — match source look),
-    optional WHEEL_CENTER (dark) as a separate body so an AMS multicolour print is possible.
+    optional WHEEL_CENTER (dark) as a separate body: AMS is available, use multicolour only for such
+    small details.
   - Start values: tire OD 42.0, section width 14.0, rim/bead Ø and hubcap Ø from the source profile;
     no tread below printable size (optional 2-3 circumferential grooves ≥0.6 wide, ≥0.4 deep);
     sidewall bulge rounded ≥1.0 mm radius; all features ≥0.42 mm.
@@ -183,8 +188,9 @@ TASK B — parametric master wheel (W1 tire, W2 wheel, W3 axle pin)
   - One master, 4 instances: place at y = -68.96 (front) / +60.96 (rear), x = ±(mean measured track/2),
     centre z = OD/2 (ALL FOUR on ground z=0 → front axle ~1 mm lower than source; report the effect).
   - Arch clearance study (key result): load master mesh read-only from the GLB (mapping above) into
-    your Wheel blend; for OD 40/41/42/43 report min radial clearance between new tire and body
-    (outer arch lip + inner well) at each wheel; recommend ONE OD for all four that clears ≥0.5 mm
+    your Wheel blend; for OD 40 / 41 / 42 (user's provisional choice: 42) report min radial clearance between new tire and body
+    (outer arch lip + inner well) and the resulting stance (ride height change front/rear vs source,
+    body pitch) at each wheel; recommend ONE OD for all four that clears ≥0.5 mm
     at the visible lip, or explain the conflict (source wells are fused to tires; inner-well geometry
     will be removed in C2, so separate "lip" from "inner well").
   - Print orientation: tire flat on side; wheel back-down or face-down, whichever needs no supports
@@ -199,7 +205,7 @@ TASK B — parametric master wheel (W1 tire, W2 wheel, W3 axle pin)
 
 GATES: use rubric status PASS / FAIL / UNVERIFIED / N/A; UNVERIFIED is never PASS. "Geometry validated"
   ≠ slicer validated ≠ printed. Do not set any Printing/Printed status.
-GIT: commit only your files (list them), message "Spitfire C1: fit coupon + master wheel"; `git fetch`;
+GIT: commit only your files (list them; never the shared docs), message "Spitfire C1: fit coupon + master wheel"; `git fetch`;
   `git pull --rebase --autostash`; `git push origin main`; never force; conflict → stop and report.
 REPORT (short): K0 ready? (paths), wheel params table, arch clearance table + recommended OD,
   gate table, open questions, files + commit hash. Work through both tasks without asking for routine

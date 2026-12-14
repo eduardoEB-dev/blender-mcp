@@ -19,7 +19,7 @@ Source bounds (MASTER frame, mm, FRONT=−Y, +X=car left) filled by Qwen Q6 — 
 | IN4 | Steering wheel (+column) | 1 | – | black | x 10–30, y −5..0, z 40–55 (symmetry hotspot) | pin into IN3 | IN3 | Codex | Pending |
 | IN5 | Centre console | 1 | – | black | Q6 | merge into IN1 if small | IN1 | – | Pending |
 | IN6 | Folded roof bundle | 1 | – | black | Q6 | glue on rear deck, 2 pins | B1 | Codex | Pending |
-| G1 | Windshield frame | 1 | – | red | top z 77.6, y≈−26..0 (EST) | ledge + PET insert, pins to B1 | B1, sheet thickness | Codex | Blocked (sheet thickness) |
+| G1 | Windshield frame | 1 | – | red | top z 77.6, y≈−26..0 (EST) | ledge + PET insert, pins to B1 | B1, sheet thickness | Codex | Pending (0.5 PET provisional) |
 | G2 | Windshield insert template | 1 | – | – (PET) | – | – | G1 | Codex | Pending |
 | T1 | Front bumper | 1 | – | silver | y −120… (Q6) | 2 pins | B1 | Codex/Qwen | Pending |
 | T2 | Rear bumper | 1 | – | silver | …+120 (Q6) | 2 pins | B1 | Codex/Qwen | Pending |
