@@ -3,8 +3,8 @@
 ## Context
 - Blend (work): `Projects/Keychain/TriumphSpitfire/ModelCar/Blender/Spitfire_Work_v001.blend` — object `WORK_Spitfire_240`. Qwen inspection = read-only (headless, never saves).
 - Reference (read-only, never edit): `.../ModelCar/Blender/Spitfire_Source.blend` — `SRC_Spitfire_v1_raw` (hidden) + `MASTER_Spitfire_240`.
-- Current part: INIT done 2026-12-14 (Claude): blends, frame, baseline wheel/size numbers, docs, Qwen + Codex prompts.
-- Next: Qwen finishes Q-series ‖ user prints K0 ‖ Codex **C2** (K1 slot coupon first, then body B1 + chassis CH1 + interior tub IN1). Body = critical path (release Tue ~18:00).
+- Current part: PAUSED 2026-12-14 eve — C1 done (wheel OD 40, K0); C2 in progress by Codex (K1 released; B1 body cuts with provisional clearances); Qwen Q-series running; K0/K1 not printed yet (user's X2D busy). Decisions D12–D16 set. See HANDOFF.md ▶ RESUME HERE.
+- Next: user prints K0+K1 on X2D → clearances (+0.05/side for P1S) → Codex re-run → Claude reviews C2 + Qwen → release B1 for slicing → C3 (windshield, dash panel, lights, trim) → P1S 3MF release package.
 
 All paths in this folder's docs are repo-relative (repo is portable; root = `git rev-parse --show-toplevel`). `P` = `Projects/Keychain/TriumphSpitfire/ModelCar`.
 
@@ -98,14 +98,15 @@ Status: **MESH** = computed from the mesh by a saved script (reproducible: `Scri
 | Sill lowest z at mid-length | 9.97 | MESH |
 | Arch clearance | inner wells: no air gap (tire fused to well geometry). Outer lip: rear +0.16…+0.39 beyond tire R; front lip −2.8…−3.0 (fender lip overlaps tire top, tucked) | EST → **Qwen section check** |
 | Rim Ø, hubcap Ø | profile in `baseline_measurements.json` (`outer_face_profile…`), dip at r≈8–10 | UNVERIFIED |
-| Component boundaries | see COMPONENTS.md | UNVERIFIED (Qwen Q6) |
+| Component boundaries | see COMPONENTS.md | **EST (Qwen Q6)** → `Validation/components_bounds.json` (21 components, all EST, 3 absent) |
 
 ## Known defects (source, pre-existing — not introduced)
-- Windshield malformed / partly filled; frame needs rebuild (ChatGPT obs., confirm Q7).
-- Extra door handle near front of door (visible on +X/left side render `Renders/2026-12-14_init/raw_side_fromPlusX.png`; other side UNVERIFIED).
-- Front tires 0.9 mm above ground; front/rear tire Ø differ by ~1.9 mm.
-- Tires fused into wheel wells (single mesh) → body/wheel separation needed.
-- Mesh QA baseline (open edges, islands, self-intersections): UNVERIFIED → Qwen Q2/Q3.
+- Windshield: **NOT malformed** (Q7/Q3: self-intersection clean in windshield region; frame present per Q4 visual). Note: z77.581 spike at y−46..−41 = folded roof standing over cabin, NOT a windshield defect. Frame rebuild still required for PET sheet insert (D6 design).
+- Extra door handle: **BILATERAL** (Q4 visual confirms 2 protrusions on BOTH sides; Q5 asym hotspot x10–30 y−10..0 z40–50 = car-LEFT dominant). See `Validation/source_defects.md` D1.
+- Front tires 0.9 mm above ground; front/rear tire Ø differ by ~1.9 mm (43.732 vs 41.839, Δ1.893).
+- Tires fused into wheel wells (single mesh) → body/wheel separation needed. Front overlap −2.8/−3.0 mm; rear near-tangent +0.16/+0.39 mm.
+- Mesh QA baseline (open edges, islands, self-intersections): **Q2/Q3 PASS** — 0 non-manifold, 0 loose verts, 0 degenerate, 0 flipped, 0 dupes, 1 island, 0 self-intersection (windshield + door-L sampled). See `Validation/source_defects.md` D5–D7.
+- Full defect table → `Validation/source_defects.md` (D1–D7).
 
 ## Validation tools
 - QA: `.claude/skills-off/blender-asset-qa/scripts/{qa_check,self_intersect,surface_review,review_shots}.py` (folder is `.claude/skills/...` when profile `blender` is on). Runner: `.claude/skills-off/blender-core/scripts/run_in_blender.py` (finds Blender 5.1).

@@ -1,5 +1,15 @@
 # Spitfire ModelCar — handoff (ownership, prompts, log)
 
+## ▶ RESUME HERE — paused 2026-12-14 evening (new Claude chat starts from this block)
+- **Paused because:** user's X2D is busy ~9 h (elves print); K0 + K1 coupons not printed yet → no fit results.
+- **Codex:** running/continuing C2 with **provisional clearances** (c = 0.20 mm/side for pin slots, sockets, keys; tire bore 0.15 radial), parameterised so final values can be applied by re-run. Approved: local axial limit on the R20.5 well cutter (lips never cut, ≥0.5 radial / 0.3 axial to the rounded tire, insertion path clear) + Amendment 2 items 2–4. Status → `Validation/C2_report.md`.
+- **Qwen:** still running Q0–Q8 (slow). Results → `Validation/QWEN_LOG.md`, `Validation/components_bounds.json`, `Validation/source_defects.md`; now a cross-check, not a blocker.
+- **User next:** print K0 (`Exports/K0_coupon/`, 22 STLs) + K1 (`Exports/K1_slot/`, 5 STLs) on the **X2D** (closest to the customer's P1S). Report: smallest passing (no forcing) pin socket, key, tire bore, K1 slot c; K1 pin-centre height (target 8.0 ± 0.1 on this gauge); PET sheet caliper thickness.
+- **Then:** production clearance = X2D winner **+ 0.05 mm/side** (user rule, D16) → Codex re-runs with it → B1/CH1/IN1/wheels re-exported.
+- **Claude next (new chat):** read Context in `Project.md`, `BODY_PLAN.md`, this block, `Validation/C2_report.md`, Qwen results. Review C2 output (G4 lips, wells, slots, insertion with wheels, interfaces, NOT IN B1 list, extra-handle before/after → user approval). Merge Codex/Qwen status into COMPONENTS.md. Then: release B1 for slicing (target was Tue 15:00), plan C3 (windshield frame G1 + PET template, dash panel IN3, light inserts, remaining trim) and the P1S 3MF release package (per-plate 3MFs, assembly guide, BOM, PET template; optionally K0/K1 for the customer).
+- **Open risks:** body release time; extra-handle patch needs user approval; customer-side fit (her risk, D16).
+- Paste for Codex if it asks for coupon results: *"No X2D results yet (printer busy ~9 h). Continue with provisional c = 0.20/side (tire bore 0.15 radial), parameterised; final = X2D winner + 0.05/side, applied later by re-run."*
+
 Branch: **main** (only branch; all assistants). **Shared docs** (`Project.md`, `COMPONENTS.md`, `HANDOFF.md`): Qwen edits only the parts its card Q8 names; Codex never edits them (writes `Validation/C1_report.md`); Claude merges results in. Claude's body work → own file `BODY_PLAN.md`. **Never `git add -f`; never track ignored binaries (.blend/.stl/.3mf/.glb/.png…) — they stay local (D15).** Commit only your own files; `git fetch` then `git pull --rebase --autostash` before push; never force; conflict → stop, report.
 
 ## Active ownership
