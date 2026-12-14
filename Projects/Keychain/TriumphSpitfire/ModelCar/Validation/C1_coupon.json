@@ -1,0 +1,200 @@
+{
+  "socket_15": {
+    "mm": [
+      11.0,
+      15.0,
+      6.4
+    ],
+    "bad_edges": 0,
+    "triangles": 702
+  },
+  "key_15_A": {
+    "mm": [
+      11.0,
+      15.0,
+      4.5
+    ],
+    "bad_edges": 0,
+    "triangles": 140
+  },
+  "key_15_B": {
+    "mm": [
+      11.0,
+      15.0,
+      4.5
+    ],
+    "bad_edges": 0,
+    "triangles": 140
+  },
+  "key_plug0": {
+    "mm": [
+      4.0,
+      4.0,
+      6.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12
+  },
+  "bore_10": {
+    "mm": [
+      34.0,
+      34.0,
+      3.0
+    ],
+    "bad_edges": 0,
+    "triangles": 1680
+  },
+  "socket_20": {
+    "mm": [
+      11.0,
+      15.0,
+      6.4
+    ],
+    "bad_edges": 0,
+    "triangles": 790
+  },
+  "key_20_A": {
+    "mm": [
+      11.0,
+      15.0,
+      4.5
+    ],
+    "bad_edges": 0,
+    "triangles": 228
+  },
+  "key_20_B": {
+    "mm": [
+      11.0,
+      15.0,
+      4.5
+    ],
+    "bad_edges": 0,
+    "triangles": 228
+  },
+  "key_plug1": {
+    "mm": [
+      4.0,
+      4.0,
+      6.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12
+  },
+  "bore_15": {
+    "mm": [
+      34.0,
+      34.0,
+      3.0
+    ],
+    "bad_edges": 0,
+    "triangles": 1696
+  },
+  "socket_25": {
+    "mm": [
+      11.0,
+      15.0,
+      6.4
+    ],
+    "bad_edges": 0,
+    "triangles": 790
+  },
+  "key_25_A": {
+    "mm": [
+      11.0,
+      15.0,
+      4.5
+    ],
+    "bad_edges": 0,
+    "triangles": 228
+  },
+  "key_25_B": {
+    "mm": [
+      11.0,
+      15.0,
+      4.5
+    ],
+    "bad_edges": 0,
+    "triangles": 228
+  },
+  "key_plug2": {
+    "mm": [
+      4.0,
+      4.0,
+      6.0
+    ],
+    "bad_edges": 0,
+    "triangles": 12
+  },
+  "bore_20": {
+    "mm": [
+      34.0,
+      34.0,
+      3.0
+    ],
+    "bad_edges": 0,
+    "triangles": 1796
+  },
+  "pin0": {
+    "mm": [
+      4.0,
+      4.0,
+      9.4
+    ],
+    "bad_edges": 0,
+    "triangles": 384
+  },
+  "pin1": {
+    "mm": [
+      4.0,
+      4.0,
+      9.4
+    ],
+    "bad_edges": 0,
+    "triangles": 384
+  },
+  "pin2": {
+    "mm": [
+      4.0,
+      4.0,
+      9.4
+    ],
+    "bad_edges": 0,
+    "triangles": 384
+  },
+  "pin3": {
+    "mm": [
+      4.0,
+      4.0,
+      9.4
+    ],
+    "bad_edges": 0,
+    "triangles": 384
+  },
+  "pin4": {
+    "mm": [
+      4.0,
+      4.0,
+      9.4
+    ],
+    "bad_edges": 0,
+    "triangles": 384
+  },
+  "seat": {
+    "mm": [
+      25.6,
+      25.6,
+      4.2
+    ],
+    "bad_edges": 0,
+    "triangles": 2304
+  },
+  "PET": {
+    "mm": [
+      60.0,
+      14.0,
+      4.4
+    ],
+    "bad_edges": 0,
+    "triangles": 852
+  }
+}
