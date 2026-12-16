@@ -54,3 +54,86 @@ Scripts/c2_sections.py â†’ Validation/C2_new_disc.json (outward X by angle for R
 ### NOT IN B1
 
 Well removal, pad/slot, bottom split and key pockets pending G4 decision. No component bounds file available at checkpoint. Bumper pockets, light recesses and extra handle repair absent. Body, chassis and interior STLs not released. Insertion with wheels, pins and loose fillers, G4 post-cut, G5, plate and final renders remain UNVERIFIED.
+
+## Amendment 3 â€” door gaps
+- Step 1 | v009 preserved as baseline. Work_v001 gauge and clean sections inspected on both sides. Only the two front gaps are in scope.
+- Checkpoint | Spitfire_Body_v010.blend saved with both sweeps. All edges contiguous. Gauge and visual review pending.
+- Step 3 | v010 failed max_bump (L 0.13, R 0.16 mm). Width 0.42â€“0.50, depth 0.97â€“1.35. One correction left.
+- Checkpoint | Spitfire_Body_v011.blend saved with both sweeps. All edges contiguous. Gauge and visual review pending.
+- Step 4 | v011 gauge passed both doors, 0 crossings each side. Checking two additional boundary vertices and renders.
+- Checkpoint | Spitfire_Body_v012.blend saved with both sweeps. All edges contiguous. Gauge and visual review pending.
+- Step 5 | v012 retained all original exterior coordinates but one extra subdivision remained at y -35.31. Tightening cut selection.
+- Checkpoint | Spitfire_Body_v013.blend saved with both sweeps. All edges contiguous. Gauge and visual review pending.
+- Step 6 | v013 matches all 586,382 v009 outside vertex positions exactly, no additions or removals.
+- Step 7 | Spitfire_Body_v013.blend PASS, awaiting user approval. Reopened B1 has 0 open and 0 non-manifold edges. Outside displacement 0 mm. No further C2 work.
+- Reviewed all eight orthographic comparisons. Both gaps are continuous without the v009 knots. The repaired skin has a smoother texture than the neighboring triangles in grazing light. Each sheet shows Work_v001, v009 and v013 in that order.
+
+### L | v013 B1
+At z 41–49 mm, max edge step 0.020 mm, max deviation from endpoint line 0.0200 mm. self_intersect.py at (46, -28, 45), radius 10 mm found 0 crossings, 0 overlaps and 13 contacts.
+
+- [L_door_flat](../Renders/2026-12-15_codex-groove/L_door_flat.png)
+- [L_door_grazing](../Renders/2026-12-15_codex-groove/L_door_grazing.png)
+- [L_tight_flat](../Renders/2026-12-15_codex-groove/L_tight_flat.png)
+- [L_tight_grazing](../Renders/2026-12-15_codex-groove/L_tight_grazing.png)
+
+Unmodified b1_groove_check.py output, z 40–50 mm
+
+~~~json
+["z", "front_edge_y", "rear_edge_y", "width", "depth", "max_bump"]
+[40.0, -31.24, -30.84, 0.4, 0.95, 0.11]
+[40.5, -31.24, -30.84, 0.4, 0.97, 0.11]
+[41.0, -31.26, -30.82, 0.44, 0.97, 0.1]
+[41.5, -31.24, -30.82, 0.42, 0.97, 0.1]
+[42.0, -31.24, -30.82, 0.42, 0.97, 0.1]
+[42.5, -31.24, -30.8, 0.44, 0.97, 0.1]
+[43.0, -31.24, -30.8, 0.44, 0.98, 0.1]
+[43.5, -31.22, -30.8, 0.42, 0.99, 0.1]
+[44.0, -31.22, -30.78, 0.44, 1.0, 0.09]
+[44.5, -31.22, -30.78, 0.44, 1.01, 0.09]
+[45.0, -31.22, -30.78, 0.44, 1.02, 0.09]
+[45.5, -31.2, -30.76, 0.44, 1.05, 0.09]
+[46.0, -31.2, -30.76, 0.44, 1.07, 0.09]
+[46.5, -31.18, -30.74, 0.44, 1.1, 0.09]
+[47.0, -31.18, -30.74, 0.44, 1.14, 0.09]
+[47.5, -31.16, -30.72, 0.44, 1.18, 0.09]
+[48.0, -31.16, -30.72, 0.44, 1.23, 0.09]
+[48.5, -31.14, -30.7, 0.44, 1.29, 0.09]
+[49.0, -31.14, -30.7, 0.44, 1.35, 0.1]
+[49.5, -31.14, -30.64, 0.5, 1.43, 0.09]
+[50.0, -31.12, -30.62, 0.5, 1.55, 0.07]
+~~~
+
+### R | v013 B1
+At z 41–49 mm, max edge step 0.020 mm, max deviation from endpoint line 0.0275 mm. self_intersect.py at (-46, -28, 45), radius 10 mm found 0 crossings, 0 overlaps and 16 contacts.
+
+- [R_door_flat](../Renders/2026-12-15_codex-groove/R_door_flat.png)
+- [R_door_grazing](../Renders/2026-12-15_codex-groove/R_door_grazing.png)
+- [R_tight_flat](../Renders/2026-12-15_codex-groove/R_tight_flat.png)
+- [R_tight_grazing](../Renders/2026-12-15_codex-groove/R_tight_grazing.png)
+
+Unmodified b1_groove_check.py output, z 40–50 mm
+
+~~~json
+["z", "front_edge_y", "rear_edge_y", "width", "depth", "max_bump"]
+[40.0, -31.24, -30.82, 0.42, 0.94, 0.11]
+[40.5, -31.24, -30.84, 0.4, 0.95, 0.11]
+[41.0, -31.24, -30.8, 0.44, 0.97, 0.1]
+[41.5, -31.24, -30.8, 0.44, 0.97, 0.1]
+[42.0, -31.24, -30.8, 0.44, 0.97, 0.1]
+[42.5, -31.24, -30.8, 0.44, 0.97, 0.1]
+[43.0, -31.24, -30.78, 0.46, 0.97, 0.1]
+[43.5, -31.22, -30.78, 0.44, 0.98, 0.1]
+[44.0, -31.22, -30.78, 0.44, 0.99, 0.1]
+[44.5, -31.22, -30.76, 0.46, 1.0, 0.1]
+[45.0, -31.2, -30.76, 0.44, 1.02, 0.1]
+[45.5, -31.2, -30.76, 0.44, 1.04, 0.1]
+[46.0, -31.2, -30.74, 0.46, 1.06, 0.1]
+[46.5, -31.18, -30.74, 0.44, 1.09, 0.1]
+[47.0, -31.18, -30.72, 0.46, 1.13, 0.1]
+[47.5, -31.16, -30.72, 0.44, 1.17, 0.1]
+[48.0, -31.16, -30.7, 0.46, 1.22, 0.1]
+[48.5, -31.14, -30.68, 0.46, 1.28, 0.1]
+[49.0, -31.14, -30.68, 0.46, 1.35, 0.1]
+[49.5, -31.12, -30.66, 0.46, 1.43, 0.09]
+[50.0, -31.1, -30.6, 0.5, 1.57, 0.08]
+~~~
