@@ -1,7 +1,7 @@
 # READ-ONLY: per visible V5 mesh, dihedral stats + clusters of rough faces (world coords)
 import bpy, numpy as np
 for o in sorted(bpy.data.objects, key=lambda o: o.name):
-    if o.type != 'MESH' or not o.visible_get() or o.name.startswith("Olaf_FULL"): continue
+    if o.type != 'MESH' or not o.visible_get() or o.name.startswith("ChubbyBeagle_FULL"): continue
     me = o.data; nf = len(me.polygons)
     if nf < 2000: continue
     N = np.empty(nf * 3); me.polygons.foreach_get("normal", N); N = N.reshape(-1, 3)

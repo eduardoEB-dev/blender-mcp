@@ -2,7 +2,7 @@ import bpy, math, os
 from mathutils import Vector
 D=bpy.data.objects; sc=bpy.context.scene
 OUT=r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Renders\2026-11-20_ear-right"
-F=D['Olaf_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
+F=D['ChubbyBeagle_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
 state={o.name:(o.hide_render,tuple(o.color)) for o in D}; eng=sc.render.engine; cam0=sc.camera
 new=['V5_PlushDog_Rebuild','V5_HatRest','V5_Brim','V5_HatCuff','V5_PlushEarL','V5_PlushEarR','V5_EyeL_black','V5_EyeL_dome','V5_EyeR_black','V5_EyeR_dome','V5_PlushNose']
 cols={'_TMP_EarNew':(0.3,0.3,0.3,1),'V5_PlushDog_Rebuild':(0.9,0.2,0.2,1),'V5_HatRest':(0.45,0.3,0.2,1),'V5_Brim':(0.45,0.3,0.2,1),'V5_HatCuff':(0.85,0.78,0.6,1),'V5_PlushEarL':(0.3,0.3,0.3,1),'V5_PlushEarR':(0.3,0.3,0.3,1)}

@@ -49,7 +49,7 @@ nm=sum(1 for e in nb.edges if not e.is_manifold); me=bpy.data.meshes.new('_TMP_H
 PR=mk('_TMP_HPrism',me); out.append(f"bottom faces {nR} -> {len(R)} bow {it} prism nm {nm} | "+stats(PR))
 if stats(PR).find(' vol -')>=0:
     PR.data.flip_normals(); out.append("flipped "+stats(PR))
-F=D['Olaf_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
+F=D['ChubbyBeagle_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
 me=F.data.copy(); me.transform(Matrix.Translation(off)@F.matrix_world); OW=mk('_TMP_OrigW',me)
 m=PR.modifiers.new('tb','BOOLEAN'); m.operation='INTERSECT'; m.solver='EXACT'; m.object=OW
 try:

@@ -4,8 +4,8 @@
   "errors": [
     "_TMP_Head_V5SmoothEyes_UpperFace: degenerate faces=423 zero-len edges=48",
     "_TMP_Head_V5SmoothEyes_UpperFace: duplicate verts=794 loose verts=0",
-    "_TMP_Olaf_ScreenLeft_Notch_Preview: degenerate faces=423 zero-len edges=48",
-    "_TMP_Olaf_ScreenLeft_Notch_Preview: duplicate verts=794 loose verts=0"
+    "_TMP_ChubbyBeagle_ScreenLeft_Notch_Preview: degenerate faces=423 zero-len edges=48",
+    "_TMP_ChubbyBeagle_ScreenLeft_Notch_Preview: duplicate verts=794 loose verts=0"
   ],
   "warnings": [
     "428236 tris > max_tris 0: z-fighting/floating checks skipped",
@@ -39,7 +39,7 @@
       ],
       "materials": 1
     },
-    "_TMP_Olaf_ScreenLeft_Notch_Preview": {
+    "_TMP_ChubbyBeagle_ScreenLeft_Notch_Preview": {
       "verts": 106811,
       "faces": 199284,
       "tris": 214118,

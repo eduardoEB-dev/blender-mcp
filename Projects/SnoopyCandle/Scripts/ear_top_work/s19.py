@@ -14,7 +14,7 @@ def clean(o):
     return f"crumbs {len(r)-1} (vol {sum(a for a,_,_,_ in r[1:]):.2f}) | "+stats(o)
 E=D[EAR]
 me=E.data.copy(); me.transform(E.matrix_world); EW=mk('_TMP_EarW',me)
-F=D['Olaf_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
+F=D['ChubbyBeagle_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
 bm=bmesh.new(); bm.from_mesh(F.data); bm.transform(F.matrix_world); TO=BVHTree.FromBMesh(bm); bm.free()
 # ear section at ZE-0.05 -> outer loop -> prism
 bm=bmesh.new(); bm.from_mesh(EW.data)

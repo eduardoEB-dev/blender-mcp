@@ -1,10 +1,10 @@
-# READ-ONLY dry run: V5 export mapping (24 parts), one frame (OlafCandle world = V5 assembly), placement + mate checks. Writes NOTHING.
+# READ-ONLY dry run: V5 export mapping (24 parts), one frame (ChubbyBeagleCandle world = V5 assembly), placement + mate checks. Writes NOTHING.
 import bpy, numpy as np, struct, os, json
 from pathlib import Path
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-DEST = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\V5_Review")
-OLD = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts")
+DEST = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\ChubbyBeagle\V5_Review")
+OLD = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\ChubbyBeagle\Current_Parts")
 V4_TO_V5 = np.array([220.0, 0, 0])
 # label -> (source, status, mates)
 M = {
@@ -45,7 +45,7 @@ for g, parts in M.items():
         mw = o.matrix_world; V = np.array([mw @ v.co for v in o.data.vertices]); WV[lab] = V
         T[lab] = BVHTree.FromPolygons([Vector(p) for p in V], [tuple(p.vertices) for p in o.data.polygons])
 rows = []
-print("frame: OlafCandle world coords (V5 assembly; = V4 + 220 X). dest:", DEST, "exists:", DEST.exists())
+print("frame: ChubbyBeagleCandle world coords (V5 assembly; = V4 + 220 X). dest:", DEST, "exists:", DEST.exists())
 for g, parts in M.items():
     for lab, (src, st, mates) in parts.items():
         o = objs[lab]; dst = DEST / g / (lab + '.stl')

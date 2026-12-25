@@ -5,10 +5,10 @@ from mathutils.kdtree import KDTree
 from mathutils.bvhtree import BVHTree
 P=Path(r"G:/Blender/blender-mcp/Projects/SnoopyCandle")
 O=P/"Renders/2026-11-24_eye-bridge"
-F=P/"Blender/OlafCandle_EyeRimRepair.blend"
+F=P/"Blender/ChubbyBeagleCandle_EyeRimRepair.blend"
 assert Path(bpy.data.filepath)==F
 source=bpy.data.objects["_TMP_Head_V5SmoothEyes_UpperFace"]
-head=bpy.data.objects["_TMP_Olaf_ScreenLeft_Notch_Preview"]
+head=bpy.data.objects["_TMP_ChubbyBeagle_ScreenLeft_Notch_Preview"]
 mesh=head.data
 names=["_TMP_V5_EyeL_SmoothJoin","V5_EyeL_dome","_TMP_V5_EyeR_SmoothJoin","V5_EyeR_dome"]
 eyes=[bpy.data.objects[n] for n in names]

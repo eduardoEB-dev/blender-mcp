@@ -1,10 +1,10 @@
-# Olaf V2 cleanup. Loads OlafCandle.blend, keeps reference + V5 only, saves NEW OlafCandle_V2.blend.
-# Usage: blender -b OlafCandle.blend --python make_v2.py -- [DRY]
+# ChubbyBeagle V2 cleanup. Loads ChubbyBeagleCandle.blend, keeps reference + V5 only, saves NEW ChubbyBeagleCandle_V2.blend.
+# Usage: blender -b ChubbyBeagleCandle.blend --python make_v2.py -- [DRY]
 import bpy, os, sys
-SRC = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle.blend"
-OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle_V2.blend"
+SRC = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle.blend"
+OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V2.blend"
 DRY = "DRY" in sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else False
-REF = ["Olaf_FULL_ORIGINAL_Scaled"]
+REF = ["ChubbyBeagle_FULL_ORIGINAL_Scaled"]
 CAMS = ["EyeCam", "PreviewCam"]
 V5 = ["V5_Brim","V5_EyeL_dome","V5_EyeR_dome","V5_GlueKey12","V5_GlueKey13","V5_GlueKey14","V5_GlueKey15",
  "V5_PlushArmL","V5_PlushArmR","V5_PlushBiscuit1","V5_PlushBiscuit2","V5_PlushBiscuit3","V5_PlushBiscuit4",
@@ -40,13 +40,13 @@ def coll(name, parent):
     c = bpy.data.collections.get(name) or bpy.data.collections.new(name)
     if c.name not in parent.children: parent.children.link(c)
     return c
-cR = coll("Olaf_Reference", root); cV = coll("Olaf_V5", root); cC = coll("Cameras", root)
+cR = coll("ChubbyBeagle_Reference", root); cV = coll("ChubbyBeagle_V5", root); cC = coll("Cameras", root)
 def put(o, c):
     for u in list(o.users_collection): u.objects.unlink(o)
     c.objects.link(o)
 for n in REF: put(bpy.data.objects[n], cR)
 for n in CAMS: put(bpy.data.objects[n], cC)
-# nest existing V5 subcollections under Olaf_V5
+# nest existing V5 subcollections under ChubbyBeagle_V5
 for sub in ("V5_Body", "V5_Face", "V5_Hat", "V5_Connectors"):
     c = bpy.data.collections.get(sub)
     if c is None: continue
@@ -57,7 +57,7 @@ for n in V5:
     o = bpy.data.objects[n]
     if not any(c.name in ("V5_Body","V5_Face","V5_Hat","V5_Connectors") for c in o.users_collection): put(o, cV)
 # drop now-empty old collections
-keepc = {"Olaf_Reference","Olaf_V5","Cameras","V5_Body","V5_Face","V5_Hat","V5_Connectors"}
+keepc = {"ChubbyBeagle_Reference","ChubbyBeagle_V5","Cameras","V5_Body","V5_Face","V5_Hat","V5_Connectors"}
 for c in list(bpy.data.collections):
     if c.name not in keepc and len(c.all_objects) == 0: bpy.data.collections.remove(c)
 used = {o.data.name for o in bpy.data.objects if o.data}

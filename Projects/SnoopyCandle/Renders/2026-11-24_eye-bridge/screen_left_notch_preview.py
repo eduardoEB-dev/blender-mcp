@@ -5,14 +5,14 @@ from mathutils.bvhtree import BVHTree
 
 project = Path(r"G:/Blender/blender-mcp/Projects/SnoopyCandle")
 out = project / "Renders/2026-11-24_eye-bridge"
-assert Path(bpy.data.filepath) == project / "Blender/OlafCandle.blend"
+assert Path(bpy.data.filepath) == project / "Blender/ChubbyBeagleCandle.blend"
 head = bpy.data.objects["_TMP_Head_V5SmoothEyes_UpperFace"]
 eye_names = ["_TMP_V5_EyeL_SmoothJoin","V5_EyeL_dome","_TMP_V5_EyeR_SmoothJoin","V5_EyeR_dome"]
 eyes = [bpy.data.objects[n] for n in eye_names]
 points = [Vector(p) for p in json.loads((project / "Scripts/under_eye_reference_points.json").read_text())]
 preview = head.copy()
 preview.data = head.data.copy()
-preview.name = "_TMP_Olaf_Bridge_Preview"
+preview.name = "_TMP_ChubbyBeagle_Bridge_Preview"
 bpy.context.scene.collection.objects.link(preview)
 matrix = head.matrix_world.copy()
 inverse = matrix.inverted()
@@ -150,7 +150,7 @@ metrics["topology"]={obj.name:topology(obj) for obj in (head,preview)}
 base=preview
 patched=base.copy()
 patched.data=base.data.copy()
-patched.name="_TMP_Olaf_ScreenLeft_Notch_Preview"
+patched.name="_TMP_ChubbyBeagle_ScreenLeft_Notch_Preview"
 bpy.context.scene.collection.objects.link(patched)
 def depth(p):
     return (origin-p).dot(d)

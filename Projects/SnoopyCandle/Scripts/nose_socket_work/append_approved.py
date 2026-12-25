@@ -1,6 +1,6 @@
 # Append approved head + nose from autosave into live session; remap duplicate materials; verify hashes. Never saves.
 import bpy, hashlib, numpy as np
-AS = r"C:\Users\eduar\AppData\Local\Temp\OlafCandle_26800_autosave.blend"
+AS = r"C:\Users\eduar\AppData\Local\Temp\ChubbyBeagleCandle_26800_autosave.blend"
 WANT = {"_TMP_Head_V5SmoothEyes_EyesMirrorClean": ("V5_Body", "84b3c6d6874c"), "_TMP_V5_PlushNose_BackSmooth": ("V5_Face", "cea84878d82c")}
 def h(o):
     a = np.empty(len(o.data.vertices) * 3, np.float32); o.data.vertices.foreach_get("co", a)

@@ -1,6 +1,6 @@
 # HeadFix — hat/head intersection
 
-Goal: hat bottom + head top meet on ONE flat plane. Blend `Blender/SnoopyCandle_V4.blend`. Socket helper `Scripts/olaf_arm_work/bl.py`.
+Goal: hat bottom + head top meet on ONE flat plane. Blend `Blender/SnoopyCandle_V4.blend`. Socket helper `Scripts/chubbybeagle_arm_work/bl.py`.
 
 ## Status (update every step)
 
@@ -37,7 +37,7 @@ Goal: hat bottom + head top meet on ONE flat plane. Blend `Blender/SnoopyCandle_
 
 ## Scripts
 
-`Scripts/head_fix_work/` (run: `python Scripts/olaf_arm_work/bl.py <script>`): 01_temp_plane, 02_measure_clip_pts (reads Blender clipboard from getCoords.py), 03_lower_plane, 04_cut_hat_open (makes backup), 05_hat_snap_check, 06_cut_head_capped (makes backup), 07_hat_bottom_seal (RERUN-SAFE: restores from \_SC_Rest_Rebuild_BEFORE_BOTTOM_SEAL; params R, N, DIAG). 04/06 NOT rerun-safe: restore from backup first.
+`Scripts/head_fix_work/` (run: `python Scripts/chubbybeagle_arm_work/bl.py <script>`): 01_temp_plane, 02_measure_clip_pts (reads Blender clipboard from getCoords.py), 03_lower_plane, 04_cut_hat_open (makes backup), 05_hat_snap_check, 06_cut_head_capped (makes backup), 07_hat_bottom_seal (RERUN-SAFE: restores from \_SC_Rest_Rebuild_BEFORE_BOTTOM_SEAL; params R, N, DIAG). 04/06 NOT rerun-safe: restore from backup first.
 
 ## 2026-11-16 � smooth plane seal V2
 
@@ -75,7 +75,7 @@ so right after it gets past the left ear it starts progressively sloping upward.
 
 also don't worry about the front of the left ear we'll also address that later.. just address from the edges I gave you teh coordiantes to the back of the other side..
 
-## 2026-11-20 — back slope + bevel DONE (OlafCandle.blend, `V5_HatRest`)
+## 2026-11-20 — back slope + bevel DONE (ChubbyBeagleCandle.blend, `V5_HatRest`)
 
 - Slope: bottom z = 259.62 for x ≤ 392 (EarL), smoothstep up to 264.98 at x 514.25 (user corner). Depends on x only → one smooth line, no kink at center back.
 - Round: bottom outer edge R 1.5 (θ 17.5..199.5 about hat ctr 454.3,3.9; fades out 199.5→205 just past user's EarL edges, shrinks to 0 at corner where band height → 0). Band-top convex corner (~z 262, left) softened (gauss σ 0.5, min).

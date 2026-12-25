@@ -2,7 +2,7 @@ import numpy as np, sys
 sys.path.insert(0,'../pylib')
 import manifold3d as m3
 from scipy.spatial import cKDTree
-A=np.load('OlafV2_HatA.npz'); R=np.load('_SC_Rest.npz'); B=np.load('OlafV2_HatB.npz'); Br=np.load('OlafV2_Brim.npz')
+A=np.load('ChubbyBeagleV2_HatA.npz'); R=np.load('_SC_Rest.npz'); B=np.load('ChubbyBeagleV2_HatB.npz'); Br=np.load('ChubbyBeagleV2_Brim.npz')
 v,t=A['V'],A['F']; c=v[t].mean(1)
 def dense(X): return np.r_[X['V'],X['V'][X['F']].mean(1)]
 dB=cKDTree(dense(B)).query(c)[0]; dBr=cKDTree(dense(Br)).query(c)[0]

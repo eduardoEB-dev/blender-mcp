@@ -1,4 +1,4 @@
-# Flat-plane body/feet split (replaces Olaf curved foot cut): source = PlushDog before foot split (from
+# Flat-plane body/feet split (replaces ChubbyBeagle curved foot cut): source = PlushDog before foot split (from
 # Blender/SnoopyCandle_V4_pre_foot_split.blend, loaded as _PreFootDog), cut by world plane z=ZP.
 # PlushFeet = below (both feet + lower belly ring, one piece, prints plane-down), PlushDog = above (prints upright on plane).
 # Old PlushFootL/R + *_Smooth previews removed (kept in backups).

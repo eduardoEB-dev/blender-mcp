@@ -1,7 +1,7 @@
 import bpy,numpy as np,json
 from mathutils import Vector,Matrix
 from mathutils.bvhtree import BVHTree
-h=bpy.data.objects['_SC_Rest_Rebuild'];backup=bpy.data.objects['hat_BEFORE_CORNER_MIRROR'];src=bpy.data.objects['Olaf_FULL_ORIGINAL_Scaled'];m=bpy.data.objects['PlushHat'].matrix_world
+h=bpy.data.objects['_SC_Rest_Rebuild'];backup=bpy.data.objects['hat_BEFORE_CORNER_MIRROR'];src=bpy.data.objects['ChubbyBeagle_FULL_ORIGINAL_Scaled'];m=bpy.data.objects['PlushHat'].matrix_world
 # Fit against the visible skin of the exact full-model reference supplied by user.
 bvh=BVHTree.FromPolygons([m@p.co for p in src.data.vertices],[tuple(p.vertices) for p in src.data.polygons],all_triangles=True)
 s=np.load(r'G:/Blender/blender-mcp/scratch/hat_corner_mirror_source.npz');v=s['v'];out=v.copy();C=np.array([234.3045,2.6945]);q=v[:,:2]-C;r=np.linalg.norm(q,axis=1);th=np.degrees(np.arctan2(q[:,1],q[:,0]));z=v[:,2]

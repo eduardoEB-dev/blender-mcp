@@ -1,12 +1,12 @@
-# Run ON the assembled file. Saves it as OlafCandle_V2.blend (overlays on); current V2 -> OlafCandle_V2.blend1; deletes the _assembled file.
-# Usage: blender -b <DIR>\OlafCandle_V2_ckpt_2026-11-29_assembled.blend --python promote_assembled.py -- [DRY]
+# Run ON the assembled file. Saves it as ChubbyBeagleCandle_V2.blend (overlays on); current V2 -> ChubbyBeagleCandle_V2.blend1; deletes the _assembled file.
+# Usage: blender -b <DIR>\ChubbyBeagleCandle_V2_ckpt_2026-11-29_assembled.blend --python promote_assembled.py -- [DRY]
 import bpy, os, sys
 args = sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else []
 DRY = "DRY" in args
 ASM = bpy.data.filepath; DIR = os.path.dirname(ASM)
-V2 = os.path.join(DIR, "OlafCandle_V2.blend"); BAK = V2 + "1"
+V2 = os.path.join(DIR, "ChubbyBeagleCandle_V2.blend"); BAK = V2 + "1"
 def fail(m): print("FAIL", m); sys.stdout.flush(); os._exit(1)
-if os.path.basename(ASM) != "OlafCandle_V2_ckpt_2026-11-29_assembled.blend": fail("wrong file open " + ASM)
+if os.path.basename(ASM) != "ChubbyBeagleCandle_V2_ckpt_2026-11-29_assembled.blend": fail("wrong file open " + ASM)
 D = bpy.data.objects
 if len(D) != 28 or "V5_PlushEarL" in D: fail("assembled unexpected (%d objects)" % len(D))
 if (D["V5_PlushTongue"].location - __import__("mathutils").Vector((220, 0, 0))).length > 1e-3: fail("tongue not placed")

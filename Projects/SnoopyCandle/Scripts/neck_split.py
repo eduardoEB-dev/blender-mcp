@@ -1,4 +1,4 @@
-# Split Olaf body into head + body along the neck crease; back of head = flat slanted print plane.
+# Split ChubbyBeagle body into head + body along the neck crease; back of head = flat slanted print plane.
 #  blender -b <blend> --python neck_split.py -- --expect-faces N [--kink 7.2,174.1] [--angle 32.5]
 #      [--renders DIR] [--dry]
 # Cut surface h(x,y) = max(crease(theta), plane(y)); plane contains X, passes kink (y,z), rises toward +Y (back).

@@ -1,5 +1,5 @@
 # Arm flat top + plug into body (user: arms print standing on a flat top; top intruded into body as flat plane).
-# Per arm: plane z=ZT (L from user picks olaf_arm_work/armL_top_picks.npy mean z; R from mirrored picks onto R arm).
+# Per arm: plane z=ZT (L from user picks chubbybeagle_arm_work/armL_top_picks.npy mean z; R from mirrored picks onto R arm).
 # hull = convex hull of arm section at ZT and ZT-HP, plus same swept DP mm horizontally toward body axis.
 # plug = PlushDog ∩ hull (z<=ZT). arm' = (arm ∪ plug) ∩ z<=ZT. body' = (body ∪ (arm∩z>ZT, grown 0.05)) − (hull grown CL sideways, z<=ZT).
 # DRY=1 -> only report. Backup blend before write.
@@ -8,7 +8,7 @@ from pathlib import Path
 from mathutils import Vector, Matrix
 from mathutils.bvhtree import BVHTree
 DRY=globals().get('DRY',1); HP=10.0; DP=6.0; CL=0.1; CX=240.714
-W="G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/olaf_arm_work"
+W="G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/chubbybeagle_arm_work"
 if bpy.context.object and bpy.context.object.mode!='OBJECT': bpy.ops.object.mode_set(mode='OBJECT')
 sc=bpy.context.scene.collection; dog=bpy.data.objects['PlushDog']; MD=dog.matrix_world.copy(); s3=MD.to_scale()[0]**3
 def wbm(o):

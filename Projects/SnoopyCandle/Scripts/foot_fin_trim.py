@@ -1,5 +1,5 @@
-# Trim ragged fin left on PlushDog between feet (x~241-247, z 7.4-25) after foot_olaf_cut.py.
-# Ref body (Olaf 3MF id 4) has nothing below ZR -> body -= box z<ZR over crotch region. Fin volume reported, dropped.
+# Trim ragged fin left on PlushDog between feet (x~241-247, z 7.4-25) after foot_chubbybeagle_cut.py.
+# Ref body (ChubbyBeagle 3MF id 4) has nothing below ZR -> body -= box z<ZR over crotch region. Fin volume reported, dropped.
 import bpy, bmesh, numpy as np
 ZR=24.357  # ref body (id 4) zmin, world
 D=bpy.data.objects['PlushDog']; M=D.matrix_world; sc=bpy.context.scene.collection; s3=M.to_scale()[0]**3

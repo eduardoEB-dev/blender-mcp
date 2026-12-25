@@ -1,10 +1,10 @@
-# Read-only dry run of export_olaf_current.py mapping in the live file: source resolution + destination paths. Writes nothing.
+# Read-only dry run of export_chubbybeagle_current.py mapping in the live file: source resolution + destination paths. Writes nothing.
 import bpy, re, os
 from pathlib import Path
-src = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\export_olaf_current.py").read_text()
+src = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\export_chubbybeagle_current.py").read_text()
 g = src[src.index("groups={"):src.index("exec((P.parent")]
 ns = {}; exec(g, ns); groups = ns["groups"]
-OUT = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\Olaf\Current_Parts")
+OUT = Path(r"G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\ChubbyBeagle\Current_Parts")
 print("current file:", bpy.data.filepath, "| exporter asserts SnoopyCandle_V4.blend")
 print("default OUT:", OUT, "| drive D: exists:", os.path.exists("G:\\"), "| OUT exists:", OUT.exists())
 for grp, parts in groups.items():

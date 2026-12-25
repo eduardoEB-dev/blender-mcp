@@ -1,7 +1,7 @@
 import bpy, time
 
 ts = time.strftime('%Y%m%d_%H%M%S')
-path = r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle_earR_checkpoint_'+ts+'.blend'
+path = r'G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_earR_checkpoint_'+ts+'.blend'
 bpy.ops.wm.save_as_mainfile(filepath=path)
 print('saved', path)
 print('filepath_after', bpy.data.filepath)

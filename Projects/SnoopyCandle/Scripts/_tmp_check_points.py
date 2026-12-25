@@ -17,7 +17,7 @@ def world_bounds(obj):
     xs=[v.x for v in bb]; ys=[v.y for v in bb]; zs=[v.z for v in bb]
     return tuple(round(v,1) for v in (min(xs),max(xs),min(ys),max(ys),min(zs),max(zs)))
 
-for nm in ['head_BACKUP','head_PRE_SEAT_SMOOTH_BACKUP','_TMP_Head_V5SmoothEyes_UpperFace','Olaf_HeadTop']:
+for nm in ['head_BACKUP','head_PRE_SEAT_SMOOTH_BACKUP','_TMP_Head_V5SmoothEyes_UpperFace','ChubbyBeagle_HeadTop']:
     o = bpy.data.objects.get(nm)
     if o and o.type=='MESH':
         print("OBJ", nm, "loc=", tuple(round(v,1) for v in o.location), "world_bounds=", world_bounds(o))

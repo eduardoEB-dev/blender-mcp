@@ -1,10 +1,10 @@
-# Assemble loose V5 pieces in OlafCandle_V2.blend -> NEW OlafCandle_V2_ckpt_2026-11-29_assembled.blend
-# Usage: blender -b OlafCandle_V2.blend --python assemble_v2.py -- [DRY <render.png>]
+# Assemble loose V5 pieces in ChubbyBeagleCandle_V2.blend -> NEW ChubbyBeagleCandle_V2_ckpt_2026-11-29_assembled.blend
+# Usage: blender -b ChubbyBeagleCandle_V2.blend --python assemble_v2.py -- [DRY <render.png>]
 import bpy, os, sys
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
-SRC = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle_V2.blend"
-OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\OlafCandle_V2_ckpt_2026-11-29_assembled.blend"
+SRC = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V2.blend"
+OUT = r"G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V2_ckpt_2026-11-29_assembled.blend"
 args = sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else []
 DRY = "DRY" in args
 D = bpy.data.objects
@@ -52,7 +52,7 @@ if DRY:
     out = args[args.index("DRY") + 1]; sc = bpy.context.scene
     for ob in D:
         if ob.type == 'MESH':
-            ob.hide_render = not ob.visible_get() or ob.name == "Olaf_FULL_ORIGINAL_Scaled"
+            ob.hide_render = not ob.visible_get() or ob.name == "ChubbyBeagle_FULL_ORIGINAL_Scaled"
             ob.data.shade_flat()
     sc.render.engine = 'BLENDER_WORKBENCH'; sc.display.shading.light = 'STUDIO'
     sc.render.resolution_x = 1400; sc.render.resolution_y = 700

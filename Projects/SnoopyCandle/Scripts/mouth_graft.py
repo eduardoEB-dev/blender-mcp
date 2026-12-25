@@ -10,7 +10,7 @@ from mathutils.bvhtree import BVHTree
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--head", default="V5_Head"); ap.add_argument("--body", default="V5_Body")
-ap.add_argument("--ref", default="Olaf_FULL_ORIGINAL_Scaled"); ap.add_argument("--t", default="254.88,-240.58,112.48")
+ap.add_argument("--ref", default="ChubbyBeagle_FULL_ORIGINAL_Scaled"); ap.add_argument("--t", default="254.88,-240.58,112.48")
 ap.add_argument("--expect-head", type=int, default=-1); ap.add_argument("--expect-body", type=int, default=-1)
 ap.add_argument("--x", default="415,512"); ap.add_argument("--z", default="158,205")
 ap.add_argument("--back", type=float, default=-15.0, help="y of the box back face (must be inside head/body)")

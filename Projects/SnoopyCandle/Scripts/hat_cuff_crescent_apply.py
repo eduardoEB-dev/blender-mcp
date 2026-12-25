@@ -18,5 +18,5 @@ h=np.load(W+r"\cres_hat.npz"); c=np.load(W+r"\cres_cuff.npz")
 r={'hat':put(hat,h['V'],h['F']),'cuff':put(cuff,c['V']+d,c['F'])}
 p=bpy.data.objects.get('HatCuff_Smooth')
 if p: me=p.data; bpy.data.objects.remove(p,do_unlink=True); bpy.data.meshes.remove(me)
-cuff['split_from']='_SC_Rest olaf obj3 cuff, crescent (chord inner face, 3mm recess wall)'
+cuff['split_from']='_SC_Rest chubbybeagle obj3 cuff, crescent (chord inner face, 3mm recess wall)'
 bpy.ops.wm.save_mainfile(); print(r, 'cuff offset',d.round(2))

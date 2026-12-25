@@ -3,7 +3,7 @@ exec(open(r"G:/Blender/blender-mcp/Projects/SnoopyCandle/Scripts/head_raise_work
 from mathutils import Vector, Matrix
 ZE=259.95; PL=264.98076; X=globals().get('XPAND',8.0)
 out=[]
-F=D['Olaf_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
+F=D['ChubbyBeagle_FULL_ORIGINAL_Scaled']; off=Vector((220+240.71409606933594-F.location.x,-F.location.y,0))
 OW=D['_TMP_OrigW']
 P=D['_TMP_Prism']; co=np.array([v.co[:] for v in P.data.vertices]); x0,y0=co[:,:2].min(0)-X; x1,y1=co[:,:2].max(0)+X
 sb=bmesh.new(); bmesh.ops.create_cube(sb,size=1.0)

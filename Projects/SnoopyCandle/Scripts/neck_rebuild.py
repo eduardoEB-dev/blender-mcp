@@ -1,4 +1,4 @@
-# Rebuild Olaf neck band (head underside + body top) from the ORIGINAL, low-passed (no fur), re-cut along its crease.
+# Rebuild ChubbyBeagle neck band (head underside + body top) from the ORIGINAL, low-passed (no fur), re-cut along its crease.
 #  blender -b <blend> --python neck_rebuild.py -- --expect-head N --expect-body N [--renders DIR] [--dry]
 # Rays from C0 (elevation phi, azimuth theta) sample: original (first exit), V2 head/body (last exit).
 # Arms/tongue (and ears) masked -> filled as if absent (recut later). Gaussian low-pass --lp mm kills fur ripples.
@@ -12,7 +12,7 @@ from mathutils.bvhtree import BVHTree
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--head", default="V5_Head"); ap.add_argument("--body", default="V5_Body")
-ap.add_argument("--ref", default="Olaf_FULL_ORIGINAL_Scaled"); ap.add_argument("--t", default="254.88,-240.58,112.48", help="add to ref world -> V2 frame")
+ap.add_argument("--ref", default="ChubbyBeagle_FULL_ORIGINAL_Scaled"); ap.add_argument("--t", default="254.88,-240.58,112.48", help="add to ref world -> V2 frame")
 ap.add_argument("--expect-head", type=int, default=-1); ap.add_argument("--expect-body", type=int, default=-1)
 ap.add_argument("--c0", default="464,-12,172")
 ap.add_argument("--zlo", type=float, default=150); ap.add_argument("--zhi", type=float, default=190)

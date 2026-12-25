@@ -1,4 +1,4 @@
-# Split cuff band (Olaf 3MF obj3 = OlafV2_HatA) off hat _SC_Rest. Cutter (world coords) from hat_cuff_cutter.py:
+# Split cuff band (ChubbyBeagle 3MF obj3 = ChubbyBeagleV2_HatA) off hat _SC_Rest. Cutter (world coords) from hat_cuff_cutter.py:
 # ref cuff, skin pushed out 1.5 mm, cuff/cap faces exact. hat = _SC_Rest - cutter; HatCuff = _SC_Rest ∩ cutter. Manifold.
 import bpy, bmesh, numpy as np
 from pathlib import Path
@@ -38,7 +38,7 @@ def keep_largest(o):
     bad=sum(not e.is_manifold for e in bm.edges); vol=abs(bm.calc_volume())*M.to_scale()[0]**3
     bm.to_mesh(o.data); bm.free(); o.data.update(); return dict(dropped=len(groups)-1,v=len(o.data.vertices),bad=bad,vol=round(vol,1))
 r={o.name:keep_largest(o) for o in (hat,cuff)}
-cuff['split_from']='_SC_Rest olaf obj3 cuff'
+cuff['split_from']='_SC_Rest chubbybeagle obj3 cuff'
 bpy.ops.object.select_all(action='DESELECT'); cuff.select_set(True); bpy.context.view_layer.objects.active=cuff
 bpy.ops.wm.save_mainfile()
 print(r)

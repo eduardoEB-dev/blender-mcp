@@ -1,5 +1,5 @@
 import bpy
-# Blend file should already be loaded (OlafCandle.blend)
+# Blend file should already be loaded (ChubbyBeagleCandle.blend)
 target = "_TMP_Head_V5SmoothEyes_UpperFace"
 if target in bpy.data.objects:
     print(f"FOUND: {target}")

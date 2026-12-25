@@ -2,7 +2,7 @@
 
 The current task is the right-ear repair. The proposed full-slot seal and cutter re-crop are awaiting the user's decision. STL export is paused. Revisit export only when the user explicitly requests it.
 
-Live session: OlafCandle.blend, dirty/unsaved. Bridge: `python run.py <script>` (socket 9876); prints stdout.
+Live session: ChubbyBeagleCandle.blend, dirty/unsaved. Bridge: `python run.py <script>` (socket 9876); prints stdout.
 Use `print()`; `result=` alone prints nothing.
 
 ## Live state verified

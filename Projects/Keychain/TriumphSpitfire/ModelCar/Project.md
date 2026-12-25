@@ -120,5 +120,5 @@ python -I P/Scripts/s02_sections.py P <render-folder>   # → Data/profiles.json
 "<blender.exe>" -b --factory-startup --python P/Scripts/s00_init_blends.py -- P --front-sign -1 [--force]   # rebuild blends; refuses to overwrite without --force
 ```
 
-## Lessons applied (Teddy / Olaf)
+## Lessons applied (Teddy / ChubbyBeagle)
 AI segment caps are jagged → never use them as mating faces; controlled recuts from the complete original; flat cuts where possible, Seam Cut workflow where curved; loose keys for glue joints; local repairs only (no global remesh/smooth/decimate); verify insertion path, not just final pose.

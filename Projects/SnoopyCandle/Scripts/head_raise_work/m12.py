@@ -2,7 +2,7 @@ import bpy, numpy as np, math
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 D=bpy.data.objects
-F=D['Olaf_FULL_ORIGINAL_Scaled']
+F=D['ChubbyBeagle_FULL_ORIGINAL_Scaled']
 def W(o,M=None):
     M=np.array(M if M is not None else o.matrix_world); n=len(o.data.vertices); a=np.empty(n*3); o.data.vertices.foreach_get('co',a); a=a.reshape(-1,3)
     return a@M[:3,:3].T+M[:3,3]
