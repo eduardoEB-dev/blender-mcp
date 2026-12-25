@@ -1,0 +1,16 @@
+"""one-part 3mf in print pose, earlier ChubbyBeagle X2D settings: mk.py Part"""
+import sys,json,zipfile,numpy as np
+k=sys.argv[1]
+N=dict(Head=(0,.5373,-.8434),Hat=(.0492,.0007,-.9988),Brim=(-.55188,.83392,0),Cuff=(0,0,-1),EarL=(.91165,.36181,-.19489),EarR=(-.9749,-.00192,-.22262),Nose=(.01191,.91359,-.40647),Tongue=(0,1,.5),EyeL=(.25256,.91693,-.30897),EyeR=(-.25256,.91693,-.30897),DomeL=(.25256,.91693,-.30897),DomeR=(-.25256,.91693,-.30897))
+d=np.load(k+".npz"); c,t=d["c"],d["t"]; n=np.array(N[k],float); n/=np.linalg.norm(n)
+if k=="Head":   # exact normal of the neck cut
+    v=c[t]; f=np.cross(v[:,1]-v[:,0],v[:,2]-v[:,0]); a=np.linalg.norm(f,axis=1); m=(f@n)>.9995*a; h=v[m].mean(1)@n; m2=np.where(m)[0][h>(c@n).max()-.6]; n=f[m2].sum(0); n/=np.linalg.norm(n); print("[ neck normal",n.round(5))
+if k=="EarR":   # settle 0.2 deg onto the lip
+    z=-n; x=np.cross([0,1,0] if abs(z[1])<.9 else [1,0,0],z); x/=np.linalg.norm(x); y=np.cross(z,x); n=.0026*x+.0023*y-z; n/=np.linalg.norm(n)
+z=-n; x=np.cross([0,1,0] if abs(z[1])<.9 else [1,0,0],z); x/=np.linalg.norm(x); y=np.cross(z,x); R=np.array([x,y,z]); p=c@R.T; p-=[*(p.min(0)+p.max(0))[:2]/2,p[:,2].min()]; np.savez(k+"_p.npz",c=p,t=t); p=p+[128,128,0]
+mdl='<?xml version="1.0" encoding="UTF-8"?>\n<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" xmlns:BambuStudio="http://schemas.bambulab.com/package/2021">\n<metadata name="Application">BambuStudio-02.08.04.57</metadata>\n<metadata name="BambuStudio:3mfVersion">1</metadata>\n<resources>\n<object id="1" type="model"><mesh><vertices>\n'+"\n".join('<vertex x="%.6f" y="%.6f" z="%.6f"/>'%tuple(q) for q in p)+'\n</vertices><triangles>\n'+"\n".join('<triangle v1="%d" v2="%d" v3="%d"/>'%tuple(q) for q in t)+'\n</triangles></mesh></object>\n<object id="2" type="model"><components><component objectid="1"/></components></object>\n</resources>\n<build><item objectid="2" printable="1"/></build>\n</model>\n'
+sup=k not in("Nose","EyeL","EyeR","DomeL","DomeR"); M=dict(name=k,extruder=1,layer_height=.16,wall_loops=4,sparse_infill_density="15%",enable_support=int(sup),brim_type="outer_only",brim_width=5,support_on_build_plate_only=0,support_critical_regions_only=0)
+ms='<?xml version="1.0" encoding="UTF-8"?>\n<config>\n<object id="2">\n'+"".join(f'<metadata key="{a}" value="{b}"/>\n' for a,b in M.items())+f'<part id="1" subtype="normal_part"><metadata key="name" value="{k}"/><metadata key="matrix" value="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"/></part>\n</object>\n<plate>\n<metadata key="plater_id" value="1"/>\n<metadata key="plater_name" value=""/>\n<metadata key="locked" value="false"/>\n<metadata key="filament_map_mode" value="Auto For Flush"/>\n<model_instance><metadata key="object_id" value="2"/><metadata key="instance_id" value="0"/><metadata key="identify_id" value="2"/></model_instance>\n</plate>\n</config>\n'
+with zipfile.ZipFile(k+".3mf","w",zipfile.ZIP_DEFLATED,compresslevel=1) as zf:
+    zf.write("pre/[Content_Types].xml","[Content_Types].xml"); zf.write("pre/_rels/.rels","_rels/.rels"); zf.write("pre/Metadata/project_settings.config","Metadata/project_settings.config"); zf.writestr("3D/3dmodel.model",mdl); zf.writestr("Metadata/model_settings.config",ms)
+print("[",k,"size",(p.max(0)-p.min(0)).round(1))

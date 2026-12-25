@@ -42,6 +42,11 @@ ap.add_argument("--flapcut", type=float, default=0.0, help="mm: open (erode+dila
 ap.add_argument("--sw-bell", type=int, default=1); ap.add_argument("--sw-align", type=int, default=1); ap.add_argument("--sw-below", type=float, default=3.0); ap.add_argument("--sw-feather", type=float, default=3.0)
 ap.add_argument("--tongue-remesh", type=float, default=0.0); ap.add_argument("--tongue-smooth", type=int, default=10)
 ap.add_argument("--tongue-subd", type=int, default=0, help="repair tongue: Catmull-Clark levels applied to the tongue (saved)")
+ap.add_argument("--sw-tan", type=float, default=0.0, help="mm: swept crease leaves the sides with the slope of the real crease, eased out over this length (0 = flat start)")
+ap.add_argument("--sw-kink", type=float, default=0.0, help="mm gaussian along the crease direction at the two sweep borders (removes the vertical kink)")
+ap.add_argument("--ledge", default="", help="z0,z1: fair the head front between these heights to the original (smooth offset, no step at the box edge)")
+ap.add_argument("--ledge-len", type=float, default=3.0, help="mm: --ledge offset returns to the original shape over this length (no overshoot)")
+ap.add_argument("--ledge-keep", default="_TMP_PREVIEW_EarL_Seated:2.5,V5_PlushEarR:2.5,_TMP_V5_PlushNose_BackSmooth:2,_TMP_V5_EyeL_SmoothJoin:2,_TMP_V5_EyeR_SmoothJoin:2", help="part:mm not touched by --ledge")
 ap.add_argument("--recut", action="store_true"); ap.add_argument("--min-shell", type=int, default=2000)
 ap.add_argument("--renders", default=""); ap.add_argument("--dry", action="store_true")
 A = ap.parse_args(sys.argv[sys.argv.index("--") + 1:])
@@ -51,6 +56,10 @@ def fail(m): out("FAIL", m); os._exit(1)
 
 H = bpy.data.objects.get(A.head); B = bpy.data.objects.get(A.body); O = bpy.data.objects.get(A.ref); TG = bpy.data.objects.get(A.tongue)
 if not (H and B and O and TG): fail("missing objects")
+em_ = [o for o in bpy.data.objects if o.mode != "OBJECT"]   # blend saved in Edit Mode: mesh swaps are silently ignored there
+if em_:
+    out("EDIT MODE left:", ", ".join(o.name for o in em_)); bpy.ops.object.mode_set(mode="OBJECT")
+    if any(o.mode != "OBJECT" for o in bpy.data.objects): fail("cannot leave edit mode")
 if A.src:
     for o, e in ((H, A.expect_head), (B, A.expect_body)):
         if e >= 0 and len(o.data.polygons) != e: fail("%s faces %d != expected %d" % (o.name, len(o.data.polygons), e))
@@ -60,6 +69,7 @@ if A.src:
         me = so.data; bpy.data.objects.remove(so)
         if e >= 0 and len(me.polygons) != e: fail("src %s faces %d != expected %d" % (o.name, len(me.polygons), e))
         old_ = o.data; o.data = me
+        if o.data != me: fail("mesh swap refused for %s" % o.name)
         if old_.users == 0: bpy.data.meshes.remove(old_)
         me.name = o.name
         out("SRC %s <- %s (%d faces)" % (o.name, os.path.basename(A.src), len(me.polygons)))
@@ -248,6 +258,16 @@ def build_R():
             k = np.argmax(np.where(zz, -d, -np.inf)); return ZS[k]
         cL = A.sw_c[0] if A.sw_c else lip_z(ia); cR = A.sw_c[1] if A.sw_c else lip_z(ib)
         xm, za = A.sw_apex
+        def crease_z(i):   # front crease: largest front-y jump (either way) over 0.5 mm
+            fy_ = front_y(FOs[i]); d = np.zeros_like(fy_); d[1:-1] = np.abs(fy_[2:] - fy_[:-2]); return ZS[int(np.argmax(np.where((ZS > 166) & (ZS < 188), d, -1)))]
+        def lipline(xs_):   # front crease height at x (largest y jump), linear fit
+            zz = [crease_z(int(np.argmin(np.abs(XS - q)))) for q in xs_]; return np.polyfit(xs_, zz, 1)
+        mL = lipline(np.arange(xa - 6, xa + 0.01, 0.5))[0] if A.sw_tan else 0.0
+        mR = -lipline(np.arange(xb, xb + 6.01, 0.5))[0] if A.sw_tan else 0.0
+        if A.sw_tan: out("SWEEP crease side slopes %.2f / %.2f mm per mm" % (mL, mR))
+        def tanadd(x):   # extra crease height: slope m at the side, 0 (value + slope) after sw_tan mm
+            t_, m_ = ((x - xa), mL) if x <= xm else ((xb - x), mR)
+            return m_ * t_ * (1 - t_ / A.sw_tan) ** 2 if A.sw_tan and t_ < A.sw_tan else 0.0
         out("SWEEP tongue x %.1f..%.1f z %.1f..%.1f -> slices x %.1f / %.1f, crease z %.1f / %.1f, apex (%.1f, %.1f)" % (xs_t.min(), xs_t.max(), zs_t.min(), zs_t.max(), xa, xb, cL, cR, xm, za))
         zb = zs_t.min() - A.sw_below
         SL, SR = FOs[ia].copy(), FOs[ib].copy()
@@ -267,7 +287,7 @@ def build_R():
             x = XS[i]; s_ = (x - xa) / (xb - xa)
             u = (x - xa) / (xm - xa) if x <= xm else (xb - x) / (xb - xm)
             u = 0.5 - 0.5 * math.cos(math.pi * u) if A.sw_bell else u        # bell: flat at the sides (tangent to the side crease), round apex
-            c = (cL if x <= xm else cR) + (za - (cL if x <= xm else cR)) * u
+            c = (cL if x <= xm else cR) + (za - (cL if x <= xm else cR)) * u + tanadd(x)
             g = 1 - (1 - A.sw_gmin) * u                     # band scale: 1 at the sides, gmin at the apex
             top = c + A.sw_up * g
             # align to the real surface just below / above the zone (chest roundness, lobes + cleft)
@@ -293,6 +313,22 @@ def build_R():
                 wz = wz * wz * (3 - 2 * wz)
                 FOs[i, :, k] = wz * col + (1 - wz) * FOs[i, :, k]; nfill += 1
         out("SWEEP filled %d columns (up %.1f mm, gmin %.2f, below %.1f, feather %.1f)" % (nfill, A.sw_up, A.sw_gmin, A.sw_below, A.sw_feather))
+    if A.sweep and A.sw_kink > 0:
+        # 1D blur along the crease direction (x, sheared in z with the crease line) in a strip at each sweep border: slope continuous there
+        sg = A.sw_kink; hw = 2.5 * sg; r = int(round(2.5 * sg / S)); ks = np.exp(-0.5 * (np.arange(-r, r + 1) * S / sg) ** 2); ks /= ks.sum()
+        F1 = FOs.copy()
+        for xs0 in (xa, xb):
+            i0 = int(np.argmin(np.abs(XS - xs0))); n1 = int(round(hw / S)); idx = np.arange(i0 - n1 - r, i0 + n1 + r + 1)
+            cz = np.array([crease_z(i) for i in idx]); pf = np.pad(cz, 6, mode="reflect", reflect_type="odd"); cz = np.convolve(pf, np.ones(13) / 13, "valid")   # crease line (jitter removed)
+            cs_ = np.array([(ks * cz[q - r:q + r + 1]).sum() for q in range(r, len(idx) - r)])
+            for q in range(r, len(idx) - r):
+                acc_ = np.zeros(FOs.shape[1:], np.float32)
+                for t in range(-r, r + 1):
+                    f = np.clip((ZS + (cz[q + t] - cs_[q - r]) - ZS[0]) / S, 0, len(ZS) - 1.001); k0 = np.floor(f).astype(int); tt = (f - k0).astype(np.float32)
+                    Sx = FOs[idx[q + t]]; acc_ += ks[t + r] * (Sx[:, k0] * (1 - tt) + Sx[:, k0 + 1] * tt)
+                wk = min(1.0, 2 * (1 - abs(q - r - n1) / n1)); wk = max(wk, 0.0); wk = wk * wk * (3 - 2 * wk)
+                F1[idx[q]] = wk * acc_ + (1 - wk) * FOs[idx[q]]
+        FOs = F1.astype(np.float32); out("KINK blur sigma %.1f mm at x %.1f / %.1f" % (sg, xa, xb))
     if A.gapfill > 0:   # thin air gaps between tongue and surface -> solid (no paper-thin flaps after the recut)
         n_ = max(1, int(round(A.gapfill / S))); Tb = FT > 0.5
         gap = grow(Tb, n_) & ~Tb & grow(FOs > 0.5, n_) & (FOs <= 0.5)
@@ -467,6 +503,50 @@ def taubin_w(o, passes, wfun, lam=0.5, mu=-0.53):
     me.vertices.foreach_set("co", co.ravel()); me.update(); return int((w > 0).sum())
 if A.blend > 0:
     for o in (Hn, Bn): out("BLEND %s %d verts" % (o.name, taubin_w(o, A.blend_iter, border_w)))
+def ledge(o):
+    # front height map: head = smoothed original + offset E. In the free zone E is replaced by a biharmonic (C1) blend from its borders.
+    lz0, lz1 = map(float, A.ledge.split(",")); g = 0.5
+    gx = np.arange(392, 538 + 1e-6, g); gz = np.arange(lz0 - 6, lz1 + 6 + 1e-6, g); TH = bvh(o); keep = [(bvh(bpy.data.objects[k.split(":")[0]]), float(k.split(":")[1])) for k in A.ledge_keep.split(",") if k]
+    YH = np.full((len(gx), len(gz)), np.nan); YO = YH.copy(); ok_ = np.zeros(YH.shape, bool); ok_n = ok_.copy(); dv = Vector((0, 1, 0))
+    for i, x in enumerate(gx):
+        for j, z in enumerate(gz):
+            h = TH.ray_cast(Vector((x, -140, z)), dv); q = RO.ray_cast(Vector((x, -140, z)), dv)
+            if h[0] is None or q[0] is None: continue
+            YH[i, j] = h[0].y; YO[i, j] = q[0].y
+            ok_n[i, j] = not any(T.find_nearest(h[0], d)[0] is not None for T, d in keep); ok_[i, j] = ok_n[i, j] and abs(h[1].y) > 0.45
+    bad = np.isnan(YH) | np.isnan(YO); r = 4; k = np.exp(-0.5 * (np.arange(-r, r + 1) * g / A.sig) ** 2); W_ = (~bad).astype(float); Y0 = np.where(bad, 0, YO)
+    for ax in (0, 1):
+        Y0 = np.apply_along_axis(lambda v: np.convolve(v, k, "same"), ax, Y0); W_ = np.apply_along_axis(lambda v: np.convolve(v, k, "same"), ax, W_)
+    E = YH - Y0 / np.maximum(W_, 1e-9); bad |= np.abs(E) > 1.8
+    free = ok_ & ~bad & (gz[None, :] > (lz0 + 10 * np.exp(-0.5 * ((gx - A.sw_apex[0]) / 8) ** 2))[:, None]) & (gz < lz1)[None, :]   # starts higher in the cleft (crease shape stays)
+    def shrink(M, n):
+        for _ in range(n): Q = np.pad(M, 1); M = M & Q[:-2, 1:-1] & Q[2:, 1:-1] & Q[1:-1, :-2] & Q[1:-1, 2:]
+        return M
+    free &= shrink(~bad, 3); free = shrink(free, 1)
+    for _ in range(3): Q = np.pad(free, 1); free |= ok_n & ~bad & ((Q[:-2, 1:-1] & Q[2:, 1:-1]) | (Q[1:-1, :-2] & Q[1:-1, 2:]))   # pinholes (steep cells of a union step) belong to the zone
+    lab = np.zeros(free.shape, bool); lab[int((464 - gx[0]) / g), int((lz0 + 14 - gz[0]) / g)] = True   # connected to the snout only
+    while True:
+        Q = np.pad(lab, 1); n_ = free & (lab | Q[:-2, 1:-1] | Q[2:, 1:-1] | Q[1:-1, :-2] | Q[1:-1, 2:])
+        if n_.sum() == lab.sum(): break
+        lab = n_
+    free = lab; E0 = np.where(bad, 0, E); near = ~shrink(~free, 2)
+    def lap(U): Q = np.pad(U, 1, mode="edge"); return np.where(near & ~bad, Q[:-2, 1:-1] + Q[2:, 1:-1] + Q[1:-1, :-2] + Q[1:-1, 2:] - 4 * U, 0)
+    def lapT(U): Q = np.pad(U, 1); return Q[:-2, 1:-1] + Q[2:, 1:-1] + Q[1:-1, :-2] + Q[1:-1, 2:] - 4 * U
+    fixed = np.where(free, 0, E0); al_ = (g / A.ledge_len) ** 4; Aop = lambda U: np.where(free, lapT(lap(np.where(free, U, 0))) + al_ * U, 0)
+    b_ = -np.where(free, lapT(lap(fixed)), 0); u = np.zeros_like(E0); rr = b_ - Aop(u); p_ = rr.copy(); rs = (rr * rr).sum(); rs0 = rs; it = 0
+    while rs > 1e-14 * rs0 and it < 20000:
+        Ap = Aop(p_); a_ = rs / (p_ * Ap).sum(); u += a_ * p_; rr -= a_ * Ap; r2 = (rr * rr).sum(); p_ = rr + r2 / rs * p_; rs = r2; it += 1
+    D = np.where(free, u - E0, 0.0)
+    for lab_, q in (("max in", D.argmax()), ("max out", D.argmin())): i, j = np.unravel_index(q, D.shape); out("LEDGE %s %.2f at x %.1f z %.1f" % (lab_, D[i, j], gx[i], gz[j]))
+    if os.environ.get("MG_LEDGE"): np.savez(os.environ["MG_LEDGE"], gx=gx, gz=gz, D=D, E=E, free=free)
+    me = o.data; n = len(me.vertices); co = np.zeros(n * 3); me.vertices.foreach_get("co", co); co = co.reshape(n, 3)
+    fi = (co[:, 0] - gx[0]) / g; fj = (co[:, 2] - gz[0]) / g; m = (fi > 0) & (fj > 0) & (fi < len(gx) - 1.01) & (fj < len(gz) - 1.01) & (co[:, 1] < 0); ix = np.nonzero(m)[0]
+    i0 = fi[ix].astype(int); j0 = fj[ix].astype(int); a = fi[ix] - i0; b = fj[ix] - j0
+    bl = lambda G: G[i0, j0] * (1 - a) * (1 - b) + G[i0 + 1, j0] * a * (1 - b) + G[i0, j0 + 1] * (1 - a) * b + G[i0 + 1, j0 + 1] * a * b
+    front = np.abs(bl(np.where(np.isnan(YH), 1e6, YH)) - co[ix, 1]) < 1.5; d = np.where(front, bl(D), 0.0); co[ix, 1] += d
+    me.vertices.foreach_set("co", co.ravel()); me.update()
+    out("LEDGE free %.0f mm2 (x %.0f..%.0f), cg %d it, residual %.1e, verts moved %d, dy %.2f..%.2f" % (free.sum() * g * g, gx[free.any(1)].min(), gx[free.any(1)].max(), it, (rs / rs0) ** .5, (np.abs(d) > 1e-4).sum(), d.min(), d.max()))
+if A.ledge: ledge(Hn)
 if A.recut:
     for o in (Hn, Bn): boolean(o, TG, "DIFFERENCE")
 out("GRAFT done%s" % (" + tongue recut" if A.recut else ""))
@@ -537,7 +617,9 @@ for o in (R, BX, HRG, RH_, RB_):  # R removed too (also a --use-r input)
 if A.dry: out("DRY nothing saved"); os._exit(0)
 if not ok: fail("gates failed, not saved")
 for o, src in ((Hn, H), (Bn, B)):
-    old = src.data; src.data = o.data; me = o.data; bpy.data.objects.remove(o); me.name = src.name
+    old = src.data; src.data = o.data; me = o.data
+    if src.data != me: fail("mesh swap refused for %s, not saved" % src.name)
+    bpy.data.objects.remove(o); me.name = src.name
     if old.users == 0: bpy.data.meshes.remove(old)
 dst = A.save_as or bpy.data.filepath
 bpy.ops.wm.save_as_mainfile(filepath=dst, check_existing=False, compress=False)

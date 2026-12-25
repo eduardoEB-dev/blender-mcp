@@ -1,0 +1,2 @@
+k=$1; "$PY" mk.py $k 2>&1 | grep -E 'Error'; for n in 1 2 3; do rm -rf o_$k; mkdir o_$k; timeout 300 "/c/Program Files/Bambu Studio/bambu-studio.exe" --slice 1 --debug 2 --outputdir "$(cygpath -m $PWD/o_$k)" "$(cygpath -m $PWD/$k.3mf)" > o_$k/log.txt 2>&1 && break; echo "$k try $n crashed"; done
+"$PY" -c "import json;r=json.load(open('o_$k/result.json',encoding='utf-8'));s=r['sliced_plates'][0];print('$k',r['return_code'],r['error_string'],'| warn:',s.get('warning_message'),'| h',round(s['total_predication']/3600,1))"
