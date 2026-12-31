@@ -286,3 +286,7 @@ Projects/Workflows/**/plans/*.png
 *.pkl
 *.bak*
 Thumbs.db
+
+# per-repo Claude skills (profile.py)
+.claude/skills/
+.claude/skills-off/

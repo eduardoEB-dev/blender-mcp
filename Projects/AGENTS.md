@@ -29,6 +29,8 @@ Available workflows:
 
 Read the relevant workflow's Project.md before applying its procedures.
 
+**Never create, install or offer skills** (no `.opencode/skills`, `.claude/skills`, `~/.config/opencode/skills`, SKILL.md). Do not ask the user where to put one. A workflow with a `step.py` runs only through it: `python -I step.py init ...`, then `python -I step.py next "<out>"`, one card at a time.
+
 ## Safety
 - Do not modify files during inspection or planning tasks.
 - Do not edit a Blender project while Claude or Codex is actively editing it.
@@ -36,6 +38,8 @@ Read the relevant workflow's Project.md before applying its procedures.
 - Do not overwrite existing workflow documentation without explicit permission.
 - Do not change CLAUDE.md or existing Codex configuration.
 - `G:\Blender\NeverOpen` and `*.locked` = off-limits. Never list, read, open, load, rename, move or unlock, with any tool (Blender MCP included). Only user unlocks. Before opening any .blend check size; > 1 GB → STOP, ask user.
+
+- Codex: in any script that saves a .blend, run `bpy.context.preferences.filepaths.file_preview_type = 'NONE'` just before the save. The sandbox account has no user folder, so Blender's thumbnail code makes junk folders with random Asian-looking names in the working folder. If one still appears, tell the user.
 
 ## Project tracking
 - When explicitly switching projects, update Active.md. Running or working on a workflow (Projects/Workflows) never changes Active.md.
