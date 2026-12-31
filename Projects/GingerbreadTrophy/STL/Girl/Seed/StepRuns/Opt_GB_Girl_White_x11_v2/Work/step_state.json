@@ -1,0 +1,65 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed\\GB Girl White x11.3mf",
+  "design": "GB Girl White",
+  "args": "--nozzle 0.2 --repack",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed",
+  "stem": "GB_Girl_White_x11",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed\\StepRuns\\Opt_GB_Girl_White_x11_v2",
+  "name": "GB_Girl_White_x11",
+  "use": "decorative",
+  "pose": "auto",
+  "questions": ""
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "GB Girl White x11, A1mini 0.2, decorative, pose auto, checker PASS"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --same-layout / --manual-swap / --repack, from the user's words. User says SAME LAYOUT -> --same-layout."
+ ],
+ "approvals": [],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "POSE 11 x 'GB White_icing_arm_L_front': 0.6 mm2 on the bed + floating spots -> turned 171 deg: 5.6 mm2, nothing floating, overhang 24 -> 8 mm2",
+   "POSE 11 x 'GB White_icing_arm_L_back': 0.4 mm2 on the bed + floating spots -> turned 171 deg: 5.2 mm2, nothing floating, overhang 24 -> 8 mm2",
+   "POSE 11 x 'GB White_icing_arm_R_back': 0.5 mm2 on the bed + floating spots -> turned 170 deg: 5.8 mm2, nothing floating, overhang 24 -> 8 mm2",
+   "POSE 11 x 'GB White_icing_arm_R_front': 0.8 mm2 on the bed + floating spots -> turned 171 deg: 5.6 mm2, nothing floating, overhang 24 -> 8 mm2",
+   "WEAK 11 x 'GB White_icing_head_1': 0.7 mm2 on the bed, no better pose found -> supports ON",
+   "POSE 11 x 'GB White_icing_leg_L_front': 1.0 mm2 on the bed + floating spots -> turned 156 deg: 6.7 mm2, nothing floating, overhang 30 -> 11 mm2",
+   "POSE 11 x 'GB White_icing_leg_R_front': 1.3 mm2 on the bed + floating spots -> turned 158 deg: 7.0 mm2, nothing floating, overhang 29 -> 11 mm2",
+   "POSE 11 x 'GB White_icing_leg_R_back': 1.6 mm2 on the bed + floating spots -> turned 159 deg: 6.7 mm2, nothing floating, overhang 29 -> 11 mm2",
+   "POSE 11 x 'GB White_icing_leg_L_back': 1.6 mm2 on the bed + floating spots -> turned 157 deg: 6.9 mm2, nothing floating, overhang 29 -> 10 mm2",
+   "FAIL plate 1: parts 235x230 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "FAIL plate 2: parts 225x20 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "source  : seed | nozzle 0.4 | 1 filaments",
+   "target  : Bambu Lab A1 mini 0.2 nozzle | 0.12mm Draft @BBL A1M 0.2 nozzle | bed Supertack Plate (template 13Chime_Clock.3mf)",
+   "PLAN OK (no questions left)"
+  ],
+  "run": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed\\GB Girl White x11_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}

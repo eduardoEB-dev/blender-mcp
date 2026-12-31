@@ -1,0 +1,376 @@
+{
+ "erase_eye_L": {
+  "bump_max": 1.51,
+  "verts": 3890
+ },
+ "erase_eye_R": {
+  "bump_max": 1.5,
+  "verts": 3572
+ },
+ "erase_mouth": {
+  "bump_max": 0.92,
+  "verts": 5251
+ },
+ "erase_bow+button_top+button_bot": {
+  "bump_max": 3.36,
+  "verts": 23591
+ },
+ "erased_mm3": 378.2,
+ "mouth": {
+  "colour": "Black",
+  "kind": "flat",
+  "plane": [
+   -0.00014435954335010763,
+   -0.08227833242008803,
+   -1.80921563777601
+  ],
+  "depth": [
+   0.8,
+   0.89
+  ],
+  "dome": "synth",
+  "dome_R": 0.0,
+  "proud_max": 1.15,
+  "volume": 29.606,
+  "nonmanifold": 0,
+  "size": [
+   10.47,
+   2.28,
+   4.38
+  ]
+ },
+ "eye_L": {
+  "colour": "Black",
+  "kind": "flat",
+  "plane": [
+   -0.12519115686834004,
+   -0.04235814643427191,
+   -4.276236833983033
+  ],
+  "depth": [
+   0.8,
+   1.03
+  ],
+  "dome": "synth",
+  "dome_R": 0.0,
+  "proud_max": 1.15,
+  "volume": 22.198,
+  "nonmanifold": 0,
+  "size": [
+   7.5,
+   2.89,
+   3.13
+  ]
+ },
+ "eye_R": {
+  "colour": "Black",
+  "kind": "flat",
+  "plane": [
+   0.12670457696782833,
+   -0.04304851181890543,
+   -4.2566762002481005
+  ],
+  "depth": [
+   0.8,
+   1.04
+  ],
+  "dome": "synth",
+  "dome_R": 0.0,
+  "proud_max": 1.15,
+  "volume": 22.249,
+  "nonmanifold": 0,
+  "size": [
+   7.5,
+   2.9,
+   3.13
+  ]
+ },
+ "collar": {
+  "colour": "White",
+  "kind": "flat",
+  "plane": [
+   -0.0007335991085413297,
+   0.3420678394489366,
+   -15.538244159125497
+  ],
+  "depth": [
+   0.8,
+   2.03
+  ],
+  "dome": "synth",
+  "dome_R": 0.0,
+  "proud_max": 1.15,
+  "volume": 68.581,
+  "nonmanifold": 0,
+  "size": [
+   18.0,
+   3.75,
+   3.59
+  ]
+ },
+ "button_1": {
+  "colour": "White",
+  "kind": "flat",
+  "plane": [
+   5.4241432396172305e-06,
+   0.04425359019451716,
+   -5.756177041797483
+  ],
+  "depth": [
+   0.8,
+   0.82
+  ],
+  "dome": "synth",
+  "dome_R": 0.0,
+  "proud_max": 1.15,
+  "volume": 18.918,
+  "nonmanifold": 0,
+  "size": [
+   3.8,
+   2.05,
+   3.8
+  ]
+ },
+ "button_2": {
+  "colour": "White",
+  "kind": "flat",
+  "plane": [
+   -0.0006437638237039735,
+   0.0024934569107330495,
+   -4.616940467273114
+  ],
+  "depth": [
+   0.8,
+   0.83
+  ],
+  "dome": "synth",
+  "dome_R": 0.0,
+  "proud_max": 1.15,
+  "volume": 18.962,
+  "nonmanifold": 0,
+  "size": [
+   3.8,
+   1.97,
+   3.8
+  ]
+ },
+ "bow": {
+  "colour": "Red",
+  "kind": "flat",
+  "plane": [
+   -0.19817866201466477,
+   0.2824918772958763,
+   -23.05101645783708
+  ],
+  "depth": [
+   0.8,
+   1.59
+  ],
+  "dome": "boy_bow",
+  "dome_R": 0.0,
+  "proud_max": 2.6,
+  "volume": 169.639,
+  "nonmanifold": 0,
+  "size": [
+   11.72,
+   5.34,
+   10.53
+  ]
+ },
+ "icing_head_1": {
+  "colour": "White",
+  "kind": "head_ice",
+  "insert": "+y",
+  "volume": 42.798,
+  "nonmanifold": 0,
+  "size": [
+   18.03,
+   3.39,
+   9.39
+  ]
+ },
+ "icing_arm_L_back": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "arm_L",
+  "side": "back",
+  "insert": "-y",
+  "volume": 53.684,
+  "nonmanifold": 0,
+  "size": [
+   5.71,
+   5.8,
+   14.0
+  ]
+ },
+ "icing_arm_L_front": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "arm_L",
+  "side": "front",
+  "insert": "+y",
+  "volume": 53.723,
+  "nonmanifold": 0,
+  "size": [
+   5.69,
+   5.86,
+   14.01
+  ]
+ },
+ "icing_arm_R_back": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "arm_R",
+  "side": "back",
+  "insert": "-y",
+  "volume": 53.686,
+  "nonmanifold": 0,
+  "size": [
+   5.59,
+   5.86,
+   13.98
+  ]
+ },
+ "icing_arm_R_front": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "arm_R",
+  "side": "front",
+  "insert": "+y",
+  "volume": 53.463,
+  "nonmanifold": 0,
+  "size": [
+   5.7,
+   5.87,
+   13.98
+  ]
+ },
+ "icing_leg_L_front": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "leg_L",
+  "side": "front",
+  "insert": "+y",
+  "volume": 62.087,
+  "nonmanifold": 0,
+  "size": [
+   15.53,
+   6.24,
+   8.07
+  ]
+ },
+ "icing_leg_L_back": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "leg_L",
+  "side": "back",
+  "insert": "-y",
+  "volume": 61.732,
+  "nonmanifold": 0,
+  "size": [
+   15.56,
+   6.05,
+   8.04
+  ]
+ },
+ "icing_leg_R_front": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "leg_R",
+  "side": "front",
+  "insert": "+y",
+  "volume": 62.099,
+  "nonmanifold": 0,
+  "size": [
+   15.53,
+   6.24,
+   8.06
+  ]
+ },
+ "icing_leg_R_back": {
+  "colour": "White",
+  "kind": "ice",
+  "limb": "leg_R",
+  "side": "back",
+  "insert": "-y",
+  "volume": 61.469,
+  "nonmanifold": 0,
+  "size": [
+   15.5,
+   6.06,
+   8.04
+  ]
+ },
+ "body_slotted": {
+  "volume": 26535.4,
+  "nonmanifold": 0
+ },
+ "peg_walls": {
+  "dress->Head@x0.0": 0.0,
+  "Arm_L->dress@x-13.1": 0.0,
+  "Arm_R->dress@x13.1": 0.0,
+  "Legs->dress@x-7.7": 0.0,
+  "Legs->dress@x7.7": 0.0
+ },
+ "slide": {
+  "Head": 0.0,
+  "Arm_L": 0.0,
+  "Arm_R": 0.0,
+  "Legs": 0.0
+ },
+ "dress": {
+  "volume": 7423.77,
+  "nonmanifold": 0,
+  "size": [
+   47.39,
+   22.1,
+   28.2
+  ]
+ },
+ "clash_over_0.01": {},
+ "Legs": {
+  "volume": 5426.91,
+  "nonmanifold": 0,
+  "size": [
+   37.59,
+   12.03,
+   21.5
+  ]
+ },
+ "Arm_L": {
+  "volume": 1650.47,
+  "nonmanifold": 0,
+  "size": [
+   19.9,
+   11.78,
+   15.81
+  ]
+ },
+ "Arm_R": {
+  "volume": 1653.59,
+  "nonmanifold": 0,
+  "size": [
+   19.9,
+   11.79,
+   15.81
+  ]
+ },
+ "Head": {
+  "volume": 11985.8,
+  "nonmanifold": 0,
+  "size": [
+   37.31,
+   15.25,
+   33.4
+  ]
+ },
+ "trim_hem": {
+  "volume": 790.24,
+  "nonmanifold": 0,
+  "size": [
+   49.18,
+   23.34,
+   3.86
+  ]
+ }
+}

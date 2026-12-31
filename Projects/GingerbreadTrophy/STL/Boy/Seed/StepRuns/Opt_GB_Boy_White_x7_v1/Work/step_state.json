@@ -1,0 +1,61 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Boy\\Seed\\GB Boy White x7.3mf",
+  "design": "GB Boy White",
+  "args": "--nozzle 0.2 --same-layout",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Boy\\Seed",
+  "stem": "GB_Boy_White_x7",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Boy\\Seed\\StepRuns\\Opt_GB_Boy_White_x7_v1",
+  "name": "GB_Boy_White_x7",
+  "questions": "yes",
+  "use": "decorative"
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "LOG ROW: 2026-12-15 | GB Boy White x7 -> GB Boy White x7_a1mini_optimized.3mf | A1 mini 0.2 nozzle | decorative, nozzle 0.2, same layout, auto: supports off, 1 PLA Basic #F5F5F5, Supertack Plate | PASS (0 FAIL, 0 WARN)"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --same-layout / --manual-swap / --repack, from the user's words. User says SAME LAYOUT -> --same-layout."
+ ],
+ "approvals": [
+  {
+   "step": "ask",
+   "said": "DECORATIVE"
+  }
+ ],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [
+    "1. Use: FUNCTIONAL (handled/carried/used by kids/drinkware: 4 walls, 15% gyroid) or DECORATIVE (3 walls)?"
+   ],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "source  : seed | nozzle 0.4 | 1 filaments",
+   "target  : Bambu Lab A1 mini 0.2 nozzle | 0.12mm Draft @BBL A1M 0.2 nozzle | bed Supertack Plate (template 13Chime_Clock.3mf)",
+   "QUESTION A1mini: 1. Use: FUNCTIONAL (handled/carried/used by kids/drinkware: 4 walls, 15% gyroid) or DECORATIVE (3 walls)?",
+   "PLAN OK (questions for the user)"
+  ],
+  "run": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Boy\\Seed\\GB Boy White x7_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}

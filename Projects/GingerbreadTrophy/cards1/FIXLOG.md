@@ -1,0 +1,4 @@
+# cards1 FIXLOG (one line per card)
+card 1 DONE: extracted Gingerbread mesh from 3MF -> STL + npz | check: verts 196549 tris 393094 dims [71.15 21.9  90.55] zmin -45.274
+card 2 DONE: new GingerbreadTrophy.blend + 4 review renders | check: GB_Raw dims (71.15, 21.9, 90.55) + saved GingerbreadTrophy.blend + 4 pngs True
+card 3 DONE: boy SVGs black 3 red 5 + overlay | check: shapes 8 black 3 red 5 | rows: Black eye_L centre [-10.6 21.45] size [7.34 7.34] / Black eye_R centre [10.71 21.46] size [7.44 7.44] / Red button_top centre [0.02 -11.7] size [8.82 8.82] / Red button_bot centre [1.000e-02 -2.197e+01] size [8.7 8.7] / Black mouth centre [-0.04 12.65] size [15.27 8.37] / Red bow_knot centre [0.02 -1.53] size [6.85 6.85] / Red bow_L centre [-7.43 -1.15] size [9.35 11.6] / Red bow_R centre [7.46 -1.14] size [9.35 11.55]

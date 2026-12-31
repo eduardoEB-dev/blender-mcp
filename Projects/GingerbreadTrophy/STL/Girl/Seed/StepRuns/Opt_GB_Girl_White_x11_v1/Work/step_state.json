@@ -1,0 +1,66 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed\\GB Girl White x11.3mf",
+  "design": "GB Girl White",
+  "args": "--nozzle 0.2 --same-layout --repack",
+  "printers": "A1mini",
+  "srcdir": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed",
+  "stem": "GB_Girl_White_x11",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed\\StepRuns\\Opt_GB_Girl_White_x11_v1",
+  "name": "GB_Girl_White_x11",
+  "questions": "yes",
+  "use": "decorative"
+ },
+ "i": 5,
+ "tries": 0,
+ "prev": {
+  "n": 5,
+  "id": "log",
+  "title": "Log row",
+  "result": "DONE",
+  "lines": [
+   "2026-12-15 | GB Girl White x11_a1mini_optimized.3mf | A1mini 0.4 | repack to 3 plates, decorative | PASS (0 FAIL, 0 WARN)"
+  ]
+ },
+ "facts": [
+  "step.py runs optimize.py plan/run itself (rotate, spacing, Cooler Cup answers worked out from the plan). Outputs: <src>_<printer>_optimized.3mf next to the source.",
+  "Build args (step.py set --args) = only --nozzle 0.2 / --same-layout / --manual-swap / --repack, from the user's words. User says SAME LAYOUT -> --same-layout.",
+  "user confirmed: decorative, 0.2 nozzle, same layout, store output in Girl/Seed"
+ ],
+ "approvals": [
+  {
+   "step": "ask",
+   "said": "i want it to be decorative, and its a gingerbread person that i want to print with a 0.2 nozzle"
+  }
+ ],
+ "opt": {
+  "A1mini": {
+   "rotate": "",
+   "space": [],
+   "over": [],
+   "auto": [],
+   "questions": [
+    "1. Plate(s) 1, 2 are too big for the A1mini bed. Pack their parts onto more plates (10 mm apart)?  -> --repack",
+    "2. Use: FUNCTIONAL (handled/carried/used by kids/drinkware: 4 walls, 15% gyroid) or DECORATIVE (3 walls)?"
+   ],
+   "stop": [],
+   "skip": ""
+  }
+ },
+ "results": {
+  "plan": [
+   "FAIL plate 1: parts 236x230 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "FAIL plate 2: parts 225x20 mm do not fit the A1mini bed (176x176 usable): ASK the user, then add --repack (packs the parts onto more plates)",
+   "source  : seed | nozzle 0.4 | 1 filaments",
+   "target  : Bambu Lab A1 mini 0.4 nozzle | 0.16mm High Quality @BBL A1M | bed Supertack Plate (template WingsA1Mini.3mf)",
+   "QUESTION A1mini: 1. Plate(s) 1, 2 are too big for the A1mini bed. Pack their parts onto more plates (10 mm apart)?  -> --repack",
+   "QUESTION A1mini: 2. Use: FUNCTIONAL (handled/carried/used by kids/drinkware: 4 walls, 15% gyroid) or DECORATIVE (3 walls)?",
+   "PLAN OK (questions for the user)"
+  ],
+  "run": [
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "OPTIMIZED A1mini G:\\Blender\\blender-mcp\\Projects\\GingerbreadTrophy\\STL\\Girl\\Seed\\GB Girl White x11_a1mini_optimized.3mf: PASS",
+   "ALL PRINTERS PASS"
+  ]
+ }
+}
