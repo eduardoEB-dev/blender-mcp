@@ -1,0 +1,54 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\VirginMary\\v2\\render_pair.blend",
+ "filaments": [
+  "#020202",
+  "#FBEAC1",
+  "#FB4E42",
+  "#01ACFB",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Blue": 4,
+  "Blue back": 4,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle anchor back": 5,
+  "Bottle back": 5,
+  "Bottle cap": 6,
+  "Bottle cap back": 6,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Cream": 2,
+  "Cream back": 2,
+  "Red": 3,
+  "Red back": 3
+ },
+ "offset": [
+  -0.06344923582405318,
+  -0.010100005626678467,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.33527777777777773,
+   "tz": 0.052899999999999996
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.0475869927406311,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

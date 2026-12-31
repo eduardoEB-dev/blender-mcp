@@ -1,0 +1,38 @@
+{
+ "theme": "tabletop",
+ "assign": {
+  "Bottle cap": 8,
+  "Bottle": 7,
+  "Body": 1,
+  "Black art": 1,
+  "Red": 2,
+  "Orange": 3,
+  "Skin": 4,
+  "White": 5,
+  "Pink": 6,
+  "Casing": 2
+ },
+ "extra_filaments": [
+  "#C9D6DE",
+  "#151515"
+ ],
+ "layer_lines": 0,
+ "res": 2000,
+ "samples": 128,
+ "skip": [
+  "hero",
+  "front",
+  "left",
+  "right",
+  "back_three_q"
+ ],
+ "extra_shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "frame_mm": 172.5,
+   "tz_mm": 58.7
+  }
+ ]
+}

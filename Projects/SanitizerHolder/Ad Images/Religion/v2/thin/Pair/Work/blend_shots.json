@@ -1,0 +1,53 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v2\\thin\\render_pair.blend",
+ "filaments": [
+  "#010101",
+  "#75C3FA",
+  "#FDFDFD",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 4,
+  "Bottle anchor": 4,
+  "Bottle anchor back": 4,
+  "Bottle back": 4,
+  "Bottle cap": 5,
+  "Bottle cap back": 5,
+  "Casing assembly": 2,
+  "Casing assembly back": 2,
+  "LightBlue": 2,
+  "LightBlue back": 2,
+  "Tab": 1,
+  "Tab back": 1,
+  "White": 3,
+  "White back": 3
+ },
+ "offset": [
+  -0.05230971527099609,
+  -0.01130000400543213,
+  0.023500015258789062
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.28026388888888887,
+   "tz": 0.045200000000000004
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.040722898864746095,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

@@ -1,0 +1,72 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v2\\Religion_v2 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#010101",
+  "#75C3FA",
+  "#FDFDFD"
+ ],
+ "plates": [
+  {
+   "name": "Religion_v2 Face",
+   "objects": [
+    "5"
+   ]
+  },
+  {
+   "name": "Religion_v2 Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "8",
+   "name": "Religion_v2 Sanitizer Holder - Casing",
+   "plate": "Religion_v2 Casing",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     54.62,
+     -23.6,
+     -0.0
+    ],
+    [
+     100.62,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61280,
+   "count": 1,
+   "hash": "dd9fc6bfef",
+   "label": "religion_v2_sanitizer_holder_casing"
+  },
+  {
+   "id": "5",
+   "name": "Religion_v2 Sanitizer Holder - Face",
+   "plate": "Religion_v2 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     44.62,
+     67.0,
+     5.8
+    ]
+   ],
+   "tris": 13424,
+   "count": 1,
+   "hash": "e392a7f773",
+   "label": "religion_v2_sanitizer_holder_face"
+  }
+ ]
+}

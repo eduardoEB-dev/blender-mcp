@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Dumpling\\Unicorn Dumpling Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#AB90EC",
+  "#FA4B9E",
+  "#191818",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "8"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "8",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     52.0,
+     59.92,
+     3.4
+    ]
+   ],
+   "tris": 8992,
+   "count": 1,
+   "hash": "7a36b7c163",
+   "label": "face"
+  },
+  {
+   "id": "9",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     62.0,
+     -16.8,
+     0.0
+    ],
+    [
+     108.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "68a7258554",
+   "label": "casing"
+  }
+ ]
+}

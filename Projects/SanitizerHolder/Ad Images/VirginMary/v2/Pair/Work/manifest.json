@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\VirginMary\\v2\\VirginMary_v2 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#020202",
+  "#FBEAC1",
+  "#FB4E42",
+  "#01ACFB"
+ ],
+ "plates": [
+  {
+   "name": "VirginMary_v2 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "VirginMary_v2 Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "VirginMary_v2 Sanitizer Holder - Face",
+   "plate": "VirginMary_v2 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     56.45,
+     82.25,
+     5.8
+    ]
+   ],
+   "tris": 49656,
+   "count": 1,
+   "hash": "cac5dcffec",
+   "label": "virginmary_v2_sanitizer_holder_face"
+  },
+  {
+   "id": "9",
+   "name": "VirginMary_v2 Sanitizer Holder - Casing",
+   "plate": "VirginMary_v2 Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     66.45,
+     -23.6,
+     -0.0
+    ],
+    [
+     112.45,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61280,
+   "count": 1,
+   "hash": "f2f341fa12",
+   "label": "virginmary_v2_sanitizer_holder_casing"
+  }
+ ]
+}

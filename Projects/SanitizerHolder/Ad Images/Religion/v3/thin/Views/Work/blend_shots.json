@@ -1,0 +1,81 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v3\\thin\\render_views.blend",
+ "filaments": [
+  "#020201",
+  "#FCBD02",
+  "#FCBD9B",
+  "#FDFCFC",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle cap": 6,
+  "Casing assembly": 3,
+  "Gold": 2,
+  "Skin": 3,
+  "Tab": 1,
+  "White": 4
+ },
+ "offset": [
+  -0.03499999618530274,
+  -0.011300001859664916,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.2910515973965327,
+   "tz": 0.0493075647354126
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.2840663590590159,
+   "tz": 0.0493075647354126
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.2840663590590159,
+   "tz": 0.0493075647354126
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.2840663590590159,
+   "tz": 0.0493075647354126
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.2910515973965327,
+   "tz": 0.0493075647354126
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.28404166666666664,
+   "tz": 0.0493
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04437680826187134,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

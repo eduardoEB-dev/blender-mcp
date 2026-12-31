@@ -1,0 +1,80 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\render_views.blend",
+ "filaments": [
+  "#0C0706",
+  "#E87F1F",
+  "#F00609",
+  "#FBFAFA",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Body": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle cap": 6,
+  "Casing assembly": 4,
+  "Gingerbread": 2,
+  "Red": 3,
+  "White": 4
+ },
+ "offset": [
+  -0.02199976348876953,
+  -0.010100001811981202,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.30230957700146566,
+   "tz": 0.051214798927307126
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.29505414715343053,
+   "tz": 0.051214798927307126
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.29505414715343053,
+   "tz": 0.051214798927307126
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.29505414715343053,
+   "tz": 0.051214798927307126
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.30230957700146566,
+   "tz": 0.051214798927307126
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.2949027777777778,
+   "tz": 0.0512
+  }
+ ],
+ "theme": "default",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04609331903457641,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

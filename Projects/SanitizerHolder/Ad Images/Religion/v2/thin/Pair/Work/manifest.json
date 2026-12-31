@@ -1,0 +1,72 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Religion\\Faith Cross Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#010101",
+  "#75C3FA",
+  "#FDFDFD"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "5"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "8",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     54.62,
+     -16.8,
+     -0.0
+    ],
+    [
+     100.62,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "829d1a500b",
+   "label": "casing"
+  },
+  {
+   "id": "5",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     44.62,
+     67.0,
+     3.4
+    ]
+   ],
+   "tris": 13724,
+   "count": 1,
+   "hash": "6203a5184a",
+   "label": "face"
+  }
+ ]
+}

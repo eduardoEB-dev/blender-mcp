@@ -1,0 +1,77 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Stitch\\Monster Sanitizer Holder X2D.3mf",
+ "filaments": [
+  "#080C14",
+  "#72DB52",
+  "#2563C0",
+  "#4FA8E6",
+  "#F28EC3",
+  "#E0100C",
+  "#F6F4F2",
+  "#FBF3A0"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "12"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "13"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "12",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     48.0,
+     68.28,
+     3.4
+    ]
+   ],
+   "tris": 48040,
+   "count": 1,
+   "hash": "90931888eb",
+   "label": "face"
+  },
+  {
+   "id": "13",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     58.0,
+     -16.8,
+     0.0
+    ],
+    [
+     104.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "815542e103",
+   "label": "casing"
+  }
+ ]
+}

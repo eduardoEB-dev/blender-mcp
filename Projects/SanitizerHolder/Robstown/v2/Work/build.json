@@ -1,0 +1,45 @@
+{
+ "name": "Robstown_v2",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\Robstown\\Drafts\\RobstownNoOutline_v1",
+ "art_mm": [
+  57.83836736585557,
+  60.0
+ ],
+ "face_mm": [
+  67.83790810614154,
+  73.24972522415402,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 61.82275092942055,
+ "casing_visible_side_mm2": 8.595636184944034,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Body",
+  "Black",
+  "Red",
+  "Green",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\Robstown\\Drafts\\RobstownNoOutline_v1",
+  "--outline",
+  "Body",
+  "--cap",
+  "down",
+  "--height-mm",
+  "60",
+  "--badge",
+  "5,3",
+  "--heights",
+  "Body=0.2,Black=0.75,Red=1.5,Green=1.5,White=1.5",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Robstown\\v2",
+  "--name",
+  "Robstown_v2",
+  "--force"
+ ]
+}

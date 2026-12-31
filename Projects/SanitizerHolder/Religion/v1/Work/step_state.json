@@ -1,0 +1,163 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\ReligionJesus\\Final\\ReligionJesus",
+  "design": "Religion",
+  "args": "--outline Black --cap down --height-mm 90 --tab-shift -6.4",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1",
+  "name": "Religion_v1",
+  "theme": "tabletop",
+  "printers": "A1,P1S",
+  "title": "Jesus Hand Sanitizer Holder Keychain"
+ },
+ "i": 17,
+ "tries": 0,
+ "prev": {
+  "n": 17,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "G:/gimp-mcp/Projects/SVG/ReligionJesus/Final/ReligionJesus; --outline Black --cap down --height-mm 90 --tab-shift -6.4 | SanitizerHolder/Religion/v1; Final/Religion/Jesus Hand Sanitizer Holder Keychain X2D, A1 mini, A1, P1S | Jesus Hand Sanitizer Holder Keychain; face 50x97x5.8 mm; 4 colors Black Brown Skin White; white casing, 262 mm2 shows; tabletop renders 2000 px; validation PASS 0 FAIL 0 WARN; Supertack",
+   "LOGGED G:\\Blender\\blender-mcp\\Projects\\Logs\\SVG Sanitizer Holder\\run_log.md"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "v1: 90 tall, no backing? yes"
+  },
+  {
+   "step": "renders_theme",
+   "said": "Render background: tabletop"
+  },
+  {
+   "step": "renders_ok",
+   "said": "all 3 approved"
+  },
+  {
+   "step": "title",
+   "said": "Jesus Hand Sanitizer Holder Keychain"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 50.32 x 90.00 mm (scale 0.01193 mm/px)",
+   "casing: cap down (270 deg), shows 326.8 mm2 from the front: 65.1 at the mouth (chin edge), 261.7 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 50.32 x 97.00 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (24.38, 93.00), tab angle 90 deg",
+   "SIZES SKIP: size already picked in the args (--width-mm / --height-mm)",
+   "probes OK: 20",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 326.8)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 326.8 mm2 from the front: 65.1 at the mouth (chin edge), 261.7 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 50.32 x 97.00 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 6.4 mm), tris 2852->2132, bad edges 0, dup 0, vol 15227->15169 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 6.4 mm), tris 61904->61088, bad edges 0, dup 0, vol 15198->15118 mm3",
+   "biscuits: 2 x (6 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 50x97 mm, 1 part(s) multi-colour -> x 76..126 y 80..176 | tower (140.91,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 7 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1\\Religion_v1 Sanitizer Holder.3mf",
+   "probes OK: 20"
+  ],
+  "optimize": [
+   "FACE object 6: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "FACE object 6: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "IRONING OK Religion_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1\\Religion_v1 Sanitizer Holder - Optimized.3mf",
+   "IRONING OK Religion_v1 Sanitizer Holder - Optimized A1mini.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1\\Religion_v1 Sanitizer Holder - Optimized A1mini.3mf"
+  ],
+  "renders_prep": [
+   "SOURCE Religion_v1 Sanitizer Holder.blend + Religion_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Body=1, Black art=1, Brown=2, Skin=3, White=4, Casing=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE Religion_v1 Sanitizer Holder.blend + Religion_v1 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Body=1, Black art=1, Brown=2, Skin=3, White=4, Casing=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 120.5 mm, width 50.3 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 9 | height 120 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 18 | height 120 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Religion\\v1\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "SOURCE Religion_v1 Sanitizer Holder - Optimized.3mf + Religion_v1 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Jesus Hand Sanitizer Holder Keychain",
+   "SOURCE Religion_v1 Sanitizer Holder - Optimized.3mf + Religion_v1 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Jesus Hand Sanitizer Holder Keychain",
+   "DISCREPANCIES: none",
+   "NAMES 13 internal names stripped of 'Religion_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Religion\\Jesus Hand Sanitizer Holder Keychain X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 13 internal names stripped of 'Religion_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Religion\\Jesus Hand Sanitizer Holder Keychain A1 mini.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ],
+  "extra_printers": [
+   "EXTRA A1: Religion_v1 Sanitizer Holder - Optimized.3mf -> Religion_v1 Sanitizer Holder - Optimized A1.3mf",
+   "EXTRA P1S: Religion_v1 Sanitizer Holder - Optimized.3mf -> Religion_v1 Sanitizer Holder - Optimized P1S.3mf",
+   "EXTRA A1: Religion_v1 Sanitizer Holder - Optimized.3mf -> Religion_v1 Sanitizer Holder - Optimized A1.3mf",
+   "EXTRA P1S: Religion_v1 Sanitizer Holder - Optimized.3mf -> Religion_v1 Sanitizer Holder - Optimized P1S.3mf",
+   "IRONING OK Religion_v1 Sanitizer Holder - Optimized A1.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1\\Religion_v1 Sanitizer Holder - Optimized A1.3mf",
+   "IRONING OK Religion_v1 Sanitizer Holder - Optimized P1S.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1\\Religion_v1 Sanitizer Holder - Optimized P1S.3mf",
+   "EXTRA A1, P1S (already released: X2D, A1 mini)",
+   "EXTRA A1, P1S (already released: X2D, A1 mini)",
+   "DISCREPANCIES: none",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Religion\\Jesus Hand Sanitizer Holder Keychain A1.3mf",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Religion\\Jesus Hand Sanitizer Holder Keychain A1.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Religion\\Jesus Hand Sanitizer Holder Keychain P1S.3mf",
+   "RESULT: PASS (0 FAIL, 0 WARN)"
+  ]
+ },
+ "log_row": "| 2026-12-27 | G:/gimp-mcp/Projects/SVG/ReligionJesus/Final/ReligionJesus; --outline Black --cap down --height-mm 90 --tab-shift -6.4 | SanitizerHolder/Religion/v1; Final/Religion/Jesus Hand Sanitizer Holder Keychain X2D, A1 mini, A1, P1S | Jesus Hand Sanitizer Holder Keychain; face 50x97x5.8 mm; 4 colors Black Brown Skin White; white casing, 262 mm2 shows; tabletop renders 2000 px; validation PASS 0 FAIL 0 WARN; Supertack |"
+}

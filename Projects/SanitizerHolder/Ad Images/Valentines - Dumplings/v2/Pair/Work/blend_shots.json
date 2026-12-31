@@ -1,0 +1,54 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Valentines - Dumplings\\v2\\render_pair.blend",
+ "filaments": [
+  "#441701",
+  "#FCF3E0",
+  "#E50113",
+  "#FB4F90",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle anchor back": 5,
+  "Bottle back": 5,
+  "Bottle cap": 6,
+  "Bottle cap back": 6,
+  "Brown art": 1,
+  "Brown art back": 1,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Cream": 2,
+  "Cream back": 2,
+  "Pink": 4,
+  "Pink back": 4,
+  "Red": 3,
+  "Red back": 3
+ },
+ "offset": [
+  -0.07699999605777748,
+  -0.010100005149841308,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.40729166666666666,
+   "tz": 0.052
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04678708162307739,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

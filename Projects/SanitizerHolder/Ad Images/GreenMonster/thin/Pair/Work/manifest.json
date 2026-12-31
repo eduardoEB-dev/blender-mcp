@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GreenMonster\\Green Monster v7 Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#111111",
+  "#9FB836",
+  "#D2232A",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "GreenMonster_v6 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "GreenMonster_v6 Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "GreenMonster_v6 Sanitizer Holder - Face",
+   "plate": "GreenMonster_v6 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     67.83,
+     75.06,
+     3.4
+    ]
+   ],
+   "tris": 22540,
+   "count": 1,
+   "hash": "55fa19996c",
+   "label": "greenmonster_v6_sanitizer_holder_face"
+  },
+  {
+   "id": "9",
+   "name": "GreenMonster_v6 Sanitizer Holder - Casing",
+   "plate": "GreenMonster_v6 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     77.83,
+     -16.8,
+     0.0
+    ],
+    [
+     123.83,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "905f1b675c",
+   "label": "greenmonster_v6_sanitizer_holder_casing"
+  }
+ ]
+}

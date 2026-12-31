@@ -1,0 +1,42 @@
+{
+ "name": "Valentines - Dumplings_v1",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\ValDumplingHeart\\Final\\ValDumplingHeart",
+ "art_mm": [
+  70.0,
+  69.93965472323548
+ ],
+ "face_mm": [
+  69.99999954920673,
+  76.41400808292798,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 28.22279240323269,
+ "casing_visible_side_mm2": 0.0,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Brown",
+  "Red",
+  "Cream",
+  "Pink"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\ValDumplingHeart\\Final\\ValDumplingHeart",
+  "--outline",
+  "Brown",
+  "--cap",
+  "down",
+  "--width-mm",
+  "70",
+  "--tab-shift",
+  "-6.5",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Valentines - Dumplings\\v1",
+  "--name",
+  "Valentines - Dumplings_v1",
+  "--force"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\GingerbreadGirl\\Final\\GingerbreadGirl",
+  "design": "GingerbreadGirl",
+  "args": "--outline Black --cap down --width-mm 44",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v2",
+  "name": "GingerbreadGirl_v2",
+  "theme": "default",
+  "title": "Gingerbread Girl Sanitizer Holder",
+  "printers": "A1,P1S"
+ },
+ "i": 17,
+ "tries": 0,
+ "prev": {
+  "n": 17,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "2026-12-14 GingerbreadGirl v2 extra_printers A1+P1S: PASS, 2 3MFs RELEASED to Final/GingerbreadGirl/ (A1 + P1S, designer TryCatch Designs, 3 thumbnails), 3MF validation PASS 7 meshes 0 FAIL 0 WARN"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "Yes, build it"
+  },
+  {
+   "step": "renders_theme",
+   "said": "yes"
+  },
+  {
+   "step": "renders_ok",
+   "said": "Yes, build it"
+  },
+  {
+   "step": "title",
+   "said": "Generic Title: Gingerbread Girl Sanitizer Holder"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 34.00 x 55.39 mm (scale 0.00788 mm/px)",
+   "casing: cap down (270 deg), shows 0.0 mm2 from the front: 0.0 at the mouth (chin edge), 0.0 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 49.00 x 62.64 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (33.27, 58.64), tab angle 90 deg",
+   "probes OK: 28"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 626.0 mm2 from the front: 84.6 at the mouth (chin edge), 541.5 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 44.00 x 78.93 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (6.4, 6.9 mm), tris 3164->2216, bad edges 0, dup 0, vol 10488->10452 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (6.4, 6.9 mm), tris 32620->31896, bad edges 0, dup 0, vol 15317->15267 mm3",
+   "biscuits: 2 x (6 + 6.5) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 44x79 mm, 1 part(s) multi-colour -> x 79..123 y 89..167 | tower (137.75,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 7 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v2\\GingerbreadGirl_v2 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 6: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "FACE object 6: ironing_type top",
+   "CASING object 9: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "IRONING OK GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v2\\GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf",
+   "IRONING OK GingerbreadGirl_v2 Sanitizer Holder - Optimized A1mini.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v2\\GingerbreadGirl_v2 Sanitizer Holder - Optimized A1mini.3mf"
+  ],
+  "renders_prep": [
+   "SOURCE GingerbreadGirl_v2 Sanitizer Holder.blend + GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Casing=4, Body=1, Black art=1, Gingerbread=2, Red=3, White=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE GingerbreadGirl_v2 Sanitizer Holder.blend + GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf",
+   "PARTS Bottle cap=6, Bottle=5, Casing=4, Body=1, Black art=1, Gingerbread=2, Red=3, White=4",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 102.4 mm, width 46.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 9 | height 102 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 18 | height 102 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "SOURCE GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf + GingerbreadGirl_v2 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Gingerbread Girl Sanitizer Holder",
+   "SOURCE GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf + GingerbreadGirl_v2 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Gingerbread Girl Sanitizer Holder",
+   "DISCREPANCIES: none",
+   "NAMES 13 internal names stripped of 'GingerbreadGirl_v2'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GingerbreadGirl\\Gingerbread Girl Sanitizer Holder X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 13 internal names stripped of 'GingerbreadGirl_v2'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GingerbreadGirl\\Gingerbread Girl Sanitizer Holder A1 mini.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ],
+  "extra_printers": [
+   "EXTRA A1: GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf -> GingerbreadGirl_v2 Sanitizer Holder - Optimized A1.3mf",
+   "EXTRA P1S: GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf -> GingerbreadGirl_v2 Sanitizer Holder - Optimized P1S.3mf",
+   "EXTRA A1: GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf -> GingerbreadGirl_v2 Sanitizer Holder - Optimized A1.3mf",
+   "EXTRA P1S: GingerbreadGirl_v2 Sanitizer Holder - Optimized.3mf -> GingerbreadGirl_v2 Sanitizer Holder - Optimized P1S.3mf",
+   "IRONING OK GingerbreadGirl_v2 Sanitizer Holder - Optimized A1.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v2\\GingerbreadGirl_v2 Sanitizer Holder - Optimized A1.3mf",
+   "IRONING OK GingerbreadGirl_v2 Sanitizer Holder - Optimized P1S.3mf",
+   "3MF validation PASS: 7 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v2\\GingerbreadGirl_v2 Sanitizer Holder - Optimized P1S.3mf",
+   "EXTRA A1, P1S (already released: X2D, A1 mini)",
+   "EXTRA A1, P1S (already released: X2D, A1 mini)",
+   "DISCREPANCIES: none",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GingerbreadGirl\\Gingerbread Girl Sanitizer Holder A1.3mf",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 7 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GingerbreadGirl\\Gingerbread Girl Sanitizer Holder A1.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GingerbreadGirl\\Gingerbread Girl Sanitizer Holder P1S.3mf",
+   "RESULT: PASS (0 FAIL, 0 WARN)"
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\VirginMary\\Floral Virgin Mary Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#020101",
+  "#FCE9C2",
+  "#FB5649",
+  "#01AEFB"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     59.88,
+     -16.8,
+     -0.0
+    ],
+    [
+     105.88,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "f87b84bce4",
+   "label": "casing"
+  },
+  {
+   "id": "6",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     49.88,
+     69.84,
+     3.4
+    ]
+   ],
+   "tris": 27848,
+   "count": 1,
+   "hash": "a42b6ff4e1",
+   "label": "face"
+  }
+ ]
+}

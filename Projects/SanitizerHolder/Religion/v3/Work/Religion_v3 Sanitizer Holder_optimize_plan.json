@@ -1,0 +1,42 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v3\\Religion_v3 Sanitizer Holder - Colors.3mf",
+ "use": "keychain/plaque",
+ "global": {
+  "first_x_layer_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "first_x_layer_optional_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "additional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "optional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "objects": {
+  "6": {
+   "name": "Religion_v3 Sanitizer Holder - Face",
+   "set": {
+    "ironing_type": "top"
+   },
+   "why": {
+    "ironing_type": "holder face prints face up: iron the tops"
+   },
+   "flags": []
+  }
+ }
+}

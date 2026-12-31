@@ -1,0 +1,39 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\GingerbreadGirl\\Final\\GingerbreadGirl",
+  "design": "GingerbreadGirl",
+  "args": "--outline Black --cap down --width-mm 40",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\GingerbreadGirl\\v1",
+  "name": "GingerbreadGirl_v1"
+ },
+ "i": 1,
+ "tries": 2,
+ "prev": {
+  "n": 3,
+  "id": "images",
+  "title": "Look at the images",
+  "result": "DONE",
+  "lines": [
+   "60mm images verified after re-run: face 60x105, casing 329.6mm2 showing around cap, 2 biscuit slots, keychain hole, 4-color flat art, matches log"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png.",
+  "User: images not regenerated at 60mm, regenerate previews before step 4 approval"
+ ],
+ "approvals": [],
+ "results": {
+  "dryrun": [
+   "art: 60.00 x 97.75 mm (scale 0.01390 mm/px)",
+   "casing: cap down (270 deg), shows 329.6 mm2 from the front: 75.7 at the mouth (chin edge), 253.9 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 60.00 x 104.99 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (45.53, 101.00), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 329.6)"
+  ]
+ }
+}

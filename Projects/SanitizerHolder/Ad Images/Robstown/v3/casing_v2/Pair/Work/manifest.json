@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Robstown\\v3\\Robstown_v3 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#000000",
+  "#FA0101",
+  "#1CC81D",
+  "#FCFBFB"
+ ],
+ "plates": [
+  {
+   "name": "Robstown_v3 Face",
+   "objects": [
+    "9"
+   ]
+  },
+  {
+   "name": "Robstown_v3 Casing",
+   "objects": [
+    "10"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "Robstown_v3 Sanitizer Holder - Face",
+   "plate": "Robstown_v3 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.27,
+     61.25,
+     5.8
+    ]
+   ],
+   "tris": 13612,
+   "count": 1,
+   "hash": "63c81be2ad",
+   "label": "robstown_v3_sanitizer_holder_face"
+  },
+  {
+   "id": "10",
+   "name": "Robstown_v3 Sanitizer Holder - Casing",
+   "plate": "Robstown_v3 Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     60.27,
+     -23.6,
+     0.0
+    ],
+    [
+     106.27,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61280,
+   "count": 1,
+   "hash": "c3d291bb08",
+   "label": "robstown_v3_sanitizer_holder_casing"
+  }
+ ]
+}

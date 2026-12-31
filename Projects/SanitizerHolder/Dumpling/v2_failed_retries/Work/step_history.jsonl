@@ -1,0 +1,3 @@
+{"event": "back", "to": "renders_prep", "time": "2026-12-17T00:40:41", "step": "renders_prep"}
+{"event": "fail", "try": 4, "bad": ["missing: /DRY OK/", "missing: /ASSIGN ok/", "missing: /^DONE/", "forbidden: ERROR: missing G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v2\\Dumpling_v2 Sanitizer Holder.blend", "a command exited with [1]"], "time": "2026-12-17T00:40:47", "step": "renders_prep"}
+{"event": "fail", "try": 4, "bad": ["missing: /DRY OK/", "missing: /ASSIGN ok/", "missing: /^DONE/", "forbidden: ERROR: missing G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v2\\Dumpling_v2 Sanitizer Holder.blend", "a command exited with [1]"], "time": "2026-12-17T00:41:00", "step": "renders_prep"}

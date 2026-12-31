@@ -1,0 +1,76 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Stitch\\Festive Blue Monster Sanitizer Holder X2D.3mf",
+ "filaments": [
+  "#080C14",
+  "#2563C0",
+  "#4FA8E6",
+  "#F28EC3",
+  "#E0100C",
+  "#F6F4F2",
+  "#182D63"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "9"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "12"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "12",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     70.0,
+     -16.8,
+     0.0
+    ],
+    [
+     116.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "4cba3a2c91",
+   "label": "casing"
+  },
+  {
+   "id": "9",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     60.0,
+     66.64,
+     3.4
+    ]
+   ],
+   "tris": 31428,
+   "count": 1,
+   "hash": "c7d8cd2445",
+   "label": "face"
+  }
+ ]
+}

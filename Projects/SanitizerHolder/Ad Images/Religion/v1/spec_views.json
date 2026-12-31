@@ -1,0 +1,29 @@
+{
+ "theme": "tabletop",
+ "assign": {
+  "Bottle cap": 6,
+  "Bottle": 5,
+  "Body": 1,
+  "Black art": 1,
+  "Brown": 2,
+  "Skin": 3,
+  "White": 4,
+  "Casing": 4
+ },
+ "extra_filaments": [
+  "#C9D6DE",
+  "#151515"
+ ],
+ "layer_lines": 0,
+ "res": 2000,
+ "samples": 128,
+ "extra_shots": [
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "frame_mm": 147.0,
+   "tz_mm": 60.2
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "name": "Dumpling_v3",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\Dumpling\\Final\\DumplingV3",
+ "art_mm": [
+  70.0,
+  54.53008042402898
+ ],
+ "face_mm": [
+  69.99994894519762,
+  61.77992814976239,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 65.5941845776527,
+ "casing_visible_side_mm2": 13.105954431201797,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Yellow",
+  "Pink",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\Dumpling\\Final\\DumplingV3",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--width-mm",
+  "70",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v3",
+  "--name",
+  "Dumpling_v3",
+  "--force"
+ ]
+}

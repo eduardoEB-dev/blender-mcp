@@ -1,0 +1,81 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\VirginMary\\v1\\thin\\render_views.blend",
+ "filaments": [
+  "#020101",
+  "#FCE9C2",
+  "#FB5649",
+  "#01AEFB",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Blue": 4,
+  "Body": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle cap": 6,
+  "Casing assembly": 3,
+  "Cream": 2,
+  "Red": 3,
+  "Tab": 1
+ },
+ "offset": [
+  -0.024940868022444194,
+  -0.011300001859664916,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.27548992931842803,
+   "tz": 0.04667123508453369
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.2688781710147858,
+   "tz": 0.04667123508453369
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.2688781710147858,
+   "tz": 0.04667123508453369
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.2688781710147858,
+   "tz": 0.04667123508453369
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.27548992931842803,
+   "tz": 0.04667123508453369
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.26869444444444446,
+   "tz": 0.0466
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.042004111576080326,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

@@ -1,0 +1,81 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Valentines - Dumplings\\v1\\thin\\render_views.blend",
+ "filaments": [
+  "#461401",
+  "#F50112",
+  "#FCF0DE",
+  "#F98CAA",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Body": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle cap": 6,
+  "Brown art": 1,
+  "Casing assembly": 2,
+  "Cream": 3,
+  "Pink": 4,
+  "Red": 2,
+  "Tab": 1
+ },
+ "offset": [
+  -0.03499937057495117,
+  -0.011300001859664916,
+  0.023500003814697266
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 0.29486999842855666,
+   "tz": 0.04995444679260254
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 0.2877931184662713,
+   "tz": 0.04995444679260254
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 0.2877931184662713,
+   "tz": 0.04995444679260254
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 0.2877931184662713,
+   "tz": 0.04995444679260254
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 0.29486999842855666,
+   "tz": 0.04995444679260254
+  },
+  {
+   "name": "back",
+   "az": 180,
+   "el": 8,
+   "dist": 0.28781944444444446,
+   "tz": 0.05
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.044959002113342285,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

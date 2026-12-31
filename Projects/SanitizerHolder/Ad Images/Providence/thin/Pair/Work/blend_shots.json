@@ -1,0 +1,51 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Providence\\thin\\render_pair.blend",
+ "filaments": [
+  "#E266A6",
+  "#0A2989",
+  "#FFFFFF",
+  "#B9C3C7",
+  "#C9A45C"
+ ],
+ "parts": {
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 4,
+  "Bottle back": 4,
+  "Bottle cap": 5,
+  "Bottle cap back": 5,
+  "Casing assembly": 1,
+  "Casing assembly back": 1,
+  "Mark ProvidenceCross_White": 3,
+  "Mark ProvidenceCross_White back": 3,
+  "Navy": 2,
+  "Navy back": 2,
+  "Tab": 1,
+  "Tab back": 1,
+  "White": 3,
+  "White back": 3
+ },
+ "offset": [
+  -0.0615,
+  -0.011300002694129944,
+  0.012500003814697265
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.28026388888888887,
+   "tz": 0.0364
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.032736866569519046,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

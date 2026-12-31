@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\VirginMary\\Our Lady of Guadalupe Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#020202",
+  "#FBEAC1",
+  "#FB4E42",
+  "#01ACFB"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "6",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     56.45,
+     82.25,
+     3.4
+    ]
+   ],
+   "tris": 50064,
+   "count": 1,
+   "hash": "9f88e3bca2",
+   "label": "face"
+  },
+  {
+   "id": "9",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     66.45,
+     -16.8,
+     -0.0
+    ],
+    [
+     112.45,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "7ff0cfdfcd",
+   "label": "casing"
+  }
+ ]
+}

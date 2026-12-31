@@ -1,0 +1,72 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Valentines - Dumplings\\Heart Hug Dumpling Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#4B1B01",
+  "#FCF6ED",
+  "#D90226"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "5"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "5",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     72.02,
+     3.4
+    ]
+   ],
+   "tris": 26076,
+   "count": 1,
+   "hash": "a695618410",
+   "label": "face"
+  },
+  {
+   "id": "8",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     80.0,
+     -16.8,
+     -0.0
+    ],
+    [
+     126.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "19f7e45df9",
+   "label": "casing"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v2\\Dumpling_v2 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#AB90EC",
+  "#FA4B9E",
+  "#191818",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "Dumpling_v2 Face",
+   "objects": [
+    "8"
+   ]
+  },
+  {
+   "name": "Dumpling_v2 Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "8",
+   "name": "Dumpling_v2 Sanitizer Holder - Face",
+   "plate": "Dumpling_v2 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     52.0,
+     59.92,
+     5.8
+    ]
+   ],
+   "tris": 8440,
+   "count": 1,
+   "hash": "5e996fc8a2",
+   "label": "dumpling_v2_sanitizer_holder_face"
+  },
+  {
+   "id": "9",
+   "name": "Dumpling_v2 Sanitizer Holder - Casing",
+   "plate": "Dumpling_v2 Casing",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     62.0,
+     -23.6,
+     0.0
+    ],
+    [
+     108.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61280,
+   "count": 1,
+   "hash": "263c4e5f3e",
+   "label": "dumpling_v2_sanitizer_holder_casing"
+  }
+ ]
+}

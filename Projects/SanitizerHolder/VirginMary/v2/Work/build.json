@@ -1,0 +1,42 @@
+{
+ "name": "VirginMary_v2",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\VirginMaryOval\\Final\\VirginMaryOval",
+ "art_mm": [
+  56.450344606840986,
+  75.0
+ ],
+ "face_mm": [
+  56.45028909280857,
+  82.2499237205351,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 118.17516859555573,
+ "casing_visible_side_mm2": 30.19885900038051,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Cream",
+  "Red",
+  "Blue"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\VirginMaryOval\\Final\\VirginMaryOval",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--height-mm",
+  "75",
+  "--tab-shift",
+  "0.5",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\VirginMary\\v2",
+  "--name",
+  "VirginMary_v2",
+  "--force"
+ ]
+}

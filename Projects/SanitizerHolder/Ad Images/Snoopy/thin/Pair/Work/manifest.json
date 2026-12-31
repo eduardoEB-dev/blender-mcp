@@ -1,0 +1,74 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Snoopy\\Christmas Beagle Sanitizer Holder X2D.3mf",
+ "filaments": [
+  "#111111",
+  "#9FC52A",
+  "#D2232A",
+  "#FFFFFF",
+  "#F5E11E"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "7"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "10"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "7",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -0.0,
+     -0.0,
+     0.0
+    ],
+    [
+     70.0,
+     116.93,
+     3.4
+    ]
+   ],
+   "tris": 68984,
+   "count": 1,
+   "hash": "5fee915bb3",
+   "label": "face"
+  },
+  {
+   "id": "10",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     80.0,
+     -16.8,
+     0.0
+    ],
+    [
+     126.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "c0fd519c71",
+   "label": "casing"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\GingerbreadGirl\\render_pair.blend",
+ "filaments": [
+  "#0C0706",
+  "#E87F1F",
+  "#F00609",
+  "#FBFAFA",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 1,
+  "Body back": 1,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle anchor back": 5,
+  "Bottle back": 5,
+  "Bottle cap": 6,
+  "Bottle cap back": 6,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Gingerbread": 2,
+  "Gingerbread back": 2,
+  "Red": 3,
+  "Red back": 3,
+  "White": 4,
+  "White back": 4
+ },
+ "offset": [
+  -0.05199976348876953,
+  -0.010100004196166992,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.3142638888888889,
+   "tz": 0.0512
+  }
+ ],
+ "theme": "default",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.04609331903457641,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

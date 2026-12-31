@@ -1,0 +1,141 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\Dumpling\\Final\\Dumpling",
+  "design": "Dumpling",
+  "args": "--outline Black --cap down",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v1",
+  "name": "Dumpling_v1",
+  "theme": "tabletop",
+  "title": "Dumpling"
+ },
+ "i": 17,
+ "tries": 0,
+ "prev": {
+  "n": 17,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "| 2026-12-16 | Dumpling v1 | RELEASED as Dumpling (title user-confirmed, not a brand name) for X2D + A1 mini in Final/Dumpling/ - 83 mm tabletop renders, Black outline, 4 colors, 2 x 10.4 x 4.8 x 2 mm biscuit joint, cap down, 6 meshes, validation PASS 0 FAIL 0 WARN, designer TryCatch Designs, 3 thumbnails front+back pair hero, test renders approved, all 17/17 steps PASS |"
+  ]
+ },
+ "facts": [
+  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "If layout.png and preview_front.png disagree, trust preview_front.png."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "Keep as-is; no border"
+  },
+  {
+   "step": "renders_theme",
+   "said": "Tabletop (Recommended)"
+  },
+  {
+   "step": "renders_ok",
+   "said": "approved"
+  },
+  {
+   "step": "title",
+   "said": "Keep title as Dumpling, not a brand name we need to avoid"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "art: 67.00 x 52.18 mm (scale 0.01026 mm/px) auto compact: smallest face the joint fits on, casing may show, no base",
+   "casing: cap down (270 deg), shows 129.9 mm2 from the front: 54.6 at the mouth (chin edge), 75.3 elsewhere",
+   "WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 67.00 x 59.43 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "keychain hole: d 4.0 mm at (29.11, 55.43), tab angle 90 deg",
+   "probes OK: 28",
+   "FLAG CASING SHOWS > 10 mm2: tell the user in step 4. (value 129.9)"
+  ],
+  "build": [
+   "casing: cap down (270 deg), shows 129.9 mm2 from the front: 54.6 at the mouth (chin edge), 75.3 elsewhere",
+   "pins: 4 x \ufffd2.4 holes (face 2.4+cone, casing 3.0+cone) -> cut \ufffd1.75 filament 5.0 mm long",
+   "face: 67.00 x 59.43 mm, plate 4.3 + relief 1.5 = 5.8 mm",
+   "biscuits: Body: pins filled 4, slots 2 (10.4, 10.4 mm), tris 2000->1240, bad edges 0, dup 0, vol 11675->11591 mm3",
+   "biscuits: Casing print: pins filled 4, slots 2 (10.4, 10.4 mm), tris 32616->31896, bad edges 0, dup 0, vol 15317->15204 mm3",
+   "biscuits: 2 x (10 + 10) x 4.8 x 2 mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof (STLs updated; .blend + preview images still show the pin spots)",
+   "plate 1: 67x59 mm, 1 part(s) multi-colour -> x 67..134 y 98..158 | tower (149.25,98)",
+   "plate 2: 46x75 mm, 1 part(s) -> x 115..161 y 91..165",
+   "3MF validation PASS: 6 mesh(es)",
+   "wrote G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v1\\Dumpling_v1 Sanitizer Holder.3mf",
+   "probes OK: 28"
+  ],
+  "optimize": [
+   "FACE object 5: ironing_type top",
+   "CASING object 8: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "FACE object 5: ironing_type top",
+   "CASING object 8: untouched",
+   "FILAMENTS 4: X2D + A1mini",
+   "IRONING OK Dumpling_v1 Sanitizer Holder - Optimized.3mf",
+   "3MF validation PASS: 6 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v1\\Dumpling_v1 Sanitizer Holder - Optimized.3mf",
+   "IRONING OK Dumpling_v1 Sanitizer Holder - Optimized A1mini.3mf",
+   "3MF validation PASS: 6 mesh(es)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Dumpling\\v1\\Dumpling_v1 Sanitizer Holder - Optimized A1mini.3mf"
+  ],
+  "renders_prep": [
+   "SOURCE Dumpling_v1 Sanitizer Holder.blend + Dumpling_v1 Sanitizer Holder - Optimized.3mf",
+   "PAINT Pink: 60 painted triangles -> Pink paint4=4",
+   "PARTS Bottle cap=6, Bottle=5, Pink paint4=4, Body=1, Black art=1, Pink=2, Red=3, Casing=2",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "SOURCE Dumpling_v1 Sanitizer Holder.blend + Dumpling_v1 Sanitizer Holder - Optimized.3mf",
+   "PAINT Pink: 60 painted triangles -> Pink paint4=4",
+   "PARTS Bottle cap=6, Bottle=5, Pink paint4=4, Body=1, Black art=1, Pink=2, Red=3, Casing=2",
+   "BOTTLE dome: black dome cap 33 x 21.5 x 20 mm, floats 5 mm",
+   "ASSIGN ok, height 82.9 mm, width 67.0 mm",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\render_views.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\render_pair.blend",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\spec_views.json",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\spec_pair.json"
+  ],
+  "renders_test": [
+   "parts: 9 | height 83 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\Views\\Renders\\test\\contact_sheet.png",
+   "parts: 18 | height 83 mm | shots: ['pair_hero']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\Pair\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\Views\\Drafts\\contact_sheet.png",
+   "RENDERED pair_hero",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\Pair\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 2/2 ok",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "SOURCE Dumpling_v1 Sanitizer Holder - Optimized.3mf + Dumpling_v1 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Dumpling",
+   "SOURCE Dumpling_v1 Sanitizer Holder - Optimized.3mf + Dumpling_v1 Sanitizer Holder - Optimized A1mini.3mf (4 colors, joint biscuits)",
+   "TITLE Dumpling",
+   "NAME FLAG title contains the design name 'Dumpling': fine only if the user said it is not a character/brand name",
+   "DISCREPANCIES: none",
+   "NAMES 12 internal names stripped of 'Dumpling_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 6 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Dumpling\\Dumpling X2D.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DISCREPANCIES: none",
+   "NAMES 12 internal names stripped of 'Dumpling_v1'; no banned words",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "3MF validation PASS: 6 mesh(es)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Dumpling\\Dumpling A1 mini.3mf (designer TryCatch Designs, links, 3 thumbnails = front+back pair hero)",
+   "DONE"
+  ],
+  "extra_printers": []
+ }
+}

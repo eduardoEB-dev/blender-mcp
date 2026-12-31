@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Valentines - Dumplings\\v2\\Valentines - Dumplings_v2 Sanitizer Holder - Optimized.3mf",
+ "filaments": [
+  "#441701",
+  "#FCF3E0",
+  "#E50113",
+  "#FB4F90"
+ ],
+ "plates": [
+  {
+   "name": "Valentines - Dumplings_v2 Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Valentines - Dumplings_v2 Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "Valentines - Dumplings_v2 Sanitizer Holder - Casing",
+   "plate": "Valentines - Dumplings_v2 Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     80.0,
+     -23.6,
+     -0.0
+    ],
+    [
+     126.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61280,
+   "count": 1,
+   "hash": "37fd3208a4",
+   "label": "valentines_dumplings_v2_sanitizer_holder_casing"
+  },
+  {
+   "id": "6",
+   "name": "Valentines - Dumplings_v2 Sanitizer Holder - Face",
+   "plate": "Valentines - Dumplings_v2 Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     80.47,
+     5.8
+    ]
+   ],
+   "tris": 30068,
+   "count": 1,
+   "hash": "6eb88d1634",
+   "label": "valentines_dumplings_v2_sanitizer_holder_face"
+  }
+ ]
+}

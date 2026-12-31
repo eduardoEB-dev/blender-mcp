@@ -1,0 +1,25 @@
+# Process handoff (written by step.py: do not edit)
+
+Read only this file + the card from `step.py next`. Everything older is finished and not needed.
+
+## Vital (SVG Sanitizer Holder)
+- SVG folder: G:\gimp-mcp\Projects\SVG\ValDumplingHug\Final\ValDumplingHug
+- Design: Valentines - Dumplings  name: Valentines - Dumplings_v3
+- Output: G:\Blender\blender-mcp\Projects\SanitizerHolder\Valentines - Dumplings\v3
+- Build args: --outline Brown --cap down --width-mm 70 --tab-shift -18
+- theme: tabletop
+- title: Heart Hug Dumpling Hand Sanitizer Holder Keychain
+- printers: A1,P1S
+- svg: G:\gimp-mcp\Projects\SVG\ValDumplingHug\Final\ValDumplingHug
+- Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.
+- Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.
+- If layout.png and preview_front.png disagree, trust preview_front.png.
+
+## Current
+- ALL STEPS DONE
+- Next command: python -I step.py next "G:\Blender\blender-mcp\Projects\SanitizerHolder\Valentines - Dumplings\v3"
+
+## Previous (only one step back)
+- step 17: Log + project status: **DONE**
+  - SVG set ValDumplingHug, outline Brown, cap down, 70 mm wide, tab-shift -18 | SanitizerHolder\Valentines - Dumplings\v3, Final\Valentines - Dumplings (X2D, A1 mini, A1, P1S) | Heart Hug Dumpling Hand Sanitizer Holder Keychain; 3 colors; validation PASS, 0 FAIL 0 WARN; tabletop renders
+  - LOGGED G:\Blender\blender-mcp\Projects\Logs\SVG Sanitizer Holder\run_log.md

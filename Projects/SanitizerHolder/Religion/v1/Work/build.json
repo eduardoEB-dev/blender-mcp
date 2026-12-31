@@ -1,0 +1,42 @@
+{
+ "name": "Religion_v1",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\ReligionJesus\\Final\\ReligionJesus",
+ "art_mm": [
+  50.31835458065084,
+  90.0
+ ],
+ "face_mm": [
+  50.31831419846305,
+  96.99983624502858,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 326.798799112217,
+ "casing_visible_side_mm2": 261.659523488918,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Brown",
+  "Skin",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\ReligionJesus\\Final\\ReligionJesus",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--height-mm",
+  "90",
+  "--tab-shift",
+  "-6.4",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Religion\\v1",
+  "--name",
+  "Religion_v1",
+  "--force"
+ ]
+}

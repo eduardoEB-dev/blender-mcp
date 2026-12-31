@@ -1,0 +1,44 @@
+{
+ "name": "Ya Comio_v4",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\YaComio\\Final\\YaComio",
+ "art_mm": [
+  55.87887978192364,
+  60.0
+ ],
+ "face_mm": [
+  55.87788505414146,
+  66.89469655450708,
+  5.8
+ ],
+ "cap": "down",
+ "casing_visible_mm2": 318.1788442217278,
+ "casing_visible_side_mm2": 280.58561185857945,
+ "tab_angle": 90.0,
+ "pins": 4,
+ "pin_cut_mm": 5.0,
+ "joint": "biscuits",
+ "filaments": [
+  "Black",
+  "Yellow",
+  "Orange",
+  "White"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\YaComio\\Final\\YaComio",
+  "--outline",
+  "Black",
+  "--cap",
+  "down",
+  "--height-mm",
+  "60",
+  "--tab-shift",
+  "6.94",
+  "--merge",
+  "Green=Orange",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ya Comio\\v4",
+  "--name",
+  "Ya Comio_v4",
+  "--force"
+ ]
+}

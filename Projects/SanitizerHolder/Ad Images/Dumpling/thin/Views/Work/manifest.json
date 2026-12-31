@@ -1,0 +1,75 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Dumpling\\Dumpling X2D.3mf",
+ "filaments": [
+  "#010101",
+  "#FAA2C7",
+  "#F90258",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "5"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "8"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "5",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {
+    "4": 60
+   },
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     67.0,
+     59.42,
+     3.4
+    ]
+   ],
+   "tris": 10892,
+   "count": 1,
+   "hash": "cee1eb6221",
+   "label": "face"
+  },
+  {
+   "id": "8",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     77.0,
+     -16.8,
+     0.0
+    ],
+    [
+     123.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "201925c6e1",
+   "label": "casing"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Ad Images\\Dumpling\\v3\\casing_v2\\render_pair.blend",
+ "filaments": [
+  "#111111",
+  "#F5E11E",
+  "#F29BC0",
+  "#FFFFFF",
+  "#C9D6DE",
+  "#151515"
+ ],
+ "parts": {
+  "Black art": 1,
+  "Black art back": 1,
+  "Body": 2,
+  "Body back": 2,
+  "Bottle": 5,
+  "Bottle anchor": 5,
+  "Bottle anchor back": 5,
+  "Bottle back": 5,
+  "Bottle cap": 6,
+  "Bottle cap back": 6,
+  "Casing assembly": 4,
+  "Casing assembly back": 4,
+  "Pink": 3,
+  "Pink back": 3,
+  "White": 4,
+  "White back": 4,
+  "Yellow": 2,
+  "Yellow back": 2
+ },
+ "offset": [
+  -0.07699989748481312,
+  -0.010100003242492675,
+  0.023500001907348633
+ ],
+ "shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "dist": 0.40729166666666666,
+   "tz": 0.0426
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 0,
+ "popcorn": 16,
+ "light_tz": 0.038375493907928465,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

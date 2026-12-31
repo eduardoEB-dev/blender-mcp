@@ -1,0 +1,149 @@
+{
+ "unit_scale": 1.0,
+ "parts": [
+  {
+   "name": "Body",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 1396,
+   "min": [
+    0.002790591446682811,
+    -2.200000047683716,
+    0.0
+   ],
+   "max": [
+    62.99995422363281,
+    -1.0000000116860974e-07,
+    74.43123626708984
+   ]
+  },
+  {
+   "name": "Bottle",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 6,
+   "min": [
+    12.5,
+    4.0,
+    1.4999973773956299
+   ],
+   "max": [
+    50.5,
+    24.000003814697266,
+    46.5
+   ]
+  },
+  {
+   "name": "Bottle anchor",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 6,
+   "min": [
+    31.350000381469727,
+    13.84999942779541,
+    -23.500001907348633
+   ],
+   "max": [
+    31.649999618530273,
+    14.149998664855957,
+    -23.200002670288086
+   ]
+  },
+  {
+   "name": "Bottle cap",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 1729,
+   "min": [
+    15.0,
+    3.2499985694885254,
+    -18.500001907348633
+   ],
+   "max": [
+    48.0,
+    24.75,
+    1.499999761581421
+   ]
+  },
+  {
+   "name": "Casing assembly",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 61072,
+   "min": [
+    8.5,
+    0.0,
+    0.0
+   ],
+   "max": [
+    54.5,
+    26.0,
+    51.0
+   ]
+  },
+  {
+   "name": "Navy",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 2212,
+   "min": [
+    2.9309628009796143,
+    -3.000000238418579,
+    2.905268669128418
+   ],
+   "max": [
+    60.102508544921875,
+    -2.200000286102295,
+    64.2810287475586
+   ]
+  },
+  {
+   "name": "Tab",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 392,
+   "min": [
+    23.627634048461914,
+    -3.4000000953674316,
+    62.179962158203125
+   ],
+   "max": [
+    31.62164878845215,
+    -2.200000047683716,
+    74.4311752319336
+   ]
+  },
+  {
+   "name": "White art",
+   "collections": [
+    "Scene Collection"
+   ],
+   "hide_render": false,
+   "polys": 4100,
+   "min": [
+    1.5000009536743164,
+    -3.4000000953674316,
+    1.5002566576004028
+   ],
+   "max": [
+    61.5,
+    -2.200000286102295,
+    65.68130493164062
+   ]
+  }
+ ]
+}

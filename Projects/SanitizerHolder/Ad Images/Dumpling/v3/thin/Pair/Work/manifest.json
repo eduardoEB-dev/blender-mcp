@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Dumpling\\Love Bun Dumpling Sanitizer Holder X2D.3mf",
+ "filaments": [
+  "#111111",
+  "#F5E11E",
+  "#F29BC0",
+  "#FFFFFF"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     80.0,
+     -16.8,
+     0.0
+    ],
+    [
+     126.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "a74c1c4f73",
+   "label": "casing"
+  },
+  {
+   "id": "6",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     70.0,
+     61.78,
+     3.4
+    ]
+   ],
+   "tris": 12604,
+   "count": 1,
+   "hash": "3315284f31",
+   "label": "face"
+  }
+ ]
+}

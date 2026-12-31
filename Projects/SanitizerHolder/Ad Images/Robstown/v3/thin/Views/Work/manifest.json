@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\Robstown\\Robstown Cotton Pickers Hand Sanitizer Holder Keychain X2D.3mf",
+ "filaments": [
+  "#000000",
+  "#FA0101",
+  "#1CC81D",
+  "#FCFBFB"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "9"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "10"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     50.27,
+     61.25,
+     3.4
+    ]
+   ],
+   "tris": 14396,
+   "count": 1,
+   "hash": "d7567c117a",
+   "label": "face"
+  },
+  {
+   "id": "10",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     60.27,
+     -16.8,
+     0.0
+    ],
+    [
+     106.27,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "3f1a7acd55",
+   "label": "casing"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source": "own design (casing_v2.py), no v1 geometry",
+ "style": "Wave",
+ "bbox_min": [
+  -23.0,
+  -25.5,
+  -13.0
+ ],
+ "bbox_max": [
+  23.0,
+  25.5,
+  13.0
+ ],
+ "top_z": 13.0,
+ "open_end": "-Y",
+ "thumb_hole": {
+  "center": [
+   0.0,
+   24.5,
+   -0.4
+  ],
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ]
+ },
+ "scoops_built_in": true,
+ "nonmanifold_edges": 0,
+ "faces": 61032
+}

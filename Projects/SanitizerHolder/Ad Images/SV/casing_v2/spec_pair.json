@@ -1,0 +1,34 @@
+{
+ "theme": "tabletop",
+ "assign": {
+  "Bottle cap": 4,
+  "Bottle": 3,
+  "Body": 1,
+  "White art": 1,
+  "Navy": 2,
+  "Casing": 1
+ },
+ "extra_filaments": [
+  "#C9D6DE",
+  "#151515"
+ ],
+ "layer_lines": 0,
+ "res": 2000,
+ "samples": 128,
+ "skip": [
+  "hero",
+  "front",
+  "left",
+  "right",
+  "back_three_q"
+ ],
+ "extra_shots": [
+  {
+   "name": "pair_hero",
+   "az": 0,
+   "el": 6,
+   "frame_mm": 156.8,
+   "tz_mm": 49.0
+  }
+ ]
+}

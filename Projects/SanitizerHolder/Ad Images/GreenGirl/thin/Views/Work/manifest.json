@@ -1,0 +1,73 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Final\\GreenGirl\\Green Girl Sanitizer Holder X2D.3mf",
+ "filaments": [
+  "#191816",
+  "#FBC6A8",
+  "#EEEFED",
+  "#6DC932"
+ ],
+ "plates": [
+  {
+   "name": "Face",
+   "objects": [
+    "6"
+   ]
+  },
+  {
+   "name": "Casing",
+   "objects": [
+    "9"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "Casing",
+   "plate": "Casing",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     105.0,
+     -16.8,
+     0.0
+    ],
+    [
+     151.0,
+     51.0,
+     26.0
+    ]
+   ],
+   "tris": 61096,
+   "count": 1,
+   "hash": "557dce1849",
+   "label": "casing"
+  },
+  {
+   "id": "6",
+   "name": "Face",
+   "plate": "Face",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     95.0,
+     70.65,
+     3.4
+    ]
+   ],
+   "tris": 16640,
+   "count": 1,
+   "hash": "48d869e163",
+   "label": "face"
+  }
+ ]
+}
