@@ -69,6 +69,13 @@ def facet(name, F, off):
     bm = bmesh.new(); V = F["pts"]; n = len(V); B = [bm.verts.new((x, 0, z)) for x, z in V]; T = [bm.verts.new((x, -F["e"] - off, z)) for x, z in V]; A = bm.verts.new((F["c"][0], -F["a"] - off, F["c"][1])); bm.faces.new(B)
     for i in range(n): k = (i + 1) % n; bm.faces.new((B[i], B[k], T[k], T[i])); bm.faces.new((T[i], T[k], A))
     return new(name, bm)
+def flatstar(name, F, off, top, ch):
+    """flat star (FLAT ribbon): outline at apex - ch, mitred inset `top` at the apex height = 45 deg chamfer"""
+    bm = bmesh.new(); V = F["pts"]; n = len(V); h = F["a"] + off; B = [bm.verts.new((x, 0, z)) for x, z in V]; E = [bm.verts.new((x, -(h - ch), z)) for x, z in V]; bm.faces.new(B)
+    assert len(top) == n, (len(top), n)
+    A, Tp = np.array(V), np.array(top); best = min(((np.linalg.norm(A - np.roll(Tp[::d], -k, 0), axis=1).sum(), d, k) for d in (1, -1) for k in range(n))); Tp = np.roll(Tp[::best[1]], -best[2], 0); T = [bm.verts.new((x, -h, z)) for x, z in Tp]; bm.faces.new(T); k0 = 0   # match each corner to its own inset corner
+    for i in range(n): k = (i + 1) % n; bm.faces.new((B[i], B[k], E[k], E[i])); bm.faces.new((E[i], E[k], T[(k + k0) % n], T[(i + k0) % n]))
+    return new(name, bm)
 def rounded(name, steps, d0, f0, f1):
     o = prism(name, steps[0]["polys"], d0, steps[0]["h"], f0, f1)
     for k, s in enumerate(steps[1:]): boolean(o, prism("_t", s["polys"], d0 + .1, s["h"], f0, f1), "UNION")
@@ -95,7 +102,8 @@ for k, q in J["parts"].items():
 pk = lambda: prism("_k", J["pocket"], -1, 80); boolean(red, pk(), "DIFFERENCE")
 cream = parts["cream"]; cream.name = "NP3_Cream"; yel = parts["ytext"]; yel.name = "NP3_Yellow"
 for k in ("rim", "border"): boolean(yel, parts[k], "UNION")
-st = facet("NP3_Stars", J["star"]["f"], J["star"]["off"]); ss = facet("NP3_SmallStar", J["small"]["f"], J["small"]["off"]); boolean(ss, pk(), "DIFFERENCE")
+if J.get("gapfill"): boolean(red, prism("_g", J["gapfill"], -.01, J["gap_h"] + .01), "DIFFERENCE"); boolean(yel, prism("_g", J["gapfill"], 0, J["gap_h"]), "UNION")   # gold fills the star / swoosh channel
+mk = (lambda n, q: flatstar(n, q["f"], q["off"], q["top"], q["ch"])) if J.get("flat") else (lambda n, q: facet(n, q["f"], q["off"])); st = mk("NP3_Stars", J["star"]); ss = mk("NP3_SmallStar", J["small"]); boolean(ss, pk(), "DIFFERENCE")
 boolean(ss, rounded("_sw", J["small"]["sw"], 0, zero, sw), "UNION"); out = {}
 for o in (red, cream, yel, st, ss):
     bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.triangulate(bm, faces=bm.faces[:]); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5); bmesh.ops.dissolve_degenerate(bm, dist=1e-5, edges=bm.edges[:]); bmesh.ops.triangulate(bm, faces=bm.faces[:]); bm.to_mesh(o.data); bm.free(); report(o)

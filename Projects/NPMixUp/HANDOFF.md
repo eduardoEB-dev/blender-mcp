@@ -1,3 +1,56 @@
+# NPMixUp HANDOFF
+
+**DONE (user 2026-12-27): elves printed great and were given out. Nothing open. Everything below = history.**
+
+## ▶ ELF SPLIT - NOW (2026-12-15 ~10:55) - read this first, ignore the older ribbon part below
+GOAL: 14 elves (13 girls + 1 boy) reprinted as pieces, glued into the EXISTING s55 backings. User wants them Thu 2026-12-17 15:00. Whole-elf reprint sliced at 64-77 h = too late. Backup = paint the pink cuffs + eye whites of the printed elves.
+
+WHY: 0.2 whole-elf print had pink right cuffs + eye whites. `G:\Blender\blender-mcp\Projects\NPMixUp\Retrospect\RETROSPECT.md`.
+
+USER DECISIONS: A1 mini + X2D, both have 0.2 + 0.4 nozzles. Big pieces 0.4, small 0.2. Face = beige + white on MAIN, black on AUX, mouth (red / black) separate. No extra flushing (waste). Qwen does the plate cards, Claude checks (weekly usage 58 % on 12-15).
+
+### MERGED SET = USE THIS (user 2026-12-15 13:10) - the Split Hats / Bodies / Faces / Gold / Mouths files below are REPLACED, don't print them
+Pieces: hat + bell | face + hands + white cuffs + mouth | torso + button | hair (girl + bangs + tuft, from the old Brown x14 plate, printing on A1 mini 12-15, still fits). 82 to glue. No bleed test, no 1-face test (5h33 for one face = waste; flush time is the same for 1 or 14): start the x14 faces, look at the cuffs after 1-2 h.
+Tongue = WHITE, user paints it with a red acrylic marker (red on the aux 0.2 = +3 h flush).
+Files in `G:\Blender\blender-mcp\Projects\NPMixUp\STL\Size55\Split\Merged\`:
+- `NPMixUp55 M Faces x14 X2D 0.2 nozzle.3mf` READY 13h41, beige + white main, black aux, colours 1 mm deep (the cards1 faces file missed that = black under the skin). 15:20 boy face 2 non-manifold edges fixed in place (`Scripts/s55_unpinch.py`, now also run by s55_split_plates.py), re-sliced Success, same 13h41 + grams
+  - 2026-12-16 09:30: user printed hair + faces, faces bad round the mouth -> WHOLE MOUTH WHITE now (was black + white tongue), same file name, sliced Success 13h37, map 1 1 2. Old file: `Merged/Work/faces_black_mouth_backup.3mf`. Left on X2D: faces reprint 13h44 (0.2), bodies 3h29 + hats 5h37 (0.4).
+  - 2026-12-16 09:54: grey shadows round eyes / mouth (photo `Retrospect/20261216_093612.jpg`) = black 1 mm sideways under the thin beige slopes. FIX: eyes, brows, lashes = straight-down inlay parts (`Scripts/s55_face_inlay.py`, run after s55_split_plates.py, before s55_seed.py). Sliced Success 13h44; `Scripts/s55_hidden_black.py <gcode> <png>` on the slice: only a ~0.1 mm rim left. NOT test printed. Black inlays have 124 (girl) / 36 (boy) non-manifold edges: slices fine, don't "repair" in Studio. Picture `Renders/2026-12-16_faces-inlay/hidden_black_before_after.png`.
+  - 2026-12-16 10:24 USER PICKED BURLYWOOD skin, BLACK mouth + white tongue (all inlays now) -> PRINT `Merged/NPMixUp55 M Faces x14 X2D 0.2 nozzle BURLYWOOD.3mf`, 14h19, sliced Success, map 1 1 2, flush burlywood > white 500, white > burlywood 250 (x 0.6). Build: s55_split_plates -> s55_face_inlay -> `SKIN=#D6B074 BASE=NP5_Skin` s55_seed m_faces -> s55_run -> s55_nozzle_split -> `s55_flush.py in out 1 2 500 2 1 250`. Editor view looks speckled = overlapping parts, slice is clean (user confirmed). The beige all-white-mouth file stays as backup.
+- `NPMixUp55 M Bodies x14 X2D.3mf` READY 3h29, green + gold main, red aux
+- `NPMixUp55 M Hats x14 X2D.3mf` READY 5h37, green + gold main, red + black aux. Black on the girl bells is still a ragged blob at 0.4 (widening did not help) -> asked user: gold-only bells + black marker?
+REBUILD: `MERGE=1` s55_split_2d.py -> `MERGE=1` headless s55_split_build.py -> s55_split_plates.py -> s55_seed.py m_faces|m_hats|m_bodies (BASE=NP5_Skin / NP5_Green) -> `sh Scripts/s55_merged_run.sh` (see its first line). Blend `Blender/NPMixUp_Split55_merged.blend`, picture `Renders/2026-12-15_elf-split/merged_pieces.png`.
+Main / aux = left / right NOT verified: check the grouping panel by colours.
+
+STATE
+| Plate | Printer | File in `G:\Blender\blender-mcp\Projects\NPMixUp\STL\Size55\Split\` | State |
+|---|---|---|---|
+| Fit test, 1 girl, 1 colour | A1 mini 0.4 | `NPMixUp55 Split FIT TEST girl A1mini.3mf` | READY 1h02, 7 g; print not confirmed |
+| Brown hair x14 | A1 mini 0.4 | `NPMixUp55 Split Brown x14 A1mini.3mf` | READY 2h57, 22 g; print after fit OK |
+| Hats x14 | X2D 0.4 | `NPMixUp55 Split Hats x14 X2D.3mf` | READY 4h19, Claude verified: green main, red aux, 0 same-nozzle changes |
+| Bodies x14 | X2D 0.4 | `NPMixUp55 Split Bodies x14 X2D.3mf` | READY 2h20, Claude verified: green main, red aux, 0 same-nozzle changes |
+| Faces x14 | X2D 0.2 | `NPMixUp55 Split Faces x14 X2D 0.2 nozzle.3mf` | READY 14h02, Claude verified: map 1 1 2 (beige + white main, black aux). Faces lie flat, art up: 'art faces' FAIL = false, don't rotate |
+| Gold bells + buttons | A1 mini 0.4 | `NPMixUp55 Split Gold x14 A1mini.3mf` | READY 0h39, Claude verified |
+| Mouths x14 | A1 mini 0.2 | `NPMixUp55 Split Mouths x14 A1mini 0.2 nozzle.3mf` | READY 1h47, Claude verified |
+Optional: `G:\Blender\blender-mcp\Projects\NPMixUp\STL\Size55\Elves\NPMixUp55 Bleed test X2D 0.2 nozzle.3mf` (1h02; main beige / white / gold, aux red) = is white clean after beige with normal flush.
+
+NEXT CHAT (12-15: cards1 all DONE + verified, steps 1-3 done; X2D 20h41, A1 mini 5h23 + fit test 1h02. Waiting on user: fit test result; bells A gold only + marker / B 0.2 nozzle / C as is)
+1. Read `G:\Blender\blender-mcp\Projects\NPMixUp\cards1\FIXLOG.md`. Check against the files, not Qwen's summary. The cards were NOT tested by Claude; a FAIL = fix the script / card, don't do Qwen's step.
+2. Faces: card 3's hours are from BEFORE the nozzle split (auto grouping). Slice the final file again: `bambu-studio.exe --slice 1 --debug 1 --outputdir <dir> --export-3mf out.3mf <file>` -> `python Scripts/s55_rep.py <dir>`: slots 1 + 2 (beige, white) on map 1, slot 3 (black) on map 2.
+3. Hats + bodies: Grouping is AUTO -> check green and red each get their own nozzle (else lots of flush); fix with `s55_nozzle_split.py <src> <dst> <main slots> 0`.
+4. Check supports: boy face 343 mm2 + boy body 161 mm2 overhang (full-size mm2), girls ~none. Boy face has 2 nonmanifold edges.
+5. Add up hours per printer -> tell the user if Thu 15:00 works. Ask for the fit test result.
+6. Fit too tight / loose -> GAP (.18) + INS_IN / POCK_OUT (.14 / .13), full-size mm, in `Scripts/s55_split_2d.py`, rebuild all (Project.md "## Elf split").
+7. Later: grouping + flat-flush check in check_3mf.py (user said yes to "save retrospect, add checks", not done).
+
+FACTS
+- X2D filament_map 1 = main (direct drive), 2 = aux (Bowden), aux can't reach x < 20.5. Max 4 colours per nozzle (1 AMS each).
+- All old files have flush 280 for every pair, multiplier 0.6 main / 1 aux. Studio may regroup or recalculate on open: compare its Filament Grouping panel before Print.
+- Don't print `NPMixUp55 Elves x14 X2D 0.2 nozzle skin core.3mf` as it is (auto grouping).
+- Pieces: girl 9, boy 6 = 123 to glue. Button + Tuft tiny; button could be gold paint.
+- Nothing committed to git.
+
+---
 # NPMixUp ribbon v2: Qwen run (2026-12-09)
 
 ## NEW (2026-12-09, later): SVG route replaces the image masks

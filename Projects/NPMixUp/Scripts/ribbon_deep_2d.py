@@ -4,6 +4,7 @@ Run: python -I Scripts/ribbon_deep_2d.py NAME TOP SIDE BOT   (mm ABOVE THE NAVY:
 import sys, json, numpy as np, shapely
 from shapely.geometry import Polygon, MultiPoint
 from shapely.ops import unary_union
+import os; FLAT = os.environ.get("FLAT") == "1"   # FLAT=1 (user 2026-12-11): panel one flat level (no bow, no dish), round edge kept; letters / stars flat
 P = "G:/Blender/blender-mcp/Projects/NPMixUp"; NAME = sys.argv[1]; TOP, SIDE, BOT = map(float, sys.argv[2:5]); SUNK = 2.0
 TAIL = 5.5 + SUNK; KE = 1.35; PLATE = 2.0                          # tail face; GLB round edge enlarged KE (same shape); red plate under rims / border = hidden in the navy pocket
 J = json.load(open(P + "/Work/ribbon_svg.json"))
@@ -13,7 +14,7 @@ star = geo(J["stars"]["polys"])
 big = lambda g: max(getattr(g, "geoms", [g]), key=lambda q: q.area)
 pillow = panel.union(G["border"].buffer(.02)).difference(G["rim"].buffer(.02)); pillow = big(pillow.buffer(-.4, join_style=1).buffer(.8, join_style=1).buffer(-.4, join_style=1)).intersection(outline)
 pillow = Polygon(big(pillow).exterior)
-def D(xy): x, z = np.asarray(xy, float).T; return SUNK + TOP - SIDE * (np.abs(x) / 75) ** 3 - BOT * np.clip((55 - z) / 45, 0, None) ** 2
+def D(xy): x, z = np.asarray(xy, float).T; return SUNK + TOP + 0 * x if FLAT else SUNK + TOP - SIDE * (np.abs(x) / 75) ** 3 - BOT * np.clip((55 - z) / 45, 0, None) ** 2
 # ---- GLB profile
 d = np.load(P + "/Work/ribbon_glb_hf.npz"); H = d["H"]; x0, z0, r = float(d["x0"]), float(d["z0"]), float(d["res"])
 bad = unary_union([G["cream"].buffer(3), G["ytext"].buffer(3), G["rim"].buffer(2.5), G["border"].buffer(2.5), star.buffer(3), shapely.Point(-56.5, 46.5).buffer(12), shapely.Point(58, 46).buffer(12)])
@@ -26,7 +27,7 @@ E_T = np.array([2.58, 3.0, 3.38, 3.78, 3.97, 4.23, 4.39, 4.50, 4.63, 4.70, 4.74]
 a = np.array([q[0] for q in med]); b = np.minimum.accumulate([min(q[1], 7.36) for q in med]); dd = np.arange(0, 45, .25); dish = np.interp(dd, np.r_[2.8, 4, a[1:]], np.r_[7.36, 7.34, b[1:]])
 from scipy.ndimage import gaussian_filter1d
 dish = gaussian_filter1d(dish, 6, mode="nearest") - 7.36; dish = np.where(dd < 3, 0, np.minimum(dish - np.interp(3, dd, dish), 0)); dish = gaussian_filter1d(dish, 3, mode="nearest")
-fe = lambda t: KE * (np.interp(t / KE, E_D, E_P) - 7.36); fd = lambda t: np.interp(t, dd, dish)
+fe = lambda t: KE * (np.interp(t / KE, E_D, E_P) - 7.36); fd = lambda t: 0 * np.asarray(t) if FLAT else np.interp(t, dd, dish)
 hp = lambda xy: D(xy) + fe(shapely.distance(shapely.points(xy), pillow.exterior)) + fd(shapely.distance(shapely.points(xy), pillow.exterior))
 hb = lambda xy: TAIL + KE * (np.interp(shapely.distance(shapely.points(xy), outline.boundary) / KE, E_TD, E_T) - 4.74)
 print("dish max", round(float(dish.min()), 2))
@@ -72,6 +73,7 @@ def rsteps(g, dd_, w, n=8):                                          # same roun
     for k in range(1, n + 1):
         i0 = w - w * np.cos((k - 1) * np.pi / (2 * n)); q = g.buffer(-i0, join_style=1, quad_segs=4).simplify(.01) if i0 > 1e-6 else g; o.append({"h": round(dd_ - w + w * np.sin(k * np.pi / (2 * n)), 4), "polys": tri(q)})
     return o
+STAR_CH = 0.8
 SNOW_GAP, SNOW_EDGE, SNOW_MAX = 1.3, 3.6, 18.5                        # mm to letters / to the panel edge (stay off the rounded lip) / max height
 F0 = snowflake(); letters = unary_union([G["cream"], G["ytext"]]); room = pillow.buffer(-SNOW_EDGE).difference(letters.buffer(SNOW_GAP)); best = []
 for cx, cz in ((-56.4, 47.1), (57.6, 46.9)):                          # GLB places; biggest size that fits near there
@@ -106,7 +108,16 @@ for k in ("rim", "border"):
     out["parts"][k] = {"cut": tri(cut), "steps": I[k]["steps"], "d0": PLATE}
 c = np.asarray(star.centroid.coords); out["star"] = {"f": J["stars"]["facet"], "off": float(D(c)[0] - 5)}
 ss = J["small"]; c2 = np.asarray([ss["star"]["facet"]["c"]]); out["small"] = {"f": ss["star"]["facet"], "off": float(D(c2)[0] - 5), "sw": ss["swoosh"]["steps"]}
-out["D"] = [SUNK, TOP, SIDE, BOT]; json.dump(out, open(P + f"/Work/ribbon_deep_{NAME}.json", "w"))
+out["D"] = [SUNK, TOP, 0 if FLAT else SIDE, 0 if FLAT else BOT]; out["flat"] = FLAT
+if FLAT:                                                             # flat star = 45 deg chamfer, top at the old apex height
+    sw_ = unary_union([Polygon(p["rings"][0], p["rings"][1:]).buffer(0) for p in J["small"]["swoosh"]["steps"][0]["polys"]]); gaps = []        # fused now -> close the old 0.15 star clearance + the swoosh end dip (user 2026-12-12: channel)
+    stars_ = [Polygon(J["stars"]["facet"]["pts"]), Polygon(J["small"]["star"]["facet"]["pts"])]; U_ = unary_union([G["border"], sw_, *stars_]); C_ = U_.buffer(1.0, join_style=1).buffer(-1.0, join_style=1).difference(U_)
+    gaps += [q for q in getattr(C_, "geoms", [C_]) if q.area > .02 and min(q.distance(t) for t in stars_) < .3 and min(q.distance(G["border"]), q.distance(sw_)) < .3]                          # closes every notch / sliver where swoosh + stars meet
+    gaps += [g_.intersection(t.buffer(.7, join_style=2)) for g_ in (G["border"], sw_) for t in stars_]                                       # swoosh rounded edge beside a star: squared off, no groove
+    gp_ = unary_union(gaps).buffer(.05, join_style=2); out["gapfill"] = tri(gp_); out["gap_h"] = 6.0 + float(D([[0, 0]])[0] - 5); print("gap fill", [round(q.area, 2) for q in getattr(gp_, "geoms", [gp_])], "top", out["gap_h"])
+    for k, f in (("star", J["stars"]["facet"]), ("small", J["small"]["star"]["facet"])):
+        g = Polygon(f["pts"]); q = g.buffer(-STAR_CH, join_style=2); out[k]["top"] = np.asarray(q.exterior.coords)[:-1].tolist(); out[k]["ch"] = STAR_CH; print(k, "star pts", len(f["pts"]), "top pts", len(out[k]["top"]), "e a", f["e"], f["a"])
+json.dump(out, open(P + f"/Work/ribbon_deep_{NAME}.json", "w"))
 print("rim outside panel", round(G["rim"].difference(panel).area / G["rim"].area, 2), "border", round(G["border"].difference(panel).area / G["border"].area, 2), "pillow", [round(v, 1) for v in pillow.bounds], round(pillow.area), "panel", round(panel.area), "| pts", len(out["back"]["pts"]), len(out["panel"]["pts"]))
 for n, q in (("top middle", (0, 75)), ("top x-38", (-38, 68)), ("x-62 top", (-62, 58)), ("x47 top", (47, 62)), ("side", (-74, 50)), ("centre", (0, 45)), ("bottom", (0, 22)), ("star", c[0]), ("small star", c2[0])): print(f"  D above navy {n}: {D([q])[0] - SUNK:.1f}", end="")
 print()
