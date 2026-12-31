@@ -1,0 +1,63 @@
+=================== STEP 8/20: ASK THE USER: SIZE, COLORS, PRINTER ===================
+(handoff: G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\v1\Work\process-handoff.md)
+
+AGENT RULES (every step):
+- Do ONLY this card. Earlier steps are finished: never redo, re-check or re-read them.
+- The only command you type is `python -I step.py ...` (it runs the tools for you). Never run tool .py files
+  yourself, never write your own scripts, never read tool .py files, no MCP, no GIMP (unless the doc rules allow it).
+- Never create/edit/delete anything in G:\Blender\blender-mcp\Projects\Workflows\ or G:\gimp-mcp\Projects\Workflow\.
+- `run` says FAIL -> read the gate lines, fix with the doc's Options/Fixing table (step.py set + back),
+  max 2 tries, then ASK the user and show the FAIL lines.
+- ASK / STOP cards: ask the user, then STOP and wait for their answer.
+- Something worth remembering for later steps -> python -I step.py fact "<out>" "<text>" (once).
+
+USER RULES (Project.md, do not break):
+1. **MX-style switch** (Cherry MX / Gateron / Kailh BOX / Outemu, plate mount) unless the user says **low-profile Choc** (`--switch choc`, untested: say so). Fit numbers come from the switch specs in `switch.json` (gap 0.8, wall 1.6, 14.0 plate hole, 1.5 plate). Never change them without the user.
+2. **Two parts, face/cap prints separately** from the body. Flat: no supports anywhere. 3D: body never has supports; cap supports only when the overhang needs it (tool decides, `SUPPORTS:` line).
+3. **Flat face direction: ASK every design** (face down = art on the bed, glossy; face up = ironed). Never assume.
+4. **Size: 45 mm** across (flat: width; 3D: widest side) unless the user asks. Must print on a **0.4 nozzle** (user prefers 0.4): thin lines ΓåÆ ASK thicken (`--thicken <Color>=0.3`) or 0.2 nozzle.
+5. **3D colors = the GLB's colors** (grouped to `--colors`, default 4) unless the user says otherwise.
+6. **Body:** cup follows the art outline, separate keyring **loop** (d5 hole) outside the cup, **"TryCatch Designs"** engraved under the bottom. Renders get the TryCatch watermark (automatic).
+7. **No negative parts.** Every hole is a real hole in the mesh.
+8. **One folder per design, versions inside:** `G:\Blender\blender-mcp\Projects\Clicker\<Name>\vN\`. Re-run or variant = next `vN`. Never `--force`.
+9. **Names:** **Green Monster** (`GreenMonster`), never "Grinch", in folders, names, titles.
+10. **Never edit files in `Projects\Workflows\` or `G:\gimp-mcp\Projects\Workflow\`.** Never write your own scripts. Wrong output ΓåÆ change the flags (**Fixing problems**). After **2 failed tries**, stop and **ASK**.
+
+VITAL:
+- SVG set folder or 3D model file: G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\GLB\Saucer.glb
+- kind: 3D
+- Design: SpursAlien  name: SpursAlien
+- Output: G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\v1
+- Build args: --body beam --colors 5
+- One command builds + optimizes (both plates, printers). You never run clicker.py / clicker3d.py yourself: step.py does.
+- Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force.
+- Flat steps run only for an SVG set (var flat), 3D steps only for a model file (var is3d): SKIPPED steps are normal.
+
+RESULTS OF 'dryrun_3d' (use these exact numbers):
+  model: 45.0 x 45.0 x 18.5 mm, 78720 triangles
+  colors: Black #090C1A 30%, Red #FE026B 30%, LightBlue #00F3E3 23%, White #FAFCFE 10%, Orange #FE8600 8%
+  base: beam post d24.1 x 6.6 mm (body color) under the model, model cut flat at 1.6 mm (removes 9% of its height), socket at the balance point
+  switch: MX-style (Cherry MX / Gateron / Kailh BOX / Outemu, plate mount): hole 14 sq in a 1.5 plate, travel 4
+  heights: floor 1.6, plate 10.2-11.7, housing top 18.3, stem top 23.3, rim 20.4
+  cap: 45.0 x 45.0 x 23.5 mm, assembled height 42.8 mm
+  body: beam d28.9 top -> d40.0 bottom x 20.4 mm (curve 2.2, post gap 0.8, wall 1.6 at the top), no loop; pressed: model 1.5 mm above the rim
+  BL model had 16000 open edges -> voxel remesh 0.2 mm (259972 faces, 0 specks dropped), now open 0
+  BL logo: 26.4 x 13.1 mm, letters 5.0 mm tall, 0.6 deep
+  BL overhang 1210 mm2 (faces steeper than 45 deg, socket roof not counted)
+  BL paint: Black 76738, Red 60777, LightBlue 60061, White 19594, Orange 17082
+  SUPPORTS: ON (tree) for the cap (overhang 1210 mm2, auto: on above 40)
+  probes OK: 13
+
+PREVIOUS STEP (only one back):
+- step 7 Look at the images: DONE
+  layout: cap+beam+post, no loop; preview_front: cap full 5-color face; preview_angle: beam flare round stand, white post under cap, switch visible; preview_section: red switch centered under cap; preview_bottom: TryCatch Designs readable
+
+FROM Project.md (this step only):
+6. **ASK the user:** sizes (face/cap + body), colors, flat THIN LINES (thicken or 0.2), 3D base cut/plinth + supports, **which printer**. Changes ΓåÆ `step.py set --args` + back to the dry run.
+
+WHAT TO DO NOW:
+  Ask the step-6 question with the RESULTS numbers (face/cap + body sizes, colors, flat: THIN LINES, 3D: base cut/plinth + SUPPORTS) and ASK WHICH PRINTER the customer has. Attach layout.png + preview_angle.png + preview_section.png. THIN LINES line -> ASK: thicken (--thicken <Color>=0.3, user prefers 0.4 nozzle) or 0.2 nozzle? User decides. 3D: more/fewer colors (--colors N, A1 mini max 4)? STOP and wait.
+  User answers -> python -I step.py var "G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\v1" printers <X2D,A1mini | P1S | ...> then python -I step.py approve "G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\v1" --said "<user's exact words>"
+  Changes -> python -I step.py set "G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\v1" --args ".." [--user-ok "<their words>"] then python -I step.py back "G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\v1" <dryrun_flat|dryrun_3d>
+
+STOP HERE: ask the user and wait for their answer.

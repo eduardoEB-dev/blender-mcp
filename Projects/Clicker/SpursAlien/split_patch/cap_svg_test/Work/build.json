@@ -1,0 +1,108 @@
+{
+ "name": "SpursAlien",
+ "mode": "3d",
+ "model": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\GLB\\Saucer_Alien.glb",
+ "base": "beam",
+ "body": "beam",
+ "switch": "mx",
+ "rot": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cap_mm": [
+  45.0,
+  45.0,
+  16.986718390924306
+ ],
+ "body_mm": [
+  40.0,
+  24.033012391163062,
+  20.4
+ ],
+ "z": {
+  "floor": 1.6,
+  "plate_bot": 10.2,
+  "plate_top": 11.7,
+  "housing_top": 18.299999999999997,
+  "stem_top": 23.299999999999997,
+  "back_rest": 19.299999999999997,
+  "back_pressed": 15.299999999999997,
+  "rim": 20.4,
+  "top_rest": 24.9,
+  "top_pressed": 20.9,
+  "pocket_margin": 1.0
+ },
+ "filaments": [
+  "Black",
+  "Red",
+  "LightBlue",
+  "Yellow",
+  "White",
+  "Orange"
+ ],
+ "hex": {
+  "Black": "#090C1A",
+  "Red": "#FE026B",
+  "LightBlue": "#00F3E3",
+  "Yellow": "#C0E03D",
+  "White": "#FAFCFE",
+  "Orange": "#FE8600"
+ },
+ "body_color": "White",
+ "supports": false,
+ "overhang_mm2": 16,
+ "logo": false,
+ "outputs": [
+  "G:/Blender/blender-mcp/Projects/Clicker/SpursAlien/split_patch/cap_svg_test\\SpursAlien Clicker X2D.3mf"
+ ],
+ "badge": "AREA 51",
+ "separate": "Alien Head",
+ "head_supports": true,
+ "assign": {
+  "Cap Black": 1,
+  "Cap Red": 2,
+  "Cap LightBlue": 3,
+  "Cap Yellow": 4,
+  "Cap White": 5,
+  "Cap Orange": 6,
+  "Body": 5,
+  "Badge": 5,
+  "Badge Text": 1,
+  "Head Black": 1,
+  "Head Red": 2,
+  "Head LightBlue": 3,
+  "Head Yellow": 4,
+  "Head White": 5,
+  "Head Orange": 6,
+  "Head Art": 1
+ },
+ "args": [
+  "GLB/Saucer_Alien.glb",
+  "--out-dir",
+  "G:/Blender/blender-mcp/Projects/Clicker/SpursAlien/split_patch/cap_svg_test",
+  "--name",
+  "SpursAlien",
+  "--printers",
+  "X2D,A1mini",
+  "--body",
+  "beam",
+  "--body-color",
+  "White",
+  "--colors",
+  "6",
+  "--split",
+  "auto",
+  "--badge",
+  "AREA 51",
+  "--separate",
+  "Alien Head",
+  "--head-svg",
+  "G:/Blender/blender-mcp/Projects/Clicker/SpursAlien/SVG Eyes/Final/SpursAlienEyes_Black.svg",
+  "--cap-svg-top",
+  "G:/Blender/blender-mcp/Projects/Clicker/SpursAlien/SVG Cap/Final/CapTop",
+  "--cap-svg-bottom",
+  "G:/Blender/blender-mcp/Projects/Clicker/SpursAlien/SVG Cap/Final/CapBottom",
+  "--force"
+ ]
+}

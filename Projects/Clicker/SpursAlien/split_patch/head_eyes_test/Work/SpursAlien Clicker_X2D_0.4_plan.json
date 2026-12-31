@@ -1,0 +1,69 @@
+{
+ "source": "G:/Blender/blender-mcp/Projects/Clicker/SpursAlien/split_patch/head_eyes_test\\Work\\SpursAlien Clicker_X2D_0.4_conv.3mf",
+ "use": "clicker",
+ "global": {
+  "first_x_layer_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "first_x_layer_optional_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "additional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "optional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "support_top_z_distance": "0.275"
+ },
+ "objects": {
+  "8": {
+   "name": "SpursAlien Clicker - Cap",
+   "set": {
+    "enable_support": "0"
+   },
+   "why": {},
+   "flags": []
+  },
+  "9": {
+   "name": "SpursAlien Clicker - Body",
+   "set": {
+    "enable_support": "0"
+   },
+   "why": {},
+   "flags": []
+  },
+  "10": {
+   "name": "SpursAlien Clicker - Head",
+   "set": {
+    "enable_support": "1",
+    "support_type": "tree(auto)",
+    "support_filament": "5",
+    "support_interface_filament": "5",
+    "flush_into_support": "0"
+   },
+   "why": {},
+   "flags": []
+  }
+ }
+}

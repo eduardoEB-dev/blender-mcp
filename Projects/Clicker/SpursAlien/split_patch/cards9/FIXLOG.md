@@ -1,0 +1,13 @@
+# cards9 FIXLOG (one line per card)
+card 1 DONE: clicker3d.py +--separate arg (line 49) + "separate" in prep json (line 67) | check: py_compile OK
+card 2 DONE: clicker3d.py insert separate-part block lines 140-154 (SEP split, model_cap/head npz, cap rebuild) | check: py_compile OK, grep "separate:" = 1 print line
+card 3 DONE: clicker3d.py insert HEAD pocket block lines 334-352 + job dict "head": HEAD (line 363) + model_cap/labels_cap job keys (line 364) | check: py_compile OK
+card 4 DONE: clicker3d.py +SUP_H head supports (383-387) + groups Head (408-410) + sets Head + SUPPORT_GLOBAL (413-415) + build.json separate/head_supports/assign Head (420-423) | check: py_compile OK
+card 5 DONE: clicker3d_blender.py head pocket block lines 209-212 (logged by Claude: Qwen chat died after the edit) | check: py_compile OK
+card 6 DONE: clicker3d_blender.py head part block lines 370-383 (cut flat at z_cut, painted via nearest head triangle, linked to asm at _capz_loc) | check: py_compile OK
+card 7 DONE: clicker3d_blender.py head pocket probes lines 383-389 (pocket + pocket floor + head-on-floor z probe) | check: py_compile OK
+card 8 DONE: clicker3d_blender.py head 3MF record (after badge loop, ~line 452) + per-color head render copies (after cap copies, ~line 473) + head in section_copy (line 549) | check: py_compile OK
+card 9 FAIL: real build into head_test, exit 1, log cards9/run_head.txt | check: line 43 "ERROR: --separate part has 1272 open edges (needs a closed mesh)" (card 6 closed-mesh gate); no @@ part Head, no WROTE, no check_3mf; all other probes OK; colors: Black 26% Red 23% LightBlue 21% Yellow 17% White 7% Orange 7%; separate: 188782 tris own part, cap 61218, cut z 10.8, pocket 8.2x7.2 1.2 deep
+card 9 DONE: superseded (Claude): FAIL cause = head.npz open (PREP decimation seams), not the cut; fix = card 10, re-test = card 11
+card 10 DONE: clicker3d_blender.py lines 376-386 replaced single open-edge raise with weld (remove_doubles 1e-3) + voxel remesh fallback (J["voxel"]) + drop_specks, still open after remesh = exit | check: py_compile OK, grep "BL head had" = 2
+card 11 DONE | check: exit 0; colors: Black 26% Red 23% LightBlue 21% Yellow 17% White 7% Orange 7%; separate: 'Alien Head' 188782 tris own part, cap 61218, z 10.8, pocket 8.2x7.2 1.2 deep; BL head had 1272 open -> weld 0.001 mm, now open 28 -> voxel remesh 0.2 mm (62812 faces), now open 0; @@ part Head tris 61904 vol 2191.0 shells 1 nonmanifold 0; all @@ probe OK (head pocket empty, pocket floor solid, head on floor z 35.087 vs 35.087 OK); SUPPORTS head ON (tree); SETTINGS OK, 3MF validation PASS: 6 mesh(es); check_3mf RESULT: PASS (0 FAIL, 7 WARN THIN on badge text, 0.4 nozzle); WROTE head_test\SpursAlien Clicker X2D.3mf; no ERROR/Traceback

@@ -1,0 +1,57 @@
+{
+ "source": "split_test\\Work\\Saucer Clicker_X2D_0.4_conv.3mf",
+ "use": "clicker",
+ "global": {
+  "first_x_layer_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "first_x_layer_optional_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "additional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "optional_cooling_fan_speed": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0"
+  ],
+  "support_top_z_distance": "0.275"
+ },
+ "objects": {
+  "4": {
+   "name": "Saucer Clicker - Cap",
+   "set": {
+    "enable_support": "1",
+    "support_type": "tree(auto)",
+    "support_filament": "4",
+    "support_interface_filament": "4",
+    "flush_into_support": "0"
+   },
+   "why": {},
+   "flags": []
+  },
+  "5": {
+   "name": "Saucer Clicker - Body",
+   "set": {
+    "enable_support": "0"
+   },
+   "why": {},
+   "flags": []
+  }
+ }
+}

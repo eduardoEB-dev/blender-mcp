@@ -1,0 +1,46 @@
+{
+  "name": "CapBottom",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\SVG Cap\\Images\\CapBottom_art.png",
+  "viewBox": [
+    0,
+    0,
+    4500,
+    4500
+  ],
+  "size_mm": [
+    45.0,
+    45.0
+  ],
+  "layers": [
+    {
+      "file": "CapBottom_Black.svg",
+      "color": "Black",
+      "hex": "#090C1A",
+      "paths": 12
+    },
+    {
+      "file": "CapBottom_Red.svg",
+      "color": "Red",
+      "hex": "#FE026B",
+      "paths": 10
+    },
+    {
+      "file": "CapBottom_LightBlue.svg",
+      "color": "LightBlue",
+      "hex": "#00F3E3",
+      "paths": 2
+    },
+    {
+      "file": "CapBottom_White.svg",
+      "color": "White",
+      "hex": "#FAFCFE",
+      "paths": 1
+    },
+    {
+      "file": "CapBottom_Orange.svg",
+      "color": "Orange",
+      "hex": "#FE8600",
+      "paths": 10
+    }
+  ]
+}

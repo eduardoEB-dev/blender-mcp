@@ -1,0 +1,42 @@
+BL PREP tris 78720 -> 78720, size 45.0 x 45.0 x 18.5 mm (scale 0.2250), open edges 16000, colors from {'material': 78720}
+ERROR: a probe FAILED (see above)
+BL DONE
+orient image: G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\split_test\Images\orient.png (front must face you, top up; else --rot)
+model: 45.0 x 45.0 x 18.5 mm, 78720 triangles
+colors: Black #090C1A 30%, Red #FE026B 30%, LightBlue #00F3E3 23%, White #FAFCFE 10%, Orange #FE8600 8%
+base: beam post d24.1 x 6.6 mm (body color) under the model, model cut flat at 1.6 mm (removes 9% of its height), socket at the balance point
+switch: MX-style (Cherry MX / Gateron / Kailh BOX / Outemu, plate mount): hole 14 sq in a 1.5 plate, travel 4
+heights: floor 1.6, plate 10.2-11.7, housing top 18.3, stem top 23.3, rim 20.4
+face travel: back 19.3 -> 15.3, top 24.9 -> 20.9 (rim 20.4), pocket margin 1.00
+cap: 45.0 x 45.0 x 23.5 mm, assembled height 42.8 mm
+body: beam d28.9 top -> d40.0 bottom x 20.4 mm (curve 2.2, post gap 0.8, wall 1.6 at the top), no loop; pressed: model 1.5 mm above the rim
+split: at 10.1 mm (top half 15.0 mm, bottom half 16.7 mm incl. post), 3 pins d1.9 x 3.0 (filament), superglue
+BL model had 16000 open edges -> voxel remesh 0.2 mm (259972 faces, 0 specks dropped), now open 0
+@@ probe pin0 bottom: wall OK hole OK cent=(0.00,0.00) R_out=22.33 pin=(-0.15,-15.28) pwall=(-0.21,-21.83) zw=8.10
+@@ probe pin0 top: wall OK hole OK cent=(0.00,0.00) R_out=9.53 pin=(-0.15,-15.28) pwall=(-0.09,-9.03) zw=12.10
+@@ probe pin1 bottom: wall OK hole OK cent=(0.00,0.00) R_out=22.33 pin=(7.60,-13.26) pwall=(10.86,-18.94) zw=8.10
+@@ probe pin1 top: wall OK hole OK cent=(0.00,0.00) R_out=9.53 pin=(7.60,-13.26) pwall=(4.49,-7.84) zw=12.10
+@@ probe pin2 bottom: wall OK hole OK cent=(0.00,0.00) R_out=22.33 pin=(-7.86,-13.11) pwall=(-11.22,-18.73) zw=8.10
+@@ probe pin2 top: wall OK hole OK cent=(0.00,0.00) R_out=9.53 pin=(-7.86,-13.11) pwall=(-4.64,-7.75) zw=12.10
+BL logo: 26.4 x 13.1 mm, letters 5.0 mm tall, 0.6 deep
+@@ probe switch hole: empty OK
+@@ probe switch plate ledge: solid OK
+@@ probe switch pocket (pins): empty OK
+@@ probe floor under switch: solid OK
+@@ probe cup cavity: empty OK
+@@ probe cup wall: solid OK
+@@ probe beam bottom edge: solid OK
+@@ probe beam outside the top: empty OK
+@@ probe socket cross: empty OK
+@@ probe socket boss: empty FAIL
+@@ probe socket pocket: empty OK
+@@ probe socket cover: empty FAIL
+@@ probe cap back on the stem: z -5.000 vs 19.300 FAIL
+BL overhang top 0 mm2, bottom 337 mm2 (faces steeper than 45 deg, socket roof not counted)
+BL overhang total 337 mm2
+@@ part CapSplit_B: tris 158188 vol 11541.4 mm3 shells 1 nonmanifold 0 degenerate 0
+@@ part CapSplit_T: tris 79634 vol 2040.2 mm3 shells 1 nonmanifold 0 degenerate 0
+@@ part Body: tris 26318 vol 10167.2 mm3 shells 1 nonmanifold 0 degenerate 0
+BL paint: Black 76381, Red 60847, LightBlue 59994, White 23102, Orange 17498
+  previews: preview_angle.png, preview_bottom.png, preview_front.png, preview_print.png, preview_section.png, preview_split.png
+BL DONE (probe FAIL above)

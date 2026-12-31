@@ -1,0 +1,111 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v7\\SpursAlien Clicker X2D.3mf",
+ "filaments": [
+  "#090C1A",
+  "#FE026B",
+  "#00F3E3",
+  "#C0E03D",
+  "#FAFCFE",
+  "#FE8600"
+ ],
+ "plates": [
+  {
+   "name": "SpursAlien Cap",
+   "objects": [
+    "9"
+   ]
+  },
+  {
+   "name": "SpursAlien Body",
+   "objects": [
+    "10"
+   ]
+  },
+  {
+   "name": "SpursAlien Head",
+   "objects": [
+    "11"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "9",
+   "name": "SpursAlien Clicker - Cap",
+   "plate": "SpursAlien Cap",
+   "role": "cap",
+   "extruder": 5,
+   "painted": {
+    "1": 105311,
+    "2": 60442,
+    "3": 85983,
+    "5": 47584,
+    "6": 21072
+   },
+   "bbox": [
+    [
+     -48.99,
+     -34.56,
+     0.0
+    ],
+    [
+     48.96,
+     22.49,
+     12.0
+    ]
+   ],
+   "tris": 325274,
+   "count": 1,
+   "hash": "33fcf0c31e",
+   "label": "cap"
+  },
+  {
+   "id": "10",
+   "name": "SpursAlien Clicker - Body",
+   "plate": "SpursAlien Body",
+   "role": "other",
+   "extruder": 5,
+   "painted": {},
+   "bbox": [
+    [
+     -20.0,
+     -36.0,
+     0.0
+    ],
+    [
+     20.0,
+     20.0,
+     20.4
+    ]
+   ],
+   "tris": 24734,
+   "count": 1,
+   "hash": "9d57b7c7f0",
+   "label": "spursalien_clicker_body"
+  },
+  {
+   "id": "11",
+   "name": "SpursAlien Clicker - Head",
+   "plate": "SpursAlien Head",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -8.1,
+     -7.52,
+     0.0
+    ],
+    [
+     8.1,
+     7.52,
+     18.1
+    ]
+   ],
+   "tris": 72678,
+   "count": 1,
+   "hash": "b243ff9f38",
+   "label": "spursalien_clicker_head"
+  }
+ ]
+}

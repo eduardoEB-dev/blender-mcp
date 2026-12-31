@@ -1,0 +1,78 @@
+BL separate: 'Alien Head' (243840 faces)
+BL separate: 188782 of 250000 triangles tagged
+BL PREP tris 307198 -> 250000, size 45.0 x 45.0 x 28.9 mm (scale 0.2250), open edges 16122, colors from {'material': 250000}
+BL DONE
+orient image: G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\split_patch\head_test\Images\orient.png (front must face you, top up; else --rot)
+model: 45.0 x 45.0 x 28.9 mm, 250000 triangles
+colors: Black #090C1A 26%, Red #FE026B 23%, LightBlue #00F3E3 21%, Yellow #C0E03D 17%, White #FAFCFE 7%, Orange #FE8600 7%
+separate: 'Alien Head' 188782 triangles -> own part; cap 61218 triangles, cap height 12.0 mm
+base: beam post d24.1 x 6.6 mm (body color) under the model, model cut flat at 1.6 mm (removes 13% of its height), socket at the balance point
+switch: MX-style (Cherry MX / Gateron / Kailh BOX / Outemu, plate mount): hole 14 sq in a 1.5 plate, travel 4
+heights: floor 1.6, plate 10.2-11.7, housing top 18.3, stem top 23.3, rim 20.4
+face travel: back 19.3 -> 15.3, top 24.9 -> 20.9 (rim 20.4), pocket margin 1.00
+cap: 45.0 x 45.0 x 17.0 mm, assembled height 36.3 mm
+body: beam d28.9 top -> d40.0 bottom x 20.4 mm (curve 2.2, post gap 0.8, wall 1.6 at the top), no loop; pressed: model 1.5 mm above the rim
+badge: 'AREA 51' plate 29.8 x 8.1 x 0.6 mm (body color), letters 6 mm Black inlaid 0.4 deep, prints flat face down; beam pocket 0.4 deep (+0.15/side) centered at z 10.2 on the front, arc 109 deg
+badge thin: letters 0% / gaps 0% narrower than 0.45 mm
+split: widest at 7.0 mm (1590.5 mm2)
+split: pin band area 549 mm2, pins at r 13 13 13 mm
+split: at 7.0 mm (top half 5.0 mm, bottom half 13.6 mm incl. post), 3 pins d1.9 x 3.0 (filament), superglue
+separate: 'Alien Head' flat-cut at z 10.8, pocket 8.2 x 7.2 mm, 1.2 deep (+0.15/side) in the cap top at z 12.0, glued
+BL model had 14850 open edges -> voxel remesh 0.2 mm (240988 faces, 0 specks dropped), now open 0
+BL head pocket: 1.2 deep, cap open edges 0
+@@ probe split volume: full 13913.7 halves 13913.7 diff 0.00% OK
+@@ probe pin0 top: OK (hole, base, 4x wall r=2.15)
+@@ probe pin0 bottom: OK (hole, base, 4x wall r=2.15)
+@@ probe pin1 top: OK (hole, base, 4x wall r=2.15)
+@@ probe pin1 bottom: OK (hole, base, 4x wall r=2.15)
+@@ probe pin2 top: OK (hole, base, 4x wall r=2.15)
+@@ probe pin2 bottom: OK (hole, base, 4x wall r=2.15)
+@@ cap local z: min -5.000 max 11.987; z0=-5.000 back_rest=19.300
+BL logo: off
+BL badge pocket: 0.4 deep, body shells 1, nonmanifold 0
+BL badge: plate + letters, 3418 + 1464 tris, stands 0.2 proud of the beam
+@@ probe switch hole: empty OK
+@@ probe switch plate ledge: solid OK
+@@ probe switch pocket (pins): empty OK
+@@ probe floor under switch: solid OK
+@@ probe cup cavity: empty OK
+@@ probe cup wall: solid OK
+@@ probe beam bottom edge: solid OK
+@@ probe beam outside the top: empty OK
+@@ probe socket cross: empty OK
+@@ probe socket boss: solid OK
+@@ probe socket pocket: empty OK
+@@ probe socket cover: solid OK
+@@ probe cap back on the stem: z 19.300 vs 19.300 OK
+@@ probe top on bottom: z 31.300 vs 31.300 OK
+BL head had 1272 open edges -> weld 0.001 mm, now open 28
+BL head had 28 open edges -> voxel remesh 0.2 mm (62812 faces, 0 specks dropped), now open 0
+BL head overhang 48 mm2 (upright, flat chin on the bed)
+@@ probe head pocket: empty OK
+@@ probe head pocket floor: solid OK
+@@ probe head on pocket floor: z 35.087 vs 35.087 OK
+BL overhang top 8 mm2, bottom 8 mm2 (print orientation: top as assembled, bottom flipped)
+BL overhang total 17 mm2
+@@ part CapSplit_B: tris 104924 vol 8731.8 mm3 shells 1 nonmanifold 0 degenerate 0
+@@ part CapSplit_T: tris 116932 vol 5131.5 mm3 shells 1 nonmanifold 0 degenerate 0
+@@ part Body: tris 24518 vol 10112.9 mm3 shells 1 nonmanifold 0 degenerate 0
+BL paint: Black 78119, Red 52376, LightBlue 56674, White 17605, Orange 17082
+@@ part Badge: tris 3418 vol 113.6 mm3 shells 1 nonmanifold 0 degenerate 0
+@@ part Badge Text: tris 1464 vol 29.4 mm3 shells 6 nonmanifold 0 degenerate 0
+@@ part Head: tris 61904 vol 2191.0 mm3 shells 1 nonmanifold 0 degenerate 0
+  previews: preview_angle.png, preview_bottom.png, preview_front.png, preview_print.png, preview_section.png, preview_split.png
+  Saved G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\split_patch\head_test\SpursAlien Clicker.blend
+BL DONE
+SUPPORTS: off (split), overhang top 8 bottom 8 mm2
+SUPPORTS head: ON (tree) (overhang 48 mm2, prints upright on its flat chin, plate 3)
+SpursAlien Clicker X2D.3mf: SETTINGS OK, 3MF validation PASS: 6 mesh(es)
+SpursAlien Clicker X2D.3mf: check_3mf RESULT: PASS (0 FAIL, 7 WARN)
+  check_3mf WARN THIN obj 7 filament 6: 100% of its side+top area (100 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle
+  check_3mf WARN THIN obj 7 filament 1: 56% of its side+top area (383 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle
+  check_3mf WARN THIN obj 7 filament 3: 10% of its side+top area (505 mm2) narrower than one 0.42 mm line (0.4 nozzle): some fine detail may drop out. Tell the user: thicken those lines in the art (keychain: --thicken <Color>=0.3) or 0.2 nozzle, they decide
+  check_3mf WARN THIN obj 7 filament 2: 32% of its top area (732 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle
+  check_3mf WARN THIN obj 7 filament 5: 19% of its side+top area (1038 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle
+  check_3mf WARN THIN obj 9 filament 4: 47% of its side+top area (404 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle
+  check_3mf WARN THIN obj 9 filament 1: 39% of its side area (49 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle
+WROTE G:\Blender\blender-mcp\Projects\Clicker\SpursAlien\split_patch\head_test\SpursAlien Clicker X2D.3mf
+filaments: 1=Black #090C1A, 2=Red #FE026B, 3=LightBlue #00F3E3, 4=Yellow #C0E03D, 5=White #FAFCFE, 6=Orange #FE8600

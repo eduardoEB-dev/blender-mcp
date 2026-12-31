@@ -1,0 +1,79 @@
+{
+ "name": "Saucer",
+ "mode": "3d",
+ "model": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\GLB\\Saucer.glb",
+ "base": "beam",
+ "body": "beam",
+ "switch": "mx",
+ "rot": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cap_mm": [
+  45.0,
+  45.0,
+  23.54089434396556
+ ],
+ "body_mm": [
+  40.0,
+  40.0,
+  20.4
+ ],
+ "z": {
+  "floor": 1.6,
+  "plate_bot": 10.2,
+  "plate_top": 11.7,
+  "housing_top": 18.299999999999997,
+  "stem_top": 23.299999999999997,
+  "back_rest": 19.299999999999997,
+  "back_pressed": 15.299999999999997,
+  "rim": 20.4,
+  "top_rest": 24.9,
+  "top_pressed": 20.9,
+  "pocket_margin": 1.0
+ },
+ "filaments": [
+  "Black",
+  "Red",
+  "LightBlue",
+  "White",
+  "Orange"
+ ],
+ "hex": {
+  "Black": "#090C1A",
+  "Red": "#FE026B",
+  "LightBlue": "#00F3E3",
+  "White": "#FAFCFE",
+  "Orange": "#FE8600"
+ },
+ "body_color": "White",
+ "supports": true,
+ "overhang_mm2": 2688.0,
+ "outputs": [
+  "split_test\\Saucer Clicker X2D.3mf"
+ ],
+ "assign": {
+  "Cap Black": 1,
+  "Cap Red": 2,
+  "Cap LightBlue": 3,
+  "Cap White": 4,
+  "Cap Orange": 5,
+  "Body": 4
+ },
+ "args": [
+  "--name",
+  "Saucer",
+  "..\\..\\GLB\\Saucer.glb",
+  "--body",
+  "beam",
+  "--body-color",
+  "White",
+  "--colors",
+  "5",
+  "--split",
+  "auto",
+  "--out-dir",
+  "split_test"
+ ]
+}

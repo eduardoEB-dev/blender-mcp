@@ -1,0 +1,28 @@
+{
+  "name": "SpursAlienEyes",
+  "source": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\Images\\spurs alien.jpg",
+  "viewBox": [
+    0,
+    0,
+    540,
+    272
+  ],
+  "size_mm": [
+    40.0,
+    20.15
+  ],
+  "layers": [
+    {
+      "file": "SpursAlienEyes_Black.svg",
+      "color": "Black",
+      "hex": "#000000",
+      "paths": 2
+    },
+    {
+      "file": "SpursAlienEyes_Green.svg",
+      "color": "Green",
+      "hex": "#B6CD49",
+      "paths": 1
+    }
+  ]
+}

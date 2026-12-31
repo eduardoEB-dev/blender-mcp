@@ -1,0 +1,69 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v4\\SpursAlien Clicker.blend",
+ "filaments": [
+  "#090C1A",
+  "#FE026B",
+  "#00F3E3",
+  "#FAFCFE",
+  "#FE8600"
+ ],
+ "parts": {
+  "Body": 4,
+  "Cap Black": 1,
+  "Cap LightBlue": 3,
+  "Cap Orange": 5,
+  "Cap Red": 2,
+  "Cap White": 4
+ },
+ "offset": [
+  -0.0,
+  -0.0,
+  -0.0
+ ],
+ "shots": [
+  {
+   "name": "hero3q",
+   "az": -25,
+   "el": 25,
+   "dist": 0.15347222222222223,
+   "tz": 0.0193
+  },
+  {
+   "name": "top",
+   "az": 0,
+   "el": 60,
+   "dist": 0.15347222222222223,
+   "tz": 0.0193
+  },
+  {
+   "name": "facefront",
+   "az": 0,
+   "el": 8,
+   "dist": 0.15347222222222223,
+   "tz": 0.0193
+  },
+  {
+   "name": "side",
+   "az": -90,
+   "el": 12,
+   "dist": 0.15347222222222223,
+   "tz": 0.0193
+  },
+  {
+   "name": "back",
+   "az": 155,
+   "el": 20,
+   "dist": 0.15347222222222223,
+   "tz": 0.0193
+  }
+ ],
+ "theme": "tabletop",
+ "layer_lines": 1.0,
+ "popcorn": 16,
+ "light_tz": 0.01927664566040039,
+ "exposure": 0.1,
+ "screen": null,
+ "candle": null,
+ "fuzzy": [],
+ "fuzzy_strength": 1.0
+}

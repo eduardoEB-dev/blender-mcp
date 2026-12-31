@@ -1,0 +1,36 @@
+{
+ "_doc": "Switch + fit numbers (mm) for clicker.py / clicker3d.py. From switch datasheets, checked against the printed Grinch clicker (Clicker\\STL Examples). Change only after a test print.",
+ "fit": {
+  "floor": 1.6,
+  "wall": 1.6,
+  "gap": 0.8,
+  "close": 3.0,
+  "insert": 1.1,
+  "face_cover": 1.6,
+  "inlay": 0.6,
+  "relief": 1.0,
+  "socket_wall": 1.0,
+  "loop_od": 11.0,
+  "loop_id": 5.0,
+  "loop_h": 3.5,
+  "loop_clear": 1.0,
+  "logo_depth": 0.6,
+  "logo_inset": 2.5,
+  "logo_min_cap": 3.2,
+  "_why": "wall 1.6 = 4 lines of a 0.4 nozzle. gap = face-to-cup-wall per side (Grinch 1.15). insert = face back sits this far below the rim at rest. face_cover = solid above the socket pocket. pressed face top = rim + (face_t - insert - travel)."
+ },
+ "mx": {
+  "name": "MX-style (Cherry MX / Gateron / Kailh BOX / Outemu, plate mount)",
+  "hole": 14.0, "plate_t": 1.5, "clip_y": 15.0, "below": 8.6,
+  "housing_w": 15.6, "housing_h": 6.6, "stem_above": 5.0, "travel": 4.0,
+  "socket": "cross", "cross_len": 4.25, "cross_arm": 1.4, "socket_depth": 4.0, "boss_d": 5.8, "pocket": 14.6,
+  "_why": "datasheet: plate cutout 14.0 x 14.0, plate 1.5, bottom housing 5.0 + pins 3.3 under the plate, top housing 6.6 above, stem top 11.6 above the plate, travel 4.0, stem cross 4.0 x 1.17/1.31. Grinch (printed): hole 13.8, socket + 4.26, boss 6.0, pocket 13.8 x 3.96 deep."
+ },
+ "choc": {
+  "name": "Kailh Choc V1 low profile (plate mount) - UNTESTED: measure your switch first",
+  "hole": 13.8, "plate_t": 1.2, "clip_y": 14.6, "below": 5.6,
+  "housing_w": 15.0, "housing_h": 3.0, "stem_above": 3.0, "travel": 3.0,
+  "socket": "choc", "leg_w": 1.3, "leg_l": 3.1, "leg_pitch": 5.7, "socket_depth": 3.0, "boss_d": 0, "pocket": 14.6,
+  "_why": "datasheet: cutout 13.8 x 13.8, plate 1.2, 2.2 housing + 3.0 pins below, travel 3.0, stem = 2 legs (3.0 x 1.2, 5.7 apart). No print test yet."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "theme": "tabletop",
+ "assign": {
+  "Head LightBlue": 3,
+  "Cap LightBlue": 3,
+  "Head Yellow": 4,
+  "Head Orange": 6,
+  "Cap Yellow": 4,
+  "Cap Orange": 6,
+  "Badge Text": 1,
+  "Head Black": 1,
+  "Head White": 5,
+  "Cap Black": 1,
+  "Cap White": 5,
+  "Head Red": 2,
+  "Head Art": 1,
+  "Cap Red": 2,
+  "Badge": 5,
+  "Body": 5
+ },
+ "skip": [
+  "hero",
+  "front",
+  "left",
+  "right",
+  "back_three_q"
+ ],
+ "extra_shots": [
+  {
+   "name": "hero3q",
+   "az": -25,
+   "el": 25,
+   "frame_mm": 75,
+   "tz_mm": 21.7
+  },
+  {
+   "name": "top",
+   "az": 0,
+   "el": 60,
+   "frame_mm": 75,
+   "tz_mm": 21.7
+  },
+  {
+   "name": "facefront",
+   "az": 0,
+   "el": 8,
+   "frame_mm": 75,
+   "tz_mm": 21.7
+  },
+  {
+   "name": "side",
+   "az": -90,
+   "el": 12,
+   "frame_mm": 75,
+   "tz_mm": 21.7
+  },
+  {
+   "name": "back",
+   "az": 155,
+   "el": 20,
+   "frame_mm": 75,
+   "tz_mm": 21.7
+  }
+ ]
+}

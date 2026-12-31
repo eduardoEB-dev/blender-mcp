@@ -1,0 +1,121 @@
+{
+ "vars": {
+  "src": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\GLB\\Saucer.glb",
+  "design": "SpursAlien",
+  "args": "--body beam --body-color White --colors 5 --split auto --badge \"AREA 51\"",
+  "flat": "",
+  "is3d": "yes",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5",
+  "name": "SpursAlien",
+  "printers": "X2D",
+  "title": "UFO Clicker"
+ },
+ "i": 20,
+ "tries": 0,
+ "prev": {
+  "n": 20,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "| 2026-12-13 | SpursAlien v5 | UFO Clicker | X2D, 5 colors (Black/Red/LightBlue/White/Orange), beam stand d40 x 20.4, split cap 45x45x23.5, AREA 51 badge | RELEASED Final\\UFO Clicker\\UFO Clicker X2D.3mf + ufo_clicker.html (0 FAIL, 5 WARN thin lines; description fixed 12-13) |"
+  ]
+ },
+ "facts": [
+  "One command builds + optimizes (both plates, printers). You never run clicker.py / clicker3d.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force.",
+  "Flat steps run only for an SVG set (var flat), 3D steps only for a model file (var is3d): SKIPPED steps are normal."
+ ],
+ "approvals": [
+  {
+   "step": "orient3d",
+   "said": "ok (user 2026-12-13, same orientation as v4)"
+  },
+  {
+   "step": "ask_layout",
+   "said": "yes, no supports (45 mm, 5 colors, X2D)"
+  },
+  {
+   "step": "bambu",
+   "said": "ok (Bambu, after badge color fix)"
+  },
+  {
+   "step": "renders_ok",
+   "said": "ok (renders OK, ad copy yes)"
+  },
+  {
+   "step": "title",
+   "said": "yes, correct, one for each and named exactly like that"
+  }
+ ],
+ "results": {
+  "prep3d": [
+   "BL PREP tris 78720 -> 78720, size 45.0 x 45.0 x 18.5 mm (scale 0.2250), open edges 16000, colors from {'material': 78720}",
+   "orient image: G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Images\\orient.png (front must face you, top up; else --rot)",
+   "model: 45.0 x 45.0 x 18.5 mm, 78720 triangles"
+  ],
+  "dryrun_flat": [],
+  "dryrun_3d": [
+   "model: 45.0 x 45.0 x 18.5 mm, 78720 triangles",
+   "colors: Black #090C1A 30%, Red #FE026B 30%, LightBlue #00F3E3 23%, White #FAFCFE 10%, Orange #FE8600 8%",
+   "base: beam post d24.1 x 6.6 mm (body color) under the model, model cut flat at 1.6 mm (removes 9% of its height), socket at the balance point",
+   "switch: MX-style (Cherry MX / Gateron / Kailh BOX / Outemu, plate mount): hole 14 sq in a 1.5 plate, travel 4",
+   "heights: floor 1.6, plate 10.2-11.7, housing top 18.3, stem top 23.3, rim 20.4",
+   "cap: 45.0 x 45.0 x 23.5 mm, assembled height 42.8 mm",
+   "body: beam d28.9 top -> d40.0 bottom x 20.4 mm (curve 2.2, post gap 0.8, wall 1.6 at the top), no loop; pressed: model 1.5 mm above the rim",
+   "BL model had 16000 open edges -> voxel remesh 0.2 mm (259972 faces, 0 specks dropped), now open 0",
+   "BL logo: off",
+   "BL overhang top 8 mm2, bottom 8 mm2 (print orientation: top as assembled, bottom flipped)",
+   "BL overhang total 17 mm2",
+   "BL paint: Black 81347, Red 60777, LightBlue 60061, White 22961, Orange 17082",
+   "SUPPORTS: off (split), overhang top 8 bottom 8 mm2",
+   "probes OK: 15"
+  ],
+  "build_flat": [],
+  "build_3d": [
+   "colors: Black #090C1A 30%, Red #FE026B 30%, LightBlue #00F3E3 23%, White #FAFCFE 10%, Orange #FE8600 8%",
+   "cap: 45.0 x 45.0 x 23.5 mm, assembled height 42.8 mm",
+   "body: beam d28.9 top -> d40.0 bottom x 20.4 mm (curve 2.2, post gap 0.8, wall 1.6 at the top), no loop; pressed: model 1.5 mm above the rim",
+   "SUPPORTS: off (split), overhang top 8 bottom 8 mm2",
+   "SpursAlien Clicker X2D.3mf: check_3mf RESULT: PASS (0 FAIL, 5 WARN)",
+   "check_3mf WARN THIN obj 6 filament 5: 100% of its side+top area (100 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle",
+   "check_3mf WARN THIN obj 6 filament 1: 55% of its side+top area (392 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle",
+   "check_3mf WARN THIN obj 6 filament 3: 21% of its side+top area (350 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle",
+   "check_3mf WARN THIN obj 6 filament 2: 31% of its side+top area (751 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle",
+   "check_3mf WARN THIN obj 6 filament 4: 20% of its side+top area (993 mm2) narrower than one 0.42 mm line (0.4 nozzle): lines will break up / vanish. ASK the user (they decide): thicken those lines in the art (keychain: --thicken <Color>=0.3), or print with a 0.2 nozzle",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\SpursAlien Clicker X2D.3mf",
+   "filaments: 1=Black #090C1A, 2=Red #FE026B, 3=LightBlue #00F3E3, 4=White #FAFCFE, 5=Orange #FE8600",
+   "probes OK: 15"
+  ],
+  "validate": [
+   "VALIDATED SpursAlien Clicker X2D.3mf: PASS"
+  ],
+  "renders_spec": [
+   "SPEC OK G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Ad Images\\spec.json (written): {\"theme\": \"tabletop\", \"assign\": {\"Cap LightBlue\": 3, \"Cap Orange\": 5, \"Badge Text\": 1, \"Cap Black\": 1, \"Cap White\": 4, \"Cap Red\": 2, \"Badge\": 4, \"Body\": 4}, \"skip\": [\"hero\", \"front\", \"left\", \"right\", \"back_three_q\"], \"extra_shots\": [{\"name\": \"hero3q\", \"az\": -25, \"el\": 25, \"frame_mm\": 65, \"tz_mm\": 19.3}, {\"name\": \"top\", \"az\": 0, \"el\": 60, \"frame_mm\": 65, \"tz_mm\": 19.3}, {\"name\": \"facefront\", \"az\": 0, \"el\": 8, \"frame_mm\": 65, \"tz_mm\": 19.3}, {\"name\": \"side\", \"az\": -90, \"el\": 12, \"frame_mm\": 65, \"tz_mm\": 19.3}, {\"name\": \"back\", \"az\": 155, \"el\": 20, \"frame_mm\": 65, \"tz_mm\": 19.3}]}"
+  ],
+  "renders_test": [
+   "parts: 8 | height 43 mm | shots: ['hero3q', 'top', 'facefront', 'side', 'back']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Ad Images\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok"
+  ],
+  "renders_final": [
+   "RENDERED hero3q",
+   "RENDERED top",
+   "RENDERED facefront",
+   "RENDERED side",
+   "RENDERED back",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Ad Images\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 5/5 ok"
+  ],
+  "release": [
+   "DESCRIPTION G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Release\\ufo_clicker.html",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Release\\UFO Clicker X2D.3mf  (5 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 5 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\Clicker\\SpursAlien\\v5\\Release\\UFO Clicker X2D.3mf",
+   "FINAL G:\\Blender\\blender-mcp\\Projects\\Clicker\\Final\\UFO Clicker\\UFO Clicker X2D.3mf",
+   "FINAL G:\\Blender\\blender-mcp\\Projects\\Clicker\\Final\\UFO Clicker\\ufo_clicker.html"
+  ]
+ }
+}

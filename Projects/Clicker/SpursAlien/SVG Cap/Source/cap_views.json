@@ -1,0 +1,8 @@
+{
+ "half_mm": 22.5,
+ "px_per_mm": 20.0,
+ "px": 900,
+ "frame": "model_cap XY, x right, y up, image center = (0,0)",
+ "bottom": "seen through from the top (not mirrored)",
+ "bg": "#00FF00"
+}
