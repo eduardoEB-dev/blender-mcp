@@ -1,0 +1,11 @@
+# Seam Cut - run log
+
+| Date | Source | Object → piece | Seam | Piece / rest | Notes |
+|---|---|---|---|---|---|
+| 2026-11-08 | SnoopyDrDoom\Blender\DoomSnoopy.blend | Original_DogKnight → Clean_Head (+ears) | 530 v, 292 mm, 97% concave | 80,600 v 92.8 cm³ / 196,422 v 216.5 cm³ | By hand before this tool (`SnoopyDrDoom\Scripts\knight_orig_head_harm`). 341 picks in 11 pasted batches, strays 34, 66, 132, 236. Moved +70 Z |
+| 2026-11-08 | scratch rebuild of pre-cut Original | same → TestHead | 530 v, 292 mm | 80,815 v 92.9 cm³ / 196,685 v 216.4 cm³, 0 bad | Tool test, headless, preview + apply OK, 4 min |
+| 2026-11-08 | SnoopyDrDoom\Blender\DoomSnoopy.blend | Clean_Head → Clean_Ear_R | 217 v, 88.8 mm, 55% concave | 25,063 v 8.5 cm³ / 76,298 v 84.3 cm³, 0 bad, vol_check 0 | Loop did NOT split mesh (ear top fused to skull past picks, genus 2). Custom: piece skin = side of front/back pick lines + loop block + flat top z 209 (`%TEMP%\seam_cut\Clean_Ear_R\side.py`, `run_preview.py`), then normal apply. 3 gaps 3.5 mm bridged by snapped pts |
+| 2026-11-08 | SnoopyDrDoom\Blender\DoomSnoopy.blend | Clean_Head → Clean_Ear_L | 247 v, 99.9 mm, 67% concave | 29,478 v 11.9 cm³ / 71,306 v 72.4 cm³, 0 bad, vol_check 0 | Standard preview + apply. 2 bottom gaps (7.6, 4.5 mm) bridged by snapped pts |
+| 2026-11-14 | SnoopyCandle\Blender\SnoopyCandle_V4.blend | PlushDog → PlushNose | 69 picks, 47.7 mm ring, closed | 3,002 v 2.09 cm³ / 99,219 v, 0 bad | After preview: piece trimmed flat at pick plane (glue face) + 2 key pockets both sides (`SnoopyCandle\Scripts\nose_glue.py`, edits _SC_Piece/_SC_Rest), then normal apply |
+| 2026-11-15 | SnoopyCandle\Blender\SnoopyCandle_V4.blend | PlushDog → PlushEarR | picks auto from ref 3mf ear (138), 152.5 mm ring | 6,419 v 33.4 cm³ / 98,950 v, 0 bad | After preview: `SnoopyCandle\Scripts\ear_plug.py` (plug into head w/ flat glue face, flat top EAR_ZT 177, hat guide to EAR_ZH 181). Un-applied once + restored from %TEMP% src/cutter/piece/rest npz (no re-solve) |
+| 2026-11-15 | same | PlushDog → PlushEarL | 140 picks, 150.9 mm, 92% concave | 6,232 v 31.7 cm³ / 96,244 v, 0 bad | ear_plug.py EAR_ZT 173.3 / EAR_ZH 177.3. `--move=-40,0,0` (neg value needs `=`) |
