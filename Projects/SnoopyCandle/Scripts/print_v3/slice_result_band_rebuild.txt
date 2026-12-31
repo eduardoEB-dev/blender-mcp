@@ -1,0 +1,138 @@
+sl/X2D_1 code 0 Success. | h 31.2 | g [603] | warn: 
+sl/X2D_2 code 0 Success. | h 18.8 | g [324] | warn: 
+sl/X2D_3 code 0 Success. | h 15.1 | g [263] | warn: 
+sl/X2D_4 code 0 Success. | h 2.6 | g [48] | warn: 
+sl/X2D_5 code 0 Success. | h 6.9 | g [93] | warn: 
+sl/X2D_6 code 0 Success. | h 10.4 | g [151] | warn: 
+sl/X2D_7 code 0 Success. | h 4.1 | g [62] | warn: 
+sl/X2D_8 code 0 Success. | h 4.0 | g [73] | warn: 
+sl/X2D_9 code 0 Success. | h 0.5 | g [4] | warn: 
+== X2D plate 1 ['Body']
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 169788
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.16 n 29064
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 2 ['Head']
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 160733
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.21 n 33794
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 32481
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.11 n 2715
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 28990
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 4019
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 56585
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.22 n 8726
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 57206
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.22 n 8530
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Arm_Left 10.6 mm2 @ 179,70,0.36 ; Arm_Left 3.5 mm2 @ 162,58,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== X2D plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+   Arm_Biscuit_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.08 n 382
+   Arm_Biscuit_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 365
+   Arm_Biscuit_3 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 367
+   Arm_Biscuit_4 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 355
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.44 n 12158
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.45 n 12186
+   Key_Nose_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 60
+   Key_Nose_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 81
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 5898
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 35056
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.77 n 14872
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 151,100,4.88 ; Nose 27.0 mm2 @ 151,89,4.88 ; Ear_Left 26.2 mm2 @ 145,158,5.84 ; Ear_Right 18.2 mm2 @ 68,163,6.20 ; Ear_Right 3.1 mm2 @ 52,172,6.20
+   starts on support 0 | 
+== X2D plate 6 ['Hat']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 94,169,5.12
+== X2D plate 7 ['Hat_Brim']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 8 ['Hat_Band']
+   Hat_Band painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 110411
+   Hat_Band not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 28721
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 13.1 mm2 @ 174,174,0.36 ; Hat_Band 5.3 mm2 @ 164,175,0.36
+   starts on support 0 | 
+== X2D plate 9 ['Tongue']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/P1S_1 code 0 Success. | h 19.2 | g [602] | warn: 
+sl/P1S_2 code 0 Success. | h 12.0 | g [324] | warn: 
+sl/P1S_3 code 0 Success. | h 10.1 | g [262] | warn: 
+sl/P1S_4 code 0 Success. | h 2.0 | g [48] | warn: 
+sl/P1S_5 code 0 Success. | h 4.8 | g [93] | warn: 
+sl/P1S_6 code 0 Success. | h 7.5 | g [151] | warn: 
+sl/P1S_7 code 0 Success. | h 3.0 | g [62] | warn: 
+sl/P1S_8 code 0 Success. | h 2.9 | g [73] | warn: 
+sl/P1S_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== P1S plate 1 ['Body']
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 101329
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 13089
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 2 ['Head']
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 118516
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 16094
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Head 4.4 mm2 @ 132,146,19.88
+   starts on support 0 | 
+== P1S plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 24385
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.04 n 1060
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 20530
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.05 n 1929
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 36474
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.13 n 2851
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 34077
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 3626
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 4 | Arm_Left 30.1 mm2 @ 194,73,0.36 ; Arm_Right 29.8 mm2 @ 78,69,0.36 ; Arm_Left 4.1 mm2 @ 180,66,0.52 ; Arm_Left 3.5 mm2 @ 162,56,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== P1S plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+   Arm_Biscuit_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 127
+   Arm_Biscuit_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 127
+   Arm_Biscuit_3 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 121
+   Arm_Biscuit_4 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 125
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 4528
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 4598
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 53
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 15459
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 1619
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 151,100,4.88 ; Nose 27.0 mm2 @ 151,89,4.88 ; Ear_Left 26.2 mm2 @ 145,158,5.84 ; Ear_Right 18.2 mm2 @ 68,163,6.20 ; Ear_Right 3.1 mm2 @ 52,172,6.20
+   starts on support 0 | 
+== P1S plate 6 ['Hat']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 94,169,5.12
+== P1S plate 7 ['Hat_Brim']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 8 ['Hat_Band']
+   Hat_Band painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 53965
+   Hat_Band not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 6685
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 3 | Hat_Band 22.3 mm2 @ 182,166,0.36 ; Hat_Band 10.6 mm2 @ 164,174,0.36 ; Hat_Band 3.6 mm2 @ 76,83,0.36
+   starts on support 0 | 
+== P1S plate 9 ['Tongue']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 

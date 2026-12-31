@@ -1,0 +1,233 @@
+[ Body {'full': 1782164, 'out': 319990, 'maxdev': 0.0187, 'nonman_src': 0, 'nonman_tri': 57, 'nonman_out': 59, 'vol0': 2563662.4, 'vol': 2563652.2}
+[ Head {'full': 1108372, 'out': 335992, 'maxdev': 0.0353, 'nonman_src': 0, 'nonman_tri': 39, 'nonman_out': 39, 'vol0': 1100976.9, 'vol': 1100973.5}
+[ NeckPeg {'full': 784, 'out': 784, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 14410.8, 'vol': 14410.8}
+[ ArmL {'full': 638684, 'out': 110000, 'maxdev': 0.0032, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 112124.4, 'vol': 112121.5}
+[ ArmR {'full': 588090, 'out': 110000, 'maxdev': 0.0032, 'nonman_src': 0, 'nonman_tri': 2, 'nonman_out': 2, 'vol0': 111439.9, 'vol': 111437.4}
+[ FootL {'full': 810000, 'out': 120000, 'maxdev': 0.0117, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 272412.1, 'vol': 272405.7}
+[ FootR {'full': 810000, 'out': 120000, 'maxdev': 0.0089, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 272823.7, 'vol': 272817.3}
+[ Tail {'full': 33024, 'out': 33024, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 34332.8, 'vol': 34332.8}
+[ EarL {'full': 21444, 'out': 21436, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 49, 'nonman_out': 51, 'vol0': 106971.7, 'vol': 106971.7}
+[ EarR {'full': 27346, 'out': 27288, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 66, 'nonman_out': 63, 'vol0': 112672.5, 'vol': 112672.5}
+[ Nose {'full': 18546, 'out': 18546, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 7072.9, 'vol': 7072.9}
+[ Tongue {'full': 117162, 'out': 109756, 'maxdev': 0.0149, 'nonman_src': 0, 'nonman_tri': 7, 'nonman_out': 11, 'vol0': 4636.0, 'vol': 4636.0}
+[ EyeL {'full': 20228, 'out': 20214, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 4, 'vol0': 1516.0, 'vol': 1516.0}
+[ EyeR {'full': 20232, 'out': 20220, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 4, 'vol0': 1516.0, 'vol': 1516.0}
+[ DomeL {'full': 10838, 'out': 10838, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 4889.1, 'vol': 4889.1}
+[ DomeR {'full': 10838, 'out': 10838, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 4889.1, 'vol': 4889.1}
+[ Hat {'full': 2020322, 'out': 319784, 'maxdev': 0.097, 'nonman_src': 0, 'nonman_tri': 14, 'nonman_out': 43, 'vol0': 296113.0, 'vol': 296112.7}
+[ Brim {'full': 914242, 'out': 195382, 'maxdev': 0.0077, 'nonman_src': 0, 'nonman_tri': 116, 'nonman_out': 124, 'vol0': 98794.9, 'vol': 98794.3}
+[ Cuff {'full': 143328, 'out': 109668, 'maxdev': 0.0016, 'nonman_src': 0, 'nonman_tri': 101, 'nonman_out': 238, 'vol0': 145564.6, 'vol': 145564.6}
+[ GlueKey12 {'full': 12, 'out': 12, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 286.5, 'vol': 286.5}
+[ GlueKey13 {'full': 12, 'out': 12, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 286.5, 'vol': 286.5}
+[ GlueKey14 {'full': 12, 'out': 12, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 115.2, 'vol': 115.2}
+[ GlueKey15 {'full': 12, 'out': 12, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 115.2, 'vol': 115.2}
+[ DONE
+ArmL {'tris': 110000, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 112121.5} passes [(0, 0, 0)]
+ArmR {'tris': 110004, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 111437.4} passes [(0, 0, 2), (0, 0, 0)]
+Body {'tris': 320108, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 2563652.2} passes [(0, 0, 59), (0, 0, 1), (0, 0, 0)]
+Brim {'tris': 195630, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 98794.3} passes [(0, 0, 124), (0, 0, 6), (0, 0, 0)]
+Cuff {'tris': 110204, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 31, 'vol': 145564.6} passes [(0, 0, 238), (0, 0, 86), (0, 0, 47), (0, 0, 15)]
+DomeL {'tris': 10838, 'nonman': 0, 'unbalanced': 0, 'shells': 2, 'twin_verts': 0, 'vol': 4889.1} passes [(0, 0, 0)]
+DomeR {'tris': 10838, 'nonman': 0, 'unbalanced': 0, 'shells': 2, 'twin_verts': 0, 'vol': 4889.1} passes [(0, 0, 0)]
+EarL {'tris': 21538, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 106971.7} passes [(0, 0, 51), (0, 0, 5), (0, 0, 0)]
+EarR {'tris': 27414, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 112672.5} passes [(0, 0, 63), (0, 0, 1), (0, 0, 0)]
+EyeL {'tris': 20222, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 1516.0} passes [(0, 0, 4), (0, 0, 1), (0, 0, 0)]
+EyeR {'tris': 20228, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 1516.0} passes [(0, 0, 4), (0, 0, 0)]
+FootL {'tris': 120000, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 272405.7} passes [(0, 0, 0)]
+FootR {'tris': 120000, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 272817.3} passes [(0, 0, 0)]
+GlueKey12 {'tris': 12, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 286.5} passes [(0, 0, 0)]
+GlueKey13 {'tris': 12, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 286.5} passes [(0, 0, 0)]
+GlueKey14 {'tris': 12, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 115.2} passes [(0, 0, 0)]
+GlueKey15 {'tris': 12, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 115.2} passes [(0, 0, 0)]
+Hat {'tris': 319870, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 296112.7} passes [(0, 0, 43), (0, 0, 1), (0, 0, 0)]
+Head {'tris': 336070, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 1100973.5} passes [(0, 0, 39), (0, 0, 1), (0, 0, 0)]
+NeckPeg {'tris': 784, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 14410.8} passes [(0, 0, 0)]
+Nose {'tris': 18546, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 7072.9} passes [(0, 0, 0)]
+Tail {'tris': 33024, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 34332.8} passes [(0, 0, 0)]
+Tongue {'tris': 109778, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 4636.0} passes [(0, 0, 11), (0, 0, 1), (0, 0, 0)]
+[ Body {'fuzzy_mm2': 57653, 'smooth_mm2': 55131, 'hidden_mm2': 0, 'near': {'ArmL': 16573, 'ArmR': 18308, 'FootL': 13932, 'FootR': 13955, 'Head': 9424, 'NeckPeg': 120, 'Tail': 1344, 'Tongue': 1766}}
+[ Head {'fuzzy_mm2': 27832, 'smooth_mm2': 40636, 'hidden_mm2': 3713, 'near': {'ArmR': 540, 'Body': 12150, 'Brim': 1813, 'Cuff': 936, 'DomeL': 21281, 'DomeR': 20869, 'EarL': 1516, 'EarR': 1237, 'EyeL': 2640, 'EyeR': 2638, 'GlueKey12': 8, 'GlueKey13': 8, 'Hat': 1417, 'NeckPeg': 240, 'Nose': 1281, 'Tongue': 9551}}
+[ ArmL {'fuzzy_mm2': 8904, 'smooth_mm2': 4745, 'hidden_mm2': 41, 'near': {'Body': 12481}}
+[ ArmR {'fuzzy_mm2': 8207, 'smooth_mm2': 5418, 'hidden_mm2': 0, 'near': {'Body': 15393, 'Head': 520}}
+[ FootL {'fuzzy_mm2': 14736, 'smooth_mm2': 6785, 'hidden_mm2': 9, 'near': {'Body': 10522, 'FootR': 328}}
+[ FootR {'fuzzy_mm2': 14786, 'smooth_mm2': 6750, 'hidden_mm2': 2, 'near': {'Body': 10487, 'FootL': 314}}
+[ Tail {'fuzzy_mm2': 3720, 'smooth_mm2': 2782, 'hidden_mm2': 0, 'near': {'Body': 4347}}
+[ DONE
+1 White body | Body [186.6 174.3 178.4] at [129. 128.] tris 320108
+2 White head | Head [148.7 154.2 107.8] at [129. 128.] tris 336070
+3 White feet and arms | Foot_Right [89.  79.8 59.2] at [ 77.  175.4] tris 120000
+3 White feet and arms | Foot_Left [89.  79.8 59. ] at [181.  175.4] tris 120000
+3 White feet and arms | Arm_Right [95.7 79.8 34.6] at [73.6 80.6] tris 110004
+3 White feet and arms | Arm_Left [95.8 79.2 37.2] at [184.4  80.6] tris 110000
+4 White tail and small parts | Neck_Peg [30. 33. 20.] at [ 43.5 137.5] tris 784
+4 White tail and small parts | Eye_Left_Dome [27.7 29.7 11.7] at [ 87.4 137.5] tris 10838
+4 White tail and small parts | Eye_Right_Dome [27.7 29.7 11.7] at [130.  137.5] tris 10838
+4 White tail and small parts | Tail [29.4 26.6 83.9] at [173.6 137.5] tris 33024
+4 White tail and small parts | Key_Nose_1 [5.6 9.3 5.6] at [206.1 137.5] tris 12
+4 White tail and small parts | Key_Nose_2 [5.6 9.3 5.6] at [226.7 137.5] tris 12
+4 White tail and small parts | Key_HatBand_2 [12.   4.   2.4] at [115.5 104. ] tris 12
+4 White tail and small parts | Key_HatBand_1 [12.   4.   2.4] at [142.5 104. ] tris 12
+5 Black ears nose eyes | Ear_Right [93.8 58.6 37.5] at [ 77.4 151.3] tris 27414
+5 Black ears nose eyes | Ear_Left [88.3 56.9 39. ] at [183.4 151.3] tris 21538
+5 Black ears nose eyes | Eye_Left [29.9 31.7 12.8] at [88.5 91.2] tris 20222
+5 Black ears nose eyes | Eye_Right [29.9 31.7 12.8] at [133.4  91.2] tris 20228
+5 Black ears nose eyes | Nose [21.1 28.8 20.7] at [173.9  91.2] tris 18546
+6 Brown hat | Hat [127.8 129.5 104. ] at [129. 128.] tris 319870
+7 Brown hat brim | Hat_Brim [ 14.5 134.8  93. ] at [129. 128.] tris 195630
+8 Beige hat band | Hat_Band [147.  136.9  41. ] at [129. 128.] tris 110204
+9 Pink tongue | Tongue [28.6 17.5 26.3] at [129. 128.] tris 109778
+BUILT C:\Users\eduar\AppData\Local\Temp\claude\s\966663045510\scratchpad\hb\fw\out\ChubbyBeagleCandleHolder_V3_X2D.3mf 27 MB Bambu Lab X2D 0.4 nozzle 0.16mm High Quality @BBL X2D ['Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle'] diff: bottom_shell_layers;brim_object_gap;brim_type;enable_prime_tower;flush_into_support;fuzzy_skin_point_distance;fuzzy_skin_thickness;outer_wall_acceleration;outer_wall_speed;precise_z_height;seam_position;support_bottom_z_distance;support_style;support_threshold_angle;support_top_z_distance;top_shell_layers;wall_loops
+BUILT C:\Users\eduar\AppData\Local\Temp\claude\s\966663045510\scratchpad\hb\fw\out\ChubbyBeagleCandleHolder_V3_P1S.3mf 27 MB Bambu Lab P1S 0.4 nozzle 0.20mm Standard @BBL X1C ['Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle'] diff: bottom_shell_layers;brim_object_gap;brim_type;enable_prime_tower;flush_into_support;fuzzy_skin_point_distance;fuzzy_skin_thickness;layer_height;outer_wall_acceleration;outer_wall_speed;precise_z_height;seam_position;sparse_infill_pattern;support_style;support_top_z_distance;wall_loops
+Body.stl bad edges 2 -> 0 tris 320108 320106 volume 2563652.2 2563652.2
+Hat.stl bad edges 12 -> 0 tris 319870 319858 volume 296112.71 296112.71
+Hat_Band.stl bad edges 79 -> 3 tris 110204 110356 volume 145564.55 145564.55
+Head.stl bad edges 40 -> 0 tris 336070 336030 volume 1100973.51 1100973.51
+sl/X2D_1 code 0 Success. | h 30.9 | g [597] | warn: 
+sl/X2D_2 code 0 Success. | h 18.7 | g [324] | warn: 
+sl/X2D_3 code 0 Success. | h 14.9 | g [260] | warn: 
+sl/X2D_4 code 0 Success. | h 2.4 | g [43] | warn: 
+sl/X2D_5 code 0 Success. | h 6.6 | g [91] | warn: 
+sl/X2D_6 code 0 Success. | h 10.4 | g [151] | warn: 
+sl/X2D_7 code 0 Success. | h 4.1 | g [62] | warn: 
+sl/X2D_8 code 0 Success. | h 5.1 | g [73] | warn: Unsupported overhangs were detected.
+Model "Hat_Band" has 2 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.
+sl/X2D_9 code 0 Success. | h 0.5 | g [4] | warn: 
+== X2D plate 1 ['Body']
+  outer wall x/y [35.7 41.1] [222.3 215.1] mesh [35.7 40.8] [222.3 215.2] top z 178.077 mesh 178.37 support mm 127164
+  sparse infill z 1.0 .. 174.28 | solid infill below 45: layers 55 of 281 | sparse mm below 44.9: 2002816
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 170659
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.16 n 28386
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 2 ['Head']
+  outer wall x/y [54.9 50.9] [203.1 204.9] mesh [54.7 50.9] [203.3 205.1] top z 107.675 mesh 107.82 support mm 105491
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 160838
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.2 n 33734
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+  outer wall x/y [25.9 40.8] [232.2 215.3] mesh [25.7 40.7] [232.3 215.3] top z 59.227 mesh 59.23 support mm 74827
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 32959
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 2194
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 29308
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 3655
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 57175
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.22 n 8612
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 57436
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.21 n 8512
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Arm_Left 11.5 mm2 @ 179,71,0.36 ; Arm_Left 3.2 mm2 @ 161,58,0.52
+   starts on support 1 | Arm_Left 61.9 mm2 @ 162,58,0.52
+== X2D plate 4 ['Eye_Left_Dome', 'Eye_Right_Dome', 'Key_HatBand_1', 'Key_HatBand_2', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [ 28.7 102.2] [229.3 153.8] mesh [ 28.5 102. ] [229.5 154. ] top z 83.91 mesh 83.91 support mm 1374
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.44 n 12158
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.45 n 12186
+   Key_Nose_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 60
+   Key_Nose_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 81
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 5898
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 35070
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.77 n 14959
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [30.7 75.6] [227.3 180.4] mesh [30.5 75.4] [227.5 180.6] top z 38.995 mesh 38.99 support mm 26556
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 173,86,4.88 ; Nose 27.0 mm2 @ 173,96,4.88
+   starts on support 2 | Ear_Left 1.0 mm2 @ 148,148,11.12 ; Ear_Left 0.3 mm2 @ 168,175,13.04
+== X2D plate 6 ['Hat']
+  outer wall x/y [65.3 63.5] [192.7 192.5] mesh [65.1 63.3] [192.9 192.7] top z 103.98 mesh 103.98 support mm 13272
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 94,169,5.12
+== X2D plate 7 ['Hat_Brim']
+  outer wall x/y [122.   60.8] [136.  195.2] mesh [121.7  60.6] [136.3 195.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 8 ['Hat_Band']
+  outer wall x/y [55.7 59.7] [202.3 196.3] mesh [55.5 59.5] [202.5 196.5] top z 41.03 mesh 41.03 support mm 24993
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Hat_Band 22.9 mm2 @ 177,172,0.32
+   starts on support 0 | 
+== X2D plate 9 ['Tongue']
+  outer wall x/y [114.9 119.5] [143.1 136.5] mesh [114.7 119.3] [143.3 136.7] top z 26.31 mesh 26.31 support mm 4361
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/P1S_1 code 0 Success. | h 18.9 | g [597] | warn: 
+sl/P1S_2 code 0 Success. | h 11.9 | g [324] | warn: 
+sl/P1S_3 code 0 Success. | h 9.9 | g [260] | warn: 
+sl/P1S_4 code 0 Success. | h 1.9 | g [43] | warn: 
+sl/P1S_5 code 0 Success. | h 4.5 | g [91] | warn: 
+sl/P1S_6 code 0 Success. | h 7.5 | g [151] | warn: 
+sl/P1S_7 code 0 Success. | h 3.0 | g [62] | warn: 
+sl/P1S_8 code 0 Success. | h 3.7 | g [73] | warn: Unsupported overhangs were detected.
+Model "Hat_Band" has 2 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.
+sl/P1S_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== P1S plate 1 ['Body']
+  outer wall x/y [35.7 39.1] [222.3 213.1] mesh [35.7 40.8] [222.3 215.2] top z 178.077 mesh 178.37 support mm 127164
+  sparse infill z 1.0 .. 174.28 | solid infill below 45: layers 55 of 281 | sparse mm below 44.9: 1925900
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 101716
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 12496
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 2 ['Head']
+  outer wall x/y [54.9 48.9] [203.1 202.9] mesh [54.7 50.9] [203.3 205.1] top z 107.675 mesh 107.82 support mm 105491
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 118264
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 16217
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+  outer wall x/y [26.  38.7] [232.2 213.3] mesh [25.7 40.7] [232.3 215.3] top z 59.227 mesh 59.23 support mm 74827
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 24809
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.03 n 874
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 20948
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.04 n 1709
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 36720
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 2853
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 34411
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 3641
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 4 | Arm_Left 31.0 mm2 @ 194,73,0.36 ; Arm_Right 30.0 mm2 @ 78,70,0.36 ; Arm_Left 4.5 mm2 @ 179,66,0.52 ; Arm_Left 3.2 mm2 @ 161,56,0.52
+   starts on support 1 | Arm_Left 61.9 mm2 @ 162,58,0.52
+== P1S plate 4 ['Eye_Left_Dome', 'Eye_Right_Dome', 'Key_HatBand_1', 'Key_HatBand_2', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [ 29.8 100.2] [229.3 151.8] mesh [ 28.5 102. ] [229.5 154. ] top z 83.91 mesh 83.91 support mm 1374
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 4528
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 4597
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 53
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 15511
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 1626
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [30.7 73.6] [227.3 178.4] mesh [30.5 75.4] [227.5 180.6] top z 38.995 mesh 38.99 support mm 26556
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 173,86,4.88 ; Nose 27.0 mm2 @ 173,96,4.88
+   starts on support 2 | Ear_Left 1.0 mm2 @ 148,148,11.12 ; Ear_Left 0.3 mm2 @ 168,175,13.04
+== P1S plate 6 ['Hat']
+  outer wall x/y [65.3 61.5] [192.7 190.5] mesh [65.1 63.3] [192.9 192.7] top z 103.98 mesh 103.98 support mm 13272
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 94,169,5.12
+== P1S plate 7 ['Hat_Brim']
+  outer wall x/y [122.   58.8] [136.  193.2] mesh [121.7  60.6] [136.3 195.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 8 ['Hat_Band']
+  outer wall x/y [55.7 57.7] [202.3 194.3] mesh [55.5 59.5] [202.5 196.5] top z 41.03 mesh 41.03 support mm 24993
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Hat_Band 23.1 mm2 @ 183,166,0.32
+   starts on support 0 | 
+== P1S plate 9 ['Tongue']
+  outer wall x/y [114.9 117.5] [143.1 134.5] mesh [114.7 119.3] [143.3 136.7] top z 26.31 mesh 26.31 support mm 4361
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+ALLDONE

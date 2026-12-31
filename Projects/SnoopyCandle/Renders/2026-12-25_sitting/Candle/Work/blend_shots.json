@@ -1,0 +1,133 @@
+{
+ "blend": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Blender\\ChubbyBeagleCandle_V3.blend",
+ "filaments": [
+  "#6F5034",
+  "#FFFFFF",
+  "#F55A74",
+  "#000000",
+  "#D8C3A5"
+ ],
+ "parts": {
+  "_TMP_Hat_GreenCurve": 1,
+  "_TMP_PREVIEW_EarL_Seated": 4,
+  "_TMP_V5_EyeL_SmoothJoin": 4,
+  "_TMP_V5_EyeR_SmoothJoin": 4,
+  "_TMP_V5_PlushNose_BackSmooth": 4,
+  "V5_Body": 2,
+  "V5_Brim": 1,
+  "V5_EyeL_dome": 2,
+  "V5_EyeR_dome": 2,
+  "V5_HatCuff": 5,
+  "V5_Head": 2,
+  "V5_PlushArmL": 2,
+  "V5_PlushArmR": 2,
+  "V5_PlushEarR": 4,
+  "V5_PlushTongue": 3,
+  "V6_FootL": 2,
+  "V6_FootR": 2,
+  "V6_Tail": 2
+ },
+ "offset": [
+  -0.46147755432128906,
+  -0.005121902465820312,
+  -0.032919998168945315
+ ],
+ "shots": [
+  {
+   "name": "hero",
+   "az": -30,
+   "el": 12,
+   "dist": 1.104716672341029,
+   "tz": 0.17824000091552733,
+   "fstop": 2.8
+  },
+  {
+   "name": "front",
+   "az": 0,
+   "el": 6,
+   "dist": 1.0782034722048441,
+   "tz": 0.17824000091552733,
+   "fstop": 2.8
+  },
+  {
+   "name": "left",
+   "az": -90,
+   "el": 8,
+   "dist": 1.0782034722048441,
+   "tz": 0.17824000091552733,
+   "fstop": 2.8
+  },
+  {
+   "name": "right",
+   "az": 90,
+   "el": 8,
+   "dist": 1.0782034722048441,
+   "tz": 0.17824000091552733,
+   "fstop": 2.8
+  },
+  {
+   "name": "back_three_q",
+   "az": 145,
+   "el": 14,
+   "dist": 1.104716672341029,
+   "tz": 0.17824000091552733,
+   "fstop": 2.8
+  },
+  {
+   "name": "candle_top",
+   "az": -20,
+   "el": 32,
+   "dist": 0.43385416666666665,
+   "tz": 0.29,
+   "fstop": 5.6,
+   "center_mm": [
+    454.31,
+    2.69
+   ],
+   "exposure": -0.3
+  },
+  {
+   "name": "upper_detail",
+   "az": -22,
+   "el": 10,
+   "dist": 0.5702083333333334,
+   "tz": 0.26,
+   "fstop": 5.6,
+   "center_mm": [
+    461,
+    0
+   ],
+   "exposure": -0.3
+  }
+ ],
+ "theme": "christmas",
+ "layer_lines": 1.2,
+ "popcorn": 16,
+ "light_tz": 0.1604160008239746,
+ "exposure": -0.4,
+ "screen": null,
+ "candle": {
+  "center_mm": [
+   454.31,
+   2.69
+  ],
+  "z_mm": 280.4,
+  "d_mm": 102,
+  "h_mm": 95,
+  "lit": true,
+  "jar": "#FFE11A",
+  "wax": "#FFF0A0",
+  "flame": 22,
+  "flame_r": 3.8,
+  "light_w": 0.6,
+  "jar_glow": 0.35
+ },
+ "fuzzy": [
+  "V5_Head",
+  "V5_Body",
+  "V5_PlushArm",
+  "V6_Foot",
+  "V6_Tail"
+ ],
+ "fuzzy_strength": 1.3
+}

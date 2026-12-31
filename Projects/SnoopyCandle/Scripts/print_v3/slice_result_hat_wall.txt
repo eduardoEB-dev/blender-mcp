@@ -1,0 +1,135 @@
+sl/X2D_1 code 0 Success. | h 31.2 | g [603] | warn: 
+sl/X2D_2 code 0 Success. | h 18.8 | g [324] | warn: 
+sl/X2D_3 code 0 Success. | h 15.1 | g [263] | warn: 
+sl/X2D_4 code 0 Success. | h 2.6 | g [48] | warn: 
+sl/X2D_5 code 0 Success. | h 6.9 | g [93] | warn: 
+sl/X2D_6 code 0 Success. | h 10.2 | g [151] | warn: 
+sl/X2D_7 code 0 Success. | h 4.1 | g [62] | warn: 
+sl/X2D_8 code 0 Success. | h 3.8 | g [73] | warn: 
+sl/X2D_9 code 0 Success. | h 0.5 | g [4] | warn: 
+== X2D plate 1 ['Body']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 2 ['Head']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Arm_Left 10.6 mm2 @ 179,70,0.36 ; Arm_Left 3.5 mm2 @ 162,58,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== X2D plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 151,100,4.88 ; Nose 27.0 mm2 @ 151,89,4.88 ; Ear_Left 26.2 mm2 @ 145,158,5.84 ; Ear_Right 18.2 mm2 @ 68,163,6.20 ; Ear_Right 3.1 mm2 @ 52,172,6.20
+   starts on support 0 | 
+== X2D plate 6 ['Hat']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 2.1 mm2 @ 94,169,5.12
+== X2D plate 7 ['Hat_Brim']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 8 ['Hat_Band']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 14.7 mm2 @ 71,90,0.36 ; Hat_Band 5.2 mm2 @ 72,88,0.52
+   starts on support 0 | 
+== X2D plate 9 ['Tongue']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/P1S_1 code 0 Success. | h 19.2 | g [602] | warn: 
+sl/P1S_2 code 0 Success. | h 12.0 | g [324] | warn: 
+sl/P1S_3 code 0 Success. | h 10.1 | g [262] | warn: 
+sl/P1S_4 code 0 Success. | h 2.0 | g [48] | warn: 
+sl/P1S_5 code 0 Success. | h 4.8 | g [93] | warn: 
+sl/P1S_6 code 0 Success. | h 7.4 | g [151] | warn: 
+sl/P1S_7 code 0 Success. | h 3.0 | g [62] | warn: 
+sl/P1S_8 code 0 Success. | h 2.8 | g [73] | warn: 
+sl/P1S_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== P1S plate 1 ['Body']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 2 ['Head']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Head 4.4 mm2 @ 132,146,19.88
+   starts on support 0 | 
+== P1S plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 4 | Arm_Left 30.1 mm2 @ 194,73,0.36 ; Arm_Right 29.8 mm2 @ 78,69,0.36 ; Arm_Left 4.1 mm2 @ 180,66,0.52 ; Arm_Left 3.5 mm2 @ 162,56,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== P1S plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 151,100,4.88 ; Nose 27.0 mm2 @ 151,89,4.88 ; Ear_Left 26.2 mm2 @ 145,158,5.84 ; Ear_Right 18.2 mm2 @ 68,163,6.20 ; Ear_Right 3.1 mm2 @ 52,172,6.20
+   starts on support 0 | 
+== P1S plate 6 ['Hat']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 2.1 mm2 @ 94,169,5.12
+== P1S plate 7 ['Hat_Brim']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 8 ['Hat_Band']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 14.7 mm2 @ 71,90,0.36 ; Hat_Band 13.8 mm2 @ 72,87,0.52
+   starts on support 0 | 
+== P1S plate 9 ['Tongue']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/A1mini_no_body_1 code 0 Success. | h 2.9 | g [48] | warn: 
+sl/A1mini_no_body_2 code 0 Success. | h 3.8 | g [73] | warn: 
+sl/A1mini_no_body_3 code 0 Success. | h 10.2 | g [151] | warn: 
+sl/A1mini_no_body_4 code 0 Success. | h 4.4 | g [62] | warn: 
+sl/A1mini_no_body_5 code 0 Success. | h 6.7 | g [93] | warn: 
+sl/A1mini_no_body_6 code 0 Success. | h 0.6 | g [4] | warn: 
+sl/A1mini_no_body_7 code 0 Success. | h 8.7 | g [171] | warn: 
+sl/A1mini_no_body_8 code 0 Success. | h 5.3 | g [92] | warn: 
+sl/A1mini_no_body_9 code 0 Success. | h 17.0 | g [324] | warn: 
+== A1mini_no_body plate 1 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 2 ['Hat_Band']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 14.7 mm2 @ 32,52,0.36 ; Hat_Band 5.2 mm2 @ 33,50,0.52
+   starts on support 0 | 
+== A1mini_no_body plate 3 ['Hat']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 2.1 mm2 @ 55,131,5.12
+== A1mini_no_body plate 4 ['Hat_Brim']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 140,44,4.88 ; Nose 27.0 mm2 @ 140,55,4.88 ; Ear_Left 25.7 mm2 @ 45,124,5.84 ; Ear_Right 19.1 mm2 @ 117,119,6.20 ; Ear_Right 3.2 mm2 @ 108,103,6.20
+   starts on support 0 | 
+== A1mini_no_body plate 6 ['Tongue']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 7 ['Foot_Left', 'Foot_Right']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 8 ['Arm_Left', 'Arm_Right']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Arm_Left 27.7 mm2 @ 72,66,0.68
+   starts on support 1 | Arm_Left 61.2 mm2 @ 80,72,0.52
+== A1mini_no_body plate 9 ['Head']
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 

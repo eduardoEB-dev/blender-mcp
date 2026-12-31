@@ -1,0 +1,62 @@
+{
+ "vars": {
+  "source": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\ChubbyBeagle\\ChubbyBeagleCandleHolder_X2D_optimized.3mf",
+  "design": "ReleaseBeagle",
+  "args": "",
+  "output": "G:/Blender/blender-mcp/Projects/SnoopyCandle/Renders/2026-12-30_release/Beagle",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-30_release\\Beagle",
+  "name": "ReleaseBeagle",
+  "blend": "G:/Blender/blender-mcp/Projects/SnoopyCandle/Blender/ChubbyBeagleCandle_V3.blend",
+  "theme": "christmas"
+ },
+ "i": 8,
+ "tries": 0,
+ "prev": {
+  "n": 8,
+  "id": "report",
+  "title": "Report back",
+  "result": "DONE",
+  "lines": [
+   "ReleaseBeagle: ChubbyBeagleCandleHolder_X2D_optimized.3mf (colors) with ChubbyBeagleCandle_V3.blend (smooth tail tip, new hat + band), christmas theme, 6 shots (hero, front, left, right, back_three_q, upper_detail) | G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-30_release\\Beagle\\Drafts, IMGCHECK PASS 6/6",
+   "LOGGED G:\\Blender\\blender-mcp\\Projects\\Logs\\Renders\\run_log.md"
+  ]
+ },
+ "facts": [
+  "Cups: render the '- Painted.3mf' (not _optimized) unless the user names another file.",
+  "Spec files live in the output folder, never in the workflow folder. Never overwrite an old spec made for another 3MF: write spec_<x>.json + step.py var ... spec_file.",
+  "The test contact sheet is a STOP: wait for the user's OK before the final pass.",
+  "Multi-part product without an assembled .blend -> ASK before improvising."
+ ],
+ "approvals": [
+  {
+   "step": "theme",
+   "said": "lets re-crete final based on the test prints passing"
+  },
+  {
+   "step": "test_ok",
+   "said": "yes, tail is all set, finih files with christmas background"
+  }
+ ],
+ "results": {
+  "spec": [
+   "SPEC OK G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-30_release\\Beagle\\spec.json (kept): {\"theme\": \"christmas\", \"layer_lines\": 1.2, \"exposure\": -0.4, \"fstop\": 2.8, \"frame_scale\": 1.1, \"exclude_collections\": [\"ChubbyBeagle3mf_ref\", \"ChubbyBeagle3mf_v2\"], \"exclude\": [\"ChubbyBeagle_FULL_ORIGINAL_Scaled\", \"V5_NeckPeg\", \"V5_GlueKey12\", \"V5_GlueKey13\", \"V6_Biscuit\"], \"assign\": {\"V5_Brim\": 1,"
+  ],
+  "test": [
+   "parts: 18 | height 286 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'upper_detail']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-30_release\\Beagle\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok"
+  ],
+  "final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED upper_detail",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-30_release\\Beagle\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 6/6 ok",
+   "IMGCHECK PASS: 6/6 ok"
+  ]
+ },
+ "log_row": "| 2026-12-30 | ReleaseBeagle: ChubbyBeagleCandleHolder_X2D_optimized.3mf (colors) with ChubbyBeagleCandle_V3.blend (smooth tail tip, new hat + band), christmas theme, 6 shots (hero, front, left, right, back_three_q, upper_detail) | G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-30_release\\Beagle\\Drafts, IMGCHECK PASS 6/6 |"
+}

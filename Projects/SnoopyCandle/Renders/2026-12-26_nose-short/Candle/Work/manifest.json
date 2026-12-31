@@ -1,0 +1,606 @@
+{
+ "source": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\ChubbyBeagle\\ChubbyBeagleCandleHolder_X2D_optimized.3mf",
+ "filaments": [
+  "#6F5034",
+  "#FFFFFF",
+  "#F55A74",
+  "#000000",
+  "#D8C3A5"
+ ],
+ "plates": [
+  {
+   "name": "White body",
+   "objects": [
+    "2"
+   ]
+  },
+  {
+   "name": "White feet and smooth eye domes",
+   "objects": [
+    "4",
+    "46",
+    "48"
+   ]
+  },
+  {
+   "name": "White arms tail and connectors",
+   "objects": [
+    "6",
+    "8",
+    "10",
+    "30",
+    "32",
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ]
+  },
+  {
+   "name": "Black ears nose eyes and eyelids",
+   "objects": [
+    "12",
+    "14",
+    "16",
+    "18",
+    "20"
+   ]
+  },
+  {
+   "name": "Brown hat",
+   "objects": [
+    "22"
+   ]
+  },
+  {
+   "name": "Brown brim",
+   "objects": [
+    "24"
+   ]
+  },
+  {
+   "name": "Beige hat band",
+   "objects": [
+    "26"
+   ]
+  },
+  {
+   "name": "Red tongue",
+   "objects": [
+    "28"
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "2",
+   "name": "Body",
+   "plate": "White body",
+   "role": "cup",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -92.99,
+     -82.43,
+     -115.26
+    ],
+    [
+     92.99,
+     82.43,
+     115.26
+    ]
+   ],
+   "tris": 240568,
+   "count": 1,
+   "hash": "5836be8111",
+   "label": "body"
+  },
+  {
+   "id": "46",
+   "name": "Eye_Left_Dome_White",
+   "plate": "White feet and smooth eye domes",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -14.91,
+     -8.63,
+     -14.5
+    ],
+    [
+     14.91,
+     8.63,
+     14.5
+    ]
+   ],
+   "tris": 10838,
+   "count": 1,
+   "hash": "5679443a7c",
+   "label": "eye_left_dome_white"
+  },
+  {
+   "id": "44",
+   "name": "GlueKey15",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -2.18,
+     -1.53,
+     -6.0
+    ],
+    [
+     2.18,
+     1.53,
+     6.0
+    ]
+   ],
+   "tris": 12,
+   "count": 1,
+   "hash": "f4d71f5c71",
+   "label": "gluekey15"
+  },
+  {
+   "id": "48",
+   "name": "Eye_Right_Dome_White",
+   "plate": "White feet and smooth eye domes",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -14.91,
+     -8.63,
+     -14.5
+    ],
+    [
+     14.91,
+     8.63,
+     14.5
+    ]
+   ],
+   "tris": 10838,
+   "count": 1,
+   "hash": "dcd301b3de",
+   "label": "eye_right_dome_white"
+  },
+  {
+   "id": "16",
+   "name": "Nose",
+   "plate": "Black ears nose eyes and eyelids",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -14.42,
+     -12.32,
+     -9.88
+    ],
+    [
+     14.42,
+     12.32,
+     9.88
+    ]
+   ],
+   "tris": 5944,
+   "count": 1,
+   "hash": "0a2a381b58",
+   "label": "nose"
+  },
+  {
+   "id": "20",
+   "name": "Eye_Right",
+   "plate": "Black ears nose eyes and eyelids",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -15.74,
+     -9.82,
+     -15.4
+    ],
+    [
+     15.74,
+     9.82,
+     15.4
+    ]
+   ],
+   "tris": 22508,
+   "count": 1,
+   "hash": "ea7eb689d8",
+   "label": "eye_right"
+  },
+  {
+   "id": "10",
+   "name": "Tail",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -12.28,
+     -14.77,
+     -19.57
+    ],
+    [
+     12.28,
+     14.77,
+     19.57
+    ]
+   ],
+   "tris": 6404,
+   "count": 1,
+   "hash": "65de11d46c",
+   "label": "tail"
+  },
+  {
+   "id": "14",
+   "name": "Ear_Right",
+   "plate": "Black ears nose eyes and eyelids",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -25.55,
+     -29.3,
+     -43.8
+    ],
+    [
+     25.55,
+     29.3,
+     43.8
+    ]
+   ],
+   "tris": 17512,
+   "count": 1,
+   "hash": "96a7971ebe",
+   "label": "ear_right"
+  },
+  {
+   "id": "18",
+   "name": "Eye_Left",
+   "plate": "Black ears nose eyes and eyelids",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -15.74,
+     -9.82,
+     -15.4
+    ],
+    [
+     15.74,
+     9.82,
+     15.4
+    ]
+   ],
+   "tris": 22508,
+   "count": 1,
+   "hash": "a1f49cd863",
+   "label": "eye_left"
+  },
+  {
+   "id": "22",
+   "name": "Hat_Brown",
+   "plate": "Brown hat",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -65.24,
+     -64.14,
+     -29.48
+    ],
+    [
+     65.24,
+     64.14,
+     29.48
+    ]
+   ],
+   "tris": 184526,
+   "count": 1,
+   "hash": "6eced5c012",
+   "label": "hat_brown"
+  },
+  {
+   "id": "6",
+   "name": "Arm_Left",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -31.87,
+     -40.34,
+     -44.52
+    ],
+    [
+     31.87,
+     40.34,
+     44.52
+    ]
+   ],
+   "tris": 27062,
+   "count": 1,
+   "hash": "dd9e28f427",
+   "label": "arm_left"
+  },
+  {
+   "id": "4",
+   "name": "Feet",
+   "plate": "White feet and smooth eye domes",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -81.28,
+     -70.12,
+     -22.51
+    ],
+    [
+     81.28,
+     70.12,
+     22.51
+    ]
+   ],
+   "tris": 73746,
+   "count": 1,
+   "hash": "5e647b1309",
+   "label": "feet"
+  },
+  {
+   "id": "8",
+   "name": "Arm_Right",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -30.59,
+     -38.63,
+     -43.44
+    ],
+    [
+     30.59,
+     38.63,
+     43.44
+    ]
+   ],
+   "tris": 24822,
+   "count": 1,
+   "hash": "44de7b81c7",
+   "label": "arm_right"
+  },
+  {
+   "id": "12",
+   "name": "Ear_Left",
+   "plate": "Black ears nose eyes and eyelids",
+   "role": "other",
+   "extruder": 4,
+   "painted": {},
+   "bbox": [
+    [
+     -26.81,
+     -29.42,
+     -41.02
+    ],
+    [
+     26.81,
+     29.42,
+     41.02
+    ]
+   ],
+   "tris": 17018,
+   "count": 1,
+   "hash": "6cf169a838",
+   "label": "ear_left"
+  },
+  {
+   "id": "36",
+   "name": "PlushBiscuit4",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -3.0,
+     -8.0,
+     -4.0
+    ],
+    [
+     3.0,
+     8.0,
+     4.0
+    ]
+   ],
+   "tris": 396,
+   "count": 1,
+   "hash": "fb39880d81",
+   "label": "plushbiscuit4"
+  },
+  {
+   "id": "40",
+   "name": "GlueKey13",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -2.88,
+     -5.39,
+     -4.48
+    ],
+    [
+     2.88,
+     5.39,
+     4.48
+    ]
+   ],
+   "tris": 12,
+   "count": 2,
+   "hash": "7ed2f09c03",
+   "label": "gluekey13"
+  },
+  {
+   "id": "42",
+   "name": "GlueKey14",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -1.81,
+     -2.29,
+     -6.0
+    ],
+    [
+     1.81,
+     2.29,
+     6.0
+    ]
+   ],
+   "tris": 12,
+   "count": 1,
+   "hash": "7b96dbd97e",
+   "label": "gluekey14"
+  },
+  {
+   "id": "34",
+   "name": "PlushBiscuit3",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -3.0,
+     -8.0,
+     -4.0
+    ],
+    [
+     3.0,
+     8.0,
+     4.0
+    ]
+   ],
+   "tris": 396,
+   "count": 1,
+   "hash": "6af4e6bb0b",
+   "label": "plushbiscuit3"
+  },
+  {
+   "id": "30",
+   "name": "PlushBiscuit1",
+   "plate": "White arms tail and connectors",
+   "role": "other",
+   "extruder": 2,
+   "painted": {},
+   "bbox": [
+    [
+     -8.0,
+     -3.0,
+     -4.0
+    ],
+    [
+     8.0,
+     3.0,
+     4.0
+    ]
+   ],
+   "tris": 396,
+   "count": 2,
+   "hash": "b6f1732d77",
+   "label": "plushbiscuit1"
+  },
+  {
+   "id": "26",
+   "name": "Hat_Band_Beige",
+   "plate": "Beige hat band",
+   "role": "other",
+   "extruder": 5,
+   "painted": {},
+   "bbox": [
+    [
+     -73.59,
+     -68.4,
+     -20.59
+    ],
+    [
+     73.59,
+     68.4,
+     20.59
+    ]
+   ],
+   "tris": 69784,
+   "count": 1,
+   "hash": "62b528d419",
+   "label": "hat_band_beige"
+  },
+  {
+   "id": "24",
+   "name": "Hat_Brim_Brown",
+   "plate": "Brown brim",
+   "role": "other",
+   "extruder": 1,
+   "painted": {},
+   "bbox": [
+    [
+     -67.51,
+     -59.32,
+     -7.22
+    ],
+    [
+     67.51,
+     59.32,
+     7.22
+    ]
+   ],
+   "tris": 27798,
+   "count": 1,
+   "hash": "5c341fd968",
+   "label": "hat_brim_brown"
+  },
+  {
+   "id": "28",
+   "name": "Tongue_Red",
+   "plate": "Red tongue",
+   "role": "other",
+   "extruder": 3,
+   "painted": {},
+   "bbox": [
+    [
+     -14.21,
+     -10.54,
+     -11.91
+    ],
+    [
+     14.21,
+     10.54,
+     11.91
+    ]
+   ],
+   "tris": 4834,
+   "count": 1,
+   "hash": "1ce05174cb",
+   "label": "tongue_red"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+sl/X2D_5 code 0 Success. | h 6.9 | g [93] | warn: 
+== X2D plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [42.  84.8] [216.  171.2] mesh [41.8 84.6] [216.2 171.4] top z 89.798 mesh 89.8 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 151,105,4.88 ; Nose 27.0 mm2 @ 151,95,4.88
+   starts on support 0 | 
+sl/P1S_5 code 0 Success. | h 4.8 | g [93] | warn: 
+== P1S plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [42.  82.8] [216.  169.2] mesh [41.8 84.6] [216.2 171.4] top z 89.798 mesh 89.8 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 151,105,4.88 ; Nose 27.0 mm2 @ 151,95,4.88
+   starts on support 0 | 
+sl/A1mini_no_body_5 code 0 Success. | h 6.7 | g [93] | warn: 
+== A1mini_no_body plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [25.3 34.4] [149.4 151. ] mesh [25.  34.2] [149.6 151.2] top z 89.798 mesh 89.8 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 140,44,4.88 ; Nose 27.0 mm2 @ 140,55,4.88
+   starts on support 0 | 

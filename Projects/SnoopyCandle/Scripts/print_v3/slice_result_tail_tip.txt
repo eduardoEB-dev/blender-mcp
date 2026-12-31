@@ -1,0 +1,298 @@
+00:01.297  blend            | Read blend: "G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V3.blend"
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+[ Body try 320000 max dev 0.022 p99.9 0.0018 nonman 54
+[ Body {'full': 1783138, 'out': 319990, 'maxdev': 0.022, 'nonman_src': 0, 'nonman_tri': 54, 'nonman_out': 56, 'vol0': 2561092.3, 'vol': 2561082.1}
+[ Head try 240000 max dev 0.042 p99.9 0.0032 nonman 52
+[ Head try 336000 max dev 0.0225 p99.9 0.0021 nonman 52
+[ Head {'full': 1108800, 'out': 335992, 'maxdev': 0.0225, 'nonman_src': 0, 'nonman_tri': 52, 'nonman_out': 52, 'vol0': 1100969.4, 'vol': 1100966.0}
+[ NeckPeg {'full': 784, 'out': 784, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 14410.8, 'vol': 14410.8}
+[ ArmL try 110000 max dev 0.0032 p99.9 0.0023 nonman 0
+[ ArmL {'full': 639184, 'out': 110000, 'maxdev': 0.0032, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 110855.7, 'vol': 110852.7}
+[ ArmR try 110000 max dev 0.0043 p99.9 0.0021 nonman 8
+[ ArmR {'full': 588584, 'out': 110000, 'maxdev': 0.0043, 'nonman_src': 0, 'nonman_tri': 8, 'nonman_out': 8, 'vol0': 110171.1, 'vol': 110168.5}
+[ FootL try 120000 max dev 0.0117 p99.9 0.0022 nonman 0
+[ FootL {'full': 810000, 'out': 120000, 'maxdev': 0.0117, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 272412.1, 'vol': 272405.7}
+[ FootR try 120000 max dev 0.0089 p99.9 0.0021 nonman 0
+[ FootR {'full': 810000, 'out': 120000, 'maxdev': 0.0089, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 272823.7, 'vol': 272817.3}
+[ Tail {'full': 33024, 'out': 33024, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 34228.6, 'vol': 34228.6}
+[ EarL {'full': 22644, 'out': 22622, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 15, 'nonman_out': 18, 'vol0': 105103.1, 'vol': 105103.1}
+[ EarR {'full': 27814, 'out': 27756, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 71, 'nonman_out': 65, 'vol0': 111185.9, 'vol': 111185.9}
+[ Nose {'full': 18546, 'out': 18546, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 2842.3, 'vol': 2842.3}
+[ Tongue try 40000 max dev 0.2842 p99.9 0.0013 nonman 5
+[ Tongue try 56000 max dev 0.2842 p99.9 0.0006 nonman 5
+[ Tongue try 78400 max dev 0.2842 p99.9 0.0003 nonman 5
+[ Tongue try 109760 max dev 0.0149 p99.9 0.0 nonman 5
+[ Tongue {'full': 113900, 'out': 109756, 'maxdev': 0.0149, 'nonman_src': 0, 'nonman_tri': 5, 'nonman_out': 13, 'vol0': 4608.5, 'vol': 4608.5}
+[ EyeL {'full': 20228, 'out': 20214, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 4, 'vol0': 1516.0, 'vol': 1516.0}
+[ EyeR {'full': 20232, 'out': 20220, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 4, 'vol0': 1516.0, 'vol': 1516.0}
+[ DomeL {'full': 10838, 'out': 10838, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 4889.1, 'vol': 4889.1}
+[ DomeR {'full': 10838, 'out': 10838, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 4889.1, 'vol': 4889.1}
+[ Hat try 320000 max dev 0.098 p99.9 0.0582 nonman 23
+[ Hat {'full': 1992086, 'out': 319866, 'maxdev': 0.098, 'nonman_src': 0, 'nonman_tri': 23, 'nonman_out': 42, 'vol0': 296467.2, 'vol': 296466.8}
+[ Brim try 140000 max dev 0.0266 p99.9 0.001 nonman 116
+[ Brim try 196000 max dev 0.0077 p99.9 0.0005 nonman 116
+[ Brim {'full': 914242, 'out': 195382, 'maxdev': 0.0077, 'nonman_src': 0, 'nonman_tri': 116, 'nonman_out': 124, 'vol0': 98794.9, 'vol': 98794.3}
+[ Cuff try 74278 max dev 0.0 p99.9 0.0 nonman 0
+[ Cuff {'full': 74278, 'out': 74130, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 146503.6, 'vol': 146503.6}
+[ GlueKey12 {'full': 12, 'out': 12, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 286.5, 'vol': 286.5}
+[ GlueKey13 {'full': 12, 'out': 12, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 286.5, 'vol': 286.5}
+[ BiscuitL1 {'full': 206, 'out': 204, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 983.2, 'vol': 983.2}
+[ BiscuitL2 {'full': 230, 'out': 220, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 983.2, 'vol': 983.2}
+[ BiscuitR1 {'full': 244, 'out': 238, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 983.1, 'vol': 983.1}
+[ BiscuitR2 {'full': 238, 'out': 238, 'maxdev': 0.0, 'nonman_src': 0, 'nonman_tri': 0, 'nonman_out': 0, 'vol0': 983.2, 'vol': 983.2}
+[ DONE
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit
+ArmL {'tris': 110000, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 110852.7} passes [(0, 0, 0)]
+ArmR {'tris': 110016, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 110168.5} passes [(0, 0, 8), (0, 0, 2), (0, 0, 1), (0, 0, 0)]
+BiscuitL1 {'tris': 204, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 983.2} passes [(0, 0, 0)]
+BiscuitL2 {'tris': 220, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 983.2} passes [(0, 0, 0)]
+BiscuitR1 {'tris': 238, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 983.1} passes [(0, 0, 0)]
+BiscuitR2 {'tris': 238, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 983.2} passes [(0, 0, 0)]
+Body {'tris': 320102, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 2561082.1} passes [(0, 0, 56), (0, 0, 1), (0, 0, 0)]
+Brim {'tris': 195630, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 98794.3} passes [(0, 0, 124), (0, 0, 6), (0, 0, 0)]
+Cuff {'tris': 74130, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 146503.6} passes [(0, 0, 0)]
+DomeL {'tris': 10838, 'nonman': 0, 'unbalanced': 0, 'shells': 2, 'twin_verts': 0, 'vol': 4889.1} passes [(0, 0, 0)]
+DomeR {'tris': 10838, 'nonman': 0, 'unbalanced': 0, 'shells': 2, 'twin_verts': 0, 'vol': 4889.1} passes [(0, 0, 0)]
+EarL {'tris': 22658, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 105103.1} passes [(0, 0, 18), (0, 0, 1), (0, 0, 0)]
+EarR {'tris': 27886, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 111185.9} passes [(0, 0, 65), (0, 0, 1), (0, 0, 0)]
+EyeL {'tris': 20222, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 1516.0} passes [(0, 0, 4), (0, 0, 1), (0, 0, 0)]
+EyeR {'tris': 20228, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 1516.0} passes [(0, 0, 4), (0, 0, 0)]
+FootL {'tris': 120000, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 272405.7} passes [(0, 0, 0)]
+FootR {'tris': 120000, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 272817.3} passes [(0, 0, 0)]
+GlueKey12 {'tris': 12, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 286.5} passes [(0, 0, 0)]
+GlueKey13 {'tris': 12, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 286.5} passes [(0, 0, 0)]
+Hat {'tris': 319950, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 296466.8} passes [(0, 0, 42), (0, 0, 1), (0, 0, 0)]
+Head {'tris': 336096, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 1100966.0} passes [(0, 0, 52), (0, 0, 1), (0, 0, 0)]
+NeckPeg {'tris': 784, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 14410.8} passes [(0, 0, 0)]
+Nose {'tris': 18546, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 2842.3} passes [(0, 0, 0)]
+Tail {'tris': 33024, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 34228.6} passes [(0, 0, 0)]
+Tongue {'tris': 109782, 'nonman': 0, 'unbalanced': 0, 'shells': 1, 'twin_verts': 0, 'vol': 4608.5} passes [(0, 0, 13), (0, 0, 3), (0, 0, 0)]
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+[ Body {'fuzzy_mm2': 57654, 'smooth_mm2': 56527, 'hidden_mm2': 22, 'near': {'ArmL': 16577, 'ArmR': 18325, 'BiscuitL1': 8, 'BiscuitL2': 8, 'BiscuitR1': 8, 'BiscuitR2': 8, 'FootL': 13926, 'FootR': 13941, 'Head': 9426, 'NeckPeg': 120, 'Tail': 1342, 'Tongue': 1764}}
+[ Head {'fuzzy_mm2': 27728, 'smooth_mm2': 40765, 'hidden_mm2': 3737, 'near': {'ArmR': 539, 'Body': 12155, 'Brim': 1840, 'Cuff': 1624, 'DomeL': 21273, 'DomeR': 20849, 'EarL': 1464, 'EarR': 1236, 'EyeL': 2639, 'EyeR': 2636, 'GlueKey12': 8, 'GlueKey13': 8, 'Hat': 1022, 'NeckPeg': 243, 'Nose': 1280, 'Tongue': 8725}}
+[ ArmL {'fuzzy_mm2': 8904, 'smooth_mm2': 5435, 'hidden_mm2': 52, 'near': {'BiscuitL1': 32, 'BiscuitL2': 18, 'Body': 12461}}
+[ ArmR {'fuzzy_mm2': 8207, 'smooth_mm2': 6108, 'hidden_mm2': 11, 'near': {'BiscuitR1': 21, 'BiscuitR2': 48, 'Body': 15366, 'Head': 523}}
+[ FootL {'fuzzy_mm2': 14736, 'smooth_mm2': 6785, 'hidden_mm2': 9, 'near': {'Body': 10522, 'FootR': 328}}
+[ FootR {'fuzzy_mm2': 14786, 'smooth_mm2': 6750, 'hidden_mm2': 2, 'near': {'Body': 10487, 'FootL': 314}}
+[ Tail {'fuzzy_mm2': 3675, 'smooth_mm2': 2783, 'hidden_mm2': 0, 'near': {'Body': 4347}}
+[ Cuff {'fuzzy_mm2': 15335, 'smooth_mm2': 12300, 'hidden_mm2': 579, 'near': {'EarL': 501, 'Hat': 21968, 'Head': 493}}
+00:40.235  render           | Saved: 'C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\mask\fuzzy_front.png'
+00:40.469  render           | Saved: 'C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\mask\fuzzy_back.png'
+00:40.610  render           | Saved: 'C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\mask\fuzzy_under.png'
+00:40.735  render           | Saved: 'C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\mask\fuzzy_apart_front.png'
+00:40.860  render           | Saved: 'C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\mask\fuzzy_apart_back.png'
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+[ DONE
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit
+BlenderMCP: cannot start server in background mode (blender -b) - commands would never execute
+BlenderMCP: run Blender with a GUI, or use a virtual display: xvfb-run -a blender
+BlenderMCP addon registered
+[ Hat outlines per place: hidden 781 pocket 322 faces down 3 visible 63 | visible ones at height [np.float64(1.58), np.float64(5.78), np.float64(7.58)] .. [np.float64(103.82), np.float64(103.94), np.float64(103.94)] of 104.0
+[ Brim outlines per place: hidden 936 pocket 0 faces down 357 visible 29 | visible ones at height [np.float64(89.66), np.float64(89.78), np.float64(89.9)] .. [np.float64(92.78), np.float64(92.9), np.float64(93.02)] of 93.0
+[ Cuff outlines per place: hidden 245 pocket 0 faces down 0 visible 21 | visible ones at height [np.float64(38.04), np.float64(38.2), np.float64(38.2)] .. [np.float64(40.6), np.float64(40.76), np.float64(40.92)] of 41.0
+BlenderMCP server stopped
+BlenderMCP addon unregistered
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit
+G:\Blender\blender-mcp\Projects\SnoopyCandle\Scripts\print_v3\4_build.py:25: RuntimeWarning: invalid value encountered in divide
+  if n is None: q=np.round(cr/ar[:,None],3); K,inv=np.unique(q,axis=0,return_inverse=True); n=K[np.bincount(inv.ravel(),ar).argmax()]
+1 White body | Body [186.6 174.3 178.4] at [129. 128.] tris 320102
+2 White head | Head [148.7 154.  107.8] at [129. 128.] tris 336096
+3 White feet and arms | Foot_Right [89.  79.8 59.2] at [ 77.  175.4] tris 120000
+3 White feet and arms | Foot_Left [89.  79.8 59. ] at [181.  175.4] tris 120000
+3 White feet and arms | Arm_Right [95.7 79.8 34.6] at [73.6 80.6] tris 110016
+3 White feet and arms | Arm_Left [95.8 79.2 37.2] at [184.4  80.6] tris 110000
+4 White tail and small parts | Neck_Peg [30. 33. 20.] at [ 45.7 143.6] tris 784
+4 White tail and small parts | Eye_Left_Dome [27.7 29.7 11.7] at [ 89.6 143.6] tris 10838
+4 White tail and small parts | Eye_Right_Dome [27.7 29.7 11.7] at [132.2 143.6] tris 10838
+4 White tail and small parts | Tail [29.4 26.6 82.7] at [175.8 143.6] tris 33024
+4 White tail and small parts | Arm_Biscuit_4 [21.8 16.2  5. ] at [216.4 143.6] tris 238
+4 White tail and small parts | Arm_Biscuit_3 [21.8 16.2  5. ] at [ 72.4 104. ] tris 238
+4 White tail and small parts | Arm_Biscuit_2 [21.  12.5  5. ] at [108.8 104. ] tris 220
+4 White tail and small parts | Arm_Biscuit_1 [21.  12.5  5. ] at [144.8 104. ] tris 204
+4 White tail and small parts | Key_Nose_1 [5.6 9.3 5.6] at [173.1 104. ] tris 12
+4 White tail and small parts | Key_Nose_2 [5.6 9.3 5.6] at [193.7 104. ] tris 12
+5 Black ears nose eyes | Ear_Right [58.4 40.  89.8] at [ 71.  151.3] tris 27886
+5 Black ears nose eyes | Ear_Left [56.  40.2 83.6] at [143.3 151.3] tris 22658
+5 Black ears nose eyes | Eye_Left [29.9 31.7 12.8] at [201.2 151.3] tris 20222
+5 Black ears nose eyes | Eye_Right [29.9 31.7 12.8] at [111.9 100.4] tris 20228
+5 Black ears nose eyes | Nose [19.2 26.8 10.6] at [151.5 100.4] tris 18546
+6 Brown hat | Hat [127.8 129.5 104. ] at [129. 128.] tris 319950
+7 Brown hat brim | Hat_Brim [ 14.5 134.8  93. ] at [129. 128.] tris 195630
+8 Beige hat band | Hat_Band [147.  136.9  41. ] at [129. 128.] tris 74130
+9 Pink tongue | Tongue [28.6 16.1 24.5] at [129. 128.] tris 109782
+BUILT C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\out\ChubbyBeagleCandleHolder_V3_X2D.3mf 27 MB Bambu Lab X2D 0.4 nozzle 0.16mm High Quality @BBL X2D ['Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle', 'Bambu PLA Basic @BBL X2D 0.4 nozzle'] diff: bottom_shell_layers;brim_object_gap;brim_type;enable_prime_tower;flush_into_support;fuzzy_skin_point_distance;fuzzy_skin_thickness;outer_wall_acceleration;outer_wall_speed;precise_z_height;seam_position;support_bottom_z_distance;support_style;support_threshold_angle;support_top_z_distance;top_shell_layers;wall_loops
+BUILT C:\Users\eduar\AppData\Local\Temp\beagle_v3_0730\out\ChubbyBeagleCandleHolder_V3_P1S.3mf 27 MB Bambu Lab P1S 0.4 nozzle 0.20mm Standard @BBL X1C ['Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle', 'Bambu PLA Basic @BBL P1S 0.4 nozzle'] diff: bottom_shell_layers;brim_object_gap;brim_type;enable_prime_tower;flush_into_support;fuzzy_skin_point_distance;fuzzy_skin_thickness;layer_height;outer_wall_acceleration;outer_wall_speed;precise_z_height;seam_position;sparse_infill_pattern;support_style;support_top_z_distance;wall_loops
+Body.stl bad edges 2 -> 0 tris 320102 320100 volume 2561082.08 2561082.08
+Hat.stl bad edges 16 -> 0 tris 319950 319934 volume 296466.81 296466.81
+Head.stl bad edges 32 -> 0 tris 336096 336062 volume 1100966.01 1100966.01
+sl/X2D_1 code 0 Success. | h 31.2 | g [603] | warn: 
+sl/X2D_2 code 0 Success. | h 18.8 | g [324] | warn: 
+sl/X2D_3 code 0 Success. | h 15.1 | g [263] | warn: 
+sl/X2D_4 code 0 Success. | h 2.6 | g [48] | warn: 
+sl/X2D_5 code 0 Success. | h 6.9 | g [93] | warn: 
+sl/X2D_6 code 0 Success. | h 10.2 | g [151] | warn: 
+sl/X2D_7 code 0 Success. | h 4.1 | g [62] | warn: 
+sl/X2D_8 code 0 Success. | h 3.8 | g [73] | warn: 
+sl/X2D_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== X2D plate 1 ['Body']
+  outer wall x/y [35.7 41.1] [222.3 215.1] mesh [35.7 40.8] [222.3 215.2] top z 178.077 mesh 178.37 support mm 142383
+  sparse infill z 1.0 .. 174.28 | solid infill below 45: layers 55 of 281 | sparse mm below 44.9: 2002812
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 170026
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.16 n 28785
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 2 ['Head']
+  outer wall x/y [54.9 51. ] [203.1 204.8] mesh [54.7 51. ] [203.3 205. ] top z 107.675 mesh 107.82 support mm 109151
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 160726
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.21 n 33884
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+  outer wall x/y [25.9 40.8] [232.2 215.3] mesh [25.7 40.7] [232.3 215.3] top z 59.227 mesh 59.23 support mm 74970
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 32656
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.11 n 2651
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.88 n 28929
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 4042
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 56775
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.21 n 8678
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 57010
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.21 n 8511
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Arm_Left 10.6 mm2 @ 179,70,0.36 ; Arm_Left 3.5 mm2 @ 162,58,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== X2D plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [30.9 96.1] [227.  159.9] mesh [30.7 95.9] [227.3 160.1] top z 82.701 mesh 82.7 support mm 1373
+   Arm_Biscuit_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.08 n 382
+   Arm_Biscuit_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 365
+   Arm_Biscuit_3 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 367
+   Arm_Biscuit_4 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 355
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.44 n 12158
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.45 n 12186
+   Key_Nose_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 60
+   Key_Nose_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 81
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 5898
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 34706
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.77 n 14940
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [42.  84.8] [216.  171.2] mesh [41.8 84.6] [216.2 171.4] top z 89.798 mesh 89.8 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 151,105,4.88 ; Nose 27.0 mm2 @ 151,95,4.88
+   starts on support 0 | 
+== X2D plate 6 ['Hat']
+  outer wall x/y [65.3 63.5] [192.7 192.5] mesh [65.1 63.3] [192.9 192.7] top z 103.96 mesh 103.96 support mm 11136
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 2.1 mm2 @ 94,169,5.12
+== X2D plate 7 ['Hat_Brim']
+  outer wall x/y [122.   60.8] [136.  195.2] mesh [121.7  60.6] [136.3 195.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 8 ['Hat_Band']
+  outer wall x/y [55.5 59.6] [202.5 196.5] mesh [55.5 59.5] [202.5 196.5] top z 41.01 mesh 41.01 support mm 5763
+   Hat_Band painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 110994
+   Hat_Band not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.08 n 29076
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 14.7 mm2 @ 71,90,0.36 ; Hat_Band 5.2 mm2 @ 72,88,0.52
+   starts on support 0 | 
+== X2D plate 9 ['Tongue']
+  outer wall x/y [114.9 120.2] [143.1 135.8] mesh [114.7 120. ] [143.3 136. ] top z 24.549 mesh 24.55 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/P1S_1 code 0 Success. | h 19.2 | g [602] | warn: 
+sl/P1S_2 code 0 Success. | h 12.0 | g [324] | warn: 
+sl/P1S_3 code 0 Success. | h 10.1 | g [262] | warn: 
+sl/P1S_4 code 0 Success. | h 2.0 | g [48] | warn: 
+sl/P1S_5 code 0 Success. | h 4.8 | g [93] | warn: 
+sl/P1S_6 code 0 Success. | h 7.4 | g [151] | warn: 
+sl/P1S_7 code 0 Success. | h 3.0 | g [62] | warn: 
+sl/P1S_8 code 0 Success. | h 2.8 | g [73] | warn: 
+sl/P1S_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== P1S plate 1 ['Body']
+  outer wall x/y [35.7 39.1] [222.3 213.1] mesh [35.7 40.8] [222.3 215.2] top z 178.077 mesh 178.37 support mm 142383
+  sparse infill z 1.0 .. 174.28 | solid infill below 45: layers 55 of 281 | sparse mm below 44.9: 1925890
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 101399
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.05 n 13052
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 2 ['Head']
+  outer wall x/y [54.9 49.1] [203.1 202.8] mesh [54.7 51. ] [203.3 205. ] top z 107.675 mesh 107.82 support mm 109155
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 118720
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 16079
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Head 4.4 mm2 @ 132,146,19.88
+   starts on support 0 | 
+== P1S plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+  outer wall x/y [26.  38.8] [232.2 213.3] mesh [25.7 40.7] [232.3 215.3] top z 59.227 mesh 59.23 support mm 74970
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 24514
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.04 n 1063
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 20779
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.05 n 1909
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 36387
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 2842
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 33996
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 3615
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 4 | Arm_Left 30.1 mm2 @ 194,73,0.36 ; Arm_Right 29.8 mm2 @ 78,69,0.36 ; Arm_Left 4.1 mm2 @ 180,66,0.52 ; Arm_Left 3.5 mm2 @ 162,56,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== P1S plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [32.  94.1] [227.  157.9] mesh [30.7 95.9] [227.3 160.1] top z 82.701 mesh 82.7 support mm 1373
+   Arm_Biscuit_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 127
+   Arm_Biscuit_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 127
+   Arm_Biscuit_3 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 121
+   Arm_Biscuit_4 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 125
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 4528
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 4598
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 53
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 15346
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 1607
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [42.  82.8] [216.  169.2] mesh [41.8 84.6] [216.2 171.4] top z 89.798 mesh 89.8 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 151,105,4.88 ; Nose 27.0 mm2 @ 151,95,4.88
+   starts on support 0 | 
+== P1S plate 6 ['Hat']
+  outer wall x/y [65.3 61.5] [192.7 190.5] mesh [65.1 63.3] [192.9 192.7] top z 103.96 mesh 103.96 support mm 11136
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 2.1 mm2 @ 94,169,5.12
+== P1S plate 7 ['Hat_Brim']
+  outer wall x/y [122.   58.8] [136.  193.2] mesh [121.7  60.6] [136.3 195.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 8 ['Hat_Band']
+  outer wall x/y [55.5 57.6] [202.4 194.5] mesh [55.5 59.5] [202.5 196.5] top z 41.01 mesh 41.01 support mm 5764
+   Hat_Band painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 54689
+   Hat_Band not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 6265
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 14.7 mm2 @ 71,90,0.36 ; Hat_Band 13.8 mm2 @ 72,87,0.52
+   starts on support 0 | 
+== P1S plate 9 ['Tongue']
+  outer wall x/y [114.9 118.2] [143.1 133.8] mesh [114.7 120. ] [143.3 136. ] top z 24.549 mesh 24.55 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 

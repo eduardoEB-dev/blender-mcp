@@ -1,0 +1,60 @@
+{
+ "vars": {
+  "source": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\STL\\ChubbyBeagle\\ChubbyBeagleCandleHolder_X2D_optimized.3mf",
+  "design": "ChubbyBeagle",
+  "args": "",
+  "output": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-24_fullcolor\\Beagle",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-24_fullcolor\\Beagle",
+  "name": "ChubbyBeagle",
+  "blend": "G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-24_fullcolor\\RenderOnly.blend",
+  "theme": "christmas"
+ },
+ "i": 8,
+ "tries": 0,
+ "prev": {
+  "n": 8,
+  "id": "report",
+  "title": "Report back",
+  "result": "DONE",
+  "lines": [
+   "Verified delivery to existing ChubbyBeagle folders, report in chat"
+  ]
+ },
+ "facts": [
+  "Cups: render the '- Painted.3mf' (not _optimized) unless the user names another file.",
+  "Spec files live in the output folder, never in the workflow folder. Never overwrite an old spec made for another 3MF: write spec_<x>.json + step.py var ... spec_file.",
+  "The test contact sheet is a STOP: wait for the user's OK before the final pass.",
+  "Multi-part product without an assembled .blend -> ASK before improvising."
+ ],
+ "approvals": [
+  {
+   "step": "theme",
+   "said": "Christmas"
+  },
+  {
+   "step": "test_ok",
+   "said": "approve"
+  }
+ ],
+ "results": {
+  "spec": [
+   "SPEC OK G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-24_fullcolor\\Beagle\\spec.json (kept): {\"theme\": \"christmas\", \"layer_lines\": 1.2, \"exposure\": -0.4, \"fstop\": 2.8, \"frame_scale\": 1.05, \"exclude_collections\": [\"ChubbyBeagle3mf_ref\", \"ChubbyBeagle3mf_v2\"], \"exclude\": [\"ChubbyBeagle_FULL_ORIGINAL_Scaled\", \"V5_NeckPeg\", \"V5_GlueKey12\", \"V5_GlueKey13\", \"V5_GlueKey14\", \"V5_GlueKey15\"], \"assig"
+  ],
+  "test": [
+   "parts: 21 | height 319 mm | shots: ['hero', 'front', 'left', 'right', 'back_three_q', 'upper_detail']",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-24_fullcolor\\Beagle\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok"
+  ],
+  "final": [
+   "RENDERED hero",
+   "RENDERED front",
+   "RENDERED left",
+   "RENDERED right",
+   "RENDERED back_three_q",
+   "RENDERED upper_detail",
+   "SHEET G:\\Blender\\blender-mcp\\Projects\\SnoopyCandle\\Renders\\2026-12-24_fullcolor\\Beagle\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 7/7 ok",
+   "IMGCHECK PASS: 6/6 ok"
+  ]
+ }
+}

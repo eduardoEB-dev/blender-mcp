@@ -1,0 +1,158 @@
+sl/X2D_1 code 0 Success. | h 31.2 | g [603] | warn: 
+sl/X2D_2 code 0 Success. | h 18.8 | g [324] | warn: 
+sl/X2D_3 code 0 Success. | h 15.1 | g [263] | warn: 
+sl/X2D_4 code 0 Success. | h 2.6 | g [48] | warn: 
+sl/X2D_5 code 0 Success. | h 6.9 | g [93] | warn: 
+sl/X2D_6 code 0 Success. | h 10.4 | g [151] | warn: 
+sl/X2D_7 code 0 Success. | h 4.1 | g [62] | warn: 
+sl/X2D_8 code 0 Success. | h 4.2 | g [74] | warn: 
+sl/X2D_9 code 0 Success. | h 0.5 | g [4] | warn: 
+== X2D plate 1 ['Body']
+  outer wall x/y [35.7 41.1] [222.3 215.1] mesh [35.7 40.8] [222.3 215.2] top z 178.077 mesh 178.37 support mm 142383
+  sparse infill z 1.0 .. 174.28 | solid infill below 45: layers 55 of 281 | sparse mm below 44.9: 2002812
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 169790
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.15 n 29036
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 2 ['Head']
+  outer wall x/y [54.9 51.1] [203.1 204.8] mesh [54.7 51. ] [203.3 205. ] top z 107.675 mesh 107.82 support mm 109151
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 160616
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.2 n 33976
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+  outer wall x/y [25.9 40.8] [232.2 215.3] mesh [25.7 40.7] [232.3 215.3] top z 59.227 mesh 59.23 support mm 74970
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 32580
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.11 n 2676
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 28986
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 4009
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 56716
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.22 n 8689
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 57104
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.22 n 8494
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Arm_Left 10.6 mm2 @ 179,70,0.36 ; Arm_Left 3.5 mm2 @ 162,58,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== X2D plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [30.9 96.1] [227.  159.9] mesh [30.7 95.9] [227.3 160.1] top z 83.91 mesh 83.91 support mm 1374
+   Arm_Biscuit_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.08 n 382
+   Arm_Biscuit_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 365
+   Arm_Biscuit_3 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 367
+   Arm_Biscuit_4 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.1 n 355
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.44 n 12158
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.45 n 12186
+   Key_Nose_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 60
+   Key_Nose_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 81
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 5898
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 35036
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.77 n 14944
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [41.8 79.3] [216.2 176.7] mesh [41.6 79.1] [216.4 176.9] top z 87.597 mesh 87.6 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 151,100,4.88 ; Nose 27.0 mm2 @ 151,89,4.88 ; Ear_Left 26.2 mm2 @ 145,158,5.84 ; Ear_Right 18.2 mm2 @ 68,163,6.20 ; Ear_Right 3.1 mm2 @ 52,172,6.20
+   starts on support 0 | 
+== X2D plate 6 ['Hat']
+  outer wall x/y [65.3 63.5] [192.7 192.5] mesh [65.1 63.3] [192.9 192.7] top z 103.981 mesh 103.98 support mm 10889
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 94,169,5.12
+== X2D plate 7 ['Hat_Brim']
+  outer wall x/y [122.   60.8] [136.  195.2] mesh [121.7  60.6] [136.3 195.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== X2D plate 8 ['Hat_Band']
+  outer wall x/y [55.5 59.6] [202.5 196.4] mesh [55.5 59.5] [202.5 196.5] top z 41.01 mesh 41.01 support mm 20473
+   Hat_Band painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.89 n 110208
+   Hat_Band not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.27 n 68694
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Hat_Band 14.9 mm2 @ 175,173,0.36 ; Hat_Band 5.8 mm2 @ 175,167,0.36
+   starts on support 0 | 
+== X2D plate 9 ['Tongue']
+  outer wall x/y [114.9 119.5] [143.1 136.5] mesh [114.7 119.3] [143.3 136.7] top z 26.31 mesh 26.31 support mm 4361
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/P1S_1 code 0 Success. | h 19.2 | g [602] | warn: 
+sl/P1S_2 code 0 Success. | h 12.0 | g [324] | warn: 
+sl/P1S_3 code 0 Success. | h 10.1 | g [262] | warn: 
+sl/P1S_4 code 0 Success. | h 2.0 | g [48] | warn: 
+sl/P1S_5 code 0 Success. | h 4.8 | g [93] | warn: 
+sl/P1S_6 code 0 Success. | h 7.5 | g [151] | warn: 
+sl/P1S_7 code 0 Success. | h 3.0 | g [62] | warn: 
+sl/P1S_8 code 0 Success. | h 3.1 | g [74] | warn: 
+sl/P1S_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== P1S plate 1 ['Body']
+  outer wall x/y [35.7 39.1] [222.3 213.1] mesh [35.7 40.8] [222.3 215.2] top z 178.077 mesh 178.37 support mm 142383
+  sparse infill z 1.0 .. 174.28 | solid infill below 45: layers 55 of 281 | sparse mm below 44.9: 1925890
+   Body painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 101513
+   Body not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 12912
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 2 ['Head']
+  outer wall x/y [54.9 49. ] [203.1 202.8] mesh [54.7 51. ] [203.3 205. ] top z 107.675 mesh 107.82 support mm 109155
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 118338
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 16134
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Head 4.4 mm2 @ 132,146,19.88
+   starts on support 0 | 
+== P1S plate 3 ['Arm_Left', 'Arm_Right', 'Foot_Left', 'Foot_Right']
+  outer wall x/y [26.  38.7] [232.1 213.3] mesh [25.7 40.7] [232.3 215.3] top z 59.227 mesh 59.23 support mm 74970
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 24158
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.04 n 1099
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 20715
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.04 n 1871
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 36552
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.12 n 2839
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 34135
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 3629
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 4 | Arm_Left 30.1 mm2 @ 194,73,0.36 ; Arm_Right 29.8 mm2 @ 78,69,0.36 ; Arm_Left 4.1 mm2 @ 180,66,0.52 ; Arm_Left 3.5 mm2 @ 162,56,0.52
+   starts on support 1 | Arm_Left 61.2 mm2 @ 162,58,0.52
+== P1S plate 4 ['Arm_Biscuit_1', 'Arm_Biscuit_2', 'Arm_Biscuit_3', 'Arm_Biscuit_4', 'Eye_Left_Dome', 'Eye_Right_Dome', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [32.  94.1] [227.  157.9] mesh [30.7 95.9] [227.3 160.1] top z 83.91 mesh 83.91 support mm 1374
+   Arm_Biscuit_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 127
+   Arm_Biscuit_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 127
+   Arm_Biscuit_3 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 121
+   Arm_Biscuit_4 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 125
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 4528
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 4598
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 53
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.65 n 15482
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.08 n 1620
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [41.8 77.3] [216.2 174.6] mesh [41.6 79.1] [216.4 176.9] top z 87.597 mesh 87.6 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 5 | Nose 27.0 mm2 @ 151,100,4.88 ; Nose 27.0 mm2 @ 151,89,4.88 ; Ear_Left 26.2 mm2 @ 145,158,5.84 ; Ear_Right 18.2 mm2 @ 68,163,6.20 ; Ear_Right 3.1 mm2 @ 52,172,6.20
+   starts on support 0 | 
+== P1S plate 6 ['Hat']
+  outer wall x/y [65.3 61.5] [192.7 190.5] mesh [65.1 63.3] [192.9 192.7] top z 103.981 mesh 103.98 support mm 10889
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 94,169,5.12
+== P1S plate 7 ['Hat_Brim']
+  outer wall x/y [122.   58.8] [136.  193.2] mesh [121.7  60.6] [136.3 195.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== P1S plate 8 ['Hat_Band']
+  outer wall x/y [55.5 57.6] [202.5 194.5] mesh [55.5 59.5] [202.5 196.5] top z 41.01 mesh 41.01 support mm 20473
+   Hat_Band painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.66 n 53541
+   Hat_Band not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.22 n 25970
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 4 | Hat_Band 12.2 mm2 @ 179,169,0.36 ; Hat_Band 11.8 mm2 @ 175,167,0.36 ; Hat_Band 4.9 mm2 @ 189,159,0.36 ; Hat_Band 3.8 mm2 @ 71,90,0.36
+   starts on support 0 | 
+== P1S plate 9 ['Tongue']
+  outer wall x/y [114.9 117.5] [143.1 134.5] mesh [114.7 119.3] [143.3 136.7] top z 26.31 mesh 26.31 support mm 4361
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 

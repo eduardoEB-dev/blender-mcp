@@ -1,8 +1,157 @@
 # ChubbyBeagle candle holder - HANDOFF
 
-## RESUME HERE (2026-12-24, steps 16-18 in V2, user to look) - new chat starts here: state in 1, what is left in 4
+## RESUME HERE (2026-12-28, night): EARS + TONGUE + HAT PRINT WELL, HAT FITS, FLOOR LEVEL. NEXT = rebuild Release (ask user first; full jar tilt test not reported yet) -> read section 0 NOW. Sections 1-5 = V2 history + how to work
 
 Rules from user: step by step, NO Qwen on this project, preview + user approval after each step, then save to V2. Check whole head is good BEFORE moving to body.
+
+### 0. V3 SITTING (user chose 2026-12-25) - START HERE
+**RELEASE REBUILD 2026-12-30 - RESUME HERE (older START HERE below = history)**
+- [x] Tail tip fix (ball at the end gone), USER APPROVED: IN V3 (sha 33dc3f63b213...), only V6_Tail changed, last ~14 mm, plug + floor patch same. Old V3 = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-30_pre_tail_tip.blend`. `Scripts\tail_tip\1_fix.py`, picture `Renders\2026-12-30_release\Tail\01_tail_before_after.png`. New tail not printed yet.
+- [x] Tail.stl + X2D / P1S / A1 mini 3MFs rebuilt (24 other STLs byte-identical). X2D + P1S 18/18 plates sliced, 0 warnings, nothing starts in air (`Scripts\print_v3\slice_result_tail_tip.txt`); A1 mini plate 1 sliced OK.
+- [x] 13 new pictures (Christmas, user OK) in gimp-mcp `ChubbyBeagle\Release_Pictures`; old ones `Release_Pictures_Old_2026-12-30`.
+- [x] Description html (biscuits, candle cap) + manual docx + zip (16 pages) done. Old manual in `Instructions\Work\Old_2026-12-30`.
+- [x] Release 3MFs (X2D + P1S, 30.4 MB) in `STL\ChubbyBeagle\V3\Release\`, check PASS 0 WARN, run `V3\StepRuns\Release_v2` closed + logged. Old ones (jamming hat, do not publish): `V3\Old_2026-12-30_before_tail_tip\Release`.
+- [x] Etsy copies (16.8 MB, over-20-MB rule) in `Release\Etsy\`, plain .3mf, no zips (user). Slice results `Scripts\print_v3\slice_result_etsy.txt`.
+- [ ] USER: full jar tilt test, then publish. Etsy = 2 Etsy 3MFs + manual.
+- Full jar tilt test: user has not reported it.
+
+**NEW CHAT: START HERE (2026-12-28, night) - HAT FITS, V3 FINAL. NEXT = step 3 (rebuild Release), ask user first**
+- User: new hat goes on flawlessly. Pocket floor looked folded up at the back = only a filament change mid-print (user), no fault. Measured: floor level in V3 and in Hat.stl (< .01 deg), hat seat + base flat. NO hat change.
+- User puts the candle cap under the jar as a heat barrier: text added to `make_manual.py` (What You Need, Step 7, Candle safety). Manual NOT rebuilt yet (step 5). Say it in the listing description too (step 6).
+- V3 = `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V3.blend` (sha bb005bba...) = what the 3 print files in `STL\ChubbyBeagle\V3\` hold. Nothing open on my side.
+- User prints OK: trimmed ear (right 20 / left 15 deg; only the right one test printed), tongue with the 2 mm cut. Both KEEP.
+- Last test print done, hat fit confirmed by user.
+- [ ] 1. User dry-fits, no glue: ears in head, new band on new hat, hat + brim + band down on the head (must drop on without force), tongue in, arms with biscuits. Then full jar tilt test.
+- [ ] 2. Does not fit -> fix in V3 (checkpoint first), headless, `print_v3\run.sh`. Fits -> step 3, ask user first.
+- [ ] 3. Rebuild both Release 3MFs (X2D + P1S, never A1 mini) from V3: they still have the OLD jamming hat, old ears (8 mm brim, lean), old tongue, X2D bed 40. DO NOT PUBLISH before this.
+- [ ] 4. Etsy copies: `Scripts\print_v3\8_etsy.py` (< 20 MB each), slice again.
+- [ ] 5. Manual (`G:\gimp-mcp\Projects\SnoopyCandle\ChubbyBeagle\Instructions\Work\`): `make_blend.py` from the new V3, `make_manual.py`: drop the 2 hat band keys (table, Step 6, picture, '4 glue keys'), add 4 arm biscuits (Step 1), drop 'catches near the left ear'; keep the ears note (page 2). Redo renders, docx + zip.
+- [ ] 6. Release pictures: still show the old hole by the left ear, redo. Description check, then user publishes.
+- Log of 2026-12-28 follows, newest first.
+
+**TONGUE CUT 2 mm 2026-12-28 (USER PRINTED IT: WORKS): IN V3 (sha bb005bba...) + Tongue.stl + X2D/P1S/A1 mini 3MFs. KEEP.**
+- User: trimmed ear printed well (KEEP); 6 mm tongue printed well too but cut too much. Now 2 mm, direction (0,.8,.6), from the uncut tongue: base 29 mm2 (12 x 4), 24.5 mm tall, balance 1 mm inside, no supports, brim 8 prints. Sliced on all 3, 0 warnings, cut not visible in place.
+- Fallback = 6 mm version, printed OK: `STL\ChubbyBeagle\V3\Old_2026-12-28_tongue_cut_6mm\`, `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-28_tongue_cut_6mm.blend`. Picture `Renders\2026-12-28_ear-trim\03_*`.
+
+**TONGUE TRIM 6 mm 2026-12-28 (replaced by 2 mm above): IN V3 (sha 7ae4e895...) + Tongue.stl + X2D/P1S/A1 mini 3MFs. Printed OK, user: cut too much.**
+- Tongue came off its supports on the A1 mini (same file had printed fine before): stood on < 1 mm2 + tree supports, brim set but never printed.
+- Fix: 6 mm cut flat off the hidden back (direction 0,.85,.53), stands on it: 89 mm2, 20.5 mm tall, balance 3 mm inside, no supports, brim 8 (seen in gcode). Cut not visible in place; head + body unchanged. Only the tongue changed; its plate sliced on all 3, 0 warnings (`slice_result_tongue_trim.txt`).
+- `Scripts\tongue_trim\1_trim.py` (input = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-28_pre_tongue_trim.blend`, already has the ear trim), pose in `print_v3\4_build.py`. Old files `STL\ChubbyBeagle\V3\Old_2026-12-28_before_tongue_trim\`. Picture `Renders\2026-12-28_ear-trim\02_*`.
+
+**EAR TRIM 2026-12-28: IN V3 (sha 0b0998a2...) + Ear STLs + X2D/P1S/A1 mini 3MFs. USER PRINTED Ear_Right: WORKS, KEEP.** Right ear fell AGAIN even with the 15 mm brim. Cause = lean: balance point ended 9.9 mm (R) / 6.3 mm (L) outside the base.
+- Fix (user's idea): flat top of both ears cut at a slant, right 20 deg, left 15 deg (20 shows a little edge), ears now stand upright, balance 6.3 / 4.7 mm INSIDE the base at full height, no supports, brim 15 + bed 45 kept. Hat + head unchanged: old hats fit, small hidden gap in the hat pocket.
+- `Scripts\ear_trim\1_trim.py` (input = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-28_pre_ear_trim.blend`), bed directions in `print_v3\4_build.py`; right ear kept far left on plate 5. Only the 2 ears changed. Plate 5 sliced on all 3, 0 warnings, nothing starts in air (`slice_result_ear_trim.txt`). Old files `STL\ChubbyBeagle\V3\Old_2026-12-28_before_ear_trim\`. Picture `Renders\2026-12-28_ear-trim\01_*`.
+- Falls again -> print ears lying on the glue face (support, but 91 g / 6.6 h plate).
+
+**EAR BRIM 15 mm 2026-12-28: IN X2D, P1S, A1 mini 3MFs.** Right ear fell on the X2D during the whole-candle test print (ears stand on 436 / 493 mm2; right ear's weight ends ~9 mm past its base, was beyond the old 8 mm brim). Same right ear + settings had printed fine upright before; user: plate not washed in a while.
+- User: wider brim on both ears, NO support. Only the 2 brim numbers changed (8 -> 15; brim gap still .15). Plate 5 sliced on all 3 printers, 0 warnings. Old files `STL\ChubbyBeagle\V3\Old_2026-12-28_before_ear_brim\`. `4_build.py` + `7_a1mini.py` updated, so rebuilds keep it.
+- X2D bed 40 -> 45 C (Supertack, first + other layers, all 5 filaments; user OK), same as P1S / A1 mini. In the X2D 3MF + `4_build.py`.
+- Manual: note 'Printing the ears' (Supertack, wash plate, keep brim) added under Print Plates, docx + zip rebuilt. Rest of the manual still old (band keys, arm biscuits): redo with Release.
+- [x] User reprinted Ear_Right (trimmed version). Release + Etsy 3MFs still have the 8 mm ear brim AND the old hat: rebuild after the fit is OK.
+
+**HAT WALL 2026-12-27 + CUFF UNDERSIDE: USER APPROVED v2, IN V3 (sha 84d280e5...) + PRINT FILES**
+- V3 = preview v2, only `_TMP_Hat_GreenCurve` + `V5_HatCuff` changed. Old V3 = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-27_pre_hat_wall.blend`. Old hat/band STL + 3MFs = `STL\ChubbyBeagle\V3\Old_2026-12-27_before_hat_wall\`. All other STLs came out byte-identical.
+- X2D, P1S, A1 mini (all but the body; own testing only, never released) 3MFs rebuilt: 27/27 plates slice, 0 warnings, nothing starts in air (`Scripts\print_v3\slice_result_hat_wall.txt`).
+- [ ] User test prints the whole candle: P1S = body, hat, brim (29.6 h); A1 mini = head, black (23.7 h); X2D = feet + arms, small parts, band, tongue (22 h). New hat only with new band.
+- [ ] Fit OK -> Release, Etsy, manual, pictures (step 3 below). Release files still OLD: do not publish.
+
+**How it got there:**
+- User checked V3: band outside great; hat wall under it was messy (old glue-key patches both sides, ribs, ragged line under the fold). Rebuilt as ONE swept wall + clean foot; band inside cut again from the same wall (.2 even gap, was .12 to 1.5; false groove at az 180 gone). Only `_TMP_Hat_GreenCurve` + `V5_HatCuff` changed.
+- Preview: `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_hat_wall.blend`. Pictures `Renders\2026-12-27_hat-wall\`. Script `Scripts\hat_fit\fix\7_hat_wall.py` (input = V3 sha 444ffead).
+- Checks: both 1 shell, 0 nonmanifold; hat + band vs head + ears 0 blocked, ear pocket gap unchanged (.3); band slides on with 0 overlap (seated 1.3 mm3 at the top edge). Not sliced yet.
+- **v2 (user: hat wall 'looks great'; asked: remove brown strip under the cuff front right + the little step under the cuff):** plush underside now runs smoothly into ONE flat base (no step), lip goes on to the hat's front right corner (brown covered). Only `V5_HatCuff` changed vs the first preview, hat identical. **Use `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_hat_wall_v2.blend`**, picture `03_*`. Checks: 1 shell, 0 bad edges, 0 blocked, .2 off the left ear, slides on with 0 overlap. Not sliced.
+- [x] a. User approved preview v2 (2026-12-27).
+- [x] b. DONE: Copy V3 to `Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-27_pre_hat_wall.blend`, put preview in as V3, move old STL/3MF to `V3\Old_2026-12-27_before_hat_wall\`, run `print_v3\run.sh`. Hat AND band 3MFs of today (band rebuild) are then old: new hat goes only with new band.
+- Left: tiny facets where the band's flat base ends by the left ear and front right, seen only from below.
+- Then steps 2-3 below. Step 1 below = answered by this.
+
+**BEFORE THAT (2026-12-27)**
+- Blend to verify: `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V3.blend` (sha 444ffead...). Look at `V5_HatCuff` (band) by the left ear from below, and its inside alone (hide the hat). User has NOT approved the rebuilt band yet.
+- [ ] 1. User verifies the band in the blend. Not OK -> change `Scripts\hat_fit\fix\6_band_rebuild.py`, run on the pre_band_rebuild checkpoint, look with `look_real.py` (saved file, own shading, close up), fit with `3_check.py` + `4_overlap.py`, then `print_v3\run.sh` (~25 min).
+- [ ] 2. User prints hat (plate 6) + band (plate 8) from the V3 3MFs. A hat from the ear lip 3MF (earlier 12-27) is the same hat; a band from it is the old messy one.
+- [ ] 3. Fit OK -> rebuild Release, Etsy (`8_etsy.py`), A1 mini (`7_a1mini.py`), manual (`make_blend.py`, `make_manual.py`: no band keys, add arm biscuits), release pictures. All still OLD: do not publish.
+- Known, left as is: ~.2 mm brown line head/band just behind the left ear (fit gap; closing it = head change); small step in the head rim there and at the back right; slightly uneven inner top edge of the band, hidden against the hat; hat wall outside still ridged, hidden under the band.
+- Nothing committed to git this chat. Blender MCP was not loaded: work was headless on copies, V3 swapped on disk while Blender was closed.
+
+**HAT BAND REBUILT CLEAN 2026-12-27 (after the ear lip fix, user: jagged, messy): IN V3 (sha 444ffead...) + Hat_Band.stl + X2D/P1S 3MFs. NEXT = USER REPRINTS hat + band, then Release + Etsy + A1 mini + manual + pictures.** 9/9 plates slice on both, 0 warnings, nothing starts in air (`Scripts\print_v3\slice_result_band_rebuild.txt`). Old files `STL\ChubbyBeagle\V3\Old_2026-12-27_before_band_rebuild\`.
+- Only `V5_HatCuff` changed: V2 plush skin + one swept core (fill, wedge, flat base, lip) - one smooth hat clearance (.12). Script `Scripts\hat_fit\fix\6_band_rebuild.py`, input = `Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-27_pre_band_rebuild.blend`.
+- 1 shell, 0 nonmanifold, band/hat overlap 27 -> 6 mm3, drops straight down 0 blocked. Left: ~.2 mm brown seam line head/band just behind the left ear (fit gap).
+- Lesson: check pictures must come from the saved .blend with its own shading (`look_real.py`), never from exported triangles. Picture `Renders\2026-12-27_ear-lip\02_*`.
+
+**EAR LIP FIX 2026-12-27 (after the hat fit fix): IN V3 (sha 037e8966...) + Hat.stl, Hat_Band.stl + X2D/P1S 3MFs. NEXT = USER REPRINTS (hat + band changed since the hat fit files), then Release + Etsy + A1 mini + manual + pictures.** 9/9 plates slice on both, 0 warnings, nothing starts in air (`Scripts\print_v3\slice_result_ear_lip.txt`). Old files `STL\ChubbyBeagle\V3\Old_2026-12-27_before_ear_lip\`. `4b_stl_clean.py` fixed: splits elsewhere when two midpoints weld.
+- User saw a hole by the left ear + brown in the beige band. Causes: hat wall came down flush with the band base behind the ear (ragged end of the 1.1 mm trim); band lip rose early over the ear = recess with brown wall.
+- Fix: hat underside 1 mm up beside the ear, band lip runs in one piece under it, .2 off the ear, to the hat's front corner. Only hat + band changed. 1 shell, 0 nonmanifold; drops straight down, 0 blocked by hat/band. Script `Scripts\hat_fit\fix\5_ear_lip.py` (input = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-27_pre_ear_lip.blend`). Picture `Renders\2026-12-27_ear-lip\01_before_left_after_right.png`.
+- Release pictures (gimp-mcp) still show the old hole: redo with Release.
+
+**HAT FIT FIX 2026-12-27: IN V3 + STLs + X2D/P1S 3MFs. NEXT = USER REPRINTS, then Release + Etsy + A1 mini + manual + pictures check. DO NOT PUBLISH the files in `V3\Release\` (+ `Etsy\`): still the OLD hat that jams.**
+- User printed the old V3: hat needed full body weight, notches/gaps under the band (photos `Issues\images\HatIssues`), hat now glued on, will be sold discounted. User asked: fix in V3 directly, drop band tabs, biscuits for the arms.
+- Causes: left ear tab 0.00 mm gap in its hat pocket; hat lip hooked 5.5 mm deep under the head's thin wall by the left ear (up to 1.5 mm sideways); diagonal hat/head step only .1; notches + steps were shapes in the band's underside. The "up to 1 mm catch" note of 12-26 below is WRONG.
+- Fix: left ear tab slimmer (.3 a side + top, chamfered); hat .2 clear of the head, nothing under the hook; band keys 14/15 deleted, slots filled; band ring now follows the head rim all round the back (.2), head rim top follows the band's flat base (.2 below). Right ear slot unchanged (.15, fits well). Brim on the head's flat top = the seat (gap 0).
+- Arms: 2 biscuits each (V6_BiscuitL1/L2/R1/R2, all the same 10 x 5 x 20, crush ribs .05 a side, slots 10.4 deep), arms + body have the slots; L / R spacing differs.
+- Checks: hat+brim+band straight down over head+ears: 0 blocking (brim touches the right ear slot mouth by ~.4 mm3). 1 shell, 0 nonmanifold. 9/9 plates on X2D + P1S, 0 warnings, nothing starts in air (`Scripts\print_v3\slice_result_hat_fit.txt`). X2D 94 h, P1S 62 h.
+- Left: ~4 mm brown (hat) spot between band and head just behind the left ear, flush, no gap. Band walls vs hat still 0 gap over the back half (user: fits with light pressure, leave).
+- Old V3 = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-27_pre_hat_fit.blend` (sha 452c6d38...), new sha 4bb20047.... Old print files = `STL\ChubbyBeagle\V3\Old_2026-12-27_before_hat_fit\` (incl. the A1 mini file; `7_a1mini.py` updated, not rerun).
+- Scripts `Scripts\hat_fit\fix\` (input = the OLD V3 checkpoint: 0_export, 0b_radius_maps, 1_prep, 2_fix, then 3_check, 4_overlap). Pictures `Renders\2026-12-27_hat-fit\`.
+- Manual to change: `make_manual.py` + `make_blend.py` use KeyBand1/2 (deleted): drop "Glue keys" for the band, add arm biscuits, drop the "catches near the left ear" line.
+
+**NOW (2026-12-26)**
+- **MANUAL + ETSY FILES DONE 2026-12-26 (evening). User: test print went well; A1 mini file = own testing only, never released.**
+  - Manual (same style as the first beagle's): `G:\gimp-mcp\Projects\SnoopyCandle\ChubbyBeagle\Instructions\Chubby Beagle Candle Holder - Assembly Instructions.docx` + `.zip`, 17 pages. Edit `Work\make_manual.py` there -> run it -> `run_manual.py`. Renders use `Work\ChubbyBeagle_manual.blend` (copy of V3, clean names + jar), rebuilt by `Work\make_blend.py`; redo after any shape change.
+  - Etsy copies 17.1 MB each: `STL\ChubbyBeagle\V3\Release\Etsy\` (.3mf + .zip, X2D + P1S), from `Scripts\print_v3\8_etsy.py`: same triangles + paint, coordinates rounded to .01 mm. 9/9 plates slice on both, 0 warnings (`slice_result_etsy.txt`). Rerun after any Release rebuild.
+  - Order checked on the model: ears BEFORE hat (hat, band, brim block them after); eye black part first, white pieces from the front; hat goes straight down, up to 1 mm catch on the head's hidden corner by the left ear (~419,-33,266). Candle pocket 106 mm, 26-33 mm deep, floor z 285.6.
+  - NEXT = user reads the manual, confirms hat goes on over glued ears + full jar tilt test, then publish.
+- **SHORT NOSE + ARMS FLAT + HAT SEAMS 2026-12-26: DONE: IN V3 + ALL 3 V3 3MFs + STLs + BOTH RELEASE 3MFs.** User printed head + nose, nose was too long; user approved shape + width.
+  - Nose: 20.7 -> 10.6 mm, round oval dome, snout socket part + key pockets unchanged (printed heads / keys still fit). V3 sha256 452c6d38..., only the nose object changed; old V3 = `Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-26_pre_short_nose.blend`. `Scripts\nose_short\` (shape.py = numbers; 3_save refuses a nose that is already short).
+  - Arms: flat on the glue face again (user), byte-identical to the STLs before the standing pose. Ears stay standing.
+  - Hat seams (user: under the brim / under the hat): painted per layer by `Scripts\print_v3\3b_seam.py` (hidden joint > candle pocket wall > underside > least visible). Seams on visible surfaces, X2D gcode: hat 801 -> 86 of ~1140, brim 776 -> 7 of 780, band 237 -> 23 of 267. The rest = layers with no hidden spot (top folds, brim tip). Pictures `Renders\2026-12-26_nose-short\02_*, 03_*`.
+  - 15 changed plates slice with 0 warnings, nothing starts in air (`Scripts\print_v3\slice_result_short_nose.txt`). X2D feet + arms 14.9 h, P1S 9.9 h, A1 mini arms 5.0 h. Old files: `STL\ChubbyBeagle\V3\Old_2026-12-26_before_short_nose\`.
+  - PICTURES + RELEASE DONE 2026-12-26: 13 new pictures (short nose, fuzzy hat band; user approved the test sheets) in `G:\gimp-mcp\Projects\SnoopyCandle\ChubbyBeagle\Release_Pictures`, old ones in `...\Release_Pictures_Old_2026-12-26_long_nose`; sources `Renders\2026-12-26_nose-short\Beagle` + `\Candle`. (`ChubbyBeagle\Drafts` + `Candle\Drafts` in gimp-mcp still = long nose.) Both Release 3MFs rebuilt, DISCREPANCIES none, check PASS 0 WARN, 5 changed plates each sliced from the Release files, 0 warnings.
+  - NEXT = user prints nose + rest; dry-fit band on hat before gluing; full jar tilt test; publish; Etsy copy < 20 MB if wanted.
+- **HAT BACK CUT + FLAT BAND BASE: APPROVED, SAVED IN V3 2026-12-26** (sha256 f242f2ed7d1e4111...; only `_TMP_Hat_GreenCurve` + `V5_HatCuff` changed; old V3 = `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\Checkpoints\ChubbyBeagleCandle_V3_ckpt_2026-12-26_pre_hat_back_cut.blend`).
+  - Hat: 45 deg cut low on the back (azimuth 123.5), prints on it, 104 mm tall. Band: has the cut-off wedge (0.2 mm glue gap) + strip under its inner edge, one flat base. Band outside not changed, so the release pictures still fit.
+  - V3 fit faults fixed: hat lip up to 2 mm hooked under the band by the left ear, trimmed (.1 mm gap at both arm ends); key 15 slot was closed at the bottom, opened; band hollowed ~1 mm inside at the ear corner (azimuth 208-219) to keep the hat's pocket wall. Model check: band + both keys slide up from below, overlap < 1 mm3. ASSEMBLY ORDER: keys into band, band up onto hat from below, then head.
+  - Watch when printing: hat's weight sits ~8 mm outside its base, keep the 8 mm brim. Band: slicer still gives a small overhang warning (spots .3 mm off the plate, underside).
+  - Mesh lessons: pieces that end on the same plane fold (overshoot, ONE cut last); check the exported triangles (`dup` test), not only n-gons / closed mesh; render the saved file with its own shading.
+  - Scripts `Scripts\hat_back_cut\1_cut.py` (input = the OLD V3 checkpoint, never the new V3); `print_v3\1_reduce.py` + `4_build.py` updated (new poses, hat reduction up to .1 mm). Pictures `Renders\2026-12-25_hat-back-cut\`.
+  - `Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_hat_back_cut*.blend` (3 files) superseded, user can delete.
+  - PRINT FILES: **DONE 2026-12-26.** New `Hat.stl` + `Hat_Band.stl` (other 21 STLs identical), both 3MFs and both Release copies in `G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\ChubbyBeagle\V3\` (+ `Release\`); old ones in `V3\Old_2026-12-25_before_hat_cut\`. All 9 plates slice on both, hat 0 warnings, band 1 small overhang warning. Release step PASS 0 WARN, DISCREPANCIES none, log row added; hat + band plates also sliced from the Release files. Totals now X2D 94 h, P1S 62 h, 1.6 kg. NEXT = user opens the 3MF, prints; dry-fit band (with its 2 keys) on the hat BEFORE gluing the head; full jar tilt test; publish; Etsy copy < 20 MB if wanted.
+- **STANDING EARS + ARMS, FUZZY HAT CUFF 2026-12-26 (user asked): IN all 3 V3 3MFs, both Release 3MFs, 4 STLs.** Replaced files in `STL\ChubbyBeagle\V3\Old_2026-12-26_before_standing_ears_arms\`. Shapes not changed, only print pose: old and new prints fit together. V3 blend not touched.
+  - Ears: upside down on their flat top (like `STL\SnoopyCandleHolder_X2D_optimized.3mf`), no supports, brim 8; ledge ~19 mm2 at 6 mm height bridges. Arms: raised ~35 deg, leaning on tree supports on the hidden glue face (support angle 45), brim 8; fully upright = ~2 mm2 base + 110 mm tall, not used. Near-flat top skin (fuzzy does not work there) down ~70%.
+  - Hat band (cuff) painted fuzzy outside, joints smooth, layer .16 (was .12). Overhang warning gone.
+  - Changed plates sliced on all 3 printers + from the Release files: 0 warnings, nothing starts in air. X2D: feet+arms 16.6 h, black 7.1, band 4.2; P1S 11.3 / 4.9 / 3.1; A1 mini arms 7.1, black 6.9, band 4.1. `Scripts\print_v3\slice_result_standing.txt`; 3_fuzzy.py, 4_build.py, 7_a1mini.py updated. Numbers in older lines below = old poses.
+- **A1 MINI TEST-PRINT FILE 2026-12-26 (user asked; fit tests only, not for release):** `G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\ChubbyBeagle\V3\ChubbyBeagleCandleHolder_V3_A1mini_no_body.3mf`. All parts except Body (does not fit 180 mm). Same meshes / paint / part settings as the P1S 3MF; brims 8, Supertack. Plates: 1 keys + peg + tail + eye domes 2.6 h, 2 hat band 5.1, 3 hat 10.4, 4 hat brim 4.4, 5 black 6.3, 6 tongue .6, 7 feet 8.7, 8 arms 5.0, 9 head 16.9 (60 h, 1.0 kg). 9/9 slice, nothing starts in air, only the known hat band overhang warning. Script `Scripts\print_v3\7_a1mini.py` (reads the P1S 3MF: rerun after any rebuild), result `slice_result_a1mini.txt`. Fit test 1 = plates 1 + 2 + 3 (keys into band, band up onto hat).
+- (older, 2026-12-25; hash + hat/band numbers below are from before the hat cut) V3 approved + SAVED: `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V3.blend` (byte-identical to the step 4 preview, sha256 003488235f382003...). V2 untouched. User is rendering from V3 for release prep in another area: do NOT write to V3 while they have it open; export headless (read only).
+- User's print decisions: STL of every part AND 3MF, one 3MF for X2D and one for P1S (no A1 mini). Fuzzy skin on ALL white skin (V5_Head, V5_Body, V5_PlushArmL/R, V6_FootL/R, V6_Tail); glue faces, sockets, neck cut, floor faces + ~1.2 mm border round joints smooth; eyes, nose, tongue, ears, hat, brim, cuff smooth. Body infill (user changed 2026-12-25, solid bottom DROPPED): bottom 45 mm 15%, above 10%; all other parts 15%. Supertack plate on BOTH printers, never Textured PEI. Tip estimate ~21 deg with 850 g jar.
+- STL + 3MF DONE 2026-12-25, all in `G:\Blender\blender-mcp\Projects\SnoopyCandle\STL\ChubbyBeagle\V3\`: 23 STLs (print pose) + `ChubbyBeagleCandleHolder_V3_X2D.3mf` + `ChubbyBeagleCandleHolder_V3_P1S.3mf`. V3 blend not written (hash same).
+  - Meshes = reduced copies of V3 (max .048 mm off, hat; others <= .035), 0 open / bad edges. STL and 3MF = same shapes.
+  - Plates: 1 body, 2 head, 3 feet + arms, 4 tail + neck peg + eye domes + 4 keys, 5 black ears/nose/eyes, 6 hat, 7 brim (standing on flat back), 8 hat band, 9 tongue. One colour per plate. V5_GlueKey12-15 ARE needed (nose x2, hat band x2; their pockets exist).
+  - Settings: 4 walls, 15% gyroid, .16 white skin parts / .12 smooth parts, tree supports, fuzzy .2 / .6 painted. Body = 10% + modifier 'Bottom 45 mm 15% infill'. X2D aux fan off. Supertack on both (P1S bed 45 C). Printer data from `Workflows\3MF_Print_Optimize\templates` (read only; its step runner / check_3mf NOT run).
+  - Checked in Bambu CLI 02.09.02.65: 9/9 plates slice on both. Gcode read back: body infill 15% / 10% as set, fuzzy only on painted skin, nothing starts in air. Warnings: Hat (3 spots) + Hat_Band (1) 'overhang could not get support' = undersides .1-.5 mm off the plate, hidden faces, may sag that much.
+  - Time / weight: X2D 95 h, P1S 63 h, ~1.6 kg total, white 1.22 kg. Body 597 g (X2D 31 h, P1S 19 h).
+  - Scripts `Scripts\print_v3\` (run.sh = whole chain, slice_result.txt), fuzzy map pictures `Renders\2026-12-25_print-v3\`.
+- RELEASED 2026-12-25 (3MF_Release runner, user chose title): `STL\ChubbyBeagle\V3\Release\Chubby Beagle Candle Holder X2D.3mf` + `... P1S.3mf`, 13 pictures (7 with candle, 6 without; `G:\gimp-mcp\Projects\SnoopyCandle\ChubbyBeagle\Release_Pictures`), description `G:\gimp-mcp\Projects\SnoopyCandle\ChubbyBeagle\Release\chubby_beagle_candle_holder.html`. DISCREPANCIES none, check_3mf PASS 0 WARN. X2D side fan was still on (optional_cooling_fan_speed), fixed in 4_build.py + re-sliced. Print Optimize NOT run (would undo Supertack P1S, 10% top, .16 layers); support top gap .275 confirmed. 30 MB each = over Etsy's 20 MB: Etsy copy not made. Publish only after the full jar tilt test.
+- NEXT: user opens both 3MFs in Bambu Studio, prints. Glue feet + tail well; real tilt test with a full jar before release.
+- Previews step1-3 + step2_colors in `Blender\Previews\` are superseded (user can delete). Rebuild data: `Scripts\sitting_v3\data\`.
+
+**History**
+- V3 = V2 head-to-torso work + new SITTING lower half modelled on the user's Tripo GLB `G:\Blender\blender-mcp\Projects\SnoopyCandle\GLB\Sitting\sitting_chubby_beagle.glb` (1 closed shell, 1.25M verts, height 1.0, Z up). Take only its bottom half. Never touch V2 (sha256 9263a7c2...ecc0).
+- GLB notes: lower body is turned relative to the head (straighten); spot on the back is raised relief (leave out). Renders `Renders\2026-12-25_sitting-v3\`.
+- No base. Section 4 item 0 is decided: sitting.
+- STEP 1 ROUGH PREVIEW built 2026-12-25, WAITING FOR USER on the look: `Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_step1_sitting.blend`, render `03_v3_step1_sitting.png`. V2 frame kept; floor z = 32.92 (not 0). V5_Body above z 79 = V2 point for point; below = V2 outline x GLB profile (288 mm per GLB unit), V2 slope carried over so no crease. V6_FootL/R = GLB foot + mirror, splay 8 deg. V5_PlushFeet + 4 biscuits removed. Left ear switched on (hidden in V2). Height 318 -> 286 mm.
+- Scripts `Scripts\sitting_v3\`: dump, prof, foot_ray (Blender), foot_shape (venv), build (Blender on V2 -> out), ear_on, look3, tip3; work folder needs their npz.
+- Tip estimate (4 walls, 15% infill, 850 g jar 90 mm): 19 deg; bottom 45 mm solid (+~660 g) = 23. The older "sitting ~26" was too hopeful.
+- STEP 2 PREVIEW 2026-12-25, WAITING FOR USER: `Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_step2_back_tail.blend`, renders `04_*`, `05_side_before_now.png`. User asked (green line on a side view): rounder back + tail lower as a support like `STL\Body.stl`. `Scripts\sitting_v3\back_tail.py`: back pushed out up to 11.6 mm, fades to 0 at the neck and before the arms (arm contact untouched); new V6_Tail droops to the floor (flat patch ~25 x 13 mm), tip 139. Replaces V5_PlushTail. Body + tail 0 nonmanifold. Tip estimate, 850 g jar: 19 -> 21.5 deg (weakest now sideways), 45 mm solid bottom ~26. Rounder back does most of it; tail only helps straight back and must be glued well.
+- Use step 2, not step 1: the step 1 file has 70 doubled edges at the arm pockets (build.py fixed since; go2.sh = rebuild + checks + renders, input s1.blend = build.py on V2 + ear_on.py).
+- User 2026-12-25: back + tail KEEP; sole grooves KEEP, printed BLACK; feet glued on separately. Wants the A1 mini answer BEFORE any foot cutting.
+- A1 MINI (180 x 180 x 180) size check (`fit.py`, `ext.py`, sizes only, nothing sliced): all parts fit except V5_Body = 181.8 x 181.8 x 178.4 turned 45 deg (1.8 mm over; foot sockets do not help; tilting 12 deg = 179.9, no margin). Trimming 3 mm all round low down (0 at hands/neck) -> 175.9 x 175.9 x 178.4. ASKED user: trim 3 mm or X2D for the body; nothing changed yet.
+- User 2026-12-25: A1 mini DROPPED (no trim). Print on X2D / P1S. Feet come off and glue in like the arms.
+- STEP 3 PREVIEW 2026-12-25, WAITING FOR USER: `Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_step3_joints.blend` (coloured; use this one). Renders `07_step3_colors.png`, `08_step3_joints_apart.png`. Scripts `Scripts\sitting_v3\step3\` (groove_clean -> run.sh = build, ear_on, back_tail, plan, joint, colors3; work folder needs foot_s.npz, prof.npz).
+  - Feet: flat glue back (~2400 mm2 each), sockets in V5_Body .15 mm side gap, .3 mm floor; moved 1.7 mm outward each so they no longer touch. Tail: 22 mm plug with a flat on top (goes in one way only).
+  - Grooves: GLB ones were ragged -> filled and recut on the same lines, 2.2 mm wide, 2 mm deep, faces have material 'Black'. Printed sole up, black spans ~10 mm of height.
+  - Checks: body, feet, tail 0 nonmanifold, body 1 piece; overlaps body/feet/tail/arms 0, head .13 mm3; feet + tail slide in straight, 0 collision. NOT sliced yet.
+- User 2026-12-25 changed mind: NO sole grooves; TOES like `STL\Body.stl` but wider. Fuzzy skin on ALL white skin parts. Wants STL AND 3MF.
+- STEP 4 PREVIEW 2026-12-25, WAITING FOR USER: `Blender\Previews\ChubbyBeagleCandle_V3_PREVIEW_step4_toes.blend` (use this one, replaces step 3). Renders 09, 10 (apart), 11 (gray). Smooth sole, 3 toes / 2 creases 5.6 mm deep, fuller top; creases run back to the glue face so the foot still slides in. Feet all white now. Scripts `Scripts\sitting_v3\step4\` (foot_fill -> foot_toes -> run4.sh, rest from step3). Checks as step 3: 0 nonmanifold, 0 overlap, 0 slide collision. NOT sliced.
+- Step 4 APPROVED by user, saved as V3.
 
 ### 1. State
 - Step 8 SAVED to V2 (hash checked, 28 objects). Backup of steps 1-7: `ChubbyBeagleCandle_V2_ckpt_2026-12-24_pre_step8.blend`.
@@ -27,12 +176,12 @@ Rules from user: step by step, NO Qwen on this project, preview + user approval 
 
 - 2026-12-24 project renamed to ChubbyBeagle (file names, text, scripts, names inside V2; shapes hash-checked identical). Older previews/checkpoints were only renamed on disk: inside them the original mesh still has its previous object name, so a script run on an OLD blend that looks for `ChubbyBeagle_FULL_ORIGINAL_Scaled` needs that object renamed first. Undo data: `G:\Blender\chubbybeagle_rename_undo\`.
 
-### 2. Files (all in `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\`)
+### 2. Files (`G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\`)
+Tidied 2026-12-25: all `*_PREVIEW_*` now in `Blender\Previews\`, all `*_ckpt_*` in `Blender\Checkpoints\`; only V2 + its .blend1 in the root. New previews go straight into `Previews\`. Sent to Recycle Bin: step10, step15, step16, step17_WIP previews (rejected/replaced), 4 preview .blend1, ckpts pre_step9-10 / pre_step10e / pre_step11 (same as previews step8 / 10d / 10e, only ~60 bytes differ).
 | File | State |
 |---|---|
 | `ChubbyBeagleCandle_V2.blend` | steps 1-18 (16-18 saved, user to look) |
 | `ChubbyBeagleCandle_V2_PREVIEW_step9_head_fixes.blend` | step 9, fixes 1-3 approved |
-| `ChubbyBeagleCandle_V2_PREVIEW_step10_brim_corner.blend` | REJECTED (brim back not flat); user re-saved it with brim moved aside + bad faces selected |
 | `ChubbyBeagleCandle_V2_PREVIEW_step10b_flat_brim_back.blend` | step 10 + flat brim back |
 | `ChubbyBeagleCandle_V2_PREVIEW_step10c_hat_crease.blend` | 10b + clean hat crease (user liked it) |
 | `ChubbyBeagleCandle_V2_PREVIEW_step10d_hat_slot.blend` | 10c + clean slot behind the brim (approved, in V2) |
@@ -41,10 +190,7 @@ Rules from user: step by step, NO Qwen on this project, preview + user approval 
 | `ChubbyBeagleCandle_V2_PREVIEW_step12_feet_ear.blend` | feet/belly/ear lip (approved, in V2) |
 | `ChubbyBeagleCandle_V2_PREVIEW_step13_tail.blend` | smooth tail (approved, in V2) |
 | `ChubbyBeagleCandle_V2_PREVIEW_step14_neck_peg.blend` | neck peg (approved, in V2) |
-| `ChubbyBeagleCandle_V2_PREVIEW_step15_pointed_tail.blend` | first pointed tail, replaced by 15b (user saved a selection in it) |
 | `ChubbyBeagleCandle_V2_PREVIEW_step15b_soft_tail.blend` | backup of V2 steps 1-15 |
-| `ChubbyBeagleCandle_V2_PREVIEW_step16_arm_pockets.blend` | old, superseded by V2 |
-| `ChubbyBeagleCandle_V2_PREVIEW_step17_feet_WIP.blend` | old, superseded by V2 |
 
 ### 1b. User feedback on step 10
 - User: brim back must be FLAT (prints with that face on the plate); step 10 broke it (new tip 5.1 mm behind the plane + strip 0.1-0.5 mm proud).
@@ -76,7 +222,8 @@ Render: `Renders\2026-12-23_tongue-corner\step9_head_fixes\`
 Checks on step 9 file: head, body, brim, hat each 1 shell, 0 nonmanifold; no part pair overlaps > 1.2 mm3 except cuff/hat 5.0 (old, contact skin). Slicer check: NOT done on anything.
 
 ### 4. Next
-1. V2 = steps 1-18, fingers approved. User does the color renders themselves.
+0. DECIDE FIRST (2026-12-25): tip-over risk. Estimates (`Scripts\stability\` 1_dump -> 2_tip; 4 walls + 15% infill, 850 g jar 90 mm tall, both assumed): standing now = tips at ~9 deg, backwards (feet end only 35 mm behind the weight); ASTM F2601 holder test = 10 deg. Solid infill ~13 deg. Oval base 190x170x12 centred on (460,-5), not on the feet = ~23 deg. Sitting (rough shape) ~26 deg, 60 mm shorter. Claude recommends the base; user has NOT chosen, nothing built. Color renders exist: `G:\gimp-mcp\Projects\SnoopyCandle\ChubbyBeagle\Candle\` (would need redo after either change).
+1. V2 = steps 1-18, fingers approved. Color renders done.
 2. Next chat = STL + 3MF: ask user STL, 3MF or both; fuzzy skin on the white outer surfaces (eyes, nose, tongue, ears, hat + joint/glue faces smooth, small smooth border). ASK: all white parts or only the torso. Old settings/mask method: `Scripts\build_chubbybeagle_print.py`, `Scripts\prepare_chubbybeagle_fuzzy.py` (old V4 part names, rework for V2).
 3. Slicer check of every part before handing over. Tongue has no glue clearance.
 

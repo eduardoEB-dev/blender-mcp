@@ -1,0 +1,18 @@
+sl/X2D_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== X2D plate 9 ['Tongue']
+  outer wall x/y [114.9 120.2] [143.1 135.8] mesh [114.7 120. ] [143.3 136. ] top z 24.549 mesh 24.55 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/P1S_9 code 0 Success. | h 0.4 | g [4] | warn: 
+== P1S plate 9 ['Tongue']
+  outer wall x/y [114.9 118.2] [143.1 133.8] mesh [114.7 120. ] [143.3 136. ] top z 24.549 mesh 24.55 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+sl/A1mini_no_body_6 code 0 Success. | h 0.5 | g [4] | warn: 
+== A1mini_no_body plate 6 ['Tongue']
+  outer wall x/y [75.9 82.2] [104.1  97.8] mesh [75.7 82. ] [104.3  98. ] top z 24.549 mesh 24.55 support mm 0
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 

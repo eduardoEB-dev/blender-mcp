@@ -1,0 +1,86 @@
+sl/A1mini_no_body_1 code 0 Success. | h 2.6 | g [43] | warn: 
+sl/A1mini_no_body_2 code 0 Success. | h 5.1 | g [73] | warn: Unsupported overhangs were detected.
+Model "Hat_Band" has 2 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object.
+sl/A1mini_no_body_3 code 0 Success. | h 10.4 | g [151] | warn: 
+sl/A1mini_no_body_4 code 0 Success. | h 4.4 | g [62] | warn: 
+sl/A1mini_no_body_5 code 0 Success. | h 6.3 | g [91] | warn: 
+sl/A1mini_no_body_6 code 0 Success. | h 0.6 | g [4] | warn: 
+sl/A1mini_no_body_7 code 0 Success. | h 8.7 | g [171] | warn: 
+sl/A1mini_no_body_8 code 0 Success. | h 5.0 | g [89] | warn: 
+sl/A1mini_no_body_9 code 0 Success. | h 16.9 | g [324] | warn: 
+== A1mini_no_body plate 1 ['Eye_Left_Dome', 'Eye_Right_Dome', 'Key_HatBand_1', 'Key_HatBand_2', 'Key_Nose_1', 'Key_Nose_2', 'Neck_Peg', 'Tail']
+  outer wall x/y [25.6 53.4] [130.8 128.3] mesh [25.3 53.2] [131.  128.5] top z 83.91 mesh 83.91 support mm 1374
+  sparse infill z 0.8 .. 80.84 | solid infill below 45: layers 74 of 372 | sparse mm below 44.9: 211680
+   Eye_Left_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.09 n 5864
+   Eye_Right_Dome not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.08 n 5677
+   Key_Nose_1 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 60
+   Key_Nose_2 not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 81
+   Neck_Peg not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.0 n 256
+   Tail painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.68 n 30640
+   Tail not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.07 n 1954
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 2 ['Hat_Band']
+  outer wall x/y [16.7 21.7] [163.3 158.3] mesh [16.5 21.5] [163.5 158.5] top z 41.03 mesh 41.03 support mm 24993
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Hat_Band 22.9 mm2 @ 138,134,0.32
+   starts on support 0 | 
+== A1mini_no_body plate 3 ['Hat']
+  outer wall x/y [26.3 25.5] [153.7 154.5] mesh [26.1 25.3] [153.9 154.7] top z 103.98 mesh 103.98 support mm 13272
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 1 | Hat 1.0 mm2 @ 55,131,5.12
+== A1mini_no_body plate 4 ['Hat_Brim']
+  outer wall x/y [83.  22.8] [ 97.  157.2] mesh [82.7 22.6] [ 97.3 157.4] top z 93.033 mesh 93.03 support mm 2364
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 5 ['Ear_Left', 'Ear_Right', 'Eye_Left', 'Eye_Right', 'Nose']
+  outer wall x/y [18.3 23.9] [156.7 154.2] mesh [18.1 23.7] [157.  154.4] top z 38.995 mesh 38.99 support mm 26554
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 2 | Nose 27.0 mm2 @ 141,40,4.88 ; Nose 27.0 mm2 @ 141,51,4.88
+   starts on support 1 | Ear_Left 1.0 mm2 @ 29,122,11.12
+== A1mini_no_body plate 6 ['Tongue']
+  outer wall x/y [75.9 81.5] [104.1  98.5] mesh [75.7 81.3] [104.3  98.7] top z 26.31 mesh 26.31 support mm 4361
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 7 ['Foot_Left', 'Foot_Right']
+  outer wall x/y [10.2 10. ] [166.8 167.8] mesh [10. 10.] [167.  167.8] top z 59.227 mesh 59.23 support mm 4899
+   Foot_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 93304
+   Foot_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 5413
+   Foot_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.68 n 94065
+   Foot_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.06 n 5425
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+== A1mini_no_body plate 8 ['Arm_Left', 'Arm_Right']
+  outer wall x/y [10.1 10. ] [167.7 167.8] mesh [10. 10.] [167.8 167.8] top z 37.23 mesh 37.23 support mm 68673
+   Arm_Left painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.68 n 53572
+   Arm_Left not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.02 n 1591
+   Arm_Right painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 47703
+   Arm_Right not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.03 n 2622
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 1 | Arm_Left 28.3 mm2 @ 72,66,0.68
+   starts on support 1 | Arm_Left 62.0 mm2 @ 80,72,0.52
+== A1mini_no_body plate 9 ['Head']
+  outer wall x/y [15.9 13. ] [164.1 166.9] mesh [15.7 12.9] [164.3 167.1] top z 107.675 mesh 107.82 support mm 105493
+   Head painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.67 n 179233
+   Head not painted wall mm share in fuzzy-size steps (.2-.9 mm): 0.04 n 17487
+   STARTS IN AIR 0 | 
+   overhang >.4 mm, no support 0 | 
+   starts on support 0 | 
+usage: check_3mf.py [-h] [--src SRC] [--use {,functional,decorative}]
+                    [--slice]
+                    out
+
+positional arguments:
+  out
+
+options:
+  -h, --help            show this help message and exit
+  --src SRC
+  --use {,functional,decorative}
+  --slice               slice every plate in Bambu Studio and gate on its
+                        warnings (final file only)
