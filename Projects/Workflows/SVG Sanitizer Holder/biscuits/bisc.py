@@ -83,17 +83,17 @@ def rebuild(V,T,pins,slots,depth):
         a,b,c=[verts[i] for i in ids]
         if np.cross(b-a,c-a)[2]>0: ids=[ids[0],ids[2],ids[1]]   # bottom faces down
         tris.append(ids)
-    assert depth>CH
+    assert depth>=CH   # depth == CH: no straight walls = plain 90 deg V groove (vkeys)
     def ring(pts,z):
         ids=[]
         for q in pts: ids.append(len(verts)); verts.append(np.array([q[0],q[1],z]))
         return ids
     for (c,u,L),r in zip(slots,srings):
         r1=ring(rect(c,u,L),z0+CH)            # end of mouth chamfer
-        r2=ring(rect(c,u,L),z0+depth)         # top of straight walls
+        r2=ring(rect(c,u,L),z0+depth) if depth>CH else r1         # top of straight walls
         ra,rb=ring([c-u*L/2,c+u*L/2],z0+depth+ROOF)   # roof ridge ends (u-, u+)
         cen=np.array([c[0],c[1],z0+depth/2]); fs=[]
-        for lo,hi in ((r,r1),(r1,r2)):
+        for lo,hi in ((r,r1),(r1,r2)) if depth>CH else ((r,r1),):
             for m in range(4):
                 a,b=lo[m],lo[(m+1)%4]; a2,b2=hi[m],hi[(m+1)%4]; fs+=[[a,b,b2],[a,b2,a2]]
         # rect order: 0(u-,v-) 1(u+,v-) 2(u+,v+) 3(u-,v+); long sides 0-1 / 2-3 slope to the ridge
@@ -120,7 +120,19 @@ def biscuit_mesh(L,ox,oy):
     for m in range(n):
         k=(m+1)%n; t+=[[m,k,n+k],[m,n+k,n+m],[2*n,k,m],[2*n+1,n+m,n+k]]
     return v,np.array(t)
-def convert(V,T,depth,tag,L=26.0,lens=None):
+# V keys (user 2026-12-27): 2 x 2 mm square bar turned 45 deg, half in a 90 deg V in the casing, half in a V in the face. Alignment only, glue holds.
+VK_D, VK_S, VK_L = CH, 2.0, 5.0      # V = CH + ROOF = 1.6 deep, 3.2 wide; bar half diagonal 1.41
+def vkey_bars(lens,ox,oy):
+    """One bar per groove, no spares (user 2026-12-27). lens = bar lengths."""
+    vs,ts=[],[]; n=len(lens); xs=np.cumsum([0]+[(a+b)/2+5 for a,b in zip(lens,lens[1:])]); xs=xs-(xs[0]+xs[-1])/2
+    for k in range(n):
+        x,y=ox+xs[k],oy; h,w=lens[k]/2,VK_S/2
+        v=np.array([[x+a*h,y+b*w,z] for z in (0,VK_S) for a,b in ((-1,-1),(1,-1),(1,1),(-1,1))])
+        t=[[0,2,1],[0,3,2],[4,5,6],[4,6,7]]
+        for m in range(4): q=(m+1)%4; t+=[[m,q,4+q],[m,4+q,4+m]]
+        vs.append(v); ts.append(np.array(t)+8*k)
+    return np.vstack(vs),np.vstack(ts)
+def convert(V,T,depth,tag,L=26.0,lens=None,min_solid=MIN_SOLID):
     """Pins -> biscuit slots on one mesh (pin holes open on its bottom plane). lens = biscuit lengths (default 2 x L). Returns v,t,message."""
     lens=list(lens) if lens else [L,L]; z0,pins=pins_of(V,T)
     if len(pins)!=2*len(lens): raise SystemExit(f'FAIL {tag}: {len(pins)} pin holes found, need {2*len(lens)} for {len(lens)} biscuits (bigger --width-mm or --cap-inset)')
@@ -130,8 +142,8 @@ def convert(V,T,depth,tag,L=26.0,lens=None):
     for c,u,SL in sl:
         for s in np.linspace(-SL/2,SL/2,9):
             th=thick_up(V,T,*(c+s*u),z0)
-            if th<depth+ROOF+MIN_SOLID and not any(np.linalg.norm(c+s*u-p)<1.4 for p in pins):
-                raise SystemExit(f'FAIL {tag}: only {th:.2f} mm thick at {c+s*u} (need {depth+ROOF+MIN_SOLID:.1f})')
+            if th<depth+ROOF+min_solid-1e-3 and not any(np.linalg.norm(c+s*u-p)<1.4 for p in pins):
+                raise SystemExit(f'FAIL {tag}: only {th:.2f} mm thick at {c+s*u} (need {depth+ROOF+min_solid:.1f})')
     v,t=rebuild(V,T,pins,sl,depth)
     bad,dup,vol=check(v,t); vol0=check(V,T)[2]
     if bad or dup or vol<=0: raise SystemExit(f'FAIL {tag}: slot mesh not watertight (bad {bad}, dup {dup})')

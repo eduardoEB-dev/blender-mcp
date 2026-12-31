@@ -1,0 +1,820 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_ql0isd8g\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab A1",
+  "global": {
+    "precise_z_height": "1"
+  },
+  "objects": {
+    "1000": {
+      "name": "GB Black_mouth 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1001": {
+      "name": "GB Black_mouth 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1002": {
+      "name": "GB Black_mouth 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1003": {
+      "name": "GB Black_mouth 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1004": {
+      "name": "GB Black_mouth 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1005": {
+      "name": "GB Black_mouth 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1006": {
+      "name": "GB Black_mouth 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1007": {
+      "name": "GB Black_mouth 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1008": {
+      "name": "GB Black_mouth 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1009": {
+      "name": "GB Black_mouth 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1010": {
+      "name": "GB Black_mouth 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (17 mm2) / tall ratio 0.4",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1011": {
+      "name": "GB Black_eye_R 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1012": {
+      "name": "GB Black_eye_R 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1013": {
+      "name": "GB Black_eye_R 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1014": {
+      "name": "GB Black_eye_R 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1015": {
+      "name": "GB Black_eye_R 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1016": {
+      "name": "GB Black_eye_R 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1017": {
+      "name": "GB Black_eye_R 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1018": {
+      "name": "GB Black_eye_R 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1019": {
+      "name": "GB Black_eye_R 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1020": {
+      "name": "GB Black_eye_R 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1021": {
+      "name": "GB Black_eye_R 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1022": {
+      "name": "GB Black_eye_L 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1023": {
+      "name": "GB Black_eye_L 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1024": {
+      "name": "GB Black_eye_L 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1025": {
+      "name": "GB Black_eye_L 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1026": {
+      "name": "GB Black_eye_L 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1027": {
+      "name": "GB Black_eye_L 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1028": {
+      "name": "GB Black_eye_L 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1029": {
+      "name": "GB Black_eye_L 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1030": {
+      "name": "GB Black_eye_L 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1031": {
+      "name": "GB Black_eye_L 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1032": {
+      "name": "GB Black_eye_L 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (12 mm2) / tall ratio 0.7",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing"
+  ],
+  "ask": []
+}

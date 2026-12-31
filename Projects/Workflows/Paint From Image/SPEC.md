@@ -1,5 +1,7 @@
 # Paint From Image — build spec (Claude, 2026-12-07). Qwen builds it.
 
+> **Rule (all agents):** when asking the user to open, check or look at any file (3MF, render, image, folder), give its FULL absolute path (e.g. `G:\...\Name X2D.3mf`), never a bare file name. One full path per file.
+
 Goal: color a single 3D mesh (Tripo model) from its source image as Bambu Studio paint (per-triangle `paint_color` in the 3MF), sharp borders, X2D only. Auto pass + guided region-by-region fixes. New step-runner workflow (same card structure as `..\Reduce Num Of Vertices`).
 
 ## Test case (real)
@@ -37,7 +39,7 @@ Goal: color a single 3D mesh (Tripo model) from its source image as Bambu Studio
 
 ## Workflow (steps.json, copy step.py shim from ..\Reduce Num Of Vertices)
 prep → labels → ASK labels_preview OK → align → auto → preview → ASK (OK / guided) → region loop (`when: guided`: region → preview → ASK, repeat; `back` to region) → export → ASK user opens in Bambu → log.
-- log = a RUN step the runner does itself (hook `kind_log`): writes the Run log row in this folder's Project.md + one line in the project's Project.md, reads both back, prints `LOGGED Project.md` + `LOGGED run log`; gate must have both. Never a `note` step (Qwen skipped a note log on 2026-12-07).
+- log = a RUN step the runner does itself (hook `kind_log`): writes the row in `G:\Blender\blender-mcp\Projects\Logs\Paint From Image\run_log.md` via `E.write_log(st, cells, cols)` + one line in the project's Project.md, reads both back, prints `LOGGED Project.md` + `LOGGED run log`; gate must have both. Never a `note` step (Qwen skipped a note log on 2026-12-07).
 - State `<project>\StepRuns\Paint_<stem>_vN`. Output 3MF `<blend dir>\<stem> X2D painted.3mf`, never overwrite.
 - Write steps.json with the Write tool, not a Python heredoc (backslash escapes break paths).
-- Also write `Project.md` (doc the cards quote: What the user gives, Tools, Steps, Rules, Run log).
+- Also write `Project.md` (doc the cards quote: What the user gives, Tools, Steps, Rules).

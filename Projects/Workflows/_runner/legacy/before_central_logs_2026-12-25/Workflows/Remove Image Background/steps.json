@@ -1,0 +1,37 @@
+{
+  "name": "Remove Image Background",
+  "doc": "Project.md",
+  "sections": {"steps": "Steps", "rules": "Rules"},
+  "input": {"var": "src", "label": "Source image", "file": true},
+  "out_tpl": "{proj}\\StepRuns\\BG_{stem}_v{n}",
+  "name_tpl": "{stem}",
+  "uses_args": false,
+  "vars": {"png": "{srcdir}\\{stem}_Transparent.png", "review": "{out}\\Review"},
+  "vital_vars": ["png"],
+  "facts": [
+    "The source image is never edited or overwritten. Output = {png} (same canvas size, PNG with alpha).",
+    "GIMP work goes through GIMP MCP only. step.py runs every check itself: never call bg_check.py yourself and never judge an image by eye in place of a gate."
+  ],
+  "steps": [
+    {"id": "inspect", "title": "Inspect source (read-only)", "kind": "run", "doc": ["steps:1"],
+     "cmds": [["{wf}\\bg_check.py", "inspect", "{src}"]],
+     "must": ["^INSPECT OK"], "forbid": ["Traceback"],
+     "keep": ["^SOURCE", "^ALREADY", "^CORNER"]},
+    {"id": "mask", "title": "Mask + export in GIMP", "kind": "wait_file", "file": "{png}", "newer_than": "{src}", "doc": ["steps:2"],
+     "show": ["inspect"],
+     "do": "In GIMP (MCP): open {src} as a NEW image, add a layer mask, FLAT background -> fuzzy select the background from the corners (+ enclosed pockets), TEXTURED -> paint/trace the mask. Export PNG with alpha to EXACTLY {png}. Then: python -I step.py next \"{out}\"",
+     "cmds": [["{wf}\\bg_check.py", "check", "{src}", "{png}", "{review}"]],
+     "must": ["^PNG OK"], "forbid": ["^FAIL", "Traceback"],
+     "keep": ["^ALPHA", "^PIECES", "^HALO", "^REVIEW", "^FAIL"]},
+    {"id": "check", "title": "Check cutout (numbers)", "kind": "run", "doc": ["steps:3"],
+     "cmds": [["{wf}\\bg_check.py", "check", "{src}", "{png}", "{review}"]],
+     "must": ["^PNG OK"], "forbid": ["^FAIL", "Traceback"],
+     "keep": ["^ALPHA", "^PIECES", "^HALO", "^REVIEW"]},
+    {"id": "review", "title": "ASK the user to look", "kind": "ask", "doc": ["steps:4"],
+     "show": ["check"],
+     "do": "Give the user the 2 REVIEW image paths above and the PNG path {png}, with the ALPHA / PIECES / HALO numbers. Ask: edges, holes, missing parts OK? STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nFix -> python -I step.py back \"{out}\" mask (fix the mask in GIMP, export again to the same path)."},
+    {"id": "log", "title": "Log (runner writes it)", "kind": "log", "doc": ["steps:5"],
+     "must": ["^LOGGED run log", "^LOGGED Project.md"], "forbid": ["^ERROR"],
+     "keep": ["^LOGGED"]}
+  ]
+}

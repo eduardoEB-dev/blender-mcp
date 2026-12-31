@@ -10,7 +10,7 @@ Output: `<source folder>\<stem>_Transparent.png` (same canvas). State: `<project
 2. **Mask in GIMP** (GIMP MCP): open the source as a new image, layer mask. FLAT -> fuzzy select background from the corners + enclosed pockets (gaps inside arms, letters, handles). TEXTURED -> paint/trace the mask at full size. Export PNG with alpha to the exact path on the card. The card waits for that file (must be newer than the source) and checks it.
 3. **Check** (step.py runs `bg_check.py check`): PNG, same size as source, transparent 5-95%, all 4 corners transparent, <= 20 stray specks, halo (edge pixels still background colour) <= 15%. Writes `review_light.png` + `review_dark.png`.
 4. **ASK the user**: show both review images + the numbers. OK -> approve with their words. Fix -> back to mask.
-5. **Log**: step.py writes the Run log row below + one line in the project's Project.md and reads both back (`LOGGED run log`, `LOGGED Project.md`).
+5. **Log**: step.py writes the row in `G:\Blender\blender-mcp\Projects\Logs\Remove Image Background\run_log.md` + one line in the project's Project.md and reads both back (`LOGGED run log`, `LOGGED Project.md`).
 
 ## Rules
 
@@ -23,5 +23,4 @@ Output: `<source folder>\<stem>_Transparent.png` (same canvas). State: `<project
 
 ## Run log
 
-| Date | Source | Output | Alpha | Halo |
-|---|---|---|---|---|
+Rows are in `G:\Blender\blender-mcp\Projects\Logs\Remove Image Background\run_log.md` (moved 2026-12-25, editable; this folder stays read-only). step.py writes the row when you finish the log step.

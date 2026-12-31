@@ -25,6 +25,8 @@ for n,b in data.items():
             hit=(n,m,V)
 if not hit: out(f,"-",False,"no casing mesh (46x51x26) found")
 n,m,V=hit; body=m.group(3)
+_z=V[np.abs(V[:,2]-V[:,2].min())<1e-3]; _z2=V[np.abs(V[:,2]-V[:,2].max())<1e-3]   # Casing v2 (own design): glue plate 44.8 wide, old casing 42.0; its mouth is already right
+if any(abs(np.ptp(q[:,0])-44.8)<0.1 and abs(np.ptp(q[:,1])-49.8)<0.1 for q in (_z,_z2)): out(f,"-",False,"Casing v2 inside: no smooth step needed, never cut it")
 T=np.array(re.findall(r'<triangle v1="(\d+)" v2="(\d+)" v3="(\d+)"\s*/>',body),int)
 if len(T)!=body.count("<triangle "): out(f,"-",False,"triangles carry extra attributes")
 lo,hi=V.min(0),V.max(0); c=(lo+hi)/2

@@ -21,6 +21,6 @@
 | `analyze_3mf.py`, `apply_3mf.py` | per-object settings rules + applier (called by optimize.py) |
 | `x2d_fan_off_bulk.py` | one-off bulk: X2D aux fans 0 in every 3mf (dry / `--apply` / `--restore <backup>`) |
 | `templates/` | printer templates from real Bambu-saved files + `make_template.py` |
-| `reference/` | rules and lessons, run log, old v1 doc |
+| `reference/` | rules and lessons, old v1 doc (run log moved to `G:\Blender\blender-mcp\Projects\Logs\3MF_Print_Optimize\run_log.md`) |
 | `../3MF_Bench/` | benchmark cases + runner (kept outside this folder so agents never see the answers) |
 | `archive/` | one-off scripts from old runs |

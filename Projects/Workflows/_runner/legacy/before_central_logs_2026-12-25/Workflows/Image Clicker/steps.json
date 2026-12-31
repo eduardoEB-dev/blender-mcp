@@ -1,0 +1,200 @@
+{
+ "name": "Image Clicker",
+ "doc": "Project.md",
+ "sections": {"steps": "Steps", "rules": "User rules (do not break)"},
+ "root": "G:\\Blender\\blender-mcp\\Projects\\Clicker",
+ "input": {"var": "src", "label": "SVG set folder or 3D model file"},
+ "name_tpl": "{design}",
+ "settable_vars": ["face", "printers", "title", "resaved"],
+ "vital_vars": ["kind", "face", "printers", "title"],
+ "vars": {"base": "{design} Clicker"},
+ "facts": [
+  "One command builds + optimizes (both plates, printers). You never run clicker.py / clicker3d.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force.",
+  "Flat steps run only for an SVG set (var flat), 3D steps only for a model file (var is3d): SKIPPED steps are normal."
+ ],
+ "steps": [
+  {
+   "id": "check",
+   "title": "Check the input",
+   "kind": "note",
+   "doc": ["steps:1", "section:Input"],
+   "auto": "input",
+   "do": "Read the INPUT lines above. Flat: look at the set's _check.png / AllColors preview (extra bits the user doesn't want -> python -I step.py set \"{out}\" --args \"--keep-main 25\"). 3D: nothing to look at yet.\nThen: python -I step.py done \"{out}\" --note \"<flat: colors + hex | 3D: model file + size MB>\""
+  },
+  {
+   "id": "face_dir",
+   "title": "ASK the user: face print direction (flat)",
+   "kind": "ask",
+   "when": "flat",
+   "needs_var": "face",
+   "doc": ["steps:2"],
+   "do": "ASK the user (every design, never assume): print the face FACE DOWN (art on the bed: glossy/textured from the plate, colors 0.6 mm deep, no ironing) or FACE UP (art on top, ironed, socket on the bed)? STOP and wait.\nUser answers -> python -I step.py var \"{out}\" face <down|up> then python -I step.py approve \"{out}\" --said \"<user's exact words>\""
+  },
+  {
+   "id": "prep3d",
+   "title": "Import the model + orientation views (3D)",
+   "kind": "run",
+   "when": "is3d",
+   "doc": ["steps:3"],
+   "cmds": [["{wf}\\clicker3d.py", "{src}", "--out-dir", "{out}", "--name", "{design}", "--prep", "{args}"]],
+   "must": ["^BL PREP ", "^orient image:", "^prep done"],
+   "forbid": ["^ERROR", "Traceback"],
+   "keep": ["^BL PREP", "^model:", "^orient image"]
+  },
+  {
+   "id": "orient3d",
+   "title": "ASK the user: orientation OK? (3D)",
+   "kind": "ask",
+   "when": "is3d",
+   "doc": ["steps:3"],
+   "show": ["prep3d"],
+   "do": "Open {out}\\Images\\orient.png. FRONT view must show the model's face looking at you, upright (top up). Show it to the user with the size line: is the front + up right? Colors right (= the GLB colors)? Size (45 mm across) OK? STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nWrong way -> python -I step.py set \"{out}\" --args \"--rot <x,y,z degrees>\" (e.g. --rot 90,0,0 stands it up, --rot 0,0,180 turns it around) then python -I step.py back \"{out}\" prep3d"
+  },
+  {
+   "id": "dryrun_flat",
+   "title": "Dry run (flat)",
+   "kind": "run",
+   "when": "flat",
+   "doc": ["steps:4"],
+   "cmds": [["{wf}\\clicker.py", "{src}", "--face", "{face}", "--out-dir", "{out}", "--name", "{design}", "--dry-run", "{args}"]],
+   "must": ["^@@ probe ", "^@@ part .*nonmanifold 0 degenerate 0", "dry run done"],
+   "forbid": ["^@@ probe .*(FAIL|BAD|ERROR)", "nonmanifold [1-9]", "degenerate [1-9]", "^ERROR", "Traceback"],
+   "keep": ["^set:", "^art:", "^face:", "^switch:", "^heights:", "^face travel:", "^body:", "^BL logo", "^thin lines", "^THIN", "^thicken", "WARNING", "^keep-main", "^merge"]
+  },
+  {
+   "id": "dryrun_3d",
+   "title": "Dry run (3D)",
+   "kind": "run",
+   "when": "is3d",
+   "doc": ["steps:4"],
+   "cmds": [["{wf}\\clicker3d.py", "{src}", "--out-dir", "{out}", "--name", "{design}", "--dry-run", "{args}"]],
+   "must": ["^@@ probe ", "^@@ part Cap.*nonmanifold 0 degenerate 0", "^@@ part Body.*nonmanifold 0 degenerate 0", "dry run done"],
+   "forbid": ["^@@ probe .*(FAIL|BAD|ERROR)", "nonmanifold [1-9]", "degenerate [1-9]", "^ERROR", "Traceback"],
+   "keep": ["^model:", "^colors:", "^base:", "^switch:", "^heights:", "^cap:", "^body:", "^BL model", "^BL logo", "^BL overhang", "^BL paint", "^SUPPORTS"]
+  },
+  {
+   "id": "images",
+   "title": "Look at the images",
+   "kind": "note",
+   "doc": ["steps:5"],
+   "show": ["dryrun_flat", "dryrun_3d"],
+   "do": "Open {out}\\Images\\layout.png, preview_front.png, preview_angle.png, preview_section.png, preview_bottom.png. For EACH: body follows the outline? loop outside the body? switch (red stem) centered under the face/cap in the section? 'TryCatch Designs' readable on the bottom? every color there vs the source? Describe only what is really in the image. WARNING lines -> Fixing problems table (step.py set + back).\nThen: python -I step.py done \"{out}\" --note \"<one line per image>\""
+  },
+  {
+   "id": "ask_layout",
+   "title": "ASK the user: size, colors, printer",
+   "kind": "ask",
+   "needs_var": "printers",
+   "doc": ["steps:6"],
+   "show": ["dryrun_flat", "dryrun_3d"],
+   "do": "Ask the step-6 question with the RESULTS numbers (face/cap + body sizes, colors, flat: THIN LINES, 3D: base cut/plinth + SUPPORTS) and ASK WHICH PRINTER the customer has. Attach layout.png + preview_angle.png + preview_section.png. THIN LINES line -> ASK: thicken (--thicken <Color>=0.3, user prefers 0.4 nozzle) or 0.2 nozzle? User decides. 3D: more/fewer colors (--colors N, A1 mini max 4)? STOP and wait.\nUser answers -> python -I step.py var \"{out}\" printers <X2D,A1mini | P1S | ...> then python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChanges -> python -I step.py set \"{out}\" --args \"..\" [--user-ok \"<their words>\"] then python -I step.py back \"{out}\" <dryrun_flat|dryrun_3d>"
+  },
+  {
+   "id": "build_flat",
+   "title": "Build + optimize (flat)",
+   "kind": "run",
+   "when": "flat",
+   "doc": ["steps:7"],
+   "cmds": [["{wf}\\clicker.py", "{src}", "--face", "{face}", "--out-dir", "{out}", "--name", "{design}", "--printers", "{printers}", "{args}"]],
+   "must": ["^@@ part .*nonmanifold 0 degenerate 0", "SETTINGS OK, 3MF validation PASS", "check_3mf RESULT: PASS \\(0 FAIL", "^WROTE ", "^filaments:"],
+   "forbid": ["^@@ probe .*(FAIL|BAD|ERROR)", "nonmanifold [1-9]", "degenerate [1-9]", "^ERROR", "Traceback", "validation FAIL", "check_3mf (RESULT: FAIL|failed)"],
+   "keep": ["^face:", "^body:", "^THIN", "check_3mf", "^WROTE", "^filaments:", "A1MINI SKIP", "^SKIP"]
+  },
+  {
+   "id": "build_3d",
+   "title": "Build + optimize (3D)",
+   "kind": "run",
+   "when": "is3d",
+   "doc": ["steps:7"],
+   "cmds": [["{wf}\\clicker3d.py", "{src}", "--out-dir", "{out}", "--name", "{design}", "--printers", "{printers}", "{args}"]],
+   "must": ["^@@ part Cap.*nonmanifold 0 degenerate 0", "SETTINGS OK, 3MF validation PASS", "check_3mf RESULT: PASS \\(0 FAIL", "^WROTE ", "^filaments:"],
+   "forbid": ["^@@ probe .*(FAIL|BAD|ERROR)", "nonmanifold [1-9]", "degenerate [1-9]", "^ERROR", "Traceback", "validation FAIL", "check_3mf (RESULT: FAIL|failed)"],
+   "keep": ["^colors:", "^cap:", "^body:", "^SUPPORTS", "check_3mf", "^WROTE", "^filaments:", "A1MINI SKIP", "^SKIP"]
+  },
+  {
+   "id": "report",
+   "title": "Report back",
+   "kind": "note",
+   "doc": ["steps:8"],
+   "show": ["build_flat", "build_3d"],
+   "do": "Write the step-8 report (numbers in RESULTS). check_3mf THIN WARN lines: tell the user which colors (3D models: fine painted detail like eyes/eyelashes is normal). Then: python -I step.py done \"{out}\" --note \"report sent\""
+  },
+  {
+   "id": "bambu",
+   "title": "STOP: user Bambu check",
+   "kind": "ask",
+   "doc": ["steps:9"],
+   "do": "Ask the user to do the step-9 Bambu check on the 3MFs in {out}. STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nUser re-saved a file -> python -I step.py var \"{out}\" resaved \"<full path>\" first, then approve.\nProblems -> ASK what to change; a change = new version (new init)."
+  },
+  {
+   "id": "validate",
+   "title": "Validate the 3MFs",
+   "kind": "validate",
+   "doc": [],
+   "must": ["^VALIDATED .*PASS"],
+   "forbid": ["^VALIDATED .*FAIL", "Traceback"],
+   "keep": ["^VALIDATED"]
+  },
+  {
+   "id": "renders_spec",
+   "title": "Render spec",
+   "kind": "rspec",
+   "doc": ["steps:10"],
+   "must": ["^SPEC OK"],
+   "forbid": ["^ERROR"],
+   "keep": ["^SPEC"]
+  },
+  {
+   "id": "renders_test",
+   "title": "Test renders",
+   "kind": "rtest",
+   "doc": [],
+   "must": ["^SHEET", "^IMGCHECK PASS"],
+   "forbid": ["Traceback", "failed", "no color for", "^IMG BLANK", "^IMGCHECK FAIL"],
+   "keep": ["^parts:", "^SHEET", "^IMG BLANK", "^IMGCHECK"]
+  },
+  {
+   "id": "renders_ok",
+   "title": "ASK the user: renders OK?",
+   "kind": "ask",
+   "doc": ["steps:10"],
+   "show": ["renders_test"],
+   "do": "Look at {adi}\\Renders\\test\\contact_sheet.png (colors right, whole clicker framed, nothing cropped), show it to the user. Test renders are blurry ON PURPOSE (400 px, 24 samples, focus blur on the product): judge colors + framing only, never sharpness. Finals render the product sharp (2000 px, no blur) over a blurred set: say so to the user. STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChanges -> ASK what to change; edit {adi}\\spec.json (theme, frame_mm, az, el per shot) then python -I step.py back \"{out}\" renders_test"
+  },
+  {
+   "id": "renders_final",
+   "title": "Final renders",
+   "kind": "rfinal",
+   "doc": [],
+   "must": ["^RENDERED", "^IMGCHECK PASS.*\\n(?:.*\\n)*.*^IMGCHECK PASS"],
+   "forbid": ["Traceback", "failed", "^IMG BLANK", "^IMGCHECK FAIL"],
+   "keep": ["^RENDERED", "^SHEET", "^IMG BLANK", "^IMGCHECK"]
+  },
+  {
+   "id": "title",
+   "title": "ASK the user: release title",
+   "kind": "ask",
+   "needs_var": "title",
+   "doc": ["steps:11"],
+   "do": "ASK the user for the release title (generic by rule, e.g. 'Christmas Elf Fidget Clicker'; a character/brand name only if the user says so; never 'Grinch'). STOP and wait.\nUser answers -> python -I step.py var \"{out}\" title \"<title>\" then python -I step.py approve \"{out}\" --said \"<user's exact words>\""
+  },
+  {
+   "id": "release",
+   "title": "Release 3MFs",
+   "kind": "release",
+   "doc": ["steps:11"],
+   "must": ["^DESCRIPTION ", "DISCREPANCIES: none", "RESULT: PASS \\(0 FAIL", "^RELEASED "],
+   "forbid": ["Traceback", "^REFUSED", "DISCREPANCIES:\\s*$", "RESULT: FAIL", "^ERROR"],
+   "keep": ["^DESCRIPTION", "^WROTE", "^DISCREPANCIES", "^RESULT", "^RELEASED", "PASS$"]
+  },
+  {
+   "id": "log",
+   "title": "Log + project status",
+   "kind": "note",
+   "doc": ["steps:12"],
+   "show": ["build_flat", "build_3d", "release"],
+   "do": "You may NOT write in Workflows\\. Put the Log row (markdown table row) in your report for the user. Update G:\\Blender\\blender-mcp\\Projects\\Clicker\\Project.md Current part / Next yourself. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+  }
+ ]
+}

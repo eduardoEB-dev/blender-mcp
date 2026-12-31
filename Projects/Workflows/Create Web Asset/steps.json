@@ -89,7 +89,8 @@
    "kind": "note",
    "doc": ["steps:7"],
    "show": ["verify"],
-   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Name | Tris | Size | Notes) in your report. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["Source", "Name", "Tris", "Size", "Notes"],
+   "do": "Log this run."
   }
  ]
 }

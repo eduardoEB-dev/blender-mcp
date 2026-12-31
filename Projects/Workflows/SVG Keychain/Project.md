@@ -2,6 +2,12 @@
 
 **For Qwen and other agents:** the user gives you a **folder of SVGs** (one per color, made by the SVG Creation workflow). You turn it into a printable **keychain**: one piece, flat back, colors raised on top, a real keychain hole. Same face as the SVG Sanitizer Holder, **without the casing, pins or biscuits**. One command builds it AND optimizes it (ironing, printers, 0.2 nozzle). Output: Bambu 3MFs (filaments already set), STLs, previews, .blend.
 
+**Got an IMAGE (png/jpg), not SVGs? Don't search for the SVG Creation workflow.** Run this one command, it starts SVG Creation for you:
+```
+python -I "G:\Blender\blender-mcp\Projects\Workflows\SVG Keychain\step.py" init "<full image path>" --design <Name>
+```
+Then follow the cards it prints. (SVG Creation lives in `G:\gimp-mcp\Projects\Workflow\SVG Creation\`, its runner is `step.py` there. Finished SVGs land in `G:\gimp-mcp\Projects\SVG\<Name>\Final\<Name>`.)
+
 Do every step below without being asked. Stop and **ASK** only where a step says **ASK**. Never skip the dry run or the image check.
 
 ## User rules (do not break)
@@ -11,7 +17,7 @@ Do every step below without being asked. Stop and **ASK** only where a step says
 3. **Thickness = plate 3.0 + relief 1.0 = 4.0 mm** (user, 2026-12-02). Thinner than the holder face (5.8) because nothing is glued on. Change only if the user asks (`--plate`, `--heights`).
 4. **Size = the SVG's own size** (SVG Creation sets it, e.g. 70 mm tall). Only use `--width-mm` / `--height-mm` if the user asks.
 5. **Keychain = real 4 mm hole in an r4 tab**, default on **top**, centered on a flat top edge.
-6. **Ironed top.** Every 3MF gets `ironing_type top` + seam back, inner-outer-inner walls, gyroid (same as the shipped holder faces). Done by the tool, not by hand.
+6. **Ironed top.** Every 3MF gets `ironing_type top` + seam back, inner-outer-inner walls, gyroid (same as the shipped holder faces). Done by the tool, not by hand. **X2D aux fan OFF** too (user rule, automatic since 2026-12-17; the nozzle part fan stays on): never ask about it.
 7. **Thin lines → 0.2 nozzle** (user rule, holder rule 11). The tool measures how much of each color is narrower than a 0.4 nozzle line (0.42 mm). Over **10%** → it also writes `... 0.2 nozzle.3mf` copies (auto). Keep the 0.4 files too. If a color is 3-10% thin, tell the user and offer `--nozzle02 yes`. **`THIN LINES:` line (> 5%) = ASK the user, they decide (2026-12-11):** thicken (`--thicken <Color>=0.3`: widens only the thin lines into the base color, check layout.png magenta) or print with a 0.2 nozzle. `SKIP <printer> 0.2: no template` (P1S, A1, P2S) means NO 0.2 file is made: the thin lines would print on 0.4 and break up (RolledOrBowled v2) → say it, offer thicken.
 8. **One folder per design, versions inside:** `G:\Blender\blender-mcp\Projects\Keychain\<Name>\vN\` with `--out-dir` and `--name <Name>`. A re-run or variant = next `vN`. Never overwrite a version. Never make sibling folders like `<Name>_Big`.
 9. **Names:** use **Green Monster** (`GreenMonster`), never "Grinch", in output folders, `--name`, 3MF and object names.
@@ -36,7 +42,7 @@ python -I keychain.py "<svg folder>" --out-dir "G:\Blender\blender-mcp\Projects\
 
 ## Input
 
-- **User gave an IMAGE (png/jpg) or an `Images\` folder, no SVGs:** don't ask, don't search for SVGs. Run `python -I step.py init "<image or folder>" --design <Name>`. It starts SVG Creation for a keychain and its cards lead back here. The product is a **keychain** (the user chose this workflow): never ask what it is for. Don't read `SVG_Creation_Workflow.md`; its cards have all you need.
+- **User gave an IMAGE (png/jpg) or an `Images\` folder, no SVGs:** don't ask, don't search for SVGs or for the SVG Creation workflow (`G:\gimp-mcp\Projects\Workflow\SVG Creation\`). Run `python -I step.py init "<image or folder>" --design <Name>`. It starts SVG Creation for a keychain and its cards lead back here. The product is a **keychain** (the user chose this workflow): never ask what it is for. Don't read `SVG_Creation_Workflow.md`; its cards have all you need.
 - Source art lives in an SVG Creation project, e.g. `G:\gimp-mcp\Projects\SVG\<Name>\` (SVG Creation layout: `Images\` source pictures, `Drafts\<Name>_vN\` layer sets, `Final\<Name>\` approved set, `PROJECT.md`).
 - Use **`Final\<Name>`**. Only `Drafts` exists → **ASK** which draft.
 - Files `<Name>_<Color>.svg` (+ `layers.json`). Files with `preview`, `AllColors` or `_check` in the name are skipped. No such files → **ASK** for the right folder.
@@ -74,11 +80,11 @@ Each 3MF: **1 object** `<Name> Keychain`, one **part per color** (Body = outline
    - per 3MF: `IRONING OK, 3MF validation PASS`, `check_3mf RESULT: PASS (0 FAIL, 0 WARN)`, `WROTE ...`
    - `filaments: ...`
    Any `ERROR` = that 3MF was not written. Report the lines and stop.
-6. **Report:** 3MF paths, size, thickness, filaments, 0.2 yes/no, gate results, images. Say a Bambu check + test print are pending.
+6. **Report:** 3MF paths, size, thickness, filaments, 0.2 yes/no, gate results, images. Say the Bambu check (step 7) is next. **Never ask for or list a test print** (user 2026-12-17: testing is done), not in the report and not as `Next` in `Projects\Keychain\Project.md`; released = `Next: none, done`.
 7. **Bambu check** (user): 1 plate, 1 object, N parts with the right colors, ironing on, no repair warnings. Re-saved file → `python -I "..\SVG Can Opener\validate_3mf.py" "<file>"`.
 8. **Renders (thumbnail):** `G:\gimp-mcp\Projects\Workflow\Renders\run_blend.py` with the keychain `.blend` + the 3MF, output `<SVG project>\Ad Images` (the project holding `Final\<Name>`, e.g. `G:\gimp-mcp\Projects\SVG\BushLeague\Ad Images`), spec there (step.py writes it; by hand copy `G:\gimp-mcp\Projects\SVG\BushLeague\Ad Images\spec.json`: `tabletop`, `assign` Body/<outline> art=1 + one per color in filament order, one `extra_shots` `thumb` az -15 el 55 frame_mm ~1.3× keychain width, `exposure` -0.3). `--test --only thumb` → look → final `--only thumb` → `Drafts\thumb_logo.png`.
    **Release:** `G:\gimp-mcp\Projects\Workflow\3MF_Release\clean_3mf.py <3MF> "<vN>\Release\<Title> <Printer>.3mf" "<Title>" "<vN>\Release\<short>.html" <thumb_logo.png>`. Title: **ASK** (generic by rule; customer's own logo name OK if user says). Need `DISCREPANCIES: none`, then `check_3mf.py` PASS on the release file. Don't run `release_audit.py`.
-9. **Log** a row at the bottom (in your report; the user adds it). Update `Projects\Keychain\Project.md` (`Current part` / `Next`).
+9. **Log** a row in `G:\Blender\blender-mcp\Projects\Logs\SVG Keychain\run_log.md` (step.py writes it). Update `Projects\Keychain\Project.md` (`Current part` / `Next`).
 
 ## Options
 
@@ -119,12 +125,9 @@ Each 3MF: **1 object** `<Name> Keychain`, one **part per color** (Body = outline
 - Built from the holder face code (2026-12-02). Casing, pins, biscuits, scoops, ropes removed. Holder `holder_optimize.py` needs a Casing object, so the keychain irons inside `keychain.py`.
 - **Seed 3MF must carry `filament_colour_type` + `filament_multi_colour`** per filament, else `convert_printer` leaves the template's 2-slot lists and `check_3mf` FAILs (`filament lists sized for N filaments`). The holder seed has the same gap (its shipped files passed after a Bambu re-save).
 - Tab on a flat top edge: first build put it at a corner (first top vertex). Now centered on the flat top run.
+- **Ironing set GLOBAL too** (RolledOrBowled v4, 2026-12-14): the object override (`ironing_type top`) already irons, but the global process showed "no ironing" and the user only looked there. Now global `ironing_type top` as well (+ different_settings_to_system) and a gate, so both views say ironed. Older files (object-only) do iron.
 - Thin-line check verified: SisterHood white P outline = 57.9% → 0.2 auto YES; BushLeague all colors < 0.3% → no.
 
 ## Log
 
-| Date | SVGs | Output | Result |
-|---|---|---|---|
-| 2026-12-02 | `G:\gimp-mcp\Projects\Keychain\BushLeague\Final\BushLeague` (= Drafts v2), defaults | `Projects\Keychain\BushLeague\v1\` X2D + A1 mini | Tool test by Claude. 87.8×79.4×4.0, tab top centered, 4 filaments (Black, Tan, Olive, Orange), thin max 0.2% → no 0.2, probes OK, all parts manifold, ironing OK, validation PASS, check_3mf PASS. Not printed |
-| 2026-12-02 | same, `--printers P1S --force` (customer prints on P1S) | `Projects\Keychain\BushLeague\v1\BushLeague Keychain P1S.3mf` | User approved, final. P1S only: X2D + A1 mini deleted on request. Gates PASS. **Ask which printer the customer has** before building (`--printers`) |
-| 2026-12-02 | release | `Projects\Keychain\BushLeague\v1\Release\Bush League Keychain P1S.3mf` | Thumb render (tabletop, run_blend `thumb`) + clean_3mf: DISCREPANCIES none, check_3mf PASS, validation PASS |
+Rows are in `G:\Blender\blender-mcp\Projects\Logs\SVG Keychain\run_log.md` (moved 2026-12-25, editable; this folder stays read-only). step.py writes the row when you finish the log step.

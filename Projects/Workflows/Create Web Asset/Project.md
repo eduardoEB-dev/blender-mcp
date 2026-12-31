@@ -62,7 +62,7 @@ python -I web_asset.py verify "plans\<blend name>_plan.json" [--out <dir>]
    - Surface damage from decimation: if a detailed area looks melted, raise that object's `target` and take the tris from elsewhere.
    Fix the plan and repeat 4–5 until clean.
 6. **Report back** (short): the output folder, a table of tris and size per file, what you changed in review, and anything you weren't sure of.
-7. **Log it.** Add a row to the Run log below. Add a new lesson to Rules if you learned one.
+7. **Log it.** Row in `G:\Blender\blender-mcp\Projects\Logs\Create Web Asset\run_log.md` (step.py writes it). Add a new lesson to Rules if you learned one.
 
 ## Rules (what the tools apply, and why)
 
@@ -97,9 +97,4 @@ python -I web_asset.py verify "plans\<blend name>_plan.json" [--out <dir>]
 
 ## Run log
 
-| Date | Source | Name | Tris | Size | Notes |
-|---|---|---|---|---|---|
-| 2026-11-03 | Cat In Hat\CanInHatCouch.blend | balloon | 99,776 | 285 KB | Workflow test only, built to temp; delivered `GLB\Hero\` is the Oct 30 run. Strings/rods → Brass. Brim kept at 4.5k |
-| 2026-11-03 | Staff\Staff.blend | staff | 96,988 | 278 KB | Workflow test only, temp. Colors made up for the test. Bed-reach rule came from this run |
-| 2026-11-03 | SnoopyCandle\Blender\SnoopyCandle_V3.blend | beagle | 96,987 | 297 KB | Delivered to `GLB\Heroeagle\`. Colors from `*_optimized.3mf` filaments. L_Jar (guide) out. Bed 1.91x body = 222 mm |
-| 2026-11-03 | SnoopyCandle\Blender\SnoopyCandle_V3.blend | beagle-grass | 98,792 | 352 KB | Delivered to `GLB\Heroeagle-grass\`. GrassBase 16k. Bed 246 mm. Poster key 11, rim 12, fill 4, exposure -0.6 (both): defaults blew white-heavy model, red went pink |
+Rows are in `G:\Blender\blender-mcp\Projects\Logs\Create Web Asset\run_log.md` (moved 2026-12-25, editable; this folder stays read-only). step.py writes the row when you finish the log step.

@@ -1,5 +1,7 @@
 # TryCatch Designs — Concealed Assembly Joints (design standard)
 
+> **Rule (all agents):** when asking the user to open, check or look at any file (3MF, render, image, folder), give its FULL absolute path (e.g. `G:\...\Name X2D.3mf`), never a bare file name. One full path per file.
+
 **Applies to every part separation in every 3D-print project**, with effort scaled by tier (below). **Default = permanent glued assembly.** Connectors align the parts, lock rotation and hold them while the glue cures. Removable, snap-fit or mechanically retained joints only when the user asks or the function needs it. A watertight cut with matching caps is **not** a finished joint. Reassembled parts must look like the original: no exposed cut faces, no artificial circular outlines, no glued-on edges, no visible gaps or ledges. Gates: **Validation rubric** at the end of this file.
 
 First applied to: Teddy Candle tail (M4e, 2026-11-21). That project's report holds the worked numbers: `Projects/Teddy Candle/Renders/2026-11-21_m4e-tail-joint-design/`.
@@ -147,3 +149,7 @@ Status per gate: **PASS / FAIL / UNVERIFIED / N/A**.
 | G8 Report | status, gate table, inherited vs introduced, files | always | report | every gate has a status | — |
 
 **Local vs whole model:** a joint, cut or repair may be reported **locally complete** when its own gates pass, even if unrelated inherited defects remain elsewhere (name them). The whole model is production-ready only when every part passes its global gates.
+
+## Run log
+
+After each run add a row (newest last) to `G:\Blender\blender-mcp\Projects\Logs\Concealed Assembly Joints\run_log.md`: editable, outside this folder.

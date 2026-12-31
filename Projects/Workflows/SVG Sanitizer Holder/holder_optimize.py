@@ -1,6 +1,8 @@
 """Optimize step of the SVG Sanitizer Holder workflow (after the user set the body color in Bambu).
-usage: python -I holder_optimize.py "<...\\vN\\<Name> Sanitizer Holder - Colors.3mf>" [--apply]
+usage: python -I holder_optimize.py "<...\\vN\\<Name> Sanitizer Holder - Colors.3mf>" [--apply] [--printers=A1,P1S]
+--printers=...: extra printers only (A1 | P1S | P2S): converts the existing '- Optimized.3mf' (X2D) to '- Optimized <P>.3mf'; X2D/A1mini untouched.
 Face prints face up -> iron its top surfaces (ironing_type top); X2D aux fans 0 on all filaments; via 3MF_Print_Optimize\\apply_3mf.py. Casing untouched.
+X2D nozzles (user 2026-12-27): up to 4 colors all on the main nozzle; more -> the smallest non-dark colors go to the aux nozzle (never the casing color; nozzle_split.py). Flush dark > light raised.
 Writes next to the input:  <Base> - Optimized.3mf (X2D)  +  <Base> - Optimized A1mini.3mf (only if <= 4 filaments).
 Each output is validated (validate_3mf.py) and ironing re-checked. Never overwrites. Without --apply: plan only (DRY OK).
 Result lines: FACE / CASING / FILAMENTS / IRONING OK / 3MF validation PASS / WROTE / A1MINI SKIP."""
@@ -14,9 +16,16 @@ VALIDATE = os.path.join(PROJECTS, "Workflows", "SVG Can Opener", "validate_3mf.p
 IRON = {"ironing_type": "top"}
 SUFFIX = " - Colors.3mf"
 sys.path.insert(0, OPT); from tmf_common import x2d_fan_off, thin_report  # X2D aux fan OFF (user rule 2026-12-04)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from nozzle_split import Bad, flush_matrix, nozzle_groups, set_plate_maps  # shared with the in-place script
 
-args = sys.argv[1:]; apply = "--apply" in args; rest = [x for x in args if x != "--apply"]
+EXTRA_OK = ("A1", "P1S", "P2S")         # --printers=A1,P1S: extra copies converted from the X2D Optimized file (user 2026-12-14)
+args = sys.argv[1:]; apply = "--apply" in args
+pr = [x for x in args if x.startswith("--printers=")]
+EXTRA = [p.strip() for p in pr[-1].split("=", 1)[1].split(",") if p.strip()] if pr else []
+rest = [x for x in args if x != "--apply" and not x.startswith("--printers=")]
 if len(rest) != 1 or rest[0].startswith("-") or args.count("--apply") > 1: sys.exit("ERROR: bad args " + repr(args) + "\n" + __doc__)
+bad = [p for p in EXTRA if p not in EXTRA_OK]
+if bad: sys.exit(f"ERROR: --printers {bad}: allowed {', '.join(EXTRA_OK)} (X2D + A1 mini are always made by the normal run)")
 src = os.path.realpath(rest[0])
 if not os.path.normcase(src).startswith(os.path.normcase(os.path.realpath(HOLDERS)) + os.sep): sys.exit(f"ERROR: {src} is not under {HOLDERS}")
 if not os.path.isfile(src) or not src.endswith(SUFFIX): sys.exit(f"ERROR: input must be an existing '<Base>{SUFFIX}' (re-saved in Bambu after the body color)")
@@ -43,10 +52,39 @@ print(f"CASING object {cas[0]}: untouched")
 FAN = x2d_fan_off(cfg)
 print("X2D AUX FAN OFF: " + (", ".join(FAN) if FAN else "already 0"))
 print(f"FILAMENTS {nf}: " + ("X2D + A1mini" if nf <= 4 else "X2D only (A1mini AMS lite holds 4)"))
-outs = [out_x2d] + ([out_a1] if nf <= 4 else [])
+if EXTRA:   # extra printers mode: only convert the existing X2D Optimized file, nothing else
+    if not os.path.isfile(out_x2d): sys.exit(f"ERROR: {out_x2d} missing: run the normal optimize first")
+    todo = []
+    for p in EXTRA:
+        if p == "A1" and nf > 4: print(f"A1 SKIP {nf} filaments > 4 (A1 AMS lite holds 4)"); continue
+        if p != "A1" and nf > 4: print(f"WARN {p}: {nf} filaments > 4 needs a 2nd AMS")
+        o = os.path.join(d, f"{base} - Optimized {p}.3mf")
+        if os.path.exists(o): sys.exit(f"REFUSED: {o} exists; never overwrite")
+        todo.append((p, o)); print(f"EXTRA {p}: {os.path.basename(out_x2d)} -> {os.path.basename(o)}")
+    if not todo: sys.exit("ERROR: no extra printer left to make")
+    if not apply: print("DRY OK. Add --apply to write."); sys.exit(0)
+outs = [] if EXTRA else [out_x2d] + ([out_a1] if nf <= 4 else [])
 for o in outs:
     if os.path.exists(o): sys.exit(f"REFUSED: {o} exists; never overwrite (new version folder)")
 if not apply: print("DRY OK. Add --apply to write."); sys.exit(0)
+
+def ungrouped(path, out):
+    """X2D file without the nozzle grouping + its flush (single-nozzle printers must not inherit them). Flush back to the Colors file's own."""
+    zi = zipfile.ZipFile(path); it = [(i, zi.read(i)) for i in zi.infolist()]; zi.close()
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zo:
+        for i, b in it:
+            if i.filename == "Metadata/project_settings.config":
+                c = json.loads(b)
+                if c.get("filament_map_mode") == "Manual":
+                    c["filament_map"] = ["1"] * nf; c["filament_map_mode"] = "Auto For Flush"
+                    for k in ("flush_volumes_matrix", "flush_multiplier"):
+                        if len(cfg.get(k, [])) == len(c[k]): c[k] = cfg[k]
+                    b = json.dumps(c, indent=4).encode("utf-8")
+            elif i.filename == "Metadata/model_settings.config":
+                t = b.decode("utf-8").replace('key="filament_map_mode" value="Manual"', 'key="filament_map_mode" value="Auto For Flush"')
+                b = re.sub(r'(key="filament_maps" value=")[^"]*', rf'\g<1>{" ".join(["1"] * nf)}', t).encode("utf-8")
+            zo.writestr(i.filename, b)
+    return out
 
 def run(cmd, what):
     r = subprocess.run([sys.executable, "-I"] + cmd, capture_output=True, text=True)
@@ -63,16 +101,39 @@ def check(staged, final):
         if lv == "WARN": print(m)
 
 os.makedirs(work, exist_ok=True)
-plan = {"source": src, "use": "keychain/plaque", "global": FAN,
+if EXTRA:
+    plain = ungrouped(out_x2d, os.path.join(work, f"{base}_opt_plain.3mf"))
+    for p, o in todo:
+        st3 = os.path.join(work, f"{base}_opt_{p}_staged.3mf")
+        if os.path.exists(st3): os.remove(st3)
+        out = run([CONVERT, plain, st3, "--printer", p, "--nozzle", "0.4"], f"convert_printer {p}")
+        for ln in out.splitlines():
+            if ln.startswith(("plate", "WARN", "FAIL")): print("  " + ln)
+        check(st3, o)
+    os.remove(plain)
+    sys.exit(0)
+GLOB = dict(FAN); MAP = None
+if "X2D" in str(cfg.get("printer_model", "")):
+    col = cfg["filament_colour"]
+    try: MAP = nozzle_groups(src, col)
+    except Bad as e: sys.exit(f"ERROR: {e}")
+    GLOB |= {"filament_map": MAP, "filament_map_mode": "Manual", "flush_multiplier": ["1"] * len(cfg["flush_multiplier"]), "flush_volumes_matrix": flush_matrix(col)}
+    print("NOZZLES main: " + ", ".join(col[i] for i in range(nf) if MAP[i] == "1") + " | aux: " + (", ".join(col[i] for i in range(nf) if MAP[i] == "2") or "none"))
+plan = {"source": src, "use": "keychain/plaque", "global": GLOB,
         "objects": {face[0]: {"name": objs[face[0]]["name"], "set": IRON, "why": {"ironing_type": "holder face prints face up: iron the tops"}, "flags": []}}}
 pp = os.path.join(work, f"{base}_optimize_plan.json"); json.dump(plan, open(pp, "w"), indent=1)
 st = os.path.join(work, f"{base}_opt_staged.3mf")
 if os.path.exists(st): os.remove(st)
-run([APPLY, pp, st], "apply_3mf"); check(st, out_x2d)
+run([APPLY, pp, st], "apply_3mf")
+if MAP:
+    try: set_plate_maps(st, MAP)
+    except Bad as e: sys.exit(f"ERROR: {e}")
+check(st, out_x2d)
 if nf <= 4:
     st2 = os.path.join(work, f"{base}_opt_a1mini_staged.3mf")
     if os.path.exists(st2): os.remove(st2)
-    out = run([CONVERT, out_x2d, st2, "--printer", "A1mini", "--nozzle", "0.4"], "convert_printer A1mini")
+    plain = ungrouped(out_x2d, os.path.join(work, f"{base}_opt_plain.3mf"))
+    out = run([CONVERT, plain, st2, "--printer", "A1mini", "--nozzle", "0.4"], "convert_printer A1mini"); os.remove(plain)
     for ln in out.splitlines():
         if ln.startswith(("plate", "WARN", "FAIL")): print("  " + ln)
     check(st2, out_a1)

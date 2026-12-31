@@ -1,21 +1,32 @@
 {
  "name": "SVG Sanitizer Holder",
  "doc": "Project.md",
- "sections": {"steps": "Steps", "rules": "User rules (do not break)"},
+ "sections": {
+  "steps": "Steps",
+  "rules": "User rules (do not break)"
+ },
  "root": "G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder",
- "input": {"var": "svg", "label": "SVG folder", "glob": "*.svg"},
+ "input": {
+  "var": "svg",
+  "label": "SVG folder",
+  "glob": "*.svg"
+ },
  "name_tpl": "{design}_v{n}",
- "settable_vars": ["theme", "title"],
+ "settable_vars": [
+  "theme",
+  "title",
+  "printers",
+  "svg"
+ ],
  "vars": {
   "base": "{name} Sanitizer Holder",
-  "adi": "{root}\\Ad Images\\{design}",
   "prep": "G:\\gimp-mcp\\Scripts\\prep_holder_render.py",
   "runblend": "G:\\gimp-mcp\\Projects\\Workflow\\Renders\\run_blend.py",
   "release": "G:\\gimp-mcp\\Scripts\\release_holder.py"
  },
  "facts": [
-  "Biscuits are the default joint: the BUILD 3MF already has the slots + a 'Biscuits' part on the casing plate (pins only with --joint pins). They lock side-to-side only: glue with the casing open end lined up with the face edge.",
-  "Assembly: glue the 2 biscuits into the casing slots, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
+  "Default = thin face (3.4 mm) + 2 small square bars in V grooves: the BUILD 3MF already has the grooves + a 'Biscuits' part (2 bars, no spares) on the casing plate. They lock side-to-side only: glue with the casing open end lined up with the face edge.",
+  "Assembly: set the 2 bars corner-down in the casing V grooves, glue the face on (cap end at the face edge); slide the PocketBac in cap first, push out via the thumb hole.",
   "If layout.png and preview_front.png disagree, trust preview_front.png."
  ],
  "steps": [
@@ -48,12 +59,23 @@
      "{out}",
      "--name",
      "{name}"
+    ],
+    [
+     "{wf}\\size_options.py",
+     "{svg}",
+     "{args}",
+     "--out-dir",
+     "{out}",
+     "--name",
+     "{name}",
+     "--skip-if-sized"
     ]
    ],
    "must": [
     "^@@ probe ",
     "^@@ part .*nonmanifold 0",
-    "dry run done"
+    "dry run done",
+    "^SIZES DONE"
    ],
    "forbid": [
     "^@@ probe .*(FAIL|BAD|ERROR)",
@@ -80,7 +102,11 @@
     "^face:",
     "^keychain hole:",
     "probes",
-    "WARNING"
+    "WARNING",
+    "^SIZE ",
+    "^SIZES SKIP",
+    "^SMALLEST OK",
+    "^SHEET"
    ]
   },
   {
@@ -90,7 +116,7 @@
    "doc": [
     "steps:3"
    ],
-   "do": "Open each image in {out}\\Images and answer for EACH: what color is the face plate, the outline/keyline, the letters/art? Does the size match RESULTS (face W x H)? Casing hidden? Describe only what is really in the image (no biscuits exist yet: they come after optimize). Any FLAG in RESULTS must go into your note. Then: python -I step.py done \"{out}\" --note \"<one line per image>\"",
+   "do": "Open each image in {out}\\Images and answer for EACH: what color is the face plate, the outline/keyline, the letters/art? Does the size match RESULTS (face W x H)? Casing hidden? Describe only what is really in the image (the previews show pin spots, not the bars: normal). Any FLAG in RESULTS must go into your note. Then: python -I step.py done \"{out}\" --note \"<one line per image>\"",
    "show": [
     "dryrun"
    ]
@@ -103,7 +129,7 @@
     "steps:4",
     "steps:5"
    ],
-   "do": "Ask the user the step-4 question with layout.png + preview_front.png + preview_product.png from {out}\\Images, and the numbers from RESULTS (face W x H, casing mm2; any !!! FLAG means offer a/b/c). Also ASK: border (a lip of plate sticking out past the art's own outline, --border mm)? Default NONE (--border 0): most art already has its own outline. Only add it if the user says so. STOP and wait.\nUser approves -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nUser wants changes -> python -I step.py set \"{out}\" --args \"<new args>\" then python -I step.py back \"{out}\" dryrun",
+   "do": "Ask the user the step-4 question with layout.png + preview_front.png + preview_product.png from {out}\\Images, PLUS size_options.png (if RESULTS has SIZE lines: one render per size; list every SIZE line as an option: size, face W x H, casing mm2, hole OK/CLASH; never offer a HOLE CLASH or FAIL size; SMALLEST OK = the smallest that builds; the user picks, never you), and the numbers from RESULTS (face W x H, casing mm2; any !!! FLAG means offer a/b/c). Also ASK the body (plate) color for this design (--outline). Also ASK: border (a lip of plate sticking out past the art's own outline, --border mm)? Default NONE (--border 0): most art already has its own outline. Only add it if the user says so. STOP and wait.\nUser approves -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nUser picks a size -> add --width-mm N (or --height-mm N if the SIZE lines are h..) to the args. User wants changes -> python -I step.py set \"{out}\" --args \"<new args>\" then python -I step.py back \"{out}\" dryrun",
    "show": [
     "dryrun"
    ]
@@ -148,7 +174,8 @@
     "plate 2:",
     "3MF validation",
     "^wrote",
-    "^biscuits:"
+    "^biscuits:",
+    "^vkeys:"
    ]
   },
   {
@@ -158,7 +185,7 @@
    "doc": [
     "steps:7"
    ],
-   "do": "Write the step-7 report to the user (numbers are in RESULTS). Joint = biscuits (2 x 26 x 4.8 x 2 on the casing plate) unless the args say --joint pins. Then: python -I step.py done \"{out}\" --note \"report sent\"",
+   "do": "Write the step-7 report to the user (numbers are in RESULTS). Joint = 2 square bars 5 x 2 x 2 on the casing plate unless the args say another --joint. Then: python -I step.py done \"{out}\" --note \"report sent\"",
    "show": [
     "build"
    ]
@@ -248,13 +275,17 @@
      "{prep}",
      "{out}",
      "--theme",
-     "{theme}"
+     "{theme}",
+     "--out",
+     "{rsub}"
     ],
     [
      "{prep}",
      "{out}",
      "--theme",
      "{theme}",
+     "--out",
+     "{rsub}",
      "--apply"
     ]
    ],
@@ -270,6 +301,7 @@
    "keep": [
     "^SOURCE",
     "^PARTS",
+    "^PAINT",
     "^BOTTLE",
     "^ASSIGN",
     "^WROTE"
@@ -299,8 +331,14 @@
      "{adi}\\spec_pair.json",
      "--test"
     ],
-    ["{runner}\\img_check.py", "{adi}\\Views\\Renders\\test"],
-    ["{runner}\\img_check.py", "{adi}\\Pair\\Renders\\test"]
+    [
+     "{runner}\\img_check.py",
+     "{adi}\\Views\\Renders\\test"
+    ],
+    [
+     "{runner}\\img_check.py",
+     "{adi}\\Pair\\Renders\\test"
+    ]
    ],
    "must": [
     "^SHEET",
@@ -328,7 +366,7 @@
    "show": [
     "renders_test"
    ],
-   "do": "Show the user both contact sheets: {adi}\\Views\\Renders\\test\\contact_sheet.png and {adi}\\Pair\\Renders\\test\\contact_sheet.png. Say: test renders are small 400 px previews, so they look soft/blurry; that is normal (every design's tests do). The final pass is 2000 px and the holder is always sharp (rendered with no depth of field). Do NOT try to fix blur, change fstop or render anything yourself. Ask: colors right, holder framed well? STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChanges -> ASK the user what to change; theme change: step.py var + step.py back \"{out}\" renders_prep (delete nothing yourself: ask the user to clear {adi} first)."
+   "do": "Show the user both contact sheets: {adi}\\Views\\Renders\\test\\contact_sheet.png and {adi}\\Pair\\Renders\\test\\contact_sheet.png. Test renders are blurry ON PURPOSE (400 px, 24 samples, focus blur on the product): judge colors + framing only, never sharpness. Finals render the product sharp (2000 px, no blur) over a blurred set: say so to the user. Say: test renders are small 400 px previews, so they look soft/blurry; that is normal (every design's tests do). The final pass is 2000 px and the holder is always sharp (rendered with no depth of field). Do NOT try to fix blur, change fstop or render anything yourself. Ask: colors right, holder framed well? STOP and wait.\nOK -> python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nChanges -> ASK the user what to change; theme change: step.py var + step.py back \"{out}\" renders_prep (delete nothing yourself: ask the user to clear {adi} first)."
   },
   {
    "id": "renders_final",
@@ -352,10 +390,40 @@
      "--spec",
      "{adi}\\spec_pair.json"
     ],
-    ["{runner}\\img_check.py", "{adi}\\Views\\Drafts", "--glob", "*_logo.png", "--max-age-min", "60"],
-    ["{runner}\\img_check.py", "{adi}\\Pair\\Drafts", "--glob", "*_logo.png", "--max-age-min", "60"],
-    ["{runner}\\img_check.py", "{adi}\\Views\\Renders\\layers", "--glob", "*_fg.png", "--fg", "--max-age-min", "60"],
-    ["{runner}\\img_check.py", "{adi}\\Pair\\Renders\\layers", "--glob", "*_fg.png", "--fg", "--max-age-min", "60"]
+    [
+     "{runner}\\img_check.py",
+     "{adi}\\Views\\Drafts",
+     "--glob",
+     "*_logo.png",
+     "--max-age-min",
+     "60"
+    ],
+    [
+     "{runner}\\img_check.py",
+     "{adi}\\Pair\\Drafts",
+     "--glob",
+     "*_logo.png",
+     "--max-age-min",
+     "60"
+    ],
+    [
+     "{runner}\\img_check.py",
+     "{adi}\\Views\\Renders\\layers",
+     "--glob",
+     "*_fg.png",
+     "--fg",
+     "--max-age-min",
+     "60"
+    ],
+    [
+     "{runner}\\img_check.py",
+     "{adi}\\Pair\\Renders\\layers",
+     "--glob",
+     "*_fg.png",
+     "--fg",
+     "--max-age-min",
+     "60"
+    ]
    ],
    "must": [
     "^RENDERED",
@@ -375,8 +443,138 @@
     "^IMGCHECK"
    ]
   },
-  {"id": "title", "title": "ASK the user: release title (generic)", "kind": "ask", "needs_var": "title", "doc": ["steps:11"], "do": "ASK the user for the release title. It names the Final 3MFs that go on Etsy / MakerWorld / Cults3D, so it must be GENERIC: no character, brand, team, school or company names (e.g. 'Holiday Alien Hand Sanitizer Holder Keychain', never 'Stitch ...'). The design / folder name ({design}) is internal only: do NOT reuse it in the title. If {design} looks like a character or brand name, FLAG it to the user in one line. Offer 2 generic titles ending in 'Hand Sanitizer Holder Keychain'. STOP and wait.\nUser answers -> python -I step.py var \"{out}\" title \"<title>\" then python -I step.py approve \"{out}\" --said \"<user's exact words>\""},
-  {"id": "release", "title": "Release 3MFs (designer, links, front+back thumbnail)", "kind": "run", "doc": ["steps:11"], "cmds": [["{release}", "--out", "{out}", "{title}"], ["{release}", "--out", "{out}", "{title}", "--apply"]], "must": ["DRY OK", "DISCREPANCIES: none", "^NAMES ", "RESULT: PASS \\(0 FAIL", "3MF validation PASS", "^RELEASED ", "^DONE"], "forbid": ["Traceback", "^ERROR", "RESULT: FAIL"], "keep": ["^A1MINI SKIP", "^SOURCE", "^TITLE", "^NAME FLAG", "^DISCREPANCIES", "^NAMES", "^RESULT", "3MF validation", "^RELEASED", "^DONE"]},
+  {
+   "id": "title",
+   "title": "ASK the user: release title (generic)",
+   "kind": "ask",
+   "needs_var": "title",
+   "doc": [
+    "steps:11"
+   ],
+   "do": "ASK the user for the release title. It names the Final 3MFs that go on Etsy / MakerWorld / Cults3D, so it must be GENERIC: no character, brand, team, school or company names (e.g. 'Holiday Alien Hand Sanitizer Holder Keychain', never 'Stitch ...'). The design / folder name ({design}) is internal only: do NOT reuse it in the title. If {design} looks like a character or brand name, FLAG it to the user in one line. Offer 2 generic titles ending in 'Hand Sanitizer Holder Keychain'. STOP and wait.\nUser answers -> python -I step.py var \"{out}\" title \"<title>\" then python -I step.py approve \"{out}\" --said \"<user's exact words>\"\nALSO ASK in the same message: 'X2D + A1 mini files are always made. Want extra copies for A1 / P1S / P2S?' If yes -> python -I step.py var \"{out}\" printers \"A1,P1S\" (their list, comma, no spaces). No -> set nothing."
+  },
+  {
+   "id": "release",
+   "title": "Release 3MFs (designer, links, front+back thumbnail)",
+   "kind": "run",
+   "doc": [
+    "steps:11"
+   ],
+   "cmds": [
+    [
+     "{release}",
+     "--out",
+     "{out}",
+     "{title}",
+     "--ads",
+     "{adi}"
+    ],
+    [
+     "{release}",
+     "--out",
+     "{out}",
+     "{title}",
+     "--ads",
+     "{adi}",
+     "--apply"
+    ]
+   ],
+   "must": [
+    "DRY OK",
+    "DISCREPANCIES: none",
+    "^NAMES ",
+    "RESULT: PASS \\(0 FAIL",
+    "3MF validation PASS",
+    "^RELEASED ",
+    "^DONE"
+   ],
+   "forbid": [
+    "Traceback",
+    "^ERROR",
+    "RESULT: FAIL"
+   ],
+   "keep": [
+    "^A1MINI SKIP",
+    "^SOURCE",
+    "^TITLE",
+    "^NAME FLAG",
+    "^DISCREPANCIES",
+    "^NAMES",
+    "^RESULT",
+    "3MF validation",
+    "^RELEASED",
+    "^DONE"
+   ]
+  },
+  {
+   "id": "extra_printers",
+   "title": "Extra printers (A1 / P1S / P2S copies)",
+   "kind": "run",
+   "when": "printers",
+   "doc": [
+    "steps:11"
+   ],
+   "cmds": [
+    [
+     "{wf}\\holder_optimize.py",
+     "{out}\\{base} - Colors.3mf",
+     "--printers={printers}"
+    ],
+    [
+     "{wf}\\holder_optimize.py",
+     "{out}\\{base} - Colors.3mf",
+     "--printers={printers}",
+     "--apply"
+    ],
+    [
+     "{release}",
+     "--out",
+     "{out}",
+     "{title}",
+     "--ads",
+     "{adi}",
+     "--printers={printers}"
+    ],
+    [
+     "{release}",
+     "--out",
+     "{out}",
+     "{title}",
+     "--ads",
+     "{adi}",
+     "--printers={printers}",
+     "--apply"
+    ]
+   ],
+   "must": [
+    "DRY OK",
+    "IRONING OK",
+    "3MF validation PASS",
+    "^WROTE ",
+    "DISCREPANCIES: none",
+    "RESULT: PASS \\(0 FAIL",
+    "^RELEASED ",
+    "^DONE"
+   ],
+   "forbid": [
+    "Traceback",
+    "^ERROR",
+    "^REFUSED",
+    "RESULT: FAIL"
+   ],
+   "keep": [
+    "^EXTRA",
+    "^A1 SKIP",
+    "^WARN",
+    "IRONING OK",
+    "3MF validation",
+    "^WROTE",
+    "^DISCREPANCIES",
+    "^RESULT",
+    "^RELEASED",
+    "^DONE"
+   ]
+  },
   {
    "id": "log",
    "title": "Log + project status",
@@ -384,7 +582,8 @@
    "doc": [
     "steps:12"
    ],
-   "do": "You may NOT write in Workflows\\. Put the log row (markdown table row) in your report for the user. Update G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Project.md Current part / Next yourself. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["SVGs", "Output", "Result"],
+   "do": "Update G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\Project.md Current part / Next yourself: Next = 'none, done' (never 'test print' or 'bottle fit check', not in the file and not in your message: the casing is already proven). Then log this run (SVGs = layer set + options; Output = version folder + release files; Result = title, size, colors, checks)."
   }
  ]
 }

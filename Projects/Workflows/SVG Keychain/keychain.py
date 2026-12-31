@@ -24,6 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECTS = r"G:\Blender\blender-mcp\Projects"
 OPT = os.path.join(PROJECTS, "Workflows", "3MF_Print_Optimize")
 CONVERT, APPLY, CHECK = (os.path.join(OPT, f) for f in ("convert_printer.py", "apply_3mf.py", "check_3mf.py"))
+sys.path.insert(0, OPT); from tmf_common import x2d_fan_off   # X2D aux fan OFF (user rule 2026-12-04, same as the holder)
 VALIDATE = os.path.join(PROJECTS, "Workflows", "SVG Can Opener", "validate_3mf.py")
 
 PLATE_T, RELIEF = 3.0, 1.0            # user 2026-12-02: 3.0 + 1.0 = 4.0 mm (holder face is 5.8 only because a casing is glued on)
@@ -397,11 +398,14 @@ for p, noz, final in targets:
         if ln.startswith(("WARN", "FAIL")): print("  " + ln)
     oid = next((o for o, m in obj_meta(conv).items() if m.get("name") == BASE), None)
     if oid is None: die(f"object '{BASE}' not found in {conv}")
-    plan = {"source": conv, "use": "keychain/plaque", "global": {},
+    fan = x2d_fan_off(json.loads(zipfile.ZipFile(conv).read("Metadata/project_settings.config")))   # {} if not X2D
+    if fan: print(f"  X2D aux fan OFF (part fan unchanged)")
+    plan = {"source": conv, "use": "keychain/plaque", "global": {"ironing_type": "top", **fan},   # global too: Bambu shows the process "no ironing" otherwise (RolledOrBowled v4, 2026-12-14)
             "objects": {oid: {"name": BASE, "set": IRON, "why": {"ironing_type": "keychain prints face up: iron the tops"}, "flags": []}}}
     pp = os.path.join(WORK, f"{BASE}_{tag}_plan.json"); json.dump(plan, open(pp, "w"), indent=1)
     run([APPLY, pp, st], f"apply_3mf {tag}")
     miss = [k for k, v in IRON.items() if obj_meta(st).get(oid, {}).get(k) != v]
+    if json.loads(zipfile.ZipFile(st).read("Metadata/project_settings.config")).get("ironing_type") != "top": die(f"global ironing_type not top in {st}")
     if miss: die(f"settings missing in {st}: {miss}")
     v = subprocess.run([sys.executable, "-I", VALIDATE, st], capture_output=True, text=True)
     vl = [ln for ln in v.stdout.splitlines() if ln.startswith("3MF validation")]

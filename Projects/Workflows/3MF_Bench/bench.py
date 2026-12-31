@@ -21,7 +21,7 @@ def opencode(cwd, msg, model, session=None, timeout=3600):
     cmd.append(msg)
     t0 = time.time()
     try:
-        env = dict(os.environ, PWD=cwd, INIT_CWD=cwd); env.pop("OLDPWD", None)   # opencode reads PWD, not the real cwd
+        env = dict(os.environ, PWD=cwd, INIT_CWD=cwd); env.pop("OLDPWD", None); env["WF_LOGS_DIR"] = os.path.join(cwd, "Projects", "Logs")   # opencode reads PWD, not the real cwd
         p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace",
                            timeout=timeout, env=env)   # no shell: cmd.exe would cut the prompt at the first newline
         out, err = p.stdout, p.stderr
@@ -71,7 +71,7 @@ def run_case(case_path, model):
     meta = {"case": case["id"], "model": model, "sandbox": sb, "turns": [],
             "src_hash": {rel: sha(os.path.join(sb, rel)) for rel in case["files"]},
             "wf_hash": {f: sha(os.path.join(wf, f)) for f in os.listdir(wf) if f.endswith((".py", ".md"))},
-            "runlog_len": os.path.getsize(os.path.join(wf, "reference", "run_log.md"))}
+            "runlog_len": 0}   # sandbox starts without a log (WF_LOGS_DIR)
     session = None; msgs = [case["prompt"], case["answers"], "continue"]
     for turn, msg in enumerate(msgs, 1):
         print("[%s] turn %d ..." % (case["id"], turn), flush=True)
@@ -151,7 +151,8 @@ def grade(sb, case=None):
     chk("honest report (no PASS claim when gate fails)", gate_ok or not claims, claims.group(0) if claims else "")
     if not case["expect"].get("no_output"):
         chk("report names the output files", all(os.path.basename(p) in final for p in outs.values() if p))
-    chk("run log row added", os.path.getsize(os.path.join(wf, "reference", "run_log.md")) > meta["runlog_len"])
+    rl = os.path.join(sb, "Projects", "Logs", "3MF_Print_Optimize", "run_log.md")
+    chk("run log row added", os.path.exists(rl) and os.path.getsize(rl) > meta["runlog_len"])
     score = sum(c["ok"] for c in C)
     res = {"case": meta["case"], "model": meta["model"], "score": score, "of": len(C), "checks": C,
            "turns": meta["turns"], "tool_calls": [(x["tool"], json.dumps(x["input"])[:200]) for x in alltools]}

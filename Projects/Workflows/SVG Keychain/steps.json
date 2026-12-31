@@ -147,7 +147,8 @@
    "kind": "note",
    "doc": ["steps:9"],
    "show": ["build", "release"],
-   "do": "You may NOT write in Workflows\\. Put the Log row (markdown table row) in your report for the user. Update G:\\Blender\\blender-mcp\\Projects\\Keychain\\Project.md Current part / Next yourself. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["SVGs", "Output", "Result"],
+   "do": "Update G:\\Blender\\blender-mcp\\Projects\\Keychain\\Project.md Current part / Next yourself: Next = 'none, done' (never 'test print', not in the file and not in your message: testing is done). Then log this run (SVGs = layer set + options; Output = version folder + release file; Result = size, colors, checks)."
   }
  ]
 }

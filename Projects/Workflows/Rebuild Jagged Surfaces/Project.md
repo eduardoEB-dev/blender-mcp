@@ -1,5 +1,7 @@
 # TryCatch Designs — Rebuild Jagged Surfaces
 
+> **Rule (all agents):** when asking the user to open, check or look at any file (3MF, render, image, folder), give its FULL absolute path (e.g. `G:\...\Name X2D.3mf`), never a bare file name. One full path per file.
+
 Use this Blender workflow on Tripo AI meshes with spikes, ripples, ragged joins, or stretched triangles. Rebuild the affected surface from the surrounding shape, then join it back to the original mesh. Keep the silhouette, volumes, and print-part fit that were already approved.
 
 ## Start with one useful preview
@@ -113,3 +115,7 @@ The [V5 EyeL scripts](../../SnoopyCandle/Scripts/eyeL_smooth_work/) illustrate t
 The V5 nose (2026-11-29) was resurfaced with the runbook tool: `--object _TMP_V5_PlushNose_BackSmooth --patch coarse:0.8 --spacing 0.45 --fidelity 0.3 --mates _TMP_Head_V5_EarLSealed,V5_GlueKey12,V5_GlueKey13`. The faceted dome (2,341 faces, 1.3 mm) became about 13k faces at 0.5 mm; the rebuilt band, flat back and key pockets were kept. All gates passed: maximum change 0.05 mm, head and key fit unchanged, angle p95 3.7 degrees against 6.0 in the band. Renders: `SnoopyCandle/Renders/2026-11-29_nose-resurface/`.
 
 The V5 left arm seat (2026-11-29) was rebuilt with seal, recut and one touch-up on `_TMP_Head_V5_EarLSealed`: `--patch seal:V5_PlushArmL:8 --grow 2 --max-tilt 60 --spacing 0.6 --fidelity 0 --recut V5_PlushArmL`, then `--patch sphere:374,4.5,97.5,5 --grow 2 --protect V5_PlushArmL:0.3 --fidelity 0.3`. The cut line went from zigzag 1.54 to 1.10, the seat edge from a ragged 8 degrees to a clean 71, the arm no longer reaches inside the body, and rough vertices near the arm fell from 1,097 to 40. An old arm guide tab inside the seat was removed with the user's approval. Renders: `SnoopyCandle/Renders/2026-11-29_armL-seal-recut/`.
+
+## Run log
+
+After each run add a row (newest last) to `G:\Blender\blender-mcp\Projects\Logs\Rebuild Jagged Surfaces\run_log.md`: editable, outside this folder.

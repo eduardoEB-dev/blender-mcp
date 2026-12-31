@@ -1,0 +1,3738 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_sjtisnfp\\3_space_1.3mf",
+  "plates": [
+    1,
+    2
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab P1S",
+  "global": {
+    "precise_z_height": "1",
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "1000": {
+      "name": "GB White_icing_arm_L_front 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1001": {
+      "name": "GB White_icing_arm_L_front 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1002": {
+      "name": "GB White_icing_arm_L_front 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1003": {
+      "name": "GB White_icing_arm_L_front 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1004": {
+      "name": "GB White_icing_arm_L_front 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1005": {
+      "name": "GB White_icing_arm_L_front 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1006": {
+      "name": "GB White_icing_arm_L_front 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1007": {
+      "name": "GB White_icing_arm_L_front 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1008": {
+      "name": "GB White_icing_arm_L_front 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1009": {
+      "name": "GB White_icing_arm_L_front 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1010": {
+      "name": "GB White_icing_arm_L_front 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1011": {
+      "name": "GB White_icing_arm_L_back 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1012": {
+      "name": "GB White_icing_arm_L_back 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1013": {
+      "name": "GB White_icing_arm_L_back 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1014": {
+      "name": "GB White_icing_arm_L_back 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1015": {
+      "name": "GB White_icing_arm_L_back 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1016": {
+      "name": "GB White_icing_arm_L_back 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1017": {
+      "name": "GB White_icing_arm_L_back 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1018": {
+      "name": "GB White_icing_arm_L_back 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1019": {
+      "name": "GB White_icing_arm_L_back 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1020": {
+      "name": "GB White_icing_arm_L_back 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1021": {
+      "name": "GB White_icing_arm_L_back 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.2 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1022": {
+      "name": "GB White_icing_arm_R_back 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1023": {
+      "name": "GB White_icing_arm_R_back 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1024": {
+      "name": "GB White_icing_arm_R_back 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1025": {
+      "name": "GB White_icing_arm_R_back 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1026": {
+      "name": "GB White_icing_arm_R_back 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1027": {
+      "name": "GB White_icing_arm_R_back 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1028": {
+      "name": "GB White_icing_arm_R_back 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1029": {
+      "name": "GB White_icing_arm_R_back 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1030": {
+      "name": "GB White_icing_arm_R_back 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1031": {
+      "name": "GB White_icing_arm_R_back 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1032": {
+      "name": "GB White_icing_arm_R_back 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.8 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1033": {
+      "name": "GB White_icing_arm_R_front 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1034": {
+      "name": "GB White_icing_arm_R_front 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1035": {
+      "name": "GB White_icing_arm_R_front 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1036": {
+      "name": "GB White_icing_arm_R_front 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1037": {
+      "name": "GB White_icing_arm_R_front 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1038": {
+      "name": "GB White_icing_arm_R_front 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1039": {
+      "name": "GB White_icing_arm_R_front 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1040": {
+      "name": "GB White_icing_arm_R_front 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1041": {
+      "name": "GB White_icing_arm_R_front 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1042": {
+      "name": "GB White_icing_arm_R_front 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1043": {
+      "name": "GB White_icing_arm_R_front 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 5.6 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1044": {
+      "name": "GB White_icing_head_1 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1045": {
+      "name": "GB White_icing_head_1 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1046": {
+      "name": "GB White_icing_head_1 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1047": {
+      "name": "GB White_icing_head_1 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1048": {
+      "name": "GB White_icing_head_1 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1049": {
+      "name": "GB White_icing_head_1 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1050": {
+      "name": "GB White_icing_head_1 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1051": {
+      "name": "GB White_icing_head_1 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1052": {
+      "name": "GB White_icing_head_1 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1053": {
+      "name": "GB White_icing_head_1 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1054": {
+      "name": "GB White_icing_head_1 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "support_on_build_plate_only": "1"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "45% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "30 mm2 overhang under 30deg",
+        "support_on_build_plate_only": "overhangs are over the bed: keep supports off the part"
+      },
+      "flags": [
+        "no flat face on the bed: part starts on supports/an edge; check orientation",
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1055": {
+      "name": "GB White_icing_leg_L_front 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1056": {
+      "name": "GB White_icing_leg_L_front 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1057": {
+      "name": "GB White_icing_leg_L_front 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1058": {
+      "name": "GB White_icing_leg_L_front 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1059": {
+      "name": "GB White_icing_leg_L_front 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1060": {
+      "name": "GB White_icing_leg_L_front 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1061": {
+      "name": "GB White_icing_leg_L_front 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1062": {
+      "name": "GB White_icing_leg_L_front 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1063": {
+      "name": "GB White_icing_leg_L_front 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1064": {
+      "name": "GB White_icing_leg_L_front 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1065": {
+      "name": "GB White_icing_leg_L_front 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1066": {
+      "name": "GB White_icing_leg_R_front 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1067": {
+      "name": "GB White_icing_leg_R_front 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1068": {
+      "name": "GB White_icing_leg_R_front 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1069": {
+      "name": "GB White_icing_leg_R_front 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1070": {
+      "name": "GB White_icing_leg_R_front 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1071": {
+      "name": "GB White_icing_leg_R_front 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1072": {
+      "name": "GB White_icing_leg_R_front 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1073": {
+      "name": "GB White_icing_leg_R_front 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1074": {
+      "name": "GB White_icing_leg_R_front 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1075": {
+      "name": "GB White_icing_leg_R_front 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1076": {
+      "name": "GB White_icing_leg_R_front 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 7.0 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1077": {
+      "name": "GB White_icing_leg_R_back 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1078": {
+      "name": "GB White_icing_leg_R_back 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1079": {
+      "name": "GB White_icing_leg_R_back 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1080": {
+      "name": "GB White_icing_leg_R_back 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1081": {
+      "name": "GB White_icing_leg_R_back 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1082": {
+      "name": "GB White_icing_leg_R_back 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1083": {
+      "name": "GB White_icing_leg_R_back 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1084": {
+      "name": "GB White_icing_leg_R_back 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1085": {
+      "name": "GB White_icing_leg_R_back 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1086": {
+      "name": "GB White_icing_leg_R_back 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1087": {
+      "name": "GB White_icing_leg_R_back 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.08",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "31% shallow slopes, short part: fine layers cheap",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.7 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1088": {
+      "name": "GB White_icing_leg_L_back 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1089": {
+      "name": "GB White_icing_leg_L_back 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1090": {
+      "name": "GB White_icing_leg_L_back 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1091": {
+      "name": "GB White_icing_leg_L_back 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1092": {
+      "name": "GB White_icing_leg_L_back 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1093": {
+      "name": "GB White_icing_leg_L_back 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1094": {
+      "name": "GB White_icing_leg_L_back 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1095": {
+      "name": "GB White_icing_leg_L_back 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1096": {
+      "name": "GB White_icing_leg_L_back 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1097": {
+      "name": "GB White_icing_leg_L_back 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1098": {
+      "name": "GB White_icing_leg_L_back 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "curved underside, 6.9 mm2 near the bed: brim for footing",
+        "brim_width": "footing"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1099": {
+      "name": "GB White_collar 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1100": {
+      "name": "GB White_collar 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1101": {
+      "name": "GB White_collar 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1102": {
+      "name": "GB White_collar 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1103": {
+      "name": "GB White_collar 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1104": {
+      "name": "GB White_collar 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1105": {
+      "name": "GB White_collar 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1106": {
+      "name": "GB White_collar 8",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1107": {
+      "name": "GB White_collar 9",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1108": {
+      "name": "GB White_collar 10",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1109": {
+      "name": "GB White_collar 11",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "wall_loops": "3",
+        "brim_type": "outer_only"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (29 mm2) / tall ratio 0.6"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others"
+      ]
+    },
+    "1110": {
+      "name": "GB White_button_1 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1111": {
+      "name": "GB White_button_1 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1112": {
+      "name": "GB White_button_1 3",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1113": {
+      "name": "GB White_button_1 4",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1114": {
+      "name": "GB White_button_1 5",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1115": {
+      "name": "GB White_button_1 6",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1116": {
+      "name": "GB White_button_1 7",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1117": {
+      "name": "GB White_button_1 8",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1118": {
+      "name": "GB White_button_1 9",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1119": {
+      "name": "GB White_button_1 10",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1120": {
+      "name": "GB White_button_1 11",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1121": {
+      "name": "GB White_button_2 1",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1122": {
+      "name": "GB White_button_2 2",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1123": {
+      "name": "GB White_button_2 3",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1124": {
+      "name": "GB White_button_2 4",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1125": {
+      "name": "GB White_button_2 5",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1126": {
+      "name": "GB White_button_2 6",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1127": {
+      "name": "GB White_button_2 7",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1128": {
+      "name": "GB White_button_2 8",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1129": {
+      "name": "GB White_button_2 9",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1130": {
+      "name": "GB White_button_2 10",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    },
+    "1131": {
+      "name": "GB White_button_2 11",
+      "plate": 2,
+      "set": {
+        "seam_position": "back",
+        "layer_height": "0.12",
+        "wall_loops": "3",
+        "brim_type": "outer_only",
+        "brim_width": "3"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "brim_type": "small contact (11 mm2) / tall ratio 0.5",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "small part: enable 'slow down for better cooling' / keep on plate with others",
+        "optional: Variable layer height > Adaptive > Smooth (manual in Bambu Studio)"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing",
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": []
+}

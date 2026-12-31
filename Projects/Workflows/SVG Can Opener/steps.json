@@ -88,7 +88,8 @@
    "kind": "note",
    "doc": ["steps:9"],
    "show": ["build"],
-   "do": "You may NOT write in Workflows\\. Put the Log row (Date | Layer set | Output | Result) in your report. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["Layer set", "Output", "Result"],
+   "do": "Log this run."
   }
  ]
 }

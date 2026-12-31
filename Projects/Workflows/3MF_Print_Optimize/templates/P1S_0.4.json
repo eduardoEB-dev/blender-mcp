@@ -1,6 +1,6 @@
 {
  "source": "G:\\Blender\\blender-mcp\\Projects\\Coraline\\3MF Files\\HW_CAN25.3mf",
- "bed": "Textured PEI Plate",
+ "bed": "Supertack Plate",
  "settings": {
   "accel_to_decel_enable": "0",
   "accel_to_decel_factor": "50%",
@@ -290,7 +290,7 @@
    "-0.035"
   ],
   "counterbore_hole_bridging": "none",
-  "curr_bed_type": "Textured PEI Plate",
+  "curr_bed_type": "Supertack Plate",
   "default_acceleration": [
    "10000",
    "10000"

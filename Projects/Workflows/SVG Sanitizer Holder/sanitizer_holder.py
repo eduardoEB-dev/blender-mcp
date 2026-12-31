@@ -4,11 +4,11 @@ Input : a folder of <Name>_<Color>.svg files (layers.json optional), e.g.
         G:\\gimp-mcp\\Projects\\SVG\\SVGs Drafts\\Grinch_v1
 Output: G:\\Blender\\blender-mcp\\Projects\\SanitizerHolder\\<Name>\\  (see Project.md in this folder)
 
-Two pieces, glued, aligned by Ø1.75 filament pins in Ø2.4 blind holes (Cat-in-Hat couch convention):
+Two pieces, glued, aligned by 2 small square bars in V grooves (default; --joint biscuits | pins = old thick face):
   FACE   = art silhouette (holes filled, notches closed) + border, BASE_T thick in the outline color, colors raised
-           on top (outline 1.5, others 1.0 -> 5.8 total = Minnie example). Prints face UP, flat back on the bed,
+           on top (keyline 1.2, others 0.8 -> 3.4 total). Prints face UP, flat back on the bed,
            no supports. Keychain tab with a REAL 4 mm hole (no negative part). Pin holes in the back, 45 deg cone tip.
-  CASING = casing_template.stl UNCHANGED (from the Minnie PocketBac holder; thumb hole already a real hole) + pin
+  CASING = Casing v2 UNCHANGED (own design, SanitizerHolder\\Casing\\v2; thumb hole + finger scoops built in) + pin
            holes in its top plate. Prints top plate DOWN (glue face on the bed).
 Each color is its own PART of the Face object, with its own filament.
 
@@ -26,15 +26,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PROJECTS = r"G:\Blender\blender-mcp\Projects"
 CONVERT = os.path.join(PROJECTS, "Workflows", "3MF_Print_Optimize", "convert_printer.py")
 VALIDATE = os.path.join(PROJECTS, "Workflows", "SVG Can Opener", "validate_3mf.py")
-TEMPLATE = os.path.join(HERE, "casing_template.stl")
-TINFO = json.load(open(os.path.join(HERE, "casing_template.json")))
+CASING_DIR = os.path.join(PROJECTS, "SanitizerHolder", "Casing", "v2")   # own design, test print OK 2026-12-25 (casing_template.* = old third-party casing, unused)
+TEMPLATE = os.path.join(CASING_DIR, "casing_v2.stl")
+TINFO = json.load(open(os.path.join(CASING_DIR, "casing_v2.json")))
 TOP_Z = TINFO["top_z"]                     # casing top plate (glue side) z, casing local frame; open end = -Y
 
 # ---- sizes (mm) ----
-BASE_T = 4.3          # face plate thickness (Minnie face: plate 4.3 + relief to 5.84). Same depth = does not snap
+BASE_T = 2.2          # face plate thickness (user 2026-12-27, Ya Comio v5 print OK: plate 2.2 + relief 1.2 = 3.4). Old = 4.3 + 1.5 = 5.8
+BASE_T_OLD = 4.3      # with --joint biscuits / pins
 BORDER = 0.0          # face edge outside the art (0 = none, user rule 2026-12-03: ask)
 BASE_MARGIN = 1.5     # --base block margin round the casing
 CLOSE = 3.0           # close notches in the outline (fur, spikes) so the casing hides better
+BADGE_RIM = 1.2       # --badge: least plate left around the art
 PIN_HOLE = 2.4        # Ø hole for Ø1.75 filament (Cat-in-Hat: Ø2.4 = good glue fit)
 PIN_FACE_D = 2.4      # straight depth into the face back (+ cone 1.2 -> 3.6, leaves 0.7 under the 4.3 plate top)
 PIN_CASE_D = 3.0      # straight depth into the casing top plate (+ cone -> 4.2; plate is 5.2 deep at the pin spots)
@@ -48,7 +51,10 @@ ap.add_argument("--name", help="output name (default: layers.json name or the SV
 ap.add_argument("--out-dir", help=r"output folder (default: G:\Blender\blender-mcp\Projects\SanitizerHolder\<Name>)")
 ap.add_argument("--keep-main", type=float, default=0, help="svg px: erode by this, keep the BIGGEST piece only, grow back (drops hands/text touching the main art). 0 = off")
 ap.add_argument("--width-mm", type=float, help="art width (default: smallest width where the casing hides, see --max-visible)")
-ap.add_argument("--max-visible", type=float, default=10.0, help="auto size: casing area allowed to show from the front outside the mouth band, mm^2")
+ap.add_argument("--height-mm", type=float, help="art height instead of --width-mm (user asks for a size in height). Casing unchanged; art narrower than the casing -> casing shows at the sides (--base only if the user asks)")
+ap.add_argument("--size", default="compact", choices=["compact", "hide"],
+                help="auto size when no --width-mm/--height-mm: compact (default, user 2026-12-14) = smallest face the joint fits on, casing may show; hide = grow until the casing hides (old default, big faces)")
+ap.add_argument("--max-visible", type=float, default=10.0, help="--size hide: casing area allowed to show from the front outside the mouth band, mm^2")
 ap.add_argument("--cap", default="down", help="bottle cap side: down | up | left | right | <deg> (0 right, 90 up, 180 left, 270 down)")
 ap.add_argument("--cap-inset", type=float, default=0.0, help="move the casing open end this far inside the face edge, mm")
 ap.add_argument("--casing-shift", type=float, default=0.0, help="slide the casing sideways (across the cap direction), mm, from the best spot")
@@ -56,12 +62,12 @@ ap.add_argument("--base", action="store_true", help="grow the face plate into a 
 ap.add_argument("--base-width", type=float, default=0.0, help="base block width, mm (default 0 = casing width + border; wider = flat bottom under more of the art)")
 ap.add_argument("--base-round", type=float, default=3.0, help="base corner radius, mm")
 ap.add_argument("--grip", type=float, default=0.0, help="grip ribs inside the casing side walls (cap down: bottle won't slide out), how far they stick in, mm. 0 = off (default), try 0.5, max 0.8")
-ap.add_argument("--scoop", type=float, default=2.0, help="finger scoops: rounded groove on the inner top edge of each casing arm at the open end (spread arms, push bottle out), mm into the arm. Default 2.0, 0 = off, max 2.5")
+ap.add_argument("--scoop", type=float, default=0.0, help="Casing v2 has scoops BUILT IN: leave this option out (> 0 is refused)")
 ap.add_argument("--tab-angle", type=float, help="keychain tab direction, deg (default 90 = top; 135 if cap is up)")
 ap.add_argument("--tab-shift", type=float, default=0.0, help="slide the tab sideways, mm (default: at the face's extreme point)")
 ap.add_argument("--outline", help="outline/base color: face plate color, wins overlaps (default: Black, else White, else darkest)")
 ap.add_argument("--casing-color", help="casing filament: a color name from the set or #RRGGBB (default: outline color)")
-ap.add_argument("--heights", default="", help='relief per color above the plate, e.g. "Black=1.5,Red=1.0" (default outline 1.5, others 1.0)')
+ap.add_argument("--heights", default="", help='relief per color above the plate, e.g. "Black=1.2,Red=0.8" (default Black, or the outline color if no Black, 1.2, others 0.8; old joints 1.5 / 1.0)')
 ap.add_argument("--ropes", help='textured cords: "x0,y0,x1,y1,n" svg px box split into n vertical cords; each cord gets a rounded top + knit V texture')
 ap.add_argument("--rope-colors", help="colors inside --ropes that become cords (default: all but the darkest)")
 ap.add_argument("--rope-h", default="0.6,0.7,0.3,1.4", help="cord base wall, dome, texture depth, texture pitch, mm")
@@ -70,21 +76,39 @@ ap.add_argument("--stack", default="auto", choices=["auto", "top", "outline"], h
 ap.add_argument("--fill-holes", help="color for gaps enclosed by the art (e.g. a heart's middle the SVG left empty). Default: outline color")
 ap.add_argument("--border", type=float, default=BORDER)
 ap.add_argument("--close", type=float, default=CLOSE, help="mm: fill notches in the face outline")
+ap.add_argument("--badge", help='rounded backing plate instead of the art outline: "SIDE,TOP" mm the oval sticks out past the art left+right / top+bottom, e.g. "5,3" (opt-in, user 2026-12-24 Robstown)')
 ap.add_argument("--clean-px", type=float, default=1.5, help="cleanup opening radius, svg px (smaller keeps finer detail)")
 ap.add_argument("--min-area-px", type=float, default=200, help="drop color pieces smaller than this, svg px^2")
 ap.add_argument("--printer", default="X2D", help="Bambu template printer: X2D | A1mini | A1 | P1S | P2S")
 ap.add_argument("--nozzle", default="0.4")
 ap.add_argument("--blender", help="blender.exe (default: newest under Program Files\\Blender Foundation)")
 ap.add_argument("--dry-run", action="store_true", help="layout + previews + STLs only, no 3MF / .blend")
+ap.add_argument("--allow-hole-clash", action="store_true", help="dry run only (size_options.py): keychain hole over the casing -> HOLE CLASH line, keep going so the size can be previewed")
 ap.add_argument("--biscuit-len", type=float, default=10.0, help="biscuits: longest biscuit, mm (user 2026-12-03: alignment only, 26 was far too long). Each one shrinks (to 6) and slides along the casing until it fits the face")
-ap.add_argument("--joint", default="biscuits", choices=["biscuits", "pins"],
-                help="biscuits (default, user 2026-12-02): 2 peaked slots + a Biscuits part on the casing plate; pins: 4 filament pin holes")
+ap.add_argument("--joint", default="vkeys", choices=["biscuits", "pins", "vkeys"],
+                help="vkeys (default, user 2026-12-27): 2 small square bars turned 45 deg in 90 deg V grooves, 1.6 deep per side; biscuits: old 2 peaked slots; pins: 4 filament pin holes (both need the thick 4.3 plate)")
+ap.add_argument("--plate", type=float, help="face plate thickness, mm (default 2.2 = min; 4.3 with --joint biscuits / pins)")
+ap.add_argument("--thick-tab", action=argparse.BooleanOptionalAction, help="keychain loop as thick as plate + relief (default on with --joint vkeys)")
 ap.add_argument("--force", action="store_true", help="overwrite an existing 3MF / use a folder that has other files")
 a = ap.parse_args()
 
 def die(msg): sys.exit("ERROR: " + msg)
+THIN = a.joint == "vkeys"
+if a.plate is None: a.plate = BASE_T if THIN else BASE_T_OLD
+if a.thick_tab is None: a.thick_tab = THIN
+BASE_T = a.plate
+if BASE_T < 4.0 and a.joint != "vkeys": die("--plate under 4 mm needs --joint vkeys (the other slots break through)")
+if BASE_T < 2.2: die("--plate min 2.2 mm (V groove is 1.6 deep)")
+if a.joint == "vkeys": PIN_FACE_D = PIN_CASE_D = 0.4; a.biscuit_len = 5.0     # pilot holes only: bisc.py turns them into V grooves
+if a.scoop and TINFO.get("scoops_built_in"): die("--scoop: this casing already has its finger scoops built in, leave the option out")
 if not 0 <= a.scoop <= 2.5: die("--scoop must be 0..2.5 mm (arm top is ~5 mm wide)")
 if not 0 <= a.grip <= 0.8: die("--grip must be 0..0.8 mm (rib would break through the casing wall)")
+BADGE = None
+if a.badge:
+    try: BADGE = tuple(float(v) for v in a.badge.split(","))
+    except ValueError: BADGE = ()
+    if len(BADGE) != 2 or min(BADGE) < BADGE_RIM: die(f'--badge must be "SIDE,TOP" mm, each >= {BADGE_RIM}, e.g. "5,3"')
+    if a.base: die("--badge and --base do not go together: pick one")
 def lum(h): h = h.lstrip("#"); return sum(int(h[i:i + 2], 16) * w for i, w in zip((0, 2, 4), (0.3, 0.59, 0.11)))
 
 # ======================= 1. SVG set -> color regions (svg px) =======================
@@ -103,7 +127,8 @@ NAME = a.name or NAME0
 COLORS = [c for c, _, _ in LAY]; HEX = {c: h.upper() for c, _, h in LAY}
 OUTLINE = a.outline or next((c for c in ("Black", "White") if c in COLORS), None) or min(COLORS, key=lambda c: lum(HEX[c]))
 if OUTLINE not in COLORS: die(f"--outline {OUTLINE} not in colors {COLORS}")
-H = {c: (1.5 if c == OUTLINE else 1.0) for c in COLORS}
+KEYLINE = "Black" if THIN and "Black" in COLORS else OUTLINE
+H = {c: ((1.2 if THIN else 1.5) if c == KEYLINE else (0.8 if THIN else 1.0)) for c in COLORS}
 for kv in filter(None, a.heights.split(",")):
     k, v = kv.split("="); H[k.strip()] = float(v)
 print(f"set: {NAME}, colors {', '.join(f'{c} {HEX[c]}' for c in COLORS)}, outline/base {OUTLINE}")
@@ -240,10 +265,21 @@ CA = (float(CAPS[a.cap]) if a.cap in CAPS else float(a.cap)) % 360
 def rot_to_down(g, ang): return rotate(g, 270 - ang, origin=(0, 0))
 def rot_back(g, ang): return rotate(g, ang - 270, origin=(0, 0))
 
+def badge(core):
+    """smooth oval (superellipse) round the art: the roundest one that keeps BADGE_RIM everywhere."""
+    x0, y0, x1, y1 = core.bounds; cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    A, B = (x1 - x0) / 2 + BADGE[0], (y1 - y0) / 2 + BADGE[1]
+    t = np.linspace(0, 2 * np.pi, 720, endpoint=False); c, s = np.cos(t), np.sin(t); need = core.buffer(BADGE_RIM)
+    for n in np.arange(2.0, 8.01, 0.05):
+        g = Polygon(np.column_stack([cx + A * np.sign(c) * abs(c) ** (2 / n), cy + B * np.sign(s) * abs(s) ** (2 / n)]))
+        if g.contains(need): return g
+    die("--badge: art corners do not fit in the oval: bigger SIDE,TOP")
+
 def face_body(s):
     TF = [s, 0, 0, -s, -CX * s, CY * s]
     core = filled(affine_transform(sil, TF)).buffer(a.border, 32)
     if a.close > 0: core = core.buffer(a.close, 32).buffer(-a.close, 32)
+    if BADGE: core = badge(core)
     core = max(polys(core), key=lambda p: p.area)
     if a.base: core = add_base(core)
     return core, TF
@@ -264,7 +300,9 @@ def place(core):
     Returns (visible mm2, cx, y0) in the cap-down frame."""
     Q = rot_to_down(core, CA); qx0, _, qx1, _ = Q.bounds; mid = (qx0 + qx1) / 2
     best = None
-    for cx in np.arange(qx0 + CW / 2, qx1 - CW / 2 + 1e-6, 0.5):
+    xs = np.arange(qx0 + CW / 2, qx1 - CW / 2 + 1e-6, 0.5)
+    if len(xs) == 0: xs = [mid]     # face narrower than the casing: center it, casing shows at the sides (user 2026-12-14: OK, no base unless asked)
+    for cx in xs:
         strip = Q.intersection(box(cx - CW / 2, -1e4, cx + CW / 2, 1e4))
         if strip.is_empty: continue
         y0 = strip.bounds[1] + a.cap_inset
@@ -275,22 +313,53 @@ def place(core):
         if best is None or cost < best[0]: best = (cost, vis, side, float(cx), float(y0))
     return best
 
-if a.width_mm: SCALE = a.width_mm / wpx
-else:
+if a.width_mm and a.height_mm: die("give --width-mm OR --height-mm, not both")
+if a.height_mm: a.width_mm = a.height_mm / hpx * wpx      # fixed art aspect: height -> width
+if a.width_mm:
+    SCALE = a.width_mm / wpx
+    if not a.base and a.width_mm < CW:   # never add a base by itself (user 2026-12-14): casing shows at the sides
+        print(f"NARROW: art {a.width_mm:.1f} mm is narrower than the {CW:.1f} mm casing: casing shows at the sides. "
+              f"ASK the user: keep it showing (as is) or add a flat base (--base). Never add --base without the user's OK")
+elif a.size == "compact":   # default (user 2026-12-14): smallest face where the joint lands on it; casing may show, no base
+    def joint_fits(core, pl):
+        if pl is None: return False
+        if rot_to_down(core, CA).bounds[3] < pl[4] + (FPY1 - FPY0) + 1.0: return False   # face must reach past the casing's far end (keychain tab clear)
+        tx, ty, ph = pl[3] - (FPX0 + FPX1) / 2, pl[4] - FPY0, math.radians(CA - 270)
+        def c2f(x, y):
+            x, y = x + tx, y + ty; return (math.cos(ph) * x - math.sin(ph) * y, math.sin(ph) * x + math.cos(ph) * y)
+        if a.joint == "pins":
+            inn = core.buffer(-(PIN_HOLE / 2 + 1.0)); return sum(inn.contains(Point(*c2f(px, py))) for px, py in PIN_XY) >= 4
+        inn = core.buffer(-1.0); half = ((5.0 if THIN else 6.0) + 1.2) / 2; lim = 13.6 - half; ok = 0
+        for sx in (-17.0, 17.0):        # same test as section 5, shortest (6 mm) biscuit
+            ok += any(inn.contains(Polygon([c2f(sx + dx, yc + dy) for dx, dy in ((-1.6, -half), (1.6, -half), (1.6, half), (-1.6, half))]))
+                      for yc in np.arange(-lim, lim + 1e-9, 0.5))
+        return ok == 2
+    SCALE = None
+    for w in np.arange(30, 131, 1.0):
+        c = face_body(w / wpx)[0]
+        if joint_fits(c, place(c)): SCALE = w / wpx; break
+    if SCALE is None: die("joint never fits up to 130 mm art width: try --cap / --width-mm / --joint pins")
+else:                       # --size hide: old auto, grow until the casing hides
     SCALE = None
     for w in np.arange(55, 131, 1.0):
         b = place(face_body(w / wpx)[0])
         if b and b[2] <= a.max_visible: SCALE = w / wpx; break
     if SCALE is None: die("casing never hides up to 130 mm art width: try --cap / --max-visible / --width-mm")
 core, TF = face_body(SCALE)
-cost, VIS, SIDE, PCX, PY0 = place(core)
+_pl = place(core)
+if _pl is None: die(f"no casing spot on a {wpx * SCALE:.1f} mm face (casing {CW:.1f} mm wide): add --base or --base-width {CW + 2 * BASE_MARGIN:.0f}")
+cost, VIS, SIDE, PCX, PY0 = _pl
 if a.casing_shift and not a.base:      # with --base the shift already moved the base + casing
     Q = rot_to_down(core, CA); PCX += a.casing_shift
     strip = Q.intersection(box(PCX - CW / 2, -1e4, PCX + CW / 2, 1e4)); PY0 = strip.bounds[1] + a.cap_inset
     vg = translate(FP, PCX - (FPX0 + FPX1) / 2, PY0 - FPY0).difference(Q); VIS = vg.area
     SIDE = vg.difference(box(-1e4, -1e4, 1e4, PY0 - a.cap_inset + MOUTH)).area
 AW, AH = wpx * SCALE, hpx * SCALE
-print(f"art: {AW:.2f} x {AH:.2f} mm (scale {SCALE:.5f} mm/px){'' if a.width_mm else f' auto: smallest width with casing showing <= {a.max_visible:g} mm2'}")
+print(f"art: {AW:.2f} x {AH:.2f} mm (scale {SCALE:.5f} mm/px)" + ("" if a.width_mm else
+      " auto compact: smallest face the joint fits on, casing may show, no base" if a.size == "compact" else
+      f" auto hide: smallest width with casing showing <= {a.max_visible:g} mm2"))
+if BADGE: print(f"BACKING: rounded badge, art + {BADGE[0]:g} mm each side, + {BADGE[1]:g} mm top and bottom")
+elif not a.base: print("BACKING: none (casing shows where the art is narrower). ASK the user: want a flat backing to cover it (--base)? Never add it without their OK")
 print(f"casing: cap {a.cap} ({CA:.0f} deg), shows {VIS:.1f} mm2 from the front: {VIS - SIDE:.1f} at the mouth (chin edge), {SIDE:.1f} elsewhere")
 if SIDE > 40: print("WARNING: a lot of casing shows from the front: bigger --width-mm, or --cap-inset / --casing-shift. ASK the user")
 art_mm = {c: affine_transform(g, TF) for c, g in art.items()}
@@ -319,16 +388,18 @@ hole_c = rotate(Point(tx, hy), TA - 90, origin=(0, 0))
 if len(body.interiors) != 1: print(f"WARNING: face has {len(body.interiors)} holes (expected 1 = keychain hole)")
 for c, g in art_mm.items():
     if g.distance(hole_c) < HOLE_R + 0.5: die(f"art color {c} reaches the keychain hole: --tab-shift / --tab-angle")
-if fp_face.distance(hole_c) < HOLE_R + 1.0: die("keychain hole sits over the casing: --tab-angle / --tab-shift")
+if fp_face.distance(hole_c) < HOLE_R + 1.0:
+    if not (a.allow_hole_clash and a.dry_run): die("keychain hole sits over the casing: --tab-angle / --tab-shift")
+    print("HOLE CLASH: keychain hole sits over the casing (preview only, a build would stop): --tab-angle / --tab-shift or bigger size")
 
 # ======================= 5. pins =======================
 pins = []
 BISC = []                                   # biscuit lengths (one per slot); pins = slot ends, Blender cuts them, bisc.py turns pairs into slots
-if a.joint == "biscuits":
+if a.joint != "pins":
     inner = body.buffer(-1.0)
     for sx in (-17.0, 17.0):                # casing plate is only thick (5.2) at x +-17
         best, L = None, a.biscuit_len
-        while best is None and L >= 6.0 - 1e-9:
+        while best is None and L >= (5.0 if a.joint == "vkeys" else 6.0) - 1e-9:
             half = (L + 1.2) / 2            # slot L+0.4 + 0.4 chamfer mouth each end
             lim = 13.6 - half               # stay on the casing span the old 26 mm slots used
             for yc in (sorted(np.arange(-lim, lim + 1e-9, 0.25), key=abs) if lim >= 0 else []):
@@ -353,6 +424,7 @@ print(f"pins: {len(pins)} x Ø{PIN_HOLE} holes (face {PIN_FACE_D}+cone, casing {
 # shift so the face min corner is (0, 0)
 bx0, by0, bx1, by1 = body.bounds
 def sh(g): return translate(g, -bx0, -by0)
+tab_mm = sh(rotate(tab, TA - 90, origin=(0, 0)).intersection(body).difference(unary_union(list(art_mm.values())).buffer(0.01))) if a.thick_tab else None
 body = sh(body); art_mm = {c: sh(g) for c, g in art_mm.items()}; hole_c = sh(hole_c); fp_face = sh(fp_face)
 ropes_mm = [(c, sh(pc), cx - bx0, hw) for c, pc, cx, hw in ropes_mm]
 for p in pins: p["face"] = [p["face"][0] - bx0, p["face"][1] - by0]
@@ -414,6 +486,7 @@ job = {"name": NAME, "base": BASE, "out": OUT, "base_t": BASE_T, "hex": HEX, "fi
        "hole": [hole_c.x, hole_c.y, HOLE_R], "save_blend": not a.dry_run, "grip": a.grip, "scoop": a.scoop,
        "ropes": [{"color": c, "tris": tris(pc, 0.5), "cx": cx, "hw": hw} for c, pc, cx, hw in ropes_mm],
        "rope_h": dict(zip(("base", "dome", "tex", "pitch"), map(float, a.rope_h.split(","))))}
+if tab_mm is not None: job["tab"] = {"tris": tris(max(polys(tab_mm), key=lambda p: p.area)), "h": max(H.values())}
 jp = os.path.join(OUT, "Work", f"{NAME}_job.json"); json.dump(job, open(jp, "w"))
 blender = a.blender or (sorted(glob.glob(r"C:\Program Files\Blender Foundation\Blender*\blender.exe")) or [None])[-1]
 if not blender: die("blender.exe not found (--blender)")
@@ -427,17 +500,20 @@ bad = [p["name"] for p in mesh["parts"] if p["nonmanifold"]]
 if bad: die(f"non-manifold parts after Blender: {bad}")
 if any(ln.startswith("@@ probe") and ln.endswith("FAIL") for ln in r.stdout.splitlines()): die("a probe FAILED (see above)")
 # ======================= 7b. pins -> biscuits (default; --joint pins keeps the filament pins) =======================
-if a.joint == "biscuits":
+if a.joint != "pins":
+    VK = a.joint == "vkeys"
     sys.path.insert(0, os.path.join(HERE, "biscuits")); import bisc
     for p in mesh["parts"]:
         if (p["object"], p["name"]) in (("Face", "Body"), ("Casing", "Casing print")):
             try:
                 bv, bt, msg = bisc.convert(np.array(p["vertices"], float), np.array(p["triangles"], int),
-                                           bisc.FACE_D if p["object"] == "Face" else bisc.CASE_D, p["name"], lens=BISC)
+                                           bisc.VK_D if VK else bisc.FACE_D if p["object"] == "Face" else bisc.CASE_D, p["name"], lens=BISC,
+                                           min_solid=0.6 if VK else bisc.MIN_SOLID)
             except SystemExit as e: die(f"biscuits: {e} (or use --joint pins)")
             p["vertices"], p["triangles"] = bv.tolist(), bt.tolist(); print("biscuits:", msg)
     cas = next(p for p in mesh["parts"] if p["object"] == "Casing"); cv = np.array(cas["vertices"])
     bv, bt = bisc.biscuit_pair(BISC, (cv[:, 0].min() + cv[:, 0].max()) / 2, cv[:, 1].min() - 8 - bisc.BH / 2 - (bisc.BH + 6))
+    if VK: bv, bt = bisc.vkey_bars(BISC, (cv[:, 0].min() + cv[:, 0].max()) / 2, cv[:, 1].min() - 10)   # one per groove, no spares (user 2026-12-27)
     mesh["parts"].append({"name": "Biscuits", "object": "Casing", "color": cas["color"], "nonmanifold": 0,
                           "vertices": bv.tolist(), "triangles": bt.tolist()})
     stl = lambda k: os.path.join(OUT, "STL", f"{BASE} - {k}.stl")
@@ -448,7 +524,8 @@ if a.joint == "biscuits":
     fv, ft, off = [], [], 0
     for p in face: fv.append(np.array(p["vertices"])); ft.append(np.array(p["triangles"]) + off); off += len(p["vertices"])
     bisc.wstl(stl("Face All"), np.vstack(fv), np.vstack(ft))
-    print(f"biscuits: {len(BISC)} x ({' + '.join(f'{x:g}' for x in BISC)}) x {bisc.BH:.1f} x {bisc.BT:.0f} mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof"
+    if VK: print(f"vkeys: {len(BISC)} square bars {bisc.VK_L:g} x {bisc.VK_S:g} x {bisc.VK_S:g} mm, V grooves {bisc.CH + bisc.ROOF:.1f} deep both sides")
+    else: print(f"biscuits: {len(BISC)} x ({' + '.join(f'{x:g}' for x in BISC)}) x {bisc.BH:.1f} x {bisc.BT:.0f} mm part 'Biscuits' on the casing plate; slots = chamfered mouth + peaked roof"
           " (STLs updated; .blend + preview images still show the pin spots)")
 # product image: front + back side by side (cap down, PocketBac stand-in), like a shop listing
 pf, pb = (os.path.join(OUT, "Images", f"_product_{k}.png") for k in ("front", "back"))

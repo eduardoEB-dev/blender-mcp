@@ -48,6 +48,11 @@ def objects_cfg(ms):
         out[oid] = {"meta": _meta(head), "parts": parts}
     return out
 
+def bad_plate_names(ms):
+    """Plate names Bambu Studio rejects on load ("Invalid name" popup, one per plate). [(plate number, name)]"""
+    import html
+    return [(pn, html.unescape(nm)) for pn, nm, _ in plates(ms) if re.search(r'[<>:/\\|?*"]', html.unescape(nm))]
+
 def plates(ms):
     """[(plate number, plate name, [object ids])]"""
     out = []

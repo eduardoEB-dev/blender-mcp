@@ -5,6 +5,7 @@ import sys, os, json, argparse, math
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tmf_common import load, project_settings, model_settings, objects_cfg, plates, world_parts, non_manifold, eff, cooler_cup_body, x2d_fan_off
+import pose_tools
 
 ap = argparse.ArgumentParser()
 ap.add_argument("src"); ap.add_argument("--plate", default="")
@@ -56,6 +57,7 @@ def analyze(oid):
     lo, hi = allv.min(0), allv.max(0); size = hi - lo
     fzmin, fzmax = tri[:, :, 2].min(1), tri[:, :, 2].max(1)
     total = ar.sum()
+    weak, foot02 = pose_tools.is_weak(tri)
     on_bed = (nz < -0.985) & (fzmax < zmin + 0.05)
     contact = ar[on_bed].sum()
     # mean footprint width = 2 * area / outline length (a 0.4 ring -> 0.4)
@@ -115,7 +117,7 @@ def analyze(oid):
         cover = 0.0
     shape = "round" if cover >= 0.6 else ("faceted" if cover <= 0.3 else "mixed")
     nm = sum(non_manifold(t) for _, t in norm)
-    return dict(size=size, h=float(size[2]), total=float(total), contact=float(contact), top_flat=float(top_flat),
+    return dict(weak=weak, foot02=foot02, size=size, h=float(size[2]), total=float(total), contact=float(contact), top_flat=float(top_flat),
                 foot_w=float(foot_w), foot_span=foot_span,
                 ov=float(ov_area), ov45=float(ov45_area), on_model=on_model, shallow=float(shallow), cover=cover,
                 shape=shape, nm=nm, tris=int(len(ar)), mods=mods, paint=paint, plaque=plaque, art=len(art))
@@ -222,6 +224,11 @@ for pn, pname, ids in pls_sel:
                 want("support_filament", body, "multi-colour plate: supports in the body colour, not the purge colour")
                 want("support_interface_filament", body, "same")
                 want("flush_into_support", "0", "purge colour in supports smudges the part")
+        elif r["weak"]:                                               # small parts never reach the area limit above (GB Girl White, 2026-12-15)
+            why_w = "only %.1f mm2 touches the bed: supports carry the rest" % r["foot02"]
+            want("enable_support", "1", why_w)
+            want("support_type", "tree(auto)", "tree: fewer scars on curved parts")
+            want("support_threshold_angle", "30", "support only real overhangs")
         elif str(E("enable_support")) == "1" and r["ov45"] < 10:
             if 0 < r["foot_w"] < 0.5:
                 flag.append("bed footprint only %.2f mm wide: first layer vanishes after elephant-foot "
@@ -232,7 +239,10 @@ for pn, pname, ids in pls_sel:
         slender = sz / max(min(sx, sy), 1e-3)
         slinger = "A1" in str(cfg.get("printer_model"))                 # bed slinger (A1 / A1 mini): wider brims
         heavy = not tiny and min(sx, sy) > 1.5 * r["foot_span"]          # part much wider than its foot (top-heavy / leaning)
-        if r["contact"] < 1:
+        if r["contact"] < 1 and not r["weak"]:
+            want("brim_type", "outer_only", "curved underside, %.1f mm2 near the bed: brim for footing" % r["foot02"])
+            want("brim_width", "3" if max(sx, sy) < 20 else "5", "footing")
+        elif r["contact"] < 1:
             flag.append("no flat face on the bed: part starts on supports/an edge; check orientation")
         elif r["contact"] < 30 or slender > 2.5:
             want("brim_type", "outer_only", "small contact (%.0f mm2) / tall ratio %.1f" % (r["contact"], slender))

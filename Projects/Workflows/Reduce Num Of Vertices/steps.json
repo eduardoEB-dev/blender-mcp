@@ -65,7 +65,8 @@
    "kind": "note",
    "doc": ["steps:6"],
    "show": ["reduce"],
-   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Object | Tris | Moved p99 | Notes) in your report. Add one line to {proj}\\Project.md: mesh reduced + where full res is (if that file exists). Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["Source", "Object", "Tris", "Moved p99", "Notes"],
+   "do": "Add one line to {proj}\\Project.md: mesh reduced + where full res is (if that file exists). Then log this run."
   }
  ]
 }

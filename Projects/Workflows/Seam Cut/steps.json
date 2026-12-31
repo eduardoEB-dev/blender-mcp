@@ -73,7 +73,8 @@
    "kind": "note",
    "doc": ["steps:7", "steps:8"],
    "show": ["preview", "apply"],
-   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Object -> piece | Seam | Piece / rest | Notes) in your report. Add one line to {proj}\\Project.md (if it exists). Assembly split -> say the connector is chosen with Concealed Assembly Joints (Claude). Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["Source", "Object → piece", "Seam", "Piece / rest", "Notes"],
+   "do": "Add one line to {proj}\\Project.md (if it exists). Assembly split -> say the connector is chosen with Concealed Assembly Joints (Claude). Then log this run."
   }
  ]
 }

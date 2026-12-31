@@ -26,6 +26,12 @@
 - custom: `kind_<k>(E, st, log) -> (txt, codes)` + `describe_<k>(E, st)` in hooks
 - `doc`: `steps:N`, `rules:N`, `section:<title>[:keyword]`; `show`: earlier run ids whose kept lines go on this card; `auto`: calls `auto_<name>(E, st)`
 
+## Run logs (2026-12-25)
+Rows live outside the read-only workflow folders: `G:\Blender\blender-mcp\Projects\Logs\<workflow folder name>\run_log.md` (Blender + GIMP workflows).
+A `note` step with `"log": ["Col", ...]` (no Date) = its `--note` must be one row with exactly those cells; engine adds the date, writes, reads back
+(wrong cell count / write error = step stays open; step redone after `back` = row replaced). Hook kinds: `E.write_log(st, cells, cols)`. Read another log: `E.log_path("<workflow>")`.
+Tests: set env `WF_LOGS_DIR` to a scratch folder.
+
 ## Hooks (`flow_hooks.py`, all optional)
 `extra_vars(E, v)`, `auto_<name>(E, st)`, `guard_set(E, st, args, user_ok) -> err|None`,
 `guard_approve(E, st, step, rest) -> err|None`, `kind_<k>`, `describe_<k>`. `E` = engine module (`E.V`, `E.run_py`, `E.fill`, `E.WF`).
@@ -51,6 +57,7 @@
 | Cup Pipeline | `G:\gimp-mcp\Projects\Workflow\Cup Pipeline` (14 steps: inputs(ask) + start/wait pair per workflow; start = init sub-run + vars + facts; wait = sub ALL STEPS DONE + outputs; replaces PIPELINE.md) | 2026-12-02 |
 
 | Remove Image Background | `Workflows\Remove Image Background` (5 steps: inspect (run) -> mask in GIMP (wait_file + check) -> check (run: size, alpha 5-95%, corners, specks, halo) -> ASK user with light/dark review -> log (run kind: runner writes rows + reads back); state `<project>\StepRuns\BG_<stem>_vN`; from Codex scratch draft) | 2026-12-07 |
+| Image Clicker | `Workflows\Image Clicker` (20 steps; input SVG set (flat) or GLB/STL (3D), image -> SVG Creation `--target clicker`; flat/3D steps `when: flat|is3d`; ASK face down/up, 3D orient; build + optimize 2 plates; validate, auto render spec (5 shots), auto release HTML + clean_3mf; out `Projects\Clicker\<design>\vN`) | 2026-12-11 |
 
 Hook kinds may return `(txt, None)` = "not ready" (no try counted). Facts containing "ALL STEPS DONE" are printed when a run finishes (sub-run -> back to pipeline).
 `doc` refs: `bold:<text>` = a bold paragraph; `section:<heading with : inside>` works.

@@ -20,19 +20,16 @@ def guard_init(E, vs):
     vs["stem"] = re.sub(r"[^A-Za-z0-9]+", "_", os.path.splitext(os.path.basename(s))[0]).strip("_")
 
 
-def describe_log(E, st): return "write Run log row (this folder's Project.md) + one line in the project's Project.md, then read both back"
+def describe_log(E, st): return "write the run log row (Projects\\Logs) + one line in the project's Project.md, then read both back"
 
 
 def kind_log(E, st, log):
     v = E.V(st); day = datetime.date.today().isoformat()
     res = st.get("results", {}).get("check", [])
     alpha = next((l for l in res if l.startswith("ALPHA")), "?"); halo = next((l for l in res if l.startswith("HALO")), "?")
-    row = f"| {day} | {v['src']} | {v['png']} | {alpha} | {halo} |"
-    wf_md = os.path.join(E.WF, "Project.md")
     proj_md = os.path.join(v["proj"], "Project.md")
     out = []
-    with open(wf_md, "a", encoding="utf-8") as f: f.write(row + "\n")
-    out.append("LOGGED run log" if row in open(wf_md, encoding="utf-8").read() else "ERROR run log row not found after write")
+    out.append("LOGGED run log " + E.write_log(st, [v["src"], v["png"], alpha.replace("|", "/"), halo.replace("|", "/")], ["Source", "Output", "Alpha", "Halo"]))
     if os.path.isfile(proj_md):
         line = f"- {day}: background removed -> `{v['png']}` (Remove Image Background workflow)"
         with open(proj_md, "a", encoding="utf-8") as f: f.write(line + "\n")

@@ -60,7 +60,7 @@ Work files + renders: `%TEMP%\seam_cut\<piece>\`.
 4. **Check the geometry** (gates G1, G4, G5a in `Workflows\Concealed Assembly Joints\Project.md`): source defect baseline (`qa_check.py --profile print` on the source); exterior deviation off the seam vs the source (must be 0); `self_intersect.py` on piece and rest. Defects that already existed in the source are listed as inherited, not as new.
 5. **Report** (short): seam verts/mm/concave %, piece + rest verts, volumes (`vol_check` ≈ 0), bad edges (must be 0), loose bits removed, exterior deviation, new vs inherited defects, crossings, G5d status, where the piece sits. **ASK** if good.
 6. **Run `apply`** on OK: source keeps its name with the rest mesh, piece = new object in the source's collection at the moved spot, temp objects + cutter removed, `.blend` saved. Then read the saved file back (reopen, or reload the mesh) and confirm the vert/face counts and bad edges match the preview. A clean script run alone is not success.
-7. **Log it.** Run log row below + a line in the project's `Project.md`.
+7. **Log it.** Row in `G:\Blender\blender-mcp\Projects\Logs\Seam Cut\run_log.md` (step.py writes it) + a line in the project's `Project.md`.
 8. **Assembly split?** Choose the connector with `Workflows\Concealed Assembly Joints\Project.md` (*Connector choice*) before adding keys, plugs or glue faces.
 
 ## Settings
@@ -89,13 +89,4 @@ Work files + renders: `%TEMP%\seam_cut\<piece>\`.
 
 ## Run log
 
-| Date | Source | Object → piece | Seam | Piece / rest | Notes |
-|---|---|---|---|---|---|
-| 2026-11-08 | SnoopyDrDoom\Blender\DoomSnoopy.blend | Original_DogKnight → Clean_Head (+ears) | 530 v, 292 mm, 97% concave | 80,600 v 92.8 cm³ / 196,422 v 216.5 cm³ | By hand before this tool (`SnoopyDrDoom\Scripts\knight_orig_head_harm`). 341 picks in 11 pasted batches, strays 34, 66, 132, 236. Moved +70 Z |
-| 2026-11-08 | scratch rebuild of pre-cut Original | same → TestHead | 530 v, 292 mm | 80,815 v 92.9 cm³ / 196,685 v 216.4 cm³, 0 bad | Tool test, headless, preview + apply OK, 4 min |
-| 2026-11-08 | SnoopyDrDoom\Blender\DoomSnoopy.blend | Clean_Head → Clean_Ear_R | 217 v, 88.8 mm, 55% concave | 25,063 v 8.5 cm³ / 76,298 v 84.3 cm³, 0 bad, vol_check 0 | Loop did NOT split mesh (ear top fused to skull past picks, genus 2). Custom: piece skin = side of front/back pick lines + loop block + flat top z 209 (`%TEMP%\seam_cut\Clean_Ear_R\side.py`, `run_preview.py`), then normal apply. 3 gaps 3.5 mm bridged by snapped pts |
-| 2026-11-08 | SnoopyDrDoom\Blender\DoomSnoopy.blend | Clean_Head → Clean_Ear_L | 247 v, 99.9 mm, 67% concave | 29,478 v 11.9 cm³ / 71,306 v 72.4 cm³, 0 bad, vol_check 0 | Standard preview + apply. 2 bottom gaps (7.6, 4.5 mm) bridged by snapped pts |
-| 2026-11-14 | SnoopyCandle\Blender\SnoopyCandle_V4.blend | PlushDog → PlushNose | 69 picks, 47.7 mm ring, closed | 3,002 v 2.09 cm³ / 99,219 v, 0 bad | After preview: piece trimmed flat at pick plane (glue face) + 2 key pockets both sides (`SnoopyCandle\Scripts
-ose_glue.py`, edits _SC_Piece/_SC_Rest), then normal apply |
-| 2026-11-15 | SnoopyCandle\Blender\SnoopyCandle_V4.blend | PlushDog → PlushEarR | picks auto from ref 3mf ear (138), 152.5 mm ring | 6,419 v 33.4 cm³ / 98,950 v, 0 bad | After preview: `SnoopyCandle\Scripts\ear_plug.py` (plug into head w/ flat glue face, flat top EAR_ZT 177, hat guide to EAR_ZH 181). Un-applied once + restored from %TEMP% src/cutter/piece/rest npz (no re-solve) |
-| 2026-11-15 | same | PlushDog → PlushEarL | 140 picks, 150.9 mm, 92% concave | 6,232 v 31.7 cm³ / 96,244 v, 0 bad | ear_plug.py EAR_ZT 173.3 / EAR_ZH 177.3. `--move=-40,0,0` (neg value needs `=`) |
+Rows are in `G:\Blender\blender-mcp\Projects\Logs\Seam Cut\run_log.md` (moved 2026-12-25, editable; this folder stays read-only). step.py writes the row when you finish the log step.

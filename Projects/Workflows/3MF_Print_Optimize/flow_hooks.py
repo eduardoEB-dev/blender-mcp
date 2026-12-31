@@ -84,9 +84,17 @@ def guard_set(E, st, args, user_ok):
 
 def guard_var(E, st, name, value):
     if name == "use" and value not in ("functional", "decorative"): return "use = functional | decorative (the user's answer)"
+    if name == "pose" and value not in ("auto", "no"): return "pose = auto (turn the parts over) | no (keep, supports instead): the user's answer"
     if name == "override":
         for e in filter(None, value.split(";")):
             if not re.fullmatch(r"\s*\d+:\w+=[^;]+", e): return 'override = "<id>:<key>=<value>;<id>:<key>=<value>" (ids from the plan above)'
+
+
+def pose_open(v, st): return not v.get("pose") and any("--pose" in q for r in st.get("opt", {}).values() for q in r["questions"])
+
+
+def guard_approve(E, st, step, rest):
+    if pose_open(E.V(st), st): return f'set the turn-over answer first: python -I step.py var "{st["vars"]["out"]}" pose <auto|no>'
 
 
 # ---------- plan ----------
@@ -144,11 +152,11 @@ def kind_plan(E, st, log):
     v = E.V(st); txt, codes, opt = "", [], {}
     for p in v["printer_list"]:
         t, c = E.run_py([os.path.join(E.WF, "optimize.py"), "plan", v["src"], "--printer", p] + opt_args(v)
-                        + (["--use", v["use"]] if v.get("use") else []), log)
+                        + (["--use", v["use"]] if v.get("use") else []) + (["--pose", v["pose"]] if v.get("pose") else []), log)
         r = _parse(t, p, is_cup(v)); t = wrong_file(v, p, r, t); opt[p] = r; codes.append(c)
         txt += f"=== PLAN {p} (full output in the log) ===\n"
         for l in t.splitlines():
-            if re.match(r"(source|target|filament)\s*:|WARN|FAIL|.*! ", l): txt += l + "\n"
+            if re.match(r"(source|target|filament)\s*:|WARN|FAIL|POSE|WEAK|.*! ", l): txt += l + "\n"
         if os.path.exists(dst(v, p)): r["stop"].append(f"{os.path.basename(dst(v, p))} already exists: ASK the user (move it to old\\vN; never overwrite)")
         for x in r["auto"]: txt += f"AUTO {p}: {x}\n"
         if r["skip"]: txt += f"SKIP {r['skip']}\n"
@@ -180,6 +188,7 @@ def auto_qs(E, st):
 def _run_args(v, st, p):
     r = st["opt"][p]; over = r["over"] + [e for e in (v.get("override") or "").split(";") if e.strip()]
     a = ["run", v["src"], "--printer", p, "--use", v["use"]] + opt_args(v)
+    if v.get("pose"): a += ["--pose", v["pose"]]
     if r["rotate"]: a += ["--rotate", r["rotate"]]
     if r["space"]: a += ["--space", ",".join(r["space"])]
     if over: a += ["--override", ";".join(dict.fromkeys(over))]       # ONE --override (several lose all but the last)
@@ -200,6 +209,7 @@ def describe_opt(E, st):
 def kind_opt(E, st, log):
     v = E.V(st)
     if not v.get("use"): return "ERROR no use answer: python -I step.py var .. use functional|decorative", [1]
+    if pose_open(v, st): return "ERROR no turn-over answer: python -I step.py var .. pose auto|no", [1]
     txt, codes, ok = "", [], []
     for p in v["printer_list"]:
         if st["opt"][p]["skip"]: txt += f"SKIP {st['opt'][p]['skip']}\n"; continue

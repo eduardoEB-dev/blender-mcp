@@ -1,0 +1,244 @@
+{
+  "source": "C:\\Users\\eduar\\AppData\\Local\\Temp\\opt3mf_y4lcg425\\1_converted.3mf",
+  "plates": [
+    1
+  ],
+  "use": "decorative",
+  "printer": "Bambu Lab P1S",
+  "global": {
+    "precise_z_height": "1",
+    "support_top_z_distance": "0.275"
+  },
+  "objects": {
+    "1000": {
+      "name": "GB Body 1",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "1001": {
+      "name": "GB Body 2",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "1002": {
+      "name": "GB Body 3",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "1003": {
+      "name": "GB Body 4",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "1004": {
+      "name": "GB Body 5",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "1005": {
+      "name": "GB Body 6",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    },
+    "1006": {
+      "name": "GB Body 7",
+      "plate": 1,
+      "set": {
+        "seam_position": "back",
+        "seam_slope_type": "external",
+        "seam_slope_conditional": "0",
+        "wall_sequence": "inner-outer-inner wall",
+        "layer_height": "0.12",
+        "top_surface_pattern": "concentric",
+        "wall_loops": "3",
+        "enable_support": "1",
+        "brim_type": "outer_only",
+        "brim_width": "8"
+      },
+      "why": {
+        "seam_position": "round/curved sides: put seam on back (rotate part so back = least seen side)",
+        "seam_slope_type": "scarf seam on outer walls hides start/stop on curves",
+        "seam_slope_conditional": "scarf on every outer loop, not only smooth ones",
+        "wall_sequence": "outer wall printed against inner wall: cleaner curved surface",
+        "layer_height": "curved/shallow surfaces: smaller steps",
+        "top_surface_pattern": "round tops: concentric follows the outline",
+        "wall_loops": "decorative part: stronger/more even walls",
+        "enable_support": "199 mm2 overhang under 30deg",
+        "brim_type": "small contact (207 mm2) / tall ratio 4.6",
+        "brim_width": "tip/peel risk"
+      },
+      "flags": [
+        "overhang sits over the part itself: supports will touch the surface; consider reorienting or support blockers"
+      ]
+    }
+  },
+  "notes": [
+    "precise_z_height=1: even layer spacing",
+    "support_top_z_distance=0.275: user preference, easier support removal"
+  ],
+  "ask": [
+    "obj 1000 'GB Body 1': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 1001 'GB Body 2': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 1002 'GB Body 3': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 1003 'GB Body 4': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 1004 'GB Body 5': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 1005 'GB Body 6': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON.",
+    "obj 1006 'GB Body 7': 199 mm2 overhang over the part itself. Supports ON (scars there) or OFF (may sag)? Plan has ON."
+  ]
+}

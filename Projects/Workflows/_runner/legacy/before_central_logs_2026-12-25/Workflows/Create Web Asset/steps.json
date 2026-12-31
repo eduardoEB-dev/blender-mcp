@@ -1,0 +1,95 @@
+{
+ "name": "Create Web Asset",
+ "doc": "Project.md",
+ "sections": {"rules": ""},
+ "input": {"var": "src", "label": "Source .blend", "file": true},
+ "out_tpl": "{proj}\\StepRuns\\WebAsset_{design}_v{n}",
+ "name_tpl": "{design}",
+ "uses_args": false,
+ "settable_vars": ["ask_why", "dest", "replace"],
+ "vital_vars": ["plan", "dest"],
+ "facts": [
+  "step.py runs web_asset.py itself on a temp copy: the source .blend is never changed. The ONLY file you edit is the plan JSON in this step run folder.",
+  "Builds go to <out>\\GLB (staging). deliver copies them to dest (<project>\\GLB\\Hero); it never overwrites without the user's OK."
+ ],
+ "steps": [
+  {
+   "id": "analyze",
+   "title": "Analyze (proposes the plan)",
+   "kind": "analyze",
+   "doc": ["steps:1", "steps:2"],
+   "do": "The tools read the SAVED .blend: if the user may have unsaved work in live Blender, say so first.",
+   "must": ["^ANALYZE OK"],
+   "forbid": ["Traceback", "failed \\(", "^ERROR", "plan exists"],
+   "keep": ["^blend:", "^size:", "^total ", "^excluded ", "^NOTE ", "^FLAG ", "^PLAN ", "^VIEWS "]
+  },
+  {
+   "id": "review",
+   "title": "Review + edit the plan",
+   "kind": "note",
+   "doc": ["steps:3"],
+   "show": ["analyze"],
+   "do": "Open {views} (top row: front -Y, right +X; bottom: back +Y, top). Edit ONLY {plan} per the list above (objects/excluded, rotate_z_deg, group + materials hex without #, unit_scale, anchor, targets: sum <= total_tris). Read {proj}\\Project.md for the real colors.\nCan't tell (part belongs? front? colors?) -> python -I step.py var \"{out}\" ask_why \"<your question>\"\nThen: python -I step.py done \"{out}\" --note \"<what you changed, or 'no changes'>\""
+  },
+  {
+   "id": "ask",
+   "title": "ASK: plan questions",
+   "kind": "ask",
+   "when": "ask_why",
+   "doc": [],
+   "do": "Ask the user: {ask_why} (show {views}). STOP and wait. Put the answer into {plan}, then python -I step.py approve \"{out}\" --said \"<user's exact words>\""
+  },
+  {
+   "id": "build",
+   "title": "Build (plan check first)",
+   "kind": "build",
+   "doc": ["steps:4"],
+   "do": "'ERROR plan:' lines -> fix {plan} and run again.",
+   "must": ["^BUILD OK"],
+   "forbid": ["Traceback", "failed \\(", "^ERROR"],
+   "keep": ["^FLAG ", "^NOTE ", "^BUILD OK", "^ERROR"]
+  },
+  {
+   "id": "verify",
+   "title": "Verify",
+   "kind": "verify",
+   "doc": ["steps:5"],
+   "must": ["^all checks OK"],
+   "forbid": ["Traceback", "failed \\(", "^FAIL", "^ERROR"],
+   "keep": ["^model size", "^bed diameter", "^\\| hero_", "^check renders", "^all checks OK", "^FAIL", "tris >", "KB >", "missing", "no Draco", "not on ground", "tip not", "ring top", "HeroCam missing"]
+  },
+  {
+   "id": "look",
+   "title": "Look at the poster + check renders",
+   "kind": "note",
+   "doc": ["steps:5"],
+   "show": ["verify"],
+   "do": "Open {glb}\\hero_poster.png and {out}\\{design}_check_scene.png. True colors (red not pink, navy not lavender), shaded whites, nothing cut off, faces the viewer, stands on the bed, no melted detail. Problem -> fix {plan} (poster.key / exposure, a target), then python -I step.py back \"{out}\" build.\nClean -> python -I step.py done \"{out}\" --note \"<what you saw>\""
+  },
+  {
+   "id": "deliver",
+   "title": "Deliver to the project",
+   "kind": "deliver",
+   "doc": [],
+   "must": ["^DELIVER OK"],
+   "forbid": ["Traceback", "^ERROR"],
+   "keep": ["^DELIVERED", "^DELIVER OK", "^ERROR"]
+  },
+  {
+   "id": "report",
+   "title": "Report back",
+   "kind": "note",
+   "doc": ["steps:6"],
+   "show": ["verify", "deliver"],
+   "do": "Write the step-6 report (dest folder, tris + size per file table, what you changed in review, anything unsure). Then: python -I step.py done \"{out}\" --note \"report sent\""
+  },
+  {
+   "id": "log",
+   "title": "Log",
+   "kind": "note",
+   "doc": ["steps:7"],
+   "show": ["verify"],
+   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Name | Tris | Size | Notes) in your report. Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+  }
+ ]
+}

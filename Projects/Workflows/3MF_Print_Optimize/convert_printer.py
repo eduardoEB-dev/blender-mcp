@@ -177,7 +177,7 @@ for pn, pname, ids in plates:
         fail.append("plate %d: a part is bigger than the %s bed: ASK the user (cut or scale)" % (pn, a.printer)); continue
     repacked = True
     for k, (bw, bh, bn) in enumerate(bins):
-        newp.append(("%s%s" % (pname, " %d/%d" % (k + 1, len(bins)) if pname else ""), bn, bw, bh, multi))
+        newp.append(("%s%s" % (pname, " %d of %d" % (k + 1, len(bins)) if pname and len(bins) > 1 else ""), bn, bw, bh, multi))
     print("plate %d: %.0fx%.0f mm too big -> repacked onto %d plate(s)" % (pn, w, h, len(bins)))
 
 # AMS limit: filaments a plate really uses (object/part filament + painted colours) must fit the printer's AMS.

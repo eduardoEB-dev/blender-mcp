@@ -16,21 +16,26 @@ Per workflow (all in the workflow dir):
   steps.json     config + steps (see _runner\\README.md)
   flow_hooks.py  optional: extra_vars(E,v), auto_<name>(E,st), guard_set(E,st,args,user_ok),
                  guard_approve(E,st,step,rest), kind_<name>(E,st,log) -> (txt, codes), describe_<name>(E,st)
+Run logs: <Projects>\\Logs\\<workflow>\\run_log.md (outside the locked workflow folders; a step with "log": [columns] writes the row).
 State: <out>\\Work\\step_state.json; <out>\\Work\\process-handoff.md rewritten after every change.
 """
 import sys, os, re, json, shlex, subprocess, datetime, glob, importlib.util
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 RUNNER = os.path.dirname(os.path.abspath(__file__))
+LOGS = os.environ.get("WF_LOGS_DIR") or os.path.join(os.path.dirname(os.path.dirname(RUNNER)), "Logs")   # env = tests only
 WF = CFG = STEPS = IDS = HOOKS = None
 AGENT_RULES = """\
 - Do ONLY this card. Earlier steps are finished: never redo, re-check or re-read them.
 - The only command you type is `python -I step.py ...` (it runs the tools for you). Never run tool .py files
   yourself, never write your own scripts, never read tool .py files, no MCP, no GIMP (unless the doc rules allow it).
+- Log rows: step.py writes them to Projects\\Logs\\<workflow>\\run_log.md. Never type a row into a file yourself.
 - Never create/edit/delete anything in G:\\Blender\\blender-mcp\\Projects\\Workflows\\ or G:\\gimp-mcp\\Projects\\Workflow\\.
 - `run` says FAIL -> read the gate lines, fix with the doc's Options/Fixing table (step.py set + back),
   max 2 tries, then ASK the user and show the FAIL lines.
 - ASK / STOP cards: ask the user, then STOP and wait for their answer.
+- Asking the user to open/check/look at ANY file (3MF, render, image, folder): give its FULL absolute path
+  (e.g. G:\\...\\v5\\Name X2D.3mf), never a bare file name or {out}\\... shorthand. One full path per file.
 - Something worth remembering for later steps -> python -I step.py fact "<out>" "<text>" (once)."""
 
 
@@ -137,10 +142,41 @@ def advance(st, result, lines):
     else:
         back = [f for f in st["facts"] if "ALL STEPS DONE" in f]     # e.g. a Cup Pipeline sub-run: return to the pipeline
         if back:
-            print(">>> ALL STEPS DONE. Put this run's report/log lines in your notes (no stop), then continue:")
+            print(">>> ALL STEPS DONE. Put this run's report lines in your notes (the log row is already written; no stop), then continue:")
             for f in back: print("    " + f)
         else:
             print(">>> ALL STEPS DONE. Give the user the final report.")
+
+
+# ---------- run log (one folder per workflow, outside the workflow folders) ----------
+def log_path(wf=None): return os.path.join(LOGS, wf or os.path.basename(WF), "run_log.md")
+
+
+def log_cells(text, cols):
+    """'| date | a | b |' or 'a | b' -> [a, b]; None if it does not have exactly one cell per column."""
+    t = re.sub(r"^\s*(LOG ROW|REPORT)\s*:\s*", "", " ".join(text.split()), flags=re.I).strip()
+    c = [x.strip() for x in re.split(r"(?<!\\)\|", t[1:] if t.startswith("|") else t)]
+    if c and not c[-1]: c.pop()
+    if c and re.fullmatch(r"\d{4}-\d\d-\d\d", c[0]): c = c[1:]
+    return c if len(c) == len(cols) and all(c) else None
+
+
+def write_log(st, cells, cols):
+    """Append the row (redone step: replace this run's old row), read it back. -> path; dies if it is not in the file."""
+    p = log_path(); row = "| " + " | ".join([now()[:10]] + list(cells)) + " |"; old = st.get("log_row")
+    try:
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        md = open(p, encoding="utf-8").read() if os.path.exists(p) else \
+            f"# {os.path.basename(WF)} - run log\n\n| {' | '.join(['Date'] + list(cols))} |\n|{'---|' * (len(cols) + 1)}\n"
+        if old and old in md.split("\n"):
+            L = md.rstrip("\n").split("\n"); L[len(L) - 1 - L[::-1].index(old)] = row; md = "\n".join(L) + "\n"
+        else: md = md.rstrip("\n") + "\n" + row + "\n"
+        tmp = p + ".tmp"; open(tmp, "w", encoding="utf-8", newline="\n").write(md); os.replace(tmp, p)
+        ok = row in open(p, encoding="utf-8").read().split("\n")
+    except OSError as e: die(f"log row NOT written to {p}: {e}. The step stays open: ASK the user, then run the same command again.")
+    if not ok: die(f"log row not found in {p} after writing. ASK the user.")
+    st["log_row"] = row
+    return p
 
 
 # ---------- doc extraction ----------
@@ -254,15 +290,20 @@ def card(st):
         else:
             h = hook("describe_" + k); print("  (step.py runs) " + (h(E, st) if h else k))
             if s.get("do"): print("  " + fill(s["do"], st).replace("\n", "\n  "))
-        print(f"  Type: python -I step.py run \"{v['out']}\"")
+        print(f"  RUN THIS NOW, in this same turn: python -I step.py run \"{v['out']}\"")
+        print("  Showing this card is NOT doing the step. Do not end your turn before running the command above.")
         print("  Gate (all must hold): " + "; ".join(s.get("must", [])))
     else:
         print("  " + fill(s["do"], st).replace("\n", "\n  "))
+        if s.get("log"):
+            print(f"  LOG ROW: step.py writes it to {log_path()} and adds the date. The note IS the row: exactly "
+                  f"{len(s['log'])} cells with real values, split by ' | ' (no other |, no backticks, no $, no double quotes):")
+            print(f"  python -I step.py done \"{v['out']}\" --note \"" + " | ".join(f"<{c}>" for c in s["log"]) + "\"")
         if k == "wait_file": print(f"  (step.py then validates it: {fill(s['file'], st)})")
     if k in ("ask", "wait_file"):
         print("\nSTOP HERE: ask the user and wait for their answer.")
     else:
-        print("\nWhen it PASSes, step.py prints the next card: keep going without asking. Give the user a 1-line status per step.")
+        print("\nWhen it PASSes, run step.py next and do that card too: keep going without asking or ending your turn. Give the user a 1-line status per step.")
 
 
 # ---------- commands ----------
@@ -335,7 +376,14 @@ def main(wf):
     if cmd == "done":
         if k != "note": die(f"this step is '{k}', not a note step: " + ("use step.py run" if k in RUN_KINDS() + ["wait_file"] else "use step.py approve after the user answers"))
         if len(rest) < 3 or rest[1] != "--note" or len(rest[2].strip()) < 5: die('give the result: step.py done "<out>" --note "<what you did/saw>"')
-        advance(st, "DONE", [rest[2].strip()]); return
+        lines = [rest[2].strip()]
+        if s.get("log"):
+            cells = log_cells(rest[2], s["log"])
+            if not cells or any(re.fullmatch(r"<.*>", c) for c in cells):
+                die(f"this note is the log row: exactly {len(s['log'])} filled cells split by ' | ': " + " | ".join(f"<{c}>" for c in s["log"])
+                    + ". Nothing was logged, the step is still open.")
+            lines.append("LOGGED " + write_log(st, cells, s["log"])); print("  " + lines[-1])
+        advance(st, "DONE", lines); return
     if cmd == "approve":
         if k != "ask": die(f"this step is '{k}', not an ASK step")
         if len(rest) < 3 or rest[1] != "--said" or len(rest[2].strip()) < 2: die('step.py approve "<out>" --said "<the user\'s exact words>"')

@@ -3,7 +3,7 @@
 # Writes templates/<NAME>.json = {"source", "bed", "settings"}. Also refreshes filament_keys.json
 # (every key Bambu's system filament profiles define = per-filament keys in project settings).
 import sys, os, json, glob, zipfile, argparse
-ap = argparse.ArgumentParser(); ap.add_argument("src"); ap.add_argument("name"); ap.add_argument("--bed", default="")
+ap = argparse.ArgumentParser(); ap.add_argument("src"); ap.add_argument("name"); ap.add_argument("--bed", default="Supertack Plate")  # user rule 2026-12-26: never Textured PEI
 a = ap.parse_args()
 here = os.path.dirname(os.path.abspath(__file__))
 c = json.loads(zipfile.ZipFile(a.src).read("Metadata/project_settings.config"))

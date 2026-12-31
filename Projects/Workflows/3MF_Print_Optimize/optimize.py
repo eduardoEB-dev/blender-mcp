@@ -24,6 +24,7 @@ ap.add_argument("--rotate", default=""); ap.add_argument("--space", default="")
 ap.add_argument("--override", default=""); ap.add_argument("--global", dest="glob", default="")
 ap.add_argument("--manual-swap", action="store_true", help="user said: 1 colour over the AMS is paused + swapped by hand (Snoopy A1 mini)")
 ap.add_argument("--repack", action="store_true", help="plates too big for the new bed: pack parts onto more plates (ASK first)")
+ap.add_argument("--pose", default="", choices=["", "auto", "no"], help="auto = turn parts that barely touch the bed onto their better side (user said yes); no = keep, supports instead")
 a = ap.parse_args()
 if not os.path.exists(a.src): sys.exit("FAIL source not found: %s" % a.src)
 # default output name: <src>_<printer>_optimized.3mf next to the source (e.g. HW_CAN25_x2d_optimized.3mf)
@@ -40,16 +41,26 @@ def run(*args, show=True, ok_codes=(0,)):
 
 work = tempfile.mkdtemp(prefix="opt3mf_")
 conv = os.path.join(work, "1_converted.3mf")
+pre_q = []; orig = a.src
+print("== 0. footing on the bed ==")
+if a.pose == "auto":                                          # before the printer switch, so packing uses the new shape
+    posed = os.path.join(work, "0_posed.3mf"); run("pose_tools.py", "apply", a.src, posed); a.src = posed
+else:
+    ps, _ = run("pose_tools.py", "report", a.src)
+    pl_ = [l[5:] for l in ps.splitlines() if l.startswith("POSE")]
+    if pl_ and not a.pose:
+        pre_q.append("Parts barely touch the bed: %s. Turn them over to that side (the side now on top prints on the bed)? "
+                     "No = supports instead.  -> --pose auto | no" % "; ".join(pl_))
 print("== 1. printer switch ==")
 cargs = [a.src, conv, "--printer", a.printer] + (["--nozzle", a.nozzle] if a.nozzle else []) + (["--manual-swap"] if a.manual_swap else [])
-pre_q = []
+rp = False
 if a.mode == "plan":
     out, code = run("convert_printer.py", *cargs, ok_codes=(0, 1))
     if code and "--repack" in out and "bigger than" not in out:
         big = [l for l in out.splitlines() if l.startswith("FAIL") and "--repack" in l]
         print("\n(preview with --repack)")
-        out, code = run("convert_printer.py", *cargs, "--repack", ok_codes=(0, 1))
-        pre_q.append("Plate(s) %s are too big for the %s bed. Pack their parts onto more plates (10 mm apart)?  -> --repack"
+        out, code = run("convert_printer.py", *cargs, "--repack", ok_codes=(0, 1)); rp = True
+        if not a.repack: pre_q.append("Plate(s) %s are too big for the %s bed. Pack their parts onto more plates (10 mm apart)?  -> --repack"
                      % (", ".join(l.split()[2].rstrip(":") for l in big), a.printer))
     if code:
         print("\n== QUESTIONS for the user ==")
@@ -66,11 +77,11 @@ if a.mode == "plan":
     rep, _ = run("seam_orient.py", "report", conv)
     print("\n== 3. placement check after the switch ==")
     chk, _ = run("check_3mf.py", conv, "--src", a.src, show=False, ok_codes=(0, 1))
-    lay = [l for l in chk.splitlines() if l.startswith(("FAIL", "WARN")) and ("apart" in l or "tower" in l or "bed" in l)]
+    lay = [l for l in chk.splitlines() if l.startswith(("FAIL", "WARN")) and ("apart" in l or "tower" in l or "bed" in l) and "touches the bed" not in l]
     print("\n".join(lay) or "placement OK")
     print("\n== 4. settings the analyzer will apply ==")
     pl = os.path.join(work, "plan.json")
-    an, _ = run("analyze_3mf.py", conv, "--use", a.use or "functional", "--plan", pl, "--name", a.src, show=False)
+    an, _ = run("analyze_3mf.py", conv, "--use", a.use or "functional", "--plan", pl, "--name", orig, show=False)
     plan = json.load(open(pl, encoding="utf-8"))
     for oid, o in plan["objects"].items():
         print("obj %s '%s' plate %s: %s" % (oid, o["name"], o["plate"], ", ".join("%s=%s" % kv for kv in o["set"].items()) or "no change"))
@@ -91,8 +102,8 @@ if a.mode == "plan":
     if not q: print("(none)")
     print("\noutput will be: %s" % default_dst)
     print('NEXT (only after the user answers): python -I "%s" run "%s" --printer %s%s --use <answer>%s%s%s' % (
-        os.path.abspath(__file__), a.src, a.printer, " --nozzle " + a.nozzle if a.nozzle else "",
-        (" --repack" if pre_q else "") + (" --manual-swap" if a.manual_swap else ""),
+        os.path.abspath(__file__), orig, a.printer, " --nozzle " + a.nozzle if a.nozzle else "",
+        (" --repack" if rp else "") + (" --pose " + (a.pose or "<auto|no>") if a.pose or any("--pose" in x for x in pre_q) else "") + (" --manual-swap" if a.manual_swap else ""),
         ' --rotate "%s"' % spec if spec else "", ' --space "%s"' % ",".join(sp) if sp else ""))
     if q:
         print("\n>>> STOP HERE. Send the QUESTIONS above to the user in one plain chat message and END YOUR TURN.")
@@ -102,7 +113,7 @@ if a.mode == "plan":
 # ---------------- run ----------------
 a.dst = a.dst or default_dst
 if not a.use: sys.exit("FAIL run needs --use functional|decorative (ASK the user)")
-if os.path.abspath(a.dst) == os.path.abspath(a.src): sys.exit("FAIL dst must be a NEW file, never the source")
+if os.path.abspath(a.dst) == os.path.abspath(orig): sys.exit("FAIL dst must be a NEW file, never the source")
 if a.rotate:
     print("\n== 2. rotate art to front ==")
     nxt = os.path.join(work, "2_rotated.3mf"); run("seam_orient.py", "apply", cur, nxt, a.rotate); cur = nxt
@@ -111,7 +122,7 @@ for pn in [p for p in a.space.split(",") if p.strip()]:
     nxt = os.path.join(work, "3_space_%s.3mf" % pn); run("space_objects.py", cur, nxt, "--plate", pn); cur = nxt
 print("\n== 4. settings ==")
 pl = os.path.join(HERE, "plans", os.path.splitext(os.path.basename(a.dst))[0] + "_plan.json")
-run("analyze_3mf.py", cur, "--use", a.use, "--plan", pl, "--name", a.src, show=False)
+run("analyze_3mf.py", cur, "--use", a.use, "--plan", pl, "--name", orig, show=False)
 plan = json.load(open(pl, encoding="utf-8"))
 for e in [e for e in a.override.split(";") if e.strip()]:
     oid, kv = e.split(":", 1); k, v = kv.split("=", 1)
@@ -131,7 +142,7 @@ if not sup: plan["global"].pop("support_top_z_distance", None)
 json.dump(plan, open(pl, "w", encoding="utf-8"), indent=2)
 run("apply_3mf.py", pl, a.dst)
 print("\n== 5. final gate ==")
-res, code = run("check_3mf.py", a.dst, "--src", a.src, "--use", a.use, ok_codes=(0, 1))
+res, code = run("check_3mf.py", a.dst, "--src", orig, "--use", a.use, "--slice", ok_codes=(0, 1))
 print("\nplan record:", pl)
 shutil.rmtree(work, ignore_errors=True)
 sys.exit(code)

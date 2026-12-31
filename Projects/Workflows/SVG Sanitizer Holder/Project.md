@@ -1,8 +1,8 @@
 # SVG Sanitizer Holder Workflow (SVG set → 2-piece PocketBac sanitizer holder)
 
-**For Qwen and other agents:** the user gives you a **folder of SVGs** (one per color), or an **image** (png/jpg): then create the SVGs first, never ask for them (see Input). You turn it into a printable **Bath & Body Works PocketBac holder** in **two pieces**: a multi-color **Face** (the art) and the **Casing** (the clip that holds the bottle, from a fixed template). The two are glued, lined up by short pieces of **1.75 mm filament** in small holes. Output is a Bambu 3MF (2 objects, filaments already set), STLs, previews and a .blend.
+**For Qwen and other agents:** the user gives you a **folder of SVGs** (one per color), or an **image** (png/jpg): then create the SVGs first, never ask for them (see Input). You turn it into a printable **Bath & Body Works PocketBac holder** in **two pieces**: a multi-color **Face** (the art) and the **Casing** (the clip that holds the bottle, from a fixed template). The two are glued, lined up by 2 small printed bars in V grooves. Output is a Bambu 3MF (2 objects, filaments already set), STLs, previews and a .blend.
 
-**Agents: run this workflow ONLY through `step.py`** (one step at a time, it runs the tools and checks each gate): `python -I step.py init "<svg folder>" --design <Name>`, then repeat `python -I step.py next "<out>"` and do only that card. Handoff: `<out>\Work\process-handoff.md`. Step order + gates: `steps.json` (card text comes from this file).
+**Agents: run this workflow ONLY through `step.py`** (one step at a time, it runs the tools and checks each gate): `python -I step.py init "<svg folder>" --design <Name>`, then repeat `python -I step.py next "<out>"` and do only that card. Handoff: `<out>\Work\process-handoff.md`. Step order + gates: `steps.json` (card text comes from this file). **No skill is needed: never create or offer a skill for this workflow, never ask where to put one.**
 
 Do every step below without being asked. Stop and **ASK** only where a step says **ASK**. Never skip the dry run or the image check.
 
@@ -10,13 +10,11 @@ Do every step below without being asked. Stop and **ASK** only where a step says
 
 1. **No negative parts.** Every hole is a real hole in the mesh: keychain hole, thumb hole in the casing, pin holes. Never add a Bambu "negative part".
 2. **Two pieces, no supports on the face.** Face prints **face UP** (flat back on the bed, colors on top). Casing prints **top plate DOWN**. The 3MF has **2 plates**: plate 1 = Face (multi-color), plate 2 = Casing (one color, no color swaps).
-3. **Joint = 2 biscuits (default, user 2026-12-02); filament pins only with `--joint pins`.** `sanitizer_holder.py` cuts the joint at build time: the BUILD 3MF already has 2 slots in the face back + casing top plate and a **`Biscuits` part (2 × 10 × 4.8 × 2 by default) on the casing plate**. No later conversion step. (Old flow converted after optimize with `biscuits
-un.py`; that tool remains only for re-slotting old pin 3MFs.)
-   **Slot shape (user, 2026-12-02):** 26.4 long, 2.4 wide, 45° **chamfered mouth** (0.4, biscuit funnels in), straight walls (2.0 deep face / 2.8 casing), then a 45° **peaked roof** (+1.2) instead of a flat ceiling. Both slots open on the bed side, so a flat ceiling was a sagging bridge. Biscuit stays a plain rectangle and seats where the roof narrows to 2.0. Tool checks ≥ 0.8 mm solid above the ridge; a FAIL there → bigger `--width-mm` / `--cap-inset`, or `--joint pins`.
-   **Pins option (`--joint pins`):** 4 × Ø2.4 blind holes for 1.75 mm filament (Cat-in-Hat couch convention), 45° cone tip, cut length printed by the tool (5.0 mm). Use only if the user asks for pins.
-   The `.blend` and preview images still show the 4 pin spots (the joint is cut after Blender); STLs + 3MF have the biscuits.
-4. **Face keeps the template depth** so it doesn't break: plate **4.3 mm** + relief to **5.8 mm** total (measured from the Minnie example face). Never make it thinner.
-5. **Casing template stays intact.** Only the pin holes, the finger scoops (`--scoop`, on by default) and grip ribs (`--grip`, off) are added to the built casing. Do not edit `casing_template.stl`.
+3. **Joint = 2 small square bars in V grooves (default `--joint vkeys`, user 2026-12-27, Ya Comio v5 print OK).** Bars 5 x 2 x 2 mm, part `Biscuits` on the casing plate, **one per groove, never spares**. They sit corner-down in 90° V grooves, 1.6 deep in the face back and in the casing plate. Alignment only, glue holds. The tool checks >= 0.6 mm solid over each groove.
+   Old joints, only if the user asks: `--joint biscuits` (2 peaked slots + 10 x 4.8 x 2 biscuits) or `--joint pins` (4 x Ø2.4 holes for 1.75 mm filament). Both switch back to the thick 4.3 plate + 1.5 / 1.0 relief.
+   The `.blend` and preview images still show the 4 pin spots (the joint is cut after Blender); STLs + 3MF have the grooves.
+4. **Thin face (default, user 2026-12-27):** plate **2.2 mm** + relief = **3.4 mm** total. Black (or the outline color if there is no Black) **1.2**, all other colors **0.8**. Keychain loop is a `Tab` part, full 3.4 thick. **Body color = per design: ASK** (`--outline`; white body + `--fill-holes Black --stack top` was Ya Comio). Older finished holder files: `thin_holder.py` converts them in place.
+5. **Casing v2 stays intact** (own design, user test print OK on X2D 2026-12-25). Only the biscuit slots / pin holes are added to it. Finger scoops are built in: never pass `--scoop`. Never go back to `casing_template.stl` (third-party casing).
 6. **Keychain = real 4 mm hole in an r4 tab** (same as the SVG Can Opener), default on **top**.
 7. **Face only:** if the art has extra bits the user doesn't want (Grinch hands, text), drop them with `--keep-main`.
 8. **One folder per design, versions inside:** `SanitizerHolder\<Name>\vN\` with `--out-dir` and `--name <Name>_vN`. A re-run or variant = next `vN`. Never make sibling folders like `<Name>_Base`. Never overwrite a version.
@@ -31,10 +29,15 @@ Everything is in `G:\Blender\blender-mcp\Projects\Workflows\SVG Sanitizer Holder
 | File | What it is |
 |---|---|
 | `sanitizer_holder.py` | **The only command you run.** Reads the SVGs, sizes the face, places the casing, calls Blender, writes the 3MF, validates it |
+| `size_options.py` | **Size options sheet** (user 2026-12-18). Dry-runs the holder at several sizes (default 60–90 mm by 5, on the art's longer side; `--sizes 60,70` / `--axis` / `--from --to --step`) into `vN\Work\sizes\`, writes `vN\Images\size_options.png` (front render per size + face W×H, casing mm², keychain hole OK/CLASH) and `SIZE` / `SMALLEST OK` lines. `step.py` runs it in the dry-run step; skipped once `--width-mm`/`--height-mm` is in the args. ~2–3 min |
 | `holder_blender.py` | Blender half (called by `sanitizer_holder.py`; never run it yourself) |
-| `holder_optimize.py` | **Optimize stage only.** Input = the user's `... - Colors.3mf`. Irons the Face tops (`ironing_type top`) through `..\3MF_Print_Optimize\apply_3mf.py`; Casing untouched. Writes `... - Optimized.3mf` (X2D) and, if the file has **4 filaments or fewer**, `... - Optimized A1mini.3mf` (via `convert_printer.py`). Validates each, never overwrites, dry by default (`--apply` writes) |
-| `casing_template.stl` / `.json` | The casing (46 × 51 × 26 mm), thumb hole already cut. **Do not edit** |
-| `make_template.py` | One-time script that made the template from `Projects\SanitizerHolder\STL Example\Minnie_PocketBac_Holder.3mf`. Don't run it again |
+| `holder_optimize.py` | **Optimize stage only.** Input = the user's `... - Colors.3mf`. Irons the Face tops (`ironing_type top`) through `..\3MF_Print_Optimize\apply_3mf.py`; Casing untouched. Writes `... - Optimized.3mf` (X2D) and, if the file has **4 filaments or fewer**, `... - Optimized A1mini.3mf` (via `convert_printer.py`). X2D nozzles set automatically: up to 4 colors all on the main nozzle, more -> smallest non-dark colors on aux, dark > light flush raised (`NOZZLES` line). Validates each, never overwrites, dry by default (`--apply` writes) |
+| `..\..\SanitizerHolder\Casing\v2\casing_v2.stl` / `.json` | **The casing** (own design "Wave", 46 × 51 × 26 mm, thumb hole + finger scoops built in). **Do not edit**; new version = `Casing\v3\` |
+| `thin_holder.py` | Finished 3MF (4.3 plate, biscuits or pins) -> thin face + V bars, in place: `python -I thin_holder.py "<file.3mf>" [...] [--dry] [--slice]`. Keeps outlines, colors, paint, settings, pictures; fixes the listing text; original -> `_old\Before Thin Face\` |
+| `nozzle_split.py` | X2D nozzle grouping + flush. Used by `holder_optimize.py`; alone = finished X2D 3MFs in place: `python -I nozzle_split.py "<file.3mf>" [...] [--dry]`. <= 4 colors all main; more -> smallest non-dark face colors on aux, casing color always main; flush never lowered; original -> `_old\Before Nozzle Split\` |
+| `swap_casing.py` | Puts Casing v2 into a finished holder 3MF: `python -I swap_casing.py "<file.3mf>" [...] [--dry]`. Keeps the exact slots / pin holes, changes only the casing mesh, original → `_old\Before Casing v2\` |
+| `casing_template*.stl` / `.json`, `smooth_step*` | OLD third-party casing + its mouth fix. Unused since 2026-12-25, kept for history. `smooth_step.py` refuses v2 files |
+| `make_template.py` | One-time script that made the OLD casing template. Never run it |
 | `..\SVG Can Opener\validate_3mf.py` | Mesh checker (used automatically). Run it again on any file the user re-saves in Bambu |
 | `..\3MF_Print_Optimize\convert_printer.py` | Fills in Bambu printer/filament settings (default X2D 0.4) |
 
@@ -69,15 +72,15 @@ python -I sanitizer_holder.py "<svg folder>" [options]
 
 | Piece | Spec |
 |---|---|
-| Face | Art silhouette, holes filled, notches closed by **3 mm** (`--close`), no border by default (`--border 0`; **ASK** in step 4). Plate **4.3 mm** in the outline color (filament 1). Colors raised on top: outline **1.5**, others **1.0** (`--heights`) → **5.8 mm** total |
-| Casing | `casing_template.stl` unchanged: 46 × 51 × 26, bottle slides in from the **open end**, round **thumb hole** in the closed end to push it out, open back. Top plate (glue side) is flat 42 × 47 |
+| Face | Art silhouette, holes filled, notches closed by **3 mm** (`--close`), no border by default (`--border 0`; **ASK** in step 4). Plate **2.2 mm** in the outline color (filament 1). Colors raised on top: Black (else outline) **1.2**, others **0.8** (`--heights`) → **3.4 mm** total |
+| Casing | Casing v2 (`SanitizerHolder\Casing\v2\casing_v2.stl`) unchanged: 46 × 51 × 26, bottle slides in from the **open end**, round **thumb hole** in the closed end to push it out, open back with wave edges. Top plate (glue side) is flat 44.8 × 49.8 |
 | Cap side | `--cap down` (default): casing open end flush with the face's bottom edge, bottle cap pokes out under the chin. Hanging from the keychain, the gel sits at the cap |
 | Placement | Casing slides along the cap edge to the spot where the least of it shows from the front |
-| Base (`--base`, opt-in) | Only for art narrower than the casing at the cap edge (Providence P stem). Face plate grows a flat block (casing width + border, or `--base-width`) from the cap edge up past the casing; casing centered on the art, 0 mm² shows. Plain plate color, corners r3 |
-| Finger scoops (`--scoop 2`, default on) | Rounded groove (r7) along the inner top edge of each arm at the open end, `--scoop` mm into the arm (default 2.0, 0 = off, max 2.5), end flared with a 1.5 mm round (no sharp corner). Fingers spread the arms, thumb pushes the bottle out through the thumb hole. Probes check groove empty, arm left, round end, outer wall intact |
+| Base (`--base`, opt-in, only with the user's OK) | For art narrower than the casing at the cap edge (Providence P stem), or small art if the user wants the casing hidden. Face plate grows a flat block (casing width + border, or `--base-width`) from the cap edge up past the casing; casing centered on the art, 0 mm² shows. Plain plate color, corners r3 |
+| Finger scoops | Built into Casing v2 (2.0 mm). `--scoop` default is 0 and the tool refuses anything else. Fingers spread the arms, thumb pushes the bottle out through the thumb hole |
 | Grip ribs (`--grip`, opt-in, **not needed**) | Cap down = bottle could slide out. 1 rounded rib (r1, 18 mm long) on each inner side wall, sticks in `--grip` mm (try 0.5, max 0.8). Probes check rib solid, cavity clear, outer wall intact |
 | Pins | 4 × Ø2.4 holes at casing (±17, ±12): face **2.4 + cone**, casing **3.0 + cone**. Casing plate is 5.2 mm deep there; only 4.0 at x ±15 and **1.6** in the middle, so never move pins inward. Pins that would land off the face are dropped (min 2) |
-| Keychain | 4 mm hole in an r4 tab, 4.3 mm thick, on the face edge at its extreme point in `--tab-angle` (default 90 = top; 135 if cap is up). Hole ≥ 1 mm clear of the face so a ring threads |
+| Keychain | 4 mm hole in an r4 tab, as thick as the whole face (3.4 mm), on the face edge at its extreme point in `--tab-angle` (default 90 = top; 135 if cap is up). Hole ≥ 1 mm clear of the face so a ring threads |
 | Size (default) | Smallest art width where the casing shows ≤ **10 mm²** from the front, not counting the 3 mm band at the open end (the mouth at the chin always shows a little). Grinch face only: art 68 → face 71 × 78 mm. Minnie example face is 70 × 60 |
 | Filaments | 1 = outline/base color (face plate + casing), then the other colors. `--casing-color` changes the casing filament |
 
@@ -94,6 +97,7 @@ python -I sanitizer_holder.py "<svg folder>" [options]
    - Read `art:`, `casing: ... shows`, `pins:`, `face:`, `keychain hole:`.
    - **Every `@@ probe` line must say OK.** A `FAIL` means a hole broke through or a hole is closed: stop and report it.
    - Every `@@ part ... nonmanifold 0`.
+   - Then `size_options.py` (same args) → `Images\size_options.png` + `SIZE` lines, so the user can pick a size by eye (Dumpling v3, 2026-12-18: 60 = hole over casing, 70 = corners show, picked 70).
 3. **Look at the images** (open each PNG):
    - `layout.png`: blue casing outline inside the face? Magenta only along the cap edge? 4 orange pins? Keychain hole outside the art?
    - `preview_front.png`: all colors there, nothing missing? Little or no blue showing?
@@ -101,12 +105,14 @@ python -I sanitizer_holder.py "<svg folder>" [options]
    - `preview_back.png`: casing centered on the back, cap end at the face edge?
    - `preview_print.png`: face flat on the bed, casing top plate on the bed.
    - `preview_product.png`: front + back views, cap down, bottle stand-in in the casing. Show this one to the user.
-4. **ASK the user**: "Face <W×H> mm, cap <side>, casing shows <N> mm² — OK? Bigger (`--width-mm`) hides more." Attach `layout.png` and `preview_front.png`.
+4. **ASK the user** (default since 2026-12-14 = `--size compact`: smallest face the biscuits fit on, casing may show at the sides, **no backing**, like Stitch v3): "Face <W×H> mm, cap <side>, casing shows <N> mm² (white in `preview_product.png`). OK? Want a flat **backing** to cover the casing (`--base`)? Or a different size (`--width-mm` / `--height-mm`)?" Always ask the backing question. Never add `--base` without a yes. Attach `layout.png`, `preview_product.png` and **`size_options.png`** (list each `SIZE` line as an option; never offer HOLE CLASH / FAIL sizes; the user picks).
+   - **The block below (face > 80 mm, a/b/c) applies only to `--size hide`.**
    - **Auto size grew the face past ~80 mm wide, OR the art at the cap edge is narrower than the 46 mm casing** (stem, V foot, point): the tool grew the whole face just to hide the casing. **Never pick for the user. ASK with these options**, each with its face size from a dry run:
      a) **Flat base** (`--base --base-width <art width at its widest>`): normal size (`--width-mm 60`), the face plate fills in flat across the bottom, casing hidden (Providence v3, `Projects\SanitizerHolder\Providence\v3\Images\layout.png`).
      b) **Big face**: keep the auto size, which hides the casing but makes the holder large.
      c) **Normal size + some casing showing**: `--width-mm 60` (+ `--cap-inset`), and give the mm² that shows.
      Example SV logo (2026-12-02): the V foot is ~42 mm, so auto size reached 111×126 mm. It should have asked a/b/c.
+   - **User wants the art smaller (user rule, 2026-12-14): always possible, never say it can't be done.** The casing never changes; only the art shrinks. Use `--height-mm <H>` (user gives a height) or `--width-mm <W>`. **Never add `--base` on your own (user 2026-12-14):** casing showing is fine (Stitch v3). If the tool prints `NARROW`, ASK: "keep casing showing, or add a flat base (`--base`)?" Floor without a base: the biscuits sit at casing x ±17, so the face must cover them. A `no biscuit fits` FAIL means go up a few mm in width (GingerbreadGirl: 44 mm wide = 44×79 face OK; 40/42 FAIL), or offer `--base` (34 wide → 49×63 face). Give the user both sizes and let them pick.
 5. **Adjust** (see Options) and dry-run again until the user is happy.
 6. **Build.** Same command without `--dry-run` (add `--force` if the folder has a previous run). Require **all** of:
    - every `@@ part ... nonmanifold 0`
@@ -116,22 +122,23 @@ python -I sanitizer_holder.py "<svg folder>" [options]
    - `wrote ...\<Name> Sanitizer Holder.3mf`
 
    If any is missing, the 3MF was not written. Report the lines above the failure.
-7. **Report back**: 3MF path, face size and thickness, cap side, casing visible mm², pin count + **filament cut length**, filament list, validation PASS, the images. Say a Bambu check and a test print (bottle fit) are still pending.
-8. **Bambu check** (user): 2 plates (plate 1 Face, plate 2 Casing), 1 object each; Face shows 1 part per color + Body (e.g. Body, White art, Navy) with the right colors; Casing object = 2 parts (Casing print + Biscuits, same color); Casing has no supports (prints clean top plate down, SisterHood v2 test print); no repair warnings. Re-saved file → `python -I "..\SVG Can Opener\validate_3mf.py" "<file>"`.
+7. **Report back**: 3MF path, face size and thickness, cap side, casing visible mm², pin count + **filament cut length**, filament list, validation PASS, the images. Say the Bambu check (step 8) is next. **Never ask for or list a test print / bottle fit check** (user 2026-12-17): the casing is the same proven template on every design.
+8. **Bambu check** (user): 2 plates (plate 1 Face, plate 2 Casing), 1 object each; Face shows 1 part per color + Body (e.g. Body, White art, Navy) + Tab with the right colors; Casing object = 2 parts (Casing print + Biscuits = 2 small bars, same color); Casing has no supports (prints clean top plate down, SisterHood v2 test print); no repair warnings. Re-saved file → `python -I "..\SVG Can Opener\validate_3mf.py" "<file>"`.
 9. **Optimize** (only after the user saved `... - Colors.3mf`):
    ```
    python -I holder_optimize.py "<...\vN\<Name>_vN Sanitizer Holder - Colors.3mf>"            (dry: FACE / CASING / FILAMENTS / DRY OK)
    python -I holder_optimize.py "<...\vN\<Name>_vN Sanitizer Holder - Colors.3mf>" --apply
    ```
    Require: `IRONING OK` + `3MF validation PASS` + `WROTE ...` for each output (X2D; A1mini too when `FILAMENTS` <= 4, else `A1MINI SKIP`).
-10. **Renders:** holders use `G:\gimp-mcp\Scripts\prep_holder_render.py` (assembled scene + specs from the build .blend + `- Optimized.3mf`) then `Render_Workflow.md`'s `run_blend.py` (test pass → user OK → final), for `Views` and `Pair`. `step.py` runs all of it; never `run_renders.py` (cups only). `preview_product.png` (front + back) is only the quick check. **Output always `G:\Blender\blender-mcp\Projects\SanitizerHolder\Ad Images\<Design>\`** (re-render → `vN` subfolder); never ask the path. **ASK the user the background theme.**
-11. **Release** (3MF_Release workflow, holder version): **ASK** the release title. It is **generic** (no character / brand / team names: it names the files that go on Etsy). The design folder name (e.g. `Stitch`) is internal only, never in the title; **FLAG** it if it is a character or brand. Then `step.py` runs `G:\gimp-mcp\Scripts\release_holder.py --out "<vN folder>" "<Title>"` (dry) and `--apply`: `clean_3mf.py` sets Designer **TryCatch Designs**, the description with the TryCatch links, and the **Pair hero (front + back together)** as cover + thumbnails, the Views as model pictures; strips the design name from the object names inside; then `check_3mf.py` + `validate_3mf.py`. Writes `SanitizerHolder\Final\<Name>\<Title> X2D.3mf` (+ `<Title> A1 mini.3mf` **only if <= 4 colors**: the A1 mini holds 4; more = `A1MINI SKIP`, X2D only) (+ `<Title> X2D 0.2 nozzle.3mf` if the 0.2 copy was made). Never copy build / Optimized 3MFs into `Final` by hand.
-12. **Log** a row at the bottom of this file. Update `Projects\SanitizerHolder\Project.md` (`Current part` / `Next`).
+10. **Renders:** holders use `G:\gimp-mcp\Scripts\prep_holder_render.py` (assembled scene + specs from the build .blend + `- Optimized.3mf`) then `Render_Workflow.md`'s `run_blend.py` (test pass → user OK → final), for `Views` and `Pair`. `step.py` runs all of it; never `run_renders.py` (cups only). `preview_product.png` (front + back) is only the quick check. **Output always `G:\Blender\blender-mcp\Projects\SanitizerHolder\Ad Images\<Design>\vN\`** (one folder per version, automatic; an older version's renders never block a new one; runs rendered before 2026-12-17 stay in `Ad Images\<Design>\`); never ask the path, never pass it in `--args`. **ASK the user the background theme.**
+11. **Release** (3MF_Release workflow, holder version): **ASK** the release title. It is **generic** (no character / brand / team names: it names the files that go on Etsy). The design folder name (e.g. `Stitch`) is internal only, never in the title; **FLAG** it if it is a character or brand. Then `step.py` runs `G:\gimp-mcp\Scripts\release_holder.py --out "<vN folder>" "<Title>"` (dry) and `--apply`: `clean_3mf.py` sets Designer **TryCatch Designs**, the description with the TryCatch links, and the **Pair hero (front + back together)** as cover + thumbnails, the Views as model pictures; strips the design name from the object names inside; then `check_3mf.py` + `validate_3mf.py`. Writes `SanitizerHolder\Final\<Name>\<Title> X2D.3mf` (same title already released by another version → `Final\<Name>\vN\`) (+ `<Title> A1 mini.3mf` **only if <= 4 colors**: the A1 mini holds 4; more = `A1MINI SKIP`, X2D only) (+ `<Title> X2D 0.2 nozzle.3mf` if the 0.2 copy was made). Never copy build / Optimized 3MFs into `Final` by hand.
+   **Extra printers (A1 / P1S / P2S, user 2026-12-14):** X2D + A1 mini are always made. At the title ASK, also ask if the user wants A1 / P1S / P2S copies; yes → `step.py var "<out>" printers "A1,P1S"`. The `extra_printers` step then converts the X2D `- Optimized.3mf` (`holder_optimize.py --printers=`) and releases `<Title> A1.3mf` / `<Title> P1S.3mf` (`release_holder.py --printers=`), same title. **Already-released version (e.g. "make P1S + A1 files for v2"): never start a new version.** Use `step.py var "<vN out>" printers "A1,P1S"`, then `step.py back "<vN out>" extra_printers`, then `step.py run`. A1 needs ≤ 4 colors (AMS lite); P1S/P2S > 4 colors warns about a 2nd AMS.
+12. **Log** a row in `G:\Blender\blender-mcp\Projects\Logs\SVG Sanitizer Holder\run_log.md` (step.py writes it). Update `Projects\SanitizerHolder\Project.md` (`Current part` / `Next`). Released = `Next (<Name>): none, done.` Never write "test print" or "bottle fit" as Next: the casing is already proven. Only exception: the user changed the casing itself.
 
 ## Assembly (tell the user)
 
-1. Glue the 2 printed biscuits into the casing top-plate slots (pins version: 4 pieces of 1.75 mm filament, length from the `pins:` line).
-2. Glue the face on (biscuits into the face back slots). Biscuits lock side-to-side only: line the casing open end up with the face edge.
+1. Set the 2 printed bars corner-down in the casing V grooves with a little glue (pins version: 4 pieces of 1.75 mm filament).
+2. Glue the face on (bars into the face back grooves). Bars lock side-to-side only: line the casing open end up with the face edge.
 3. Slide the PocketBac in from the open end, cap first out. Push it out through the thumb hole.
 
 ## Options
@@ -139,22 +146,27 @@ python -I sanitizer_holder.py "<svg folder>" [options]
 | Option | Effect |
 |---|---|
 | `--dry-run` | Layout, previews, STLs only; no 3MF, no .blend |
-| `--biscuit-len 10` | Longest biscuit, mm (default 10; user 2026-12-03: alignment only). Each biscuit shrinks to 6 and slides along the casing (x ±17) until it fits the face; `biscuit slot at casing x ..` lines say what it picked. No room for either → FAIL: bigger `--width-mm` or `--joint pins` |
-| `--joint biscuits\|pins` | Face/casing joint: `biscuits` (default) = 2 peaked slots + Biscuits part on the casing plate; `pins` = 4 filament pin holes |
+| `--allow-hole-clash` | Dry run only (used by `size_options.py`): keychain hole over the casing prints `HOLE CLASH` and keeps going so the size can be previewed. A build still stops |
+| `--biscuit-len 10` | Only with `--joint biscuits`. Longest biscuit, mm (default 10; user 2026-12-03: alignment only). Each biscuit shrinks to 6 and slides along the casing (x ±17) until it fits the face; `biscuit slot at casing x ..` lines say what it picked. No room for either → FAIL: bigger `--width-mm` or `--joint pins` |
+| `--joint vkeys\|biscuits\|pins` | Face/casing joint: `vkeys` (default) = 2 small bars in V grooves; `biscuits` = old peaked slots; `pins` = 4 filament pin holes. The last two use the thick 4.3 plate |
+| `--plate 2.2` / `--no-thick-tab` | Plate thickness (min 2.2) / loop only as thick as the plate |
 | `--name N` / `--out-dir DIR` / `--force` | Output name, folder, overwrite |
 | `--keep-main PX` | Erode by PX svg px, keep the biggest piece, grow back: drops hands/text joined by thin lines. 0 = off |
-| `--width-mm W` | Art width (default: auto, see `--max-visible`) |
+| `--size compact` / `hide` | Auto size when no width/height given. **compact** (default): smallest face the joint fits on, casing may show, no backing. **hide**: old auto, grows the face until the casing hides (see `--max-visible`) |
+| `--width-mm W` | Art width (default: auto, see `--size`) |
+| `--height-mm H` | Art height instead of width (aspect stays). Art narrower than the casing → `NARROW` line, casing shows at the sides; ASK before adding `--base` |
 | `--max-visible 10` | Auto size: casing mm² allowed to show from the front (outside the 3 mm mouth band) |
 | `--cap down\|up\|left\|right\|<deg>` | Which face edge the bottle cap comes out of (default down) |
 | `--cap-inset 4` | Pull the casing open end this many mm inside the face edge: hides the mouth, cap pokes out less |
 | `--casing-shift 3` | Slide the casing along the cap edge, mm (with `--base`: moves base + casing) |
 | `--base` / `--base-width W` / `--base-round 3` | Flat base block behind the casing (opt-in, narrow art only). W = block width mm (default casing + border; art width = flat bottom under the whole art) |
-| `--scoop 2` | Finger scoops at the casing open end, mm into each arm (default 2.0; 0 = off; max 2.5) |
+| `--scoop` | Not used: Casing v2 has its scoops built in (default 0, > 0 is refused) |
 | `--grip 0.5` | Grip ribs inside the casing, mm (default 0 = off; 0..0.8). Not needed: the plain template already holds tight |
 | `--tab-angle 90` / `--tab-shift -4` | Keychain direction (90 top, 180 left ...) and slide |
 | `--outline C` / `--casing-color C\|#RRGGBB` | Face base color / casing filament |
-| `--heights "Black=1.5,Red=1.0"` | Relief per color above the 4.3 plate |
+| `--heights "Black=1.2,Red=0.8"` | Relief per color above the plate |
 | `--border 0` / `--close 3` | Face edge outside the art (default **0** = none; **ASK**, add only if the user wants a lip; a smaller face can show more casing: recheck mm2) / notch filling, mm |
+| `--badge "SIDE,TOP"` | **Rounded oval backing** round the whole art (opt-in, only when the user asks; Robstown 2026-12-24): plate sticks out SIDE mm left+right, TOP mm top+bottom of the art, e.g. `"5,3"`. Joins loose art pieces (text arcs + logo). Not with `--base` |
 | `--ropes "x0,y0,x1,y1,n"` | **Textured cords**: box in **svg px** split into n equal vertical cords. Each cord piece gets a rounded top + knit V texture (real heightfield, prints as relief). Find the box from the art (e.g. the inside of the frame around the cords) |
 | `--rope-colors HotPink,Navy` | Which colors inside the box become cords (default: all but the darkest) |
 | `--rope-h "0.6,0.7,0.3,1.4"` | Cord wall height, dome, texture depth, texture pitch (mm). Texture 0.3 = ~2 layers at 0.16 |
@@ -200,22 +212,13 @@ python -I sanitizer_holder.py "<svg folder>" [options]
 
 - **Seed filament lists (2026-12-02):** the seed 3MF lacked `filament_colour_type` / `filament_multi_colour`, so `convert_printer` kept the template's 2-slot lists and `check_3mf` FAILed until a Bambu re-save. Fixed in `sanitizer_holder.py` (found while building SVG Keychain). Test build GreenMonster (scratch): `check_3mf RESULT: PASS (0 FAIL, 0 WARN)`.
 
+- **Thin face + V bars (2026-12-27):** thick faces had rough, stringy black because black ran on the X2D aux (Bowden) nozzle. Ya Comio v5: black on main, face 5.8 -> 3.4, bars instead of biscuits: user "worked amazing". 2 spare bars confused the user -> no spares. All released 3MFs converted with `thin_holder.py`; their build `.blend` / build 3MF / `- Colors.3mf` are still the thick version.
+
 ## Log
 
-| Date | SVGs | Output | Result |
-|---|---|---|---|
-| 2026-11-30 | `G:\gimp-mcp\Projects\SVG\SVGs Drafts\Grinch_v1` (`--keep-main 25 --name Grinch_v1_A`, auto size) | `Projects\SanitizerHolder\Grinch_v1_A\Grinch_v1_A Sanitizer Holder.3mf` | Tool test by Claude. Face only (hands dropped), art 68.0, face 71.0×78.2×5.8, cap down, casing shows 36.9 mm² (28.1 mouth, 8.8 side), 4 pins (5.0 mm filament), tab top, 4 filaments, probes OK, validation PASS. Not printed |
-| 2026-11-30 | same (`--keep-main 25 --name Grinch_v1_B --width-mm 85 --cap-inset 4`) | `Projects\SanitizerHolder\Grinch_v1_B\Grinch_v1_B Sanitizer Holder.3mf` | Bigger-face test: face 88.0×95.2×5.8, casing mouth 4 mm inside the chin, shows 0 mm², 4 pins, probes OK, validation PASS. Not printed |
-| 2026-11-30 | user review of A/B | — | User liked it; only change: made the body (face plate) **white** in Bambu. Chin: no cut-out needed, casing back is open. Next: one more trial SVG set before the Qwen run |
-| 2026-11-30 | `G:\gimp-mcp\Projects\SVG\SisterHood\Final\SisterHood` (`--outline HotPink --heights "HotPink=1.5,WarmWhite=1.5,Navy=0.6,NearBlack=0.6" --ropes "647,914,1314,1871,6" --rope-colors HotPink,Navy --width-mm 60 --cap-inset 10`) | `Projects\SanitizerHolder\SisterHood\SisterHood Sanitizer Holder.3mf` | Trial 2 by Claude. Pink + white raised 1.5, navy/near-black 0.6, 6 textured cords (rounded + knit V). Face 63.0×87.0×5.8 (plate pink), casing shows 22 mm² (bottom corners), 4 pins, 4 filaments, probes OK, validation PASS. Not printed |
-| 2026-11-30 | SisterHood **v2** (same folder, new art: Providence P, 5 colors) `--outline HotPink --heights "HotPink=1.5,Ivory=1.5,White=1.5,Navy=0.6,Blue=0.6" --width-mm 60 --cap-inset 10` | `Projects\SanitizerHolder\SisterHood\SisterHood Sanitizer Holder.3mf` (replaced the cords trial) | No cords. Stack top. Face 63.0×87.8×5.8, casing shows 21 mm², 4 pins, 5 filaments, probes OK, validation PASS. Not printed |
-| 2026-11-30 | SisterHood v2 rebuild, `--merge Blue=Navy` (user: two shades of blue → one) | same 3MF | 4 filaments: HotPink, Navy, Ivory, White. Probes OK, validation PASS. Not printed |
-| 2026-12-01 | `G:\gimp-mcp\Projects\SVG\Providence\Drafts\Providence_v1` (**first Qwen run**; `--outline Pink --heights "Pink=1.5,White=1.5,Navy=0.6" --cap down --base --base-width 63 --grip 0.5 --width-mm 60`) | `Projects\SanitizerHolder\Providence\v2\Providence_v2 Sanitizer Holder.3mf` | Tool update first (2 plates, `--base`, `--grip`, preview_product, one pin boolean). v0 = cap-left dry run (72×109, 21 mm²), v1 = base casing-width dry run, v2 = full-width flat base: face 63.0×96.5×5.8, casing shows 0, 4 pins (5.0 mm), grip 0.5, 3 filaments (Pink, White, Navy), plate 1 Face / plate 2 Casing, 26 probes OK, validation PASS. Not printed |
-| 2026-12-01 | `G:\gimp-mcp\Projects\SVG\SisterHood\Final\SisterHood` (Qwen; same args as the merge rebuild + `--name SisterHood_v2 --out-dir ...\SisterHood\v2`) | `Projects\SanitizerHolder\SisterHood\v2\SisterHood_v2 Sanitizer Holder.3mf` | Rebuild for 2 plates + product render. Face 63.0×87.75×5.8, casing shows 20.6 mm² (bottom corners; `--base` would hide), 4 pins, 4 filaments, 20 probes OK, validation PASS. Old one-plate build moved to `SisterHood\v1`; `Grinch_v1_A/B` moved to `Grinch\v1`/`v2` (to be rebuilt as GreenMonster). Not printed |
-| 2026-12-01 | `G:\gimp-mcp\Projects\SVG\SVGs Drafts\Grinch_v1` (Qwen; `--keep-main 25 --name GreenMonster_v1`, auto size / `--name GreenMonster_v2 --width-mm 85 --cap-inset 4`, each `--out-dir ...\GreenMonster\vN`) | `Projects\SanitizerHolder\GreenMonster\v1`, `\v2` | Rename rebuild (user: "Green Monster", never Grinch) + 2 plates. v1 face 71.0×78.24 (36.9 mm²), v2 88.0×95.23 (0 mm²), 4 pins, 4 filaments, 20 probes OK, validation PASS, no "Grinch" in the 3MFs. Old `Grinch\v1/v2` deleted (`delete_superseded.py`). Not printed |
-| 2026-12-02 | (from `Final\<Name>\*.3mf`) | `<Name>\v4\<same names>.3mf` (8 files: 3 designs × A1 mini/X2D + SisterHood 0.2) | Pins → 2 biscuits by Claude. Face + casing watertight, all `RESULT: PASS`, face ironing kept, casing supports off. Not printed |
-| 2026-12-02 | v4 sets re-slotted (from `Final\<Name>\*.3mf`; `biscuits\run.py` → `split_objects.py` → v4's own print settings, meshes swapped) | `<Name>\v5\<same names>.3mf` (8 files: Providence, GreenMonster, SisterHood × A1 mini/X2D + SisterHood 0.2) | User: biscuit slots get a chamfered mouth + peaked roof (no flat bridged ceiling), biscuit 26×4.8×2. Also fixed: `run.py` works with `python -I`, finds Face/Casing by name, refuses the build 3MF. Face + casing watertight, all `RESULT: PASS (0 FAIL, 0 WARN)`. v4 kept. Not printed |
+Rows are in `G:\Blender\blender-mcp\Projects\Logs\SVG Sanitizer Holder\run_log.md` (moved 2026-12-25, editable; this folder stays read-only). step.py writes the row when you finish the log step.
 
 ## Smooth mouth step R2 (official 2026-12-07)
 - User picked R2 from `SanitizerHolder/MouthTest/v8` (Providence print test). `casing_template.stl` now has R2 baked in (-42.8 mm3); backup `casing_template_before_smooth_step.stl`.
 - Existing Finals: `python -I smooth_step.py "<final.3mf>" [--dry]` swaps only the casing mesh (auto-detects print/centered frame, expects ~42 mm3 removed, validates, backup `_old/Before smooth step/`, refuses 2nd run). Helper `smooth_step_blender.py`, cutter `smooth_step_R2.json`.
+- **Casing v2 (2026-12-25):** own design replaced the third-party casing in `sanitizer_holder.py` and, with `swap_casing.py`, in all 37 released 3MFs in `SanitizerHolder\Final`. Listing pictures re-rendered into `Ad Images\<Design>[\vN]\casing_v2\`; release_holder needs `--ads "<that folder>"` for those old versions.

@@ -87,6 +87,9 @@ for c in FIL:
     cj = J["colors"][c]
     o = slab(c if c != FIL[0] else f"{c} art", cj["tris"], T, T + cj["h"], HEX[c]); face.append(o); COL[o.name] = c
 
+if J.get("tab"):          # --thick-tab: keychain loop as thick as the whole face
+    o = slab("Tab", J["tab"]["tris"], T, T + J["tab"]["h"], HEX[FIL[0]]); face.append(o); COL[o.name] = FIL[0]
+
 # ---------- textured cords: each piece = own closed shell, top = rounded cord + knit V texture ----------
 RH = J.get("rope_h", {})
 def rope_z(x, y, pc):
@@ -316,7 +319,7 @@ def rbox(name, size, center, hx, bev):
     o.matrix_world = M @ Matrix.Translation(center); return o
 bottle = [rbox("Bottle", (38.0, 45.0, 20.0), (0, -1.5, -1.0), "#CFE3EA", 6.0),        # body inside the casing
           rbox("Bottle cap", (36.0, 14.0, 19.0), (0, -31.0, -1.0), "#D8B26A", 4.0)]   # cap out of the open end
-cas_asm.data.materials.clear(); cas_asm.data.materials.append(mat("CasingReal", HEX[J["casing_color"]]))
+cas_asm.data.materials.clear(); cas_asm.data.materials.append(mat("CasingWhite", "#F4F4F4"))   # preview only: white so the casing reads against the face (user 2026-12-14); print color unchanged
 up = -cap
 def shot_up(fn, objs, dv, pad=1.2):
     show(objs); lo, hi = bounds(objs); ctr = (lo + hi) / 2; dv = Vector(dv).normalized()

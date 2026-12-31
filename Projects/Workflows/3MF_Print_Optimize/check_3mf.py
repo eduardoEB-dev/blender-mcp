@@ -4,10 +4,11 @@
 # Exit code 1 if any FAIL. Never tell the user a file is ready while this FAILs.
 import sys, os, re, json, math, zipfile, argparse
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import numpy as np, tmf_common as tc
+import numpy as np, tmf_common as tc, pose_tools
 
 ap = argparse.ArgumentParser()
 ap.add_argument("out"); ap.add_argument("--src", default=""); ap.add_argument("--use", default="", choices=["", "functional", "decorative"])
+ap.add_argument("--slice", action="store_true", help="slice every plate in Bambu Studio and gate on its warnings (final file only)")
 a = ap.parse_args()
 res = []
 def R(level, msg): res.append((level, msg))
@@ -49,6 +50,8 @@ else:
     ltn = float(t["max_layer_height"][0]); ltm = float(t["min_layer_height"][0])
 _fan = tc.x2d_fan_off(c)
 if _fan: R("WARN", "X2D aux fan ON %s: user rule is OFF unless really needed (user asked?)" % {k: sorted(set(c[k])) for k in _fan})
+if "Textured" in str(c.get("curr_bed_type")): R("FAIL", "bed is %s: user rule 2026-12-26 = Supertack Plate always, never Textured PEI" % c["curr_bed_type"])
+if re.search(r'key="bed_type" value="Textured', ms): R("FAIL", "a plate is set to Textured PEI: user rule = Supertack always. PLA Silk cannot print on Supertack: ASK the user")
 if any(re.search(r"\.gcode$", n) for n in z.namelist()): R("FAIL", "stale sliced gcode inside the 3mf")
 
 # ---------- 2. geometry / placement per plate ----------
@@ -66,6 +69,8 @@ def E(k, oid):
     v = objs[oid]["meta"].get(k, c.get(k)); return v[0] if isinstance(v, list) and v else v
 rows = []
 plate_multi = {}
+for pn, nm in tc.bad_plate_names(ms):
+    R("FAIL", "plate %d name '%s' has a character Bambu Studio rejects (<>:/\\|?*\"): 'Invalid name' popup on load" % (pn, nm))
 for pn, pname, ids in plates:
     i = pn - 1; ox, oy = (i % COLS) * BW * 1.2, -(i // COLS) * BH * 1.2
     ids = [o for o in ids if o in pp]
@@ -79,6 +84,10 @@ for pn, pname, ids in plates:
             R("FAIL", "plate %d obj %s '%s' outside the bed%s (x %.0f..%.0f y %.0f..%.0f)" % (pn, oid, nm,
               " / right-nozzle limit x>=%.1f" % XMIN if XMIN else "", lo[0], hi[0], lo[1], hi[1]))
         if abs(zmin) > 0.05: R("FAIL", "plate %d obj %s '%s' not on the bed (z min %.2f)" % (pn, oid, nm, zmin))
+        tri = pose_tools.obj_tris([(q["id"], p[0], p[1]) for q, p in zip(objs[oid]["parts"], pp[oid])], objs[oid]["parts"]) if len(objs[oid]["parts"]) == len(pp[oid]) else None
+        if tri is not None and str(E("enable_support", oid)) != "1":
+            wk, ft = pose_tools.is_weak(tri)
+            if wk: R("FAIL", "plate %d obj %s '%s' only %.1f mm2 touches the bed and supports are off: needs a better pose or supports" % (pn, oid, nm, ft))
         if t and zmax > float(c["printable_height"]): R("FAIL", "plate %d obj %s taller than printer" % (pn, oid))
         for ex in EXC:
             if lo[0] < ex[2] and lo[1] < ex[3] and (sil[oid][:, 0] < ex[2]).any() and \
@@ -182,6 +191,11 @@ if a.src:
     if len(cs["filament_colour"]) != len(c["filament_colour"]) or [x.upper() for x in cs["filament_colour"]] != [x.upper() for x in c["filament_colour"]]:
         R("FAIL", "filament colours changed vs source")
     else: R("PASS", "filament colours kept")
+
+# ---------- 5. real slice: Bambu Studio's own warnings ----------
+if a.slice:
+    import slice_check
+    for lv, msg in slice_check.slice_all(a.out): R(lv, msg)
 
 # ---------- report ----------
 for lv in ("FAIL", "WARN", "PASS"):

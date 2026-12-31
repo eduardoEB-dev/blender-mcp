@@ -80,7 +80,8 @@
    "kind": "note",
    "doc": ["steps:7"],
    "show": ["smooth", "apply"],
-   "do": "You may NOT write in Workflows\\: put the Run log row (Date | Source | Object | Tris | Strength | Shift p95 / max | Notes) in your report. Add one line to {proj}\\Project.md (if it exists). Then: python -I step.py done \"{out}\" --note \"<the log row>\""
+   "log": ["Source", "Object", "Tris", "Strength", "Shift p95 / max", "Notes"],
+   "do": "Add one line to {proj}\\Project.md (if it exists). Then log this run."
   }
  ]
 }
