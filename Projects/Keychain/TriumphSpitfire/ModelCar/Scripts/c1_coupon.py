@@ -52,6 +52,7 @@ def save(kind):
  for i in range(1,1000):
   path=P/'Blender'/('Spitfire_%s_v%03d.blend'%(kind,i))
   if not path.exists():break
+ b.context.preferences.filepaths.file_preview_type='NONE' # Codex sandbox account has no user folder: thumbnails made junk-named folders
  assert not path.exists();b.ops.wm.save_as_mainfile(filepath=str(path))
 if __name__=='__main__':
  start();log={}

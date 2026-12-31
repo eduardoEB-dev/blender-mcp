@@ -3,8 +3,8 @@
 ## Context
 - Blend (work): `Projects/Keychain/TriumphSpitfire/ModelCar/Blender/Spitfire_Work_v001.blend` — object `WORK_Spitfire_240`. Qwen inspection = read-only (headless, never saves).
 - Reference (read-only, never edit): `.../ModelCar/Blender/Spitfire_Source.blend` — `SRC_Spitfire_v1_raw` (hidden) + `MASTER_Spitfire_240`.
-- Current part: PAUSED 2026-12-14 eve — C1 done (wheel OD 40, K0); C2 in progress by Codex (K1 released; B1 body cuts with provisional clearances); Qwen Q-series running; K0/K1 not printed yet (user's X2D busy). Decisions D12–D16 set. See HANDOFF.md ▶ RESUME HERE.
-- Next: user prints K0+K1 on X2D → clearances (+0.05/side for P1S) → Codex re-run → Claude reviews C2 + Qwen → release B1 for slicing → C3 (windshield, dash panel, lights, trim) → P1S 3MF release package.
+- Current part: K0/K1 printed on X2D + dry-fitted by user 2026-12-15: all sizes fit unforced → smallest passes (0.15/side; tire 0.10 radial) + 0.05 P1S = **c 0.20/side, tire 0.15 radial = values already in CAD, no clearance re-run**. C2 (B1 body) unfinished, last known checkpoint Body_v009 (Codex). D12–D16 set. See HANDOFF.md ▶ RESUME HERE.
+- Next: Codex fixes door gap (HANDOFF "C2 AMENDMENT 3"; user rejected v009 patches) → user approves → finish C2 (bumpers, lights, wells, slots, split, checks) → Claude reviews → release B1 for slicing → C3 (windshield: needs PET sheet thickness; dash panel, lights, trim) → P1S 3MF release package.
 
 All paths in this folder's docs are repo-relative (repo is portable; root = `git rev-parse --show-toplevel`). `P` = `Projects/Keychain/TriumphSpitfire/ModelCar`.
 

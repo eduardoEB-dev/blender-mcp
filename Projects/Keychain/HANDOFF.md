@@ -82,7 +82,19 @@ Claude then verifies the files on disk (not Qwen's words) and compares v2 vs v1.
 - Holder seed filament-list bug: fixed in `sanitizer_holder.py` 2026-12-02 (test build check_3mf PASS). Old holder 3MFs not rebuilt.
 - AGENTS.md workflow list: add `SVG Keychain` line (done by Claude 2026-12-02).
 
-## MTOrnament — Paint From Image (2026-12-07, in progress)
+## MTOrnament v2 — NOW (2026-12-14 10:45) — RESUME HERE
+**Resume:** new chat -> read `G:\Blender\blender-mcp\Projects\Keychain\MTOrnament\Project.md` (Context + all sections). v2 replaces v1 / the "Paint From Image" section below (old, superseded).
+- Blend `G:\Blender\blender-mcp\Projects\Keychain\MTOrnament\v2\MTOrnament v2.blend` (~465 MB, headless only: `python -I hl.py "<blend>" <script> [args]` in `v2\Scripts\`). No GUI Blender needed. Never kill blender.exe by name.
+- Method: 1 Tripo GLB per piece -> `import_tripo.py` -> `relief_hf.py <Piece>` (cfg `hf.json`, placement `place.json`) -> pocket in Base -> print chain (Project.md "Print chain"). Ref image scale 0.1068 mm/px (Project.md "Name ribbon").
+- Pieces in Tripo file-date order: Base, Bow, School, NameRibbonBottom = DONE. NEXT: **RedRibbonSwag** (`v2\TripoFiles\RedRibbonSwag\RedRibbonSwag.glb`, image `v2\Images\Red-Ribbon-Swag.png`; sits BEHIND name ribbon + school tails in ref -> `trim` by NameRibbonBottom/School like Bow by School). Then Nutcracker, Ballerina (Ballerina-Clean.png / Ballet-Clean.png).
+- Print 3MFs `v2\Print\` = USER HAND-PAINTED MASTERS (Base, Bow, School, Name Ribbon): never overwrite; rebuild -> write NEW name. After any `relief_hf.py` rebuild of a piece run `paint_from_3mf.py <Obj>_Print <its master 3MF>` (hand paint back). Adding a pocket = Base rebuild -> paint_from_3mf Base.
+- Name Ribbon: user fixed colours in Bambu 2026-12-14, synced into Blender (paint_from_3mf, 100 % vert match). 0h51 PASS.
+- School: SVG dancer + stars inlay built (hf.json School.inlay), thin arms accepted as-is by user. School 3MF still has OLD dancer -> re-export after text.
+- Open: text 'Universe Dance School' (School) + 'Athaliah' (name ribbon) -> user picks fonts. Crown + laurels under name ribbon not in any GLB (ask user: GLB/SVG?). Slot 2 Gold not auto-silk (s55 SILK1 = slot 1 only) -> user sets Silk Gold in Bambu. Base 3MF only at the very END (all pockets). 'Bow trimmed' 3MF re-export (old paint).
+- Renders: `MTOrnament\Renders\<date>_<topic>\` (latest `2026-12-14_name-ribbon\asm_*`).
+- Note: `Active.md` still points to v1 blend + `Keychain\Project.md` (only change on user "switch to").
+
+## MTOrnament v1 — Paint From Image (2026-12-07, SUPERSEDED by v2 above)
 **Resume:** new chat → read this section + `G:\Blender\blender-mcp\Projects\Workflows\Paint From Image\SPEC.md`. Ask user for Qwen's Phase 4 paste.
 - Reset: old SVG-generator ornament dropped. New = Tripo mesh `MT Ornament` in `G:\Blender\blender-mcp\Projects\Keychain\MTOrnament\v1\MTOrnament Keychain.blend` (reduced 0.1 by Qwen: 247,614 tris, 6 MB; full res `G:\Blender\blender-mcp\Projects\Keychain\FullRes\MT_Ornament_fullres.stl`).
 - Goal: Bambu paint (per-triangle paint_color) from source image `G:\Blender\blender-mcp\Projects\Keychain\MTOrnament\v1\Images\Ornament.jpg`, sharp borders, X2D only, 6 filaments (Gold, RoyalBlue, Red, Black, White, Beige). Back flattened + one colour (Gold), printed back on bed, keep size 139.8 x 150 x 18.2. Guided region-by-region fixes if auto is wrong.

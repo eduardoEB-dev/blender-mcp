@@ -1,6 +1,8 @@
 # Spitfire ModelCar — handoff (ownership, prompts, log)
 
 ## ▶ RESUME HERE — paused 2026-12-14 evening (new Claude chat starts from this block)
+- **DOOR PATCHES REJECTED by user 2026-12-15** (knots in gap). Next = Codex runs *C2 AMENDMENT 3* → Claude verifies → user OK → rest of C2. Roles (user 2026-12-15): Claude runs/reviews; Codex builds until credits run out, then Qwen takes over the build (Claude writes it 1-task cards from the last checkpoint).
+- **UPDATE 2026-12-15, COUPONS DONE (overrides "not printed"/"no X2D results" below, incl. the Codex paste):** user dry-fitted K0+K1 from X2D; every size fits unforced. Winners = smallest tested: pin/key/slot 0.15/side, tire 0.10 radial. +0.05 P1S → **final c = 0.20/side, tire 0.15 radial = current CAD values; no clearance re-run**. K1 caveat: pins were laid along the slot, not crosswise into the arch, so arch seating + pin height unmeasured; accepted as low risk, no reprint. Open: PET sheet thickness (C3 only).
 - **Paused because:** user's X2D is busy ~9 h (elves print); K0 + K1 coupons not printed yet → no fit results.
 - **Codex:** running/continuing C2 with **provisional clearances** (c = 0.20 mm/side for pin slots, sockets, keys; tire bore 0.15 radial), parameterised so final values can be applied by re-run. Approved: local axial limit on the R20.5 well cutter (lips never cut, ≥0.5 radial / 0.3 axial to the rounded tire, insertion path clear) + Amendment 2 items 2–4. Status → `Validation/C2_report.md`.
 - **Qwen:** still running Q0–Q8 (slow). Results → `Validation/QWEN_LOG.md`, `Validation/components_bounds.json`, `Validation/source_defects.md`; now a cross-check, not a blocker.
@@ -370,6 +372,51 @@ Unblocked: proceed with B1 -> CH1 -> IN1. Same write limits; never git add -f; n
 ````
 
 ---
+
+## C2 AMENDMENT 3 (door gap fix, user rejected v009 patch 2026-12-15) — paste to Codex
+
+````text
+Resume C2, Spitfire ModelCar. ONE task now: fix the door gap, then STOP for user approval.
+P = G:\Blender\blender-mcp\Projects\Keychain\TriumphSpitfire\ModelCar. Read P\HANDOFF.md "RESUME HERE"
+(coupon update) and this block. This overrides "Door patches: keep as is".
+
+USER VERDICT on v009 (both doors): gap has bumps/knots where the front handle was removed. Must be one
+continuous line: both edges run straight through, same width, no bulges, no dents in the door skin.
+
+MEASURED (P\Scripts\b1_groove_check.py, mm; edges at 0.3 depth, gauge step 0.02; x sign per side):
+  v009 gap width, L / R:  z 41.0 0.40/0.42 (good) | z 41.5-42.5 up to 0.88/1.00 (KNOT) | z 43-47 ~0.55 (too wide)
+                          z 47.5-48.5 up to 0.98/1.10 (KNOT) | z 49.0 0.48/0.46 (good)
+  Source (Spitfire_Work_v001) gap is CLEAN up to z 42.5 and again from z 47.5; handle hides only z ~43-47.
+  Clean edges: z 42.0 front y -31.26, rear -30.84 L / -30.82 R, depth 0.95
+               z 48.0 front y -31.18, rear -30.72 L / -30.70 R, depth ~1.2
+  Cause: the old patch replaced more height than the handle covers and blended groove and skin together.
+
+DO
+1. New script P/Scripts/c2_groove.py. Input Blender/Spitfire_Body_v009.blend, object B1. Output = next free
+   Spitfire_Body_vNNN.blend. Never overwrite v009. Keep all other v009 work.
+2. Both sides: replace the damaged patch strip incl. both knots and the skin dents beside them.
+   Groove: SWEEP a cross-section. Front edge y(z), rear edge y(z), depth(z) = smooth monotone curves fitted to
+   clean SOURCE rows z 38-42 and 48-51, interpolated through the hidden part. Walls + floor follow these curves.
+   Skin each side: fit separately to clean source skin, up to the groove edge. Do not average/relax across the edge.
+   Alternative: use original source geometry wherever clean, synthesize only the hidden z range.
+   No global smoothing, no remesh; nothing outside y -35..-22, z 39..51 on the door sides may move.
+3. Rear handles, vertical badge, mirrors untouched.
+
+ACCEPT (run on the new blend; all must pass on L and R)
+  python -I R/.claude/skills-off/blender-core/scripts/run_in_blender.py --blend <new blend> P/Scripts/b1_groove_check.py -- B1
+  (R = G:/Blender/blender-mcp; do not edit the gauge)
+  - z 41..49: width 0.38-0.52 in every row; row-to-row change of each edge <= 0.04
+  - z 41..49: each edge within 0.05 of the straight line between its z 41 and z 49 values
+  - z 41..49: depth 0.9-1.4; max_bump <= 0.12
+  - outside the allowed box: max vertex displacement 0 vs v009
+  - 0 open / non-manifold edges; self_intersect.py 0 crossings at (+-46,-28,45) r 10
+  Numbers pass but a knot is still visible = FAIL. Look at your renders.
+RENDERS to P/Renders/2026-12-15_codex-groove/: each side, 3 frames: source | v009 | new. Same camera, ortho,
+  whole door + tight close-up z 38-52, flat + grazing light. Light must reach the surface (old R9 sheets were black).
+REPORT: in P/Validation/C2_report.md paste the gauge rows z 40-50 straight from its output, plus render paths.
+Commit only your files, never -f, never binaries or shared docs, push. Then STOP; user approves before
+bumpers/lights/wells continue. If a gate fails twice, stop and report the numbers.
+````
 
 ## C2 AMENDMENT 2 (Claude review of C2 checkpoint 4dfc775) — paste to Codex
 
