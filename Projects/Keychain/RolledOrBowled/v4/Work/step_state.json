@@ -1,0 +1,91 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowledWide",
+  "design": "RolledOrBowled",
+  "args": "--outline Orange --thicken Brown=0.3",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v4",
+  "name": "RolledOrBowled",
+  "printers": "P1S",
+  "title": "RolledOrBowled Keychain"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "| 2026-12-14 | G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowledWide, --outline Orange --thicken Brown=0.3, P1S | Projects\\Keychain\\RolledOrBowled\\v4\\ + Release\\RolledOrBowled Keychain P1S.3mf | 40x47.25x4.0, 3 filaments, Brown thin 22%->2.6%, Orange slots 7.4% (base), ironing OK, validation + check_3mf PASS, user sliced OK, released (thumb, DISCREPANCIES none) |"
+  ]
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "can you make v4 with this svg? it didn't print well with a .4 nozzle and I need it to print with .4.. can you make the v4 and make it optimized for p1s please.. make sure we do it all to include the release.."
+  },
+  {
+   "step": "bambu",
+   "said": "sliced fine, we are good to go.."
+  },
+  {
+   "step": "renders_ok",
+   "said": "yes to both"
+  },
+  {
+   "step": "title",
+   "said": "yes to both"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "set: RolledOrBowled, colors White #FAF1DC, Brown #351305, Orange #FF6000, outline/base Orange",
+   "art: 40.00 x 40.00 mm (scale 0.03190 mm/px, SVG size)",
+   "thicken: Brown thin lines +0.3 mm (458.0 -> 602.6 mm2)",
+   "keychain: 40.00 x 47.25 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (20.00, 43.25), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): Brown 2.6%, White 0.5%, Orange 7.4%",
+   "0.2 nozzle: no (Orange 7.4% <= 10%)",
+   "THIN LINES: Orange 7% narrower than a 0.4 nozzle line -> ASK the user (they decide): thicken (--thicken Orange=0.3, check layout.png) or print with a 0.2 nozzle",
+   "probes OK: 5"
+  ],
+  "build": [
+   "thicken: Brown thin lines +0.3 mm (458.0 -> 602.6 mm2)",
+   "keychain: 40.00 x 47.25 mm, plate 3 + relief 1 = 4.0 mm",
+   "0.2 nozzle: no (Orange 7.4% <= 10%)",
+   "THIN LINES: Orange 7% narrower than a 0.4 nozzle line -> ASK the user (they decide): thicken (--thicken Orange=0.3, check layout.png) or print with a 0.2 nozzle",
+   "RolledOrBowled Keychain P1S.3mf: IRONING OK, 3MF validation PASS: 4 mesh(es)",
+   "RolledOrBowled Keychain P1S.3mf: check_3mf RESULT: PASS (0 FAIL, 0 WARN)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v4\\RolledOrBowled Keychain P1S.3mf",
+   "filaments: 1=Orange #FF6000, 2=White #FAF1DC, 3=Brown #351305",
+   "probes OK: 5"
+  ],
+  "validate": [
+   "VALIDATED RolledOrBowled Keychain P1S.3mf: PASS"
+  ],
+  "renders_spec": [
+   "SPEC OK G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Ad Images\\spec.json (kept): {\"theme\": \"tabletop\", \"assign\": {\"Body\": 1, \"Orange art\": 1, \"White\": 2, \"Brown\": 3}, \"extra_shots\": [{\"name\": \"thumb\", \"az\": -15, \"el\": 55, \"frame_mm\": 61, \"tz_mm\": 2, \"exposure\": -2.2, \"fstop\": 32}]}"
+  ],
+  "renders_test": [
+   "parts: 4 | height 4 mm | shots: ['thumb']",
+   "SHEET G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Ad Images\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "renders_final": [
+   "RENDERED thumb",
+   "SHEET G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Ad Images\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v4\\Release\\RolledOrBowled Keychain P1S.3mf  (1 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v4\\Release\\RolledOrBowled Keychain P1S.3mf"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "name": "KnowMuffin",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\KnowMuffin\\Final\\KnowMuffin",
+ "art_mm": [
+  93.21574090267984,
+  69.48713802460067
+ ],
+ "keychain_mm": [
+  93.21574085760778,
+  76.48700937746179,
+  4.0
+ ],
+ "tab_angle": 90.0,
+ "thin_pct": {
+  "LightBlue": 2.955055892547845,
+  "Orange": 0.02479279241582061,
+  "White": 0.9102455211863869,
+  "Red": 0.0007551880572438449,
+  "Black": 0.006578060506366926
+ },
+ "nozzle02": false,
+ "filaments": [
+  "Black",
+  "Red",
+  "White",
+  "Orange",
+  "LightBlue"
+ ],
+ "outputs": [
+  "G:\\Blender\\blender-mcp\\Projects\\Keychain\\KnowMuffin\\v1\\KnowMuffin Keychain X2D.3mf"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\KnowMuffin\\Final\\KnowMuffin",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\Keychain\\KnowMuffin\\v1",
+  "--name",
+  "KnowMuffin",
+  "--printers",
+  "X2D"
+ ]
+}

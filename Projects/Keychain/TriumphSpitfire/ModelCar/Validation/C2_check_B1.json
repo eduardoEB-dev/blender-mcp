@@ -1,0 +1,134 @@
+{
+  "qa": {
+    "ok": true,
+    "pass": false,
+    "errors": [
+      "B1: degenerate faces=1 zero-len edges=0"
+    ],
+    "warnings": [
+      "asset lowest point z=15.0 (not resting on ground plane z=0)"
+    ],
+    "ground_z": 15.0,
+    "zfighting": [],
+    "floating": [],
+    "back_to_back": [],
+    "enclosed": [],
+    "objects": {
+      "B1": {
+        "verts": 549696,
+        "faces": 1087671,
+        "tris": 1099448,
+        "ngons": 699,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "wire_edges": 0,
+        "loose_verts": 0,
+        "degenerate_faces": 1,
+        "zero_length_edges": 0,
+        "inconsistent_normals_edges": 0,
+        "duplicate_verts": 0,
+        "islands": 1,
+        "inside_out_islands": 0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "materials": 1
+      }
+    }
+  },
+  "check": {
+    "ok": true,
+    "tool": "self_intersect",
+    "blender": "5.1.2",
+    "results": {
+      "B1": {
+        "candidate_pairs": 15676066,
+        "classified_pairs": 7495805,
+        "crossing": 8,
+        "overlap": 0,
+        "contact": 9,
+        "ambiguous": 0,
+        "degenerate_triangles": 0,
+        "weld_collapsed_triangles": 0,
+        "pairs": [
+          {
+            "class": "crossing",
+            "tri": [
+              187296,
+              1088089
+            ],
+            "poly": [
+              187050,
+              1084288
+            ],
+            "shared_verts": 0,
+            "at": [
+              -41.5822,
+              -30.6698,
+              48.7532
+            ]
+          },
+          {
+            "class": "crossing",
+            "tri": [
+              187297,
+              1088089
+            ],
+            "poly": [
+              187051,
+              1084288
+            ],
+            "shared_verts": 1,
+            "at": [
+              -41.398,
+              -30.6524,
+              48.7889
+            ]
+          },
+          {
+            "class": "crossing",
+            "tri": [
+              718881,
+              1095706
+            ],
+            "poly": [
+              716205,
+              1087114
+            ],
+            "shared_verts": 1,
+            "at": [
+              38.839,
+              -105.3786,
+              38.3832
+            ]
+          },
+          {
+            "class": "crossing",
+            "tri": [
+              718881,
+              1095703
+            ],
+            "poly": [
+              716205,
+              1087113
+            ],
+            "shared_verts": 1,
+            "at": [
+              38.839,
+              -105.3786,
+              38.3832
+            ]
+          }
+        ],
+        "triangles": 1099448,
+        "tol": 1e-06,
+        "weld": 1e-06,
+        "status": "FAIL",
+        "pass": false
+      }
+    },
+    "pass": false
+  }
+}

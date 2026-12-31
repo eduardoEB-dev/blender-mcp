@@ -1,0 +1,87 @@
+{
+ "vars": {
+  "svg": "G:\\gimp-mcp\\Projects\\SVG\\KnowMuffin\\Final\\KnowMuffin",
+  "design": "KnowMuffin",
+  "args": "",
+  "out": "G:\\Blender\\blender-mcp\\Projects\\Keychain\\KnowMuffin\\v1",
+  "name": "KnowMuffin",
+  "printers": "X2D",
+  "title": "Muffin Question Keychain"
+ },
+ "i": 16,
+ "tries": 0,
+ "prev": {
+  "n": 16,
+  "id": "log",
+  "title": "Log + project status",
+  "result": "DONE",
+  "lines": [
+   "released"
+  ]
+ },
+ "facts": [
+  "One command builds + optimizes (ironing, printers, 0.2 nozzle copies). You never run keychain.py yourself: step.py does.",
+  "Re-run / variant after a build = a NEW version (new step.py init, next vN). Never --force."
+ ],
+ "approvals": [
+  {
+   "step": "ask_layout",
+   "said": "Yes, build on X2D"
+  },
+  {
+   "step": "bambu",
+   "said": "OK, approved"
+  },
+  {
+   "step": "renders_ok",
+   "said": "Thumb looks good"
+  },
+  {
+   "step": "title",
+   "said": "Muffin Question Keychain"
+  }
+ ],
+ "results": {
+  "dryrun": [
+   "set: KnowMuffin, colors Red #D2232A, White #FFFFFF, Black #111111, Orange #F28C28, LightBlue #7EC3EA, outline/base Black",
+   "art: 93.22 x 69.49 mm (scale 0.01322 mm/px, SVG size)",
+   "keychain: 93.22 x 76.49 mm, plate 3 + relief 1 = 4.0 mm",
+   "keychain hole: d 4 mm at (36.69, 72.49), tab angle 90 deg",
+   "thin lines (% of area under a 0.42 mm line): LightBlue 3.0%, Orange 0.0%, White 0.9%, Red 0.0%, Black 0.0%",
+   "0.2 nozzle: no (LightBlue 3.0% <= 10%)",
+   "probes OK: 7"
+  ],
+  "build": [
+   "keychain: 93.22 x 76.49 mm, plate 3 + relief 1 = 4.0 mm",
+   "0.2 nozzle: no (LightBlue 3.0% <= 10%)",
+   "KnowMuffin Keychain X2D.3mf: IRONING OK, 3MF validation PASS: 6 mesh(es)",
+   "KnowMuffin Keychain X2D.3mf: check_3mf RESULT: PASS (0 FAIL, 0 WARN)",
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\KnowMuffin\\v1\\KnowMuffin Keychain X2D.3mf",
+   "filaments: 1=Black #111111, 2=Red #D2232A, 3=White #FFFFFF, 4=Orange #F28C28, 5=LightBlue #7EC3EA",
+   "probes OK: 7"
+  ],
+  "validate": [
+   "VALIDATED KnowMuffin Keychain X2D.3mf: PASS"
+  ],
+  "renders_spec": [
+   "SPEC OK G:\\gimp-mcp\\Projects\\SVG\\KnowMuffin\\Ad Images\\spec.json (written): {\"theme\": \"tabletop\", \"assign\": {\"Body\": 1, \"Black art\": 1, \"Red\": 2, \"White\": 3, \"Orange\": 4, \"LightBlue\": 5}, \"extra_shots\": [{\"name\": \"thumb\", \"az\": -15, \"el\": 55, \"frame_mm\": 121, \"tz_mm\": 2, \"exposure\": -0.3}]}"
+  ],
+  "renders_test": [
+   "parts: 6 | height 4 mm | shots: ['thumb']",
+   "SHEET G:\\gimp-mcp\\Projects\\SVG\\KnowMuffin\\Ad Images\\Renders\\test\\contact_sheet.png",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "renders_final": [
+   "RENDERED thumb",
+   "SHEET G:\\gimp-mcp\\Projects\\SVG\\KnowMuffin\\Ad Images\\Drafts\\contact_sheet.png",
+   "IMGCHECK PASS: 1/1 ok",
+   "IMGCHECK PASS: 1/1 ok"
+  ],
+  "release": [
+   "WROTE G:\\Blender\\blender-mcp\\Projects\\Keychain\\KnowMuffin\\v1\\Release\\Muffin Question Keychain X2D.3mf  (1 pictures)",
+   "DISCREPANCIES: none",
+   "RESULT: PASS (0 FAIL, 0 WARN)",
+   "RELEASED G:\\Blender\\blender-mcp\\Projects\\Keychain\\KnowMuffin\\v1\\Release\\Muffin Question Keychain X2D.3mf"
+  ]
+ }
+}

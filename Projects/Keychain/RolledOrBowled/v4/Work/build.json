@@ -1,0 +1,41 @@
+{
+ "name": "RolledOrBowled",
+ "svgs": "G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowledWide",
+ "art_mm": [
+  40.0,
+  40.0
+ ],
+ "keychain_mm": [
+  40.0,
+  47.24992470183915,
+  4.0
+ ],
+ "tab_angle": 90.0,
+ "thin_pct": {
+  "Brown": 2.640290930071688,
+  "White": 0.5067682179775495,
+  "Orange": 7.350062895044867
+ },
+ "nozzle02": false,
+ "filaments": [
+  "Orange",
+  "White",
+  "Brown"
+ ],
+ "outputs": [
+  "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v4\\RolledOrBowled Keychain P1S.3mf"
+ ],
+ "args": [
+  "G:\\gimp-mcp\\Projects\\SVG\\RolledOrBowled\\Final\\RolledOrBowledWide",
+  "--out-dir",
+  "G:\\Blender\\blender-mcp\\Projects\\Keychain\\RolledOrBowled\\v4",
+  "--name",
+  "RolledOrBowled",
+  "--printers",
+  "P1S",
+  "--outline",
+  "Orange",
+  "--thicken",
+  "Brown=0.3"
+ ]
+}

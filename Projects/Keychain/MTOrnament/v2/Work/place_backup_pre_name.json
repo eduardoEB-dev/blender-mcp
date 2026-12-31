@@ -1,0 +1,18 @@
+{
+ "Bow": {
+  "loc": [
+   110.0,
+   -5.8912,
+   80.5
+  ],
+  "note": "mesh home x -110 z0; ref image: bow 61 wide, top z~108"
+ },
+ "School": {
+  "loc": [
+   200.0,
+   -1.1535,
+   74.0
+  ],
+  "note": "home x -200; ref image: 64 wide, arch top z~94"
+ }
+}
