@@ -144,22 +144,22 @@ Projects/Workflows/**/plans/*.png
 /Projects/SnoopyCandle/Tests/codex_chubbybeagle_head_workflow_test/validator_repair/original_hashes.json
 /Projects/SnoopyCandle/Tests/codex_chubbybeagle_head_workflow_test/validator_repair/shared_backup_path.txt
 /Projects/SnoopyCandle/Tests/codex_chubbybeagle_head_workflow_test/validator_repair/source_geometry.json
-/Projects/SnoopyDrDoom/Scripts/knight_collar_recut_R.json
-/Projects/SnoopyDrDoom/Scripts/knight_ear_r_back_guess.json
-/Projects/SnoopyDrDoom/Scripts/knight_hood_plane.json
-/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/_hr.json
-/Projects/SnoopyDrDoom/Scripts/knight_hood_wave/comps.json
-/Projects/SnoopyDrDoom/Scripts/knight_medal_fit.json
-/Projects/SnoopyDrDoom/Scripts/knight_medal_info.json
-/Projects/SnoopyDrDoom/Scripts/knight_orig_head_harm/order.json
-/Projects/SnoopyDrDoom/Scripts/knight_orig_medals.json
-/Projects/SnoopyDrDoom/Scripts/shoulder_r/arm_wrap_sel.json
-/Projects/SnoopyDrDoom/Scripts/shoulder_r/rmap.json
-/Projects/SnoopyDrDoom/Scripts/shoulder_r/sec.json
-/Projects/SnoopyDrDoom/Scripts/shoulder_r/sec2.json
-/Projects/SnoopyDrDoom/Scripts/upper_back/chain2.json
-/Projects/SnoopyDrDoom/Scripts/upper_back/loops.json
-/Projects/SnoopyDrDoom/Scripts/upper_back/patch.json
+/Projects/BeagleCape/Scripts/knight_collar_recut_R.json
+/Projects/BeagleCape/Scripts/knight_ear_r_back_guess.json
+/Projects/BeagleCape/Scripts/knight_hood_plane.json
+/Projects/BeagleCape/Scripts/knight_hood_wave/_hr.json
+/Projects/BeagleCape/Scripts/knight_hood_wave/comps.json
+/Projects/BeagleCape/Scripts/knight_medal_fit.json
+/Projects/BeagleCape/Scripts/knight_medal_info.json
+/Projects/BeagleCape/Scripts/knight_orig_head_harm/order.json
+/Projects/BeagleCape/Scripts/knight_orig_medals.json
+/Projects/BeagleCape/Scripts/shoulder_r/arm_wrap_sel.json
+/Projects/BeagleCape/Scripts/shoulder_r/rmap.json
+/Projects/BeagleCape/Scripts/shoulder_r/sec.json
+/Projects/BeagleCape/Scripts/shoulder_r/sec2.json
+/Projects/BeagleCape/Scripts/upper_back/chain2.json
+/Projects/BeagleCape/Scripts/upper_back/loops.json
+/Projects/BeagleCape/Scripts/upper_back/patch.json
 /Projects/Teddy Candle/Archive/M4b_head-body-test/cuts/
 /Projects/Teddy Candle/Archive/M4b_head-body-test/repaired/
 /Projects/Teddy Candle/Archive/M4b_head-body-test/stack_HB_R.txt

@@ -1,11 +1,9 @@
 # Active project
 
-Active: SnoopyCandle (ChubbyBeagle candle holder)
+Active: BeagleCape (caped beagle display figure)
 
-Blender: `G:\Blender\blender-mcp\Projects\SnoopyCandle\Blender\ChubbyBeagleCandle_V2.blend`
+Blender: `G:\Blender\blender-mcp\Projects\BeagleCape\Blender\BeagleCape.blend`
 
-Project file: `G:\Blender\blender-mcp\Projects\SnoopyCandle\Project.md` (top of `## Context` = resume block; no separate handoff)
+Project file: `G:\Blender\blender-mcp\Projects\BeagleCape\Project.md` (handoff: `HANDOFF.md`, part notes: `Parts\UpperBody.md`)
 
-Note: no Qwen on this project (user, 2026-12-23) — Claude does dry + real runs.
-
-Previous: ElgatoKeylight (`Projects/ElgatoKeylight/Project.md`, handoff `Projects/ElgatoKeylight/HANDOFF.md`, blend `Projects/ElgatoKeylight/Blender/FitClips_v2.blend`)
+Previous: SnoopyCandle (ChubbyBeagle candle holder; `Projects/SnoopyCandle/Project.md`, blend `Projects/SnoopyCandle/Blender/ChubbyBeagleCandle_V2.blend`; no Qwen on that project, user 2026-12-23)
